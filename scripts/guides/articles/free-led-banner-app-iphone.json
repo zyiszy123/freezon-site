@@ -1,0 +1,465 @@
+{
+  "slug": "free-led-banner-app-iphone",
+  "product": "banner",
+  "screens": [
+    "ipad-scroll-editor"
+  ],
+  "content": {
+    "en": {
+      "title": "Free LED Banner App for iPhone: Make a Full-Screen Sign in Seconds",
+      "deck": "Create a free full-screen scrolling LED banner or static sign on iPhone or iPad, offline and with no account required.",
+      "download": "Download on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "“Freezon Banner” is a free LED banner app for iPhone that lets you turn your screen into a full-screen scrolling message or a static sign right away. Type a short phrase like MEET HERE, set readable large text with adjustable speed and high-contrast colors, check the preview, and display it full screen on your device. Creating and showing a basic sign is free, requires no account, and works offline—making it a practical iPhone scrolling text app for everyday use on iPhone or iPad (iOS or iPadOS 17 or later)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "How to go from typing to a full-screen sign",
+          "paragraphs": [
+            "Picture trying to help a friend spot you in a crowd where calling or texting takes too long. Instead of waving and hoping they notice you, you can hold up your iPhone displaying MEET HERE or THIS WAY in large, high-contrast letters so they can pick you out right away.",
+            "Going from typing to a working sign takes four steps in the creator:"
+          ],
+          "bullets": [
+            "Enter your text: Type a short, clear phrase such as MEET HERE.",
+            "Choose scrolling or static mode: Pick horizontal or vertical scrolling—moving left, right, up, or down—or switch to static mode to keep the whole message on one screen.",
+            "Adjust size, speed, and style: Set the text size and scroll speed, pick high-contrast text and background colors, and select one of the five free text effects: standard, outline, neon, LED dot, or rainbow gradient.",
+            "Preview and go full screen: Check the preview to make sure the words are easy to read, then switch to full screen on your device."
+          ]
+        },
+        {
+          "heading": "Practical tips for speed, contrast, and static text",
+          "paragraphs": [
+            "A scrolling sign only works if someone can read it on the first pass without squinting. At normal viewing distances, shorter words and strong contrast make the biggest difference. Stick to brief phrases rather than full sentences, and pair clearly contrasting text and background colors so the letters stand out cleanly.",
+            "Speed matters just as much as size. When text moves too fast, people miss half the message and have to wait for it to loop back around. Use a steady, moderate scrolling speed when your words need a moment to read, or skip motion altogether when instant recognition matters. Static mode puts a short message like MEET HERE or THIS WAY on a single screen, which works better whenever someone is walking past and only has a second to glance at your phone."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When an iPad makes the sign easier to see",
+          "paragraphs": [
+            "An iPhone fits in your pocket when you need a sign at a moment's notice, while an iPad gives the same message more room to breathe. If you are guiding people across a wider room or holding up a directional sign like THIS WAY in a busy area, the larger iPad display makes short text readable from farther back—and you build the sign the exact same way."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "What is free and what is Pro",
+          "paragraphs": [
+            "Freezon Banner gives you everything needed to create and show an everyday sign for free, though not every feature in the app is included without Pro:"
+          ],
+          "bullets": [
+            "Included free: Scrolling mode (horizontal and vertical, in all four directions) and static mode, adjustable text size and speed, high-contrast text and background colors, preview, full-screen display on your device, and five text effects (standard, outline, neon, LED dot, and rainbow gradient).",
+            "Pro extras: Additional features such as the Breathing Neon effect—which is separate from the free basic Neon style—and sequential looping of saved favorites."
+          ]
+        },
+        {
+          "heading": "Common questions",
+          "paragraphs": [
+            "Do I need to sign in or stay online to use Freezon Banner?",
+            "No. You do not need an account, and creating and displaying a basic sign works offline.",
+            "Which devices can run Freezon Banner?",
+            "Freezon Banner works on iPhone and iPad running iOS 17 or iPadOS 17 or later, showing your finished sign full screen directly on the device."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "The iPad editor shows MAKE NOISE! in pink neon, with Scroll mode, speed controls, and the Go Full Screen button."
+      ]
+    },
+    "zh-Hans": {
+      "title": "iPhone 免费手持弹幕与滚动字幕应用：几秒钟做好全屏 LED 灯牌",
+      "deck": "在 iPhone 或 iPad 上几秒内制作高对比度全屏滚动字幕或静止灯牌，基础功能免费、无需登录且支持离线使用。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "「定格手持弹幕」是一款免费的 iPhone LED 弹幕应用，可以让你立刻把屏幕变成全屏滚动字幕或静止灯牌。只需输入“在这里集合”等简短文字，设置清晰易读的大号字体、可调节的滚动速度和高对比度配色，查看预览后即可在设备上全屏展示。制作和展示基础灯牌完全免费，无需注册账号，且支持离线使用，是在 iPhone 或 iPad（需 iOS 17 或 iPadOS 17 及以上系统）上日常使用的实用手持弹幕与滚动字幕工具。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "如何从输入文字到全屏展示",
+          "paragraphs": [
+            "试想在人多拥挤的地方想让朋友一眼找到你，打电话或发消息往往不够及时。与其挥手等待对方注意，不如举起 iPhone，用大号高对比度字体显示“在这里集合”或“往这边走”，让对方立刻认出你的位置。",
+            "在编辑界面中，只需四个步骤即可从输入文字变成可用灯牌："
+          ],
+          "bullets": [
+            "输入文字内容：输入“在这里集合”等简短清晰的语句。",
+            "选择滚动或静止模式：选择水平或垂直滚动（支持向左、向右、向上或向下四个方向），或切换为静止模式，让整条文字固定显示在同一屏幕上。",
+            "调整字号、速度与样式：设置文字大小和滚动速度，挑选高对比度的文字与背景颜色，并从五种免费文字效果中任选一种：标准、描边、霓虹、LED 点阵或彩虹渐变。",
+            "预览并全屏展示：检查预览效果以确保文字清晰易读，随后在设备上切换至全屏显示。"
+          ]
+        },
+        {
+          "heading": "关于滚动速度、对比度与静止文字的实用技巧",
+          "paragraphs": [
+            "滚动字幕只有让人第一眼就能看清，才算真正实用。在正常观看距离下，简短的词句和鲜明的对比度最关键。尽量使用简短表达而非长句，并搭配对比明显的文字与背景色，让字符清晰突出。",
+            "滚动速度与字号同样重要。文字滚得太快，别人还没看完一半就过去了，只能等下一轮循环。当内容需要一点时间阅读时，建议使用平稳适中的速度；如果需要瞬间看清，干脆省去滚动效果。静止模式可以把“在这里集合”或“往这边走”这类短语完整固定在一个画面中，尤其适合对方匆匆路过、只有一两秒看屏幕的场景。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "何时用 iPad 展示会更醒目",
+          "paragraphs": [
+            "iPhone 方便随身携带，随时掏出来就能用；而在更大的空间里，iPad 能让同样的内容展现得更舒展。如果需要在较宽敞的室内指引方向，或在人潮中举起“往这边走”之类的指示牌，iPad 更大的屏幕能让短文字在更远的距离依然清晰可读，而且制作灯牌的操作方式完全相同。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "免费功能与 Pro 版包含哪些内容",
+          "paragraphs": [
+            "「定格手持弹幕」将日常制作和展示灯牌所需的全套基础功能免费提供给用户，不过应用内也有部分进阶功能需要 Pro 版才能使用："
+          ],
+          "bullets": [
+            "免费包含：滚动模式（水平和垂直四个方向）与静止模式、可调字号与滚动速度、高对比度文字与背景配色、实时预览、设备全屏展示，以及五种文字效果（标准、描边、霓虹、LED 点阵和彩虹渐变）。",
+            "Pro 版进阶功能：提供呼吸霓虹效果（区别于免费版的基础霓虹样式）以及已收藏灯牌的顺序循环播放等功能。"
+          ]
+        },
+        {
+          "heading": "常见问题",
+          "paragraphs": [
+            "使用「定格手持弹幕」需要登录或联网吗？",
+            "不需要。你无需注册或登录账号，制作和展示基础灯牌均可离线完成。",
+            "哪些设备可以运行「定格手持弹幕」？",
+            "该应用适用于运行 iOS 17 或 iPadOS 17 及以上系统的 iPhone 和 iPad，可直接将做好的灯牌在设备上全屏显示。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "iPad 上的弹幕编辑界面：粉色霓虹字「MAKE NOISE!」，下方可以调节滚动速度或切换到全屏。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "iPhone 免費跑馬燈 App：幾秒鐘就能做出全螢幕燈牌",
+      "deck": "用「定格手持彈幕」將 iPhone 或 iPad 變成高對比全螢幕跑馬燈或靜態看板，免費、免登入且支援離線使用。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "「定格手持彈幕」是一款免費的 iPhone 跑馬燈 App，能立刻將螢幕轉換為全螢幕捲動字幕或靜態看板。只要輸入像「我在這裡」這樣的簡短字句，設定好清晰易讀的大字體、可調整的捲動速度與高對比色彩，確認預覽後就能直接在裝置上全螢幕顯示。建立與展示基本看板完全免費、不需要註冊帳號，也能離線使用，是一款適合在 iPhone 或 iPad（iOS 17 或 iPadOS 17 及以上版本）日常使用的實用捲動字幕 App。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "如何從輸入文字到全螢幕顯示看板",
+          "paragraphs": [
+            "想像你在人群中想讓朋友快速找到你，但打電話或傳訊息都太花時間。與其揮手碰運氣，不如舉起顯示「我在這裡」或「往這邊走」大字高對比字幕的 iPhone，讓對方一眼就認出你的位置。",
+            "在編輯畫面中，從輸入文字到完成並顯示看板只需四個步驟："
+          ],
+          "bullets": [
+            "輸入文字：輸入簡短明確的字句，例如「我在這裡」。",
+            "選擇捲動或靜態模式：挑選水平或垂直捲動（可向左、向右、向上或向下移動），或切換為靜態模式讓整段訊息固定在單一畫面上。",
+            "調整大小、速度與樣式：設定文字大小與捲動速度、搭配高對比的文字與背景色彩，並選擇五種免費文字效果之一：標準、外框、霓虹、LED 點陣或彩虹漸層。",
+            "預覽並切換全螢幕：檢查預覽畫面以確認文字清楚好讀，接著即可在裝置上切換為全螢幕顯示。"
+          ]
+        },
+        {
+          "heading": "速度、對比與靜態文字的實用技巧",
+          "paragraphs": [
+            "跑馬燈只有在對方第一眼就能看清、不需要瞇眼辨認時才有效。在一般觀看距離下，簡短的字詞與鮮明對比影響最大。建議使用簡潔片語而非完整句子，並搭配對比明顯的文字與背景顏色，讓字體清晰突出。",
+            "捲動速度與字體大小同樣重要。文字移動過快時，旁人往往會漏看一半內容，還得等待字幕重新循環。如果訊息需要一點時間閱讀，請保持穩定適中的捲動速度；若需要對方瞬間看懂，則可直接不使用動態效果。靜態模式能把「我在這裡」或「往這邊走」這類簡短字句完整放在同一畫面中，當對方只是路過、只有一秒鐘能瞥見你的手機時會更好用。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "什麼時候用 iPad 顯示看板會更清楚",
+          "paragraphs": [
+            "當你臨時需要看板時，iPhone 可以輕鬆放進口袋隨身攜帶；而 iPad 則能為同一段訊息提供更寬裕的展示空間。如果你要在較寬敞的室內引導人潮，或在熱鬧場地舉起「往這邊走」這類方向指引，較大的 iPad 螢幕能讓短文字從更遠處依然清晰易讀，而且製作看板的方式完全相同。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "免費功能與 Pro 進階功能的差異",
+          "paragraphs": [
+            "「定格手持彈幕」免費提供製作與顯示日常看板所需的所有核心功能，不過 App 中仍有部分進階項目屬於 Pro 範圍："
+          ],
+          "bullets": [
+            "免費包含項目：捲動模式（水平與垂直，涵蓋四個方向）及靜態模式、可調整的文字大小與速度、高對比文字與背景色彩、預覽功能、裝置全螢幕顯示，以及五種文字效果（標準、外框、霓虹、LED 點陣與彩虹漸層）。",
+            "Pro 額外功能：例如呼吸霓虹效果（與免費的基本霓虹樣式不同），以及依序循環播放已儲存的常用項目等進階功能。"
+          ]
+        },
+        {
+          "heading": "常見問題",
+          "paragraphs": [
+            "使用「定格手持彈幕」需要登入或保持連線嗎？不需要。你不必註冊帳號，製作與顯示基本看板皆可離線完成。",
+            "哪些裝置可以執行「定格手持彈幕」？本 App 支援執行 iOS 17 或 iPadOS 17 及以上版本的 iPhone 與 iPad，並可直接於裝置上全螢幕顯示完成的看板。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "iPad 上的跑馬燈編輯畫面：粉色霓虹字「MAKE NOISE!」，下方可以調整捲動速度或切換到全螢幕。"
+      ]
+    },
+    "ja": {
+      "title": "無料のiPhone 電光掲示板アプリ：数秒で全画面ボードを作成",
+      "deck": "無料のiPhone電光掲示板アプリを使って、文字入力からスクロールや静止表示の全画面ボードを数秒で作成する方法と、見やすく設定するコツを紹介します。",
+      "download": "App Storeでダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "「Freezon Banner」は、画面を全画面のスクロールメッセージや静止ボードとしてすぐに使える無料のiPhone電光掲示板アプリです。「ここで集合」のような短いフレーズを入力し、見やすい大きな文字サイズ、調整可能なスクロール速度、コントラストの高い配色を設定してプレビューを確認したら、そのままデバイス上で全画面表示できます。基本的なボードの作成と表示は無料で、アカウント登録も不要なうえオフラインでも動作するため、iPhoneやiPad（iOS 17またはiPadOS 17以降）で日常的に使える実用的な電光掲示板アプリです。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "文字入力から全画面ボードを表示するまでの手順",
+          "paragraphs": [
+            "電話やメッセージでは時間がかかるような混雑した場所で、友人に自分の居場所を知らせたい場面を思い浮かべてみてください。手を振って気づいてもらうのを待つ代わりに、「ここで集合」や「こちらへ」といった文字を大きくコントラストの高い配色でiPhoneに表示して掲げれば、すぐに見つけてもらえます。",
+            "作成画面で文字を入力してから実際に使えるボードを表示するまでは、次の4つのステップで進みます。"
+          ],
+          "bullets": [
+            "1. 文字を入力する：「ここで集合」のように短くわかりやすいフレーズを入力します。",
+            "2. スクロールまたは静止モードを選ぶ：上下左右の4方向に動く縦横スクロールを選ぶか、メッセージ全体を1画面に収める静止モードに切り替えます。",
+            "3. サイズ・速度・スタイルを調整する：文字サイズとスクロール速度を設定し、見やすいコントラストの文字色と背景色を選んだうえで、標準、アウトライン、ネオン、LEDドット、レインボーグラデーションの5種類の無料テキストエフェクトから1つを選択します。",
+            "4. プレビューして全画面表示する：文字が読みやすいかプレビューで確認し、デバイス上で全画面表示に切り替えます。"
+          ]
+        },
+        {
+          "heading": "速度・コントラスト・静止表示を使いこなすコツ",
+          "paragraphs": [
+            "スクロール表示は、相手が目を細めずに一度で読み取れてこそ役立ちます。通常の距離から見てもらう場合は、短い言葉と強いコントラストが最も重要です。長い文章ではなく短いフレーズに絞り、文字色と背景色に明確なコントラストをつけて、文字がくっきり浮かび上がるようにしましょう。",
+            "文字の大きさと同じくらい速度も重要です。動きが速すぎるとメッセージの半分しか読めず、次のループを待つことになってしまいます。読むのに少し時間が必要な言葉では安定した適度なスクロール速度にし、瞬時に認識してほしいときは動き自体を省きましょう。静止モードなら「ここで集合」や「こちらへ」のような短いメッセージを1画面に表示できるため、すれ違いざまに一瞬だけスマートフォンを見てもらう場面に適しています。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "iPadのほうが見やすい場面",
+          "paragraphs": [
+            "とっさに表示を出したいときはポケットに収まるiPhoneが便利ですが、同じメッセージでもiPadならよりゆとりを持って表示できます。広い部屋で人を誘導したり、人通りの多い場所で「こちらへ」のような案内表示を掲げたりする場合は、iPadの大きな画面のほうが離れた場所からでも短い文字を読み取りやすくなります。ボードの作り方もiPhoneとまったく同じです。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "無料で使える機能とPro版の機能",
+          "paragraphs": [
+            "Freezon Bannerでは日常的なボードの作成と表示に必要な機能をすべて無料で利用できますが、アプリ内のすべての機能がPro版なしに含まれるわけではありません。"
+          ],
+          "bullets": [
+            "無料で利用できる機能：スクロールモード（縦横・上下左右の全4方向）と静止モード、文字サイズと速度の調整、高コントラストな文字色と背景色、プレビュー、デバイスでの全画面表示、5種類のテキストエフェクト（標準、アウトライン、ネオン、LEDドット、レインボーグラデーション）。",
+            "Pro版の追加機能：無料の基本ネオンスタイルとは別機能であるブリージングネオンエフェクトや、保存したお気に入りの連続ループ再生などの追加機能。"
+          ]
+        },
+        {
+          "heading": "よくある質問",
+          "paragraphs": [
+            "Freezon Bannerの利用にサインインやインターネット接続は必要ですか？",
+            "いいえ。アカウントは不要で、基本的なボードの作成と表示はオフラインでも動作します。",
+            "Freezon Bannerはどのデバイスで使えますか？",
+            "Freezon BannerはiOS 17以降またはiPadOS 17以降のiPhoneおよびiPadで動作し、作成したボードをそのままデバイス上で全画面表示できます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "iPadの編集画面。ピンクのネオン文字「MAKE NOISE!」の下で、スクロール速度を調整したり全画面表示に切り替えたりできます。"
+      ]
+    },
+    "ko": {
+      "title": "무료 아이폰 전광판 앱: 몇 초 만에 전체 화면 메시지 띄우기",
+      "deck": "계정이나 인터넷 연결 없이 아이폰과 아이패드에서 무료로 스크롤 문구나 고정 화면을 바로 전체 화면으로 표시하는 방법을 알아보세요.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "‘Freezon Banner’는 화면을 즉시 전체 화면 스크롤 메시지나 고정 안내 화면으로 바꿔 주는 무료 아이폰 전광판 앱입니다. '여기서 만나요'처럼 짧은 문구를 입력하고 읽기 쉬운 큰 글자 크기와 조절 가능한 속도, 고대비 색상을 설정한 뒤 미리보기를 확인해 기기 전체 화면으로 띄울 수 있습니다.",
+            "기본 문구를 만들고 표시하는 것은 무료이며 계정이 필요 없고 오프라인에서도 작동합니다. iOS 17 이상이 설치된 아이폰이나 iPadOS 17 이상이 설치된 아이패드에서 일상적으로 활용하기 좋은 실용적인 아이폰 스크롤 문구 앱입니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "문구 입력부터 전체 화면 띄우기까지",
+          "paragraphs": [
+            "전화나 문자 메시지를 보내기엔 시간이 오래 걸리는 붐비는 곳에서 친구가 나를 쉽게 찾도록 도와줘야 하는 상황을 떠올려 보세요. 손을 흔들며 알아봐 주길 기다리는 대신, 크고 대비가 뚜렷한 글씨로 '여기서 만나요' 또는 '이쪽으로'가 띄워진 아이폰을 들어 올려 상대방이 바로 알아볼 수 있게 할 수 있습니다.",
+            "작성 화면에서 문구 입력부터 실제 표시까지는 다음 네 단계로 이루어집니다."
+          ],
+          "bullets": [
+            "문구 입력: '여기서 만나요'처럼 짧고 분명한 문구를 입력합니다.",
+            "스크롤 또는 고정 모드 선택: 왼쪽, 오른쪽, 위, 아래로 움직이는 가로 또는 세로 스크롤을 선택하거나, 한 화면에 전체 문구를 고정해 두는 고정 모드로 전환합니다.",
+            "크기, 속도 및 스타일 조절: 글자 크기와 스크롤 속도를 정하고 대비가 뚜렷한 글자색과 배경색을 고른 뒤, 기본, 윤곽선, 네온, LED 도트, 무지개 그라데이션 등 다섯 가지 무료 텍스트 효과 중 하나를 선택합니다.",
+            "미리보기 확인 및 전체 화면 전환: 미리보기에서 문구가 잘 읽히는지 확인한 다음 기기에서 전체 화면으로 전환합니다."
+          ]
+        },
+        {
+          "heading": "속도, 대비 및 고정 문구 활용 팁",
+          "paragraphs": [
+            "스크롤 전광판은 보는 사람이 눈을 찡그리지 않고도 한 번에 읽을 수 있어야 제 역할을 합니다. 일반적인 시청 거리에서는 짧은 단어와 강한 대비가 가장 큰 차이를 만듭니다. 긴 문장보다는 간결한 문구를 사용하고, 글자가 선명하게 도드라지도록 대비가 분명한 글자색과 배경색을 조합하세요.",
+            "크기만큼이나 속도도 중요합니다. 글자가 너무 빠르게 지나가면 보는 사람이 내용의 절반을 놓치고 문구가 다시 돌아올 때까지 기다려야 합니다. 읽는 데 잠시 시간이 필요한 문구라면 일정하고 적당한 스크롤 속도를 사용하고, 즉각적인 인식이 중요할 때는 움직임을 아예 없애세요. 고정 모드는 '여기서 만나요'나 '이쪽으로' 같은 짧은 문구를 한 화면에 띄워 주므로, 지나가는 사람이 1초 남짓 휴대전화를 힐끗 볼 수밖에 없는 상황에서 훨씬 효과적입니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "아이패드를 쓰면 더 잘 보이는 경우",
+          "paragraphs": [
+            "갑자기 문구를 띄워야 할 때 주머니에 쏙 들어가는 아이폰이 편리하다면, 아이패드는 같은 문구를 훨씬 여유롭게 보여 줍니다. 넓은 실내에서 사람들을 안내하거나 혼잡한 공간에서 '이쪽으로' 같은 방향 안내 문구를 들어 올려야 할 때, 더 큰 아이패드 화면을 쓰면 짧은 문구가 멀리서도 잘 보이며 만드는 방법 역시 완전히 동일합니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "무료 기능과 Pro 기능 비교",
+          "paragraphs": [
+            "Freezon Banner는 일상적인 전광판 문구를 만들고 표시하는 데 필요한 기능을 무료로 제공하지만, 앱 내 모든 기능이 Pro 없이 포함되는 것은 아닙니다."
+          ],
+          "bullets": [
+            "무료 포함 기능: 네 방향 모두 지원하는 가로 및 세로 스크롤 모드와 고정 모드, 글자 크기 및 속도 조절, 고대비 글자색과 배경색 설정, 미리보기, 기기 전체 화면 표시, 다섯 가지 텍스트 효과(기본, 윤곽선, 네온, LED 도트, 무지개 그라데이션)",
+            "Pro 추가 기능: 무료 기본 네온 스타일과 별도로 제공되는 브리딩 네온(Breathing Neon) 효과, 저장된 즐겨찾기 문구의 순차 반복 재생 등 추가 기능"
+          ]
+        },
+        {
+          "heading": "자주 묻는 질문",
+          "paragraphs": [
+            "Freezon Banner를 사용하려면 로그인하거나 온라인 상태를 유지해야 하나요?",
+            "아니요. 계정은 필요하지 않으며, 기본 문구를 만들고 표시하는 기능은 오프라인에서도 작동합니다.",
+            "어떤 기기에서 Freezon Banner를 실행할 수 있나요?",
+            "iOS 17 또는 iPadOS 17 이상이 설치된 아이폰과 아이패드에서 작동하며, 완성된 문구를 기기에서 바로 전체 화면으로 표시합니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "아이패드 편집 화면에 분홍색 네온 글자 ‘MAKE NOISE!’가 보입니다. 아래에서 스크롤 속도를 조절하고 전체 화면으로 전환할 수 있습니다."
+      ]
+    },
+    "es-419": {
+      "title": "App de letrero LED gratis para iPhone: crea un cartel en pantalla completa en segundos",
+      "deck": "Convierte la pantalla de tu iPhone o iPad en un letrero LED en pantalla completa con texto en movimiento o fijo, gratis y sin cuenta.",
+      "download": "Descargar en el App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "«Freezon Banner» es una app de letrero LED gratis para iPhone que te permite convertir tu pantalla al instante en un mensaje con texto en movimiento a pantalla completa o en un cartel fijo. Escribe una frase corta como “NOS VEMOS AQUÍ”, ajusta un texto grande y legible con velocidad regulable y colores de alto contraste, revisa la vista previa y muéstralo a pantalla completa en tu dispositivo. Crear y mostrar un cartel básico es gratis, no requiere cuenta y funciona sin conexión, por lo que resulta una app práctica de texto en movimiento para el uso diario en iPhone o iPad (iOS o iPadOS 17 o posterior)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cómo pasar de escribir a mostrar un cartel en pantalla completa",
+          "paragraphs": [
+            "Imagina que intentas ayudar a alguien a encontrarte entre la multitud, donde llamar o enviar mensajes tarda demasiado. En lugar de hacer señas esperando que te vean, puedes levantar tu iPhone mostrando “NOS VEMOS AQUÍ” o “POR AQUÍ” en letras grandes y de alto contraste para que te ubiquen de inmediato.",
+            "Pasar de escribir el texto a tener un cartel listo toma cuatro pasos en el creador:"
+          ],
+          "bullets": [
+            "Escribe tu texto: ingresa una frase corta y clara, como “NOS VEMOS AQUÍ”.",
+            "Elige el modo de desplazamiento o el modo estático: selecciona desplazamiento horizontal o vertical (hacia la izquierda, derecha, arriba o abajo) o cambia al modo estático para mantener todo el mensaje en una sola pantalla.",
+            "Ajusta el tamaño, la velocidad y el estilo: define el tamaño del texto y la velocidad de desplazamiento, elige colores de texto y fondo de alto contraste y selecciona uno de los cinco efectos gratuitos: estándar, contorno, neón, puntos LED o degradado arcoíris.",
+            "Revisa la vista previa y pasa a pantalla completa: comprueba en la vista previa que las palabras se lean con facilidad y luego activa la pantalla completa en tu dispositivo."
+          ]
+        },
+        {
+          "heading": "Consejos prácticos sobre velocidad, contraste y texto fijo",
+          "paragraphs": [
+            "Un letrero en movimiento solo funciona si alguien puede leerlo a la primera sin entrecerrar los ojos. A una distancia normal, las palabras más cortas y un contraste marcado hacen la mayor diferencia. Quédate con frases breves en lugar de oraciones completas y combina colores de texto y fondo que contrasten con claridad para que las letras se distingan bien.",
+            "La velocidad importa tanto como el tamaño. Cuando el texto se mueve demasiado rápido, las personas se pierden la mitad del mensaje y tienen que esperar a que vuelva a pasar. Usa una velocidad de desplazamiento constante y moderada cuando tus palabras necesiten un momento para leerse, o prescinde del movimiento cuando lo importante sea reconocer el mensaje al instante. El modo estático coloca una frase corta como “NOS VEMOS AQUÍ” o “POR AQUÍ” en una sola pantalla, lo que funciona mejor cuando alguien pasa caminando y solo tiene un segundo para mirar tu teléfono."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo un iPad hace que el cartel sea más fácil de ver",
+          "paragraphs": [
+            "Un iPhone cabe en tu bolsillo para cuando necesitas un cartel de un momento a otro, mientras que un iPad le da al mismo mensaje más espacio para respirar. Si estás guiando a personas en una sala más amplia o sosteniendo una señal direccional como “POR AQUÍ” en un lugar concurrido, la pantalla más grande del iPad hace que el texto corto se lea desde más lejos, y el cartel se crea exactamente de la misma manera."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Qué es gratis y qué incluye Pro",
+          "paragraphs": [
+            "Freezon Banner te ofrece todo lo necesario para crear y mostrar un cartel cotidiano gratis, aunque no todas las funciones de la app están incluidas sin Pro:"
+          ],
+          "bullets": [
+            "Incluido gratis: modo de desplazamiento (horizontal y vertical, en las cuatro direcciones) y modo estático, tamaño y velocidad del texto ajustables, colores de texto y fondo de alto contraste, vista previa, visualización en pantalla completa en tu dispositivo y cinco efectos de texto (estándar, contorno, neón, puntos LED y degradado arcoíris).",
+            "Funciones adicionales de Pro: opciones extra como el efecto Neón respirante (distinto del estilo Neón básico gratuito) y la reproducción en bucle secuencial de favoritos guardados."
+          ]
+        },
+        {
+          "heading": "Preguntas frecuentes",
+          "paragraphs": [
+            "¿Necesito iniciar sesión o tener conexión a internet para usar Freezon Banner?",
+            "No. No necesitas una cuenta, y crear y mostrar un cartel básico funciona sin conexión.",
+            "¿Qué dispositivos pueden ejecutar Freezon Banner?",
+            "Freezon Banner funciona en iPhone y iPad con iOS 17 o iPadOS 17 o posterior, y muestra tu cartel terminado en pantalla completa directamente en el dispositivo."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Editor en iPad con «MAKE NOISE!» en neón rosa, el control de velocidad y el botón de pantalla completa."
+      ]
+    },
+    "pt-BR": {
+      "title": "App de letreiro LED grátis para iPhone: faça um aviso em tela cheia em segundos",
+      "deck": "Transforme seu iPhone ou iPad em um letreiro LED grátis de texto rolante ou estático, com exibição em tela cheia e funcionamento off-line.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "O “Freezon Banner” é um aplicativo de letreiro LED grátis para iPhone que permite transformar sua tela na hora em uma mensagem rolante em tela cheia ou em um aviso estático. Digite uma frase curta como ESTOU AQUI, defina um texto grande e legível com velocidade ajustável e cores de alto contraste, confira a prévia e exiba em tela cheia no seu aparelho. Criar e mostrar um aviso básico é gratuito, não exige conta e funciona off-line, tornando-o um aplicativo prático de texto rolante para o dia a dia no iPhone ou iPad (iOS 17 ou iPadOS 17 ou posterior)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Como ir da digitação ao aviso em tela cheia",
+          "paragraphs": [
+            "Imagine tentar ajudar um amigo a encontrar você em uma multidão, onde ligar ou mandar mensagem demora demais. Em vez de acenar e torcer para que ele perceba, você pode erguer o iPhone exibindo ESTOU AQUI ou POR AQUI em letras grandes e de alto contraste para que ele localize você na hora.",
+            "Ir da digitação até um aviso pronto para uso leva quatro passos no criador:"
+          ],
+          "bullets": [
+            "Digite seu texto: escreva uma frase curta e clara, como ESTOU AQUI.",
+            "Escolha o modo rolante ou estático: selecione a rolagem horizontal ou vertical — movendo para a esquerda, direita, cima ou baixo — ou mude para o modo estático para manter toda a mensagem em uma única tela.",
+            "Ajuste tamanho, velocidade e estilo: defina o tamanho do texto e a velocidade de rolagem, escolha cores de texto e fundo com alto contraste e selecione um dos cinco efeitos de texto gratuitos: padrão, contorno, neon, ponto de LED ou gradiente arco-íris.",
+            "Confira a prévia e vá para a tela cheia: verifique a prévia para garantir que as palavras estejam fáceis de ler e depois mude para a tela cheia no seu aparelho."
+          ]
+        },
+        {
+          "heading": "Dicas práticas para velocidade, contraste e texto estático",
+          "paragraphs": [
+            "Um letreiro rolante só funciona se alguém conseguir ler na primeira passada, sem precisar forçar os olhos. A distâncias normais de visualização, palavras mais curtas e contraste forte fazem a maior diferença. Prefira frases breves em vez de frases completas e combine cores de texto e fundo claramente contrastantes para que as letras se destaquem com nitidez.",
+            "A velocidade importa tanto quanto o tamanho. Quando o texto se move rápido demais, as pessoas perdem metade da mensagem e precisam esperar que ela dê a volta novamente. Use uma velocidade de rolagem constante e moderada quando as palavras exigirem um momento para leitura, ou dispense o movimento quando o reconhecimento imediato for o mais importante. O modo estático coloca uma mensagem curta como ESTOU AQUI ou POR AQUI em uma única tela, o que funciona melhor sempre que alguém está passando e tem apenas um segundo para olhar para o seu celular."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando um iPad facilita a visualização do aviso",
+          "paragraphs": [
+            "Um iPhone cabe no bolso para quando você precisa de um aviso de imediato, enquanto um iPad dá à mesma mensagem mais espaço para respirar. Se você estiver orientando pessoas em uma sala mais ampla ou segurando uma placa de direção como POR AQUI em uma área movimentada, a tela maior do iPad torna o texto curto legível de mais longe — e você cria o aviso exatamente da mesma maneira."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "O que é gratuito e o que é Pro",
+          "paragraphs": [
+            "O Freezon Banner oferece tudo o que é necessário para criar e exibir um aviso do dia a dia gratuitamente, embora nem todos os recursos do aplicativo estejam incluídos sem o Pro:"
+          ],
+          "bullets": [
+            "Incluído gratuitamente: modo rolante (horizontal e vertical, nas quatro direções) e modo estático, tamanho de texto e velocidade ajustáveis, cores de texto e fundo de alto contraste, prévia, exibição em tela cheia no aparelho e cinco efeitos de texto (padrão, contorno, neon, ponto de LED e gradiente arco-íris).",
+            "Extras do Pro: recursos adicionais, como o efeito Neon pulsante — que é separado do estilo Neon básico gratuito — e repetição sequencial de favoritos salvos."
+          ]
+        },
+        {
+          "heading": "Perguntas frequentes",
+          "paragraphs": [
+            "Preciso fazer login ou ficar conectado à internet para usar o Freezon Banner? Não. Você não precisa de conta, e criar e exibir um aviso básico funciona off-line.",
+            "Quais aparelhos podem rodar o Freezon Banner? O Freezon Banner funciona no iPhone e no iPad com iOS 17 ou iPadOS 17 ou posterior, mostrando seu aviso pronto em tela cheia diretamente no aparelho."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Editor no iPad com “MAKE NOISE!” em neon rosa, controle de velocidade e botão de tela cheia."
+      ]
+    }
+  },
+  "screenLocale": "en",
+  "screenSections": [
+    1
+  ]
+}

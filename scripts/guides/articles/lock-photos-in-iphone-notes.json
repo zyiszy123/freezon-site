@@ -1,0 +1,574 @@
+{
+  "slug": "lock-photos-in-iphone-notes",
+  "product": "vault",
+  "screens": [
+    "media"
+  ],
+  "content": {
+    "en": {
+      "title": "How to Lock Photos in Notes on iPhone",
+      "deck": "Lock an entire note with photos in Apple Notes, or use Freezon to encrypt and organize photos, screenshots, and videos offline.",
+      "download": "Download on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "To lock and hide photos in Apple Notes on an iPhone, lock the note that holds them—Apple Notes locks an entire note rather than an individual image. That works well for a couple of still images alongside text, while a dedicated vault like “Freezon” lets you keep a collection of photos, screenshots, and video clips encrypted on your device and organized offline on iPhone and iPad."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Lock a note with photos on iPhone",
+          "paragraphs": [
+            "If you have a photo or two attached to a note, you can lock that note directly in Apple Notes:",
+            "Apple Notes can lock eligible notes stored on your device or in iCloud, though notes containing video cannot be locked, and adding a copy to Notes does not automatically remove the original from Photos."
+          ],
+          "bullets": [
+            "Open a note containing an image on your iPhone.",
+            "Tap More, then tap Lock.",
+            "On first setup, follow the prompts to use your device passcode or create a Notes password.",
+            "With a lock set up, tap the open lock icon to hide the contents immediately."
+          ]
+        },
+        {
+          "heading": "Moving from a single note to a full media collection",
+          "paragraphs": [
+            "Attaching one or two still images to a note is practical when you want written context nearby. Once you have a group of photos, screenshots, and video clips you want to keep together—especially since notes containing video cannot be locked—managing them inside text notes gets awkward. Moving that collection into a dedicated media vault keeps everything in one place instead of mixing media libraries into your notes."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Import and browse media offline in Freezon",
+          "paragraphs": [
+            "Freezon is a locally encrypted vault for photos and videos on iPhone and iPad, with no registration or advertising. Rather than importing directly from Notes, you import selected photos, screenshots, and video clips already stored in your Apple Photos library.",
+            "Once imported, supported files are encrypted on your device, organized into albums, and ready to browse offline. Freezon also keeps control of your library and access straightforward:"
+          ],
+          "bullets": [
+            "Your choice over originals: Import does not silently remove original copies from Photos. You can keep the originals in your Photos library or choose the flow that asks about removal after import.",
+            "Separate album passwords on one unlock screen: Your everyday album and private album can use different passwords on the same unlock screen, opening whichever album matches the password you enter.",
+            "Independent private album setup: You can configure the private album at setup or later, with its own password chosen separately from your iPhone passcode."
+          ]
+        },
+        {
+          "heading": "Choosing between Notes and a vault",
+          "paragraphs": [
+            "For a photo or two paired with written details, locking an eligible note on your device or in iCloud keeps things straightforward. When you want to keep a collection of photos, screenshots, and video clips together—encrypted locally on your iPhone or iPad, organized in albums for offline browsing, and protected behind a separate album password—Freezon is designed for that workflow."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "The Freezon Photos view on iPhone showing imported photos and a video in a grid."
+      ]
+    },
+    "zh-Hans": {
+      "title": "如何在 iPhone 备忘录中锁定照片并给照片加密码",
+      "deck": "了解如何在 iPhone 备忘录中锁定包含照片的备忘录，以及何时适合使用本地加密相册来离线管理照片与视频。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "要在 iPhone 备忘录中锁定并隐藏照片，需要锁定包含这些照片的备忘录——iPhone 备忘录锁定的是整条备忘录，而不是单张图片。当文字旁只附带一两张静态图片时，这种方式很实用；而使用「定格私密相册」这类专用私密相册，则可以在 iPhone 和 iPad 上将一批照片、屏幕截图和视频片段在设备本地加密保存并离线整理。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "在 iPhone 备忘录中锁定包含照片的备忘录",
+          "paragraphs": [
+            "如果某条备忘录里附带了一两张照片，你可以直接在 iPhone 备忘录中将该备忘录锁定：",
+            "iPhone 备忘录支持锁定保存在本地设备或 iCloud 中符合条件的备忘录，但包含视频的备忘录无法锁定；此外，将照片副本添加到备忘录并不会自动从系统「照片」App 中删除原图。"
+          ],
+          "bullets": [
+            "在 iPhone 上打开一条包含图片的备忘录。",
+            "轻点「更多」→「锁定」。",
+            "首次设置时，按照屏幕提示选择使用设备密码或创建备忘录密码。",
+            "完成锁定设置后，轻点未锁定状态的锁图标即可立即隐藏内容。"
+          ]
+        },
+        {
+          "heading": "从单条备忘录转向完整的媒体相册管理",
+          "paragraphs": [
+            "当你需要把文字说明放在照片旁边时，在备忘录里附上一两张静态图片十分方便。但一旦你需要集中保管一批照片、屏幕截图和视频片段——尤其是包含视频的备忘录根本无法锁定——继续在文本备忘录里管理就会变得不便。将这些内容移入专用私密相册，可以把媒体文件集中保存在一处，而不必把图库内容混入备忘录中。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "在「定格私密相册」中离线导入并浏览媒体",
+          "paragraphs": [
+            "「定格私密相册」是一款适用于 iPhone 和 iPad 的本地加密照片与视频相册，无需注册账号，也没有广告。它不是直接从备忘录导入，而是从系统「照片」图库中选取已保存的照片、屏幕截图和视频片段进行导入。",
+            "导入后，受支持的文件会在设备本地加密并按相册整理，随时可供离线浏览。「定格私密相册」也让图库控制与访问管理保持清晰直观："
+          ],
+          "bullets": [
+            "由你决定原图去留：导入过程不会悄悄删除「照片」中的原文件。你可以保留「照片」图库中的原图，也可以选择在导入后询问是否移除原图的流程。",
+            "同一解锁界面支持不同相册密码：日常相册和私密相册可以在同一个解锁页面使用不同密码，输入哪个密码就打开对应的相册。",
+            "独立设置私密相册：你可以在初始设置时或之后再配置私密相册，并为其设定独立于 iPhone 设备密码之外的专属密码。"
+          ]
+        },
+        {
+          "heading": "在备忘录与私密相册之间如何选择",
+          "paragraphs": [
+            "如果只是为一两张照片配上文字说明并给照片加密码，在设备本地或 iCloud 中锁定符合条件的 iPhone 备忘录就足够直接。如果你希望把一批照片、屏幕截图和视频片段集中保存在一起——在 iPhone 或 iPad 上本地加密、按相册整理以供离线浏览，并由独立的相册密码保护——「定格私密相册」正是为此类使用场景而设计的。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "「定格私密相册」iPhone 英文界面中的「照片」视图，网格中显示已导入的多张照片和一段视频。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "如何在 iPhone 備忘錄中鎖定照片",
+      "deck": "了解如何在「iPhone 備忘錄」中鎖定附帶照片的備忘錄，以及如何改用「定格私密相簿」在本機加密並離線整理多張照片、螢幕截圖與影片。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "若要在「iPhone 備忘錄」中鎖定並隱藏照片，必須鎖定包含照片的整則備忘錄，因為系統會針對整則備忘錄進行鎖定，而非單張圖片。這種方式適合用來保護搭配文字紀錄的一兩張靜態照片；如果你有一批照片、螢幕截圖與影片片段需要妥善管理，使用像「定格私密相簿」這類專用的私密相簿，就能將媒體在本機裝置加密儲存，並在 iPhone 與 iPad 上離線分類瀏覽。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "在 iPhone 上鎖定附有照片的備忘錄",
+          "paragraphs": [
+            "「iPhone 備忘錄」支援鎖定儲存在裝置本機或 iCloud 中的合資格備忘錄，但包含影片的備忘錄無法鎖定，而且將照片複製到備忘錄也不會自動從「照片」App 中移除原檔。",
+            "如果備忘錄裡只附帶了一兩張照片，你可以依照以下步驟直接在「iPhone 備忘錄」中鎖定該則備忘錄："
+          ],
+          "bullets": [
+            "在 iPhone 上開啟包含圖片的備忘錄。",
+            "點一下「更多」→「鎖定」。",
+            "首次設定時，依畫面提示選擇使用裝置密碼或建立備忘錄密碼。",
+            "設定鎖定後，點一下解鎖圖示即可立即隱藏備忘錄內容。"
+          ]
+        },
+        {
+          "heading": "從單則備忘錄升級為完整媒體收藏",
+          "paragraphs": [
+            "當你需要在圖片旁附上文字說明時，把一兩張靜態照片放進備忘錄相當實用。但一旦要一起保存多張照片、螢幕截圖與影片片段，尤其是包含影片的備忘錄根本無法鎖定，繼續用文字備忘錄管理就會顯得相當不便。將這些內容移至專用的媒體私密相簿，就能把所有檔案集中管理，不必讓大量媒體混雜在筆記之間。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "在「定格私密相簿」中匯入並離線瀏覽媒體",
+          "paragraphs": [
+            "「定格私密相簿」是一款適用於 iPhone 與 iPad 的本機加密照片與影片私密相簿，無須註冊帳號，也沒有廣告。它不會直接從備忘錄匯入檔案，而是讓你從 Apple「照片」圖庫中選取已儲存的照片、螢幕截圖與影片片段進行匯入。",
+            "匯入後，支援的檔案會在裝置本機完成加密並整理至相簿中，隨時可供離線瀏覽。「定格私密相簿」同時讓你輕鬆掌控圖庫與存取權限："
+          ],
+          "bullets": [
+            "原檔去留由你決定：匯入過程不會悄悄刪除「照片」中的原始檔案。你可以將原檔保留在「照片」圖庫，或選擇在匯入後詢問是否移除原檔的流程。",
+            "同一解鎖畫面對應不同相簿密碼：日常相簿與私密相簿可在同一個解鎖畫面使用各自獨立的密碼，輸入哪一組密碼就會開啟對應的相簿。",
+            "獨立設定私密相簿：你可以在初次設定或日後再行設定私密相簿，並為它指定一組與 iPhone 裝置密碼分開的專屬密碼。"
+          ]
+        },
+        {
+          "heading": "如何在備忘錄與私密相簿之間選擇",
+          "paragraphs": [
+            "如果只是要保存一兩張搭配文字細節的照片，直接在裝置本機或 iCloud 上鎖定合資格的「iPhone 備忘錄」最為簡單直接。但當你想集中管理一批照片、螢幕截圖與影片片段，並希望在 iPhone 或 iPad 上進行本機加密、以相簿分類離線瀏覽，且透過獨立相簿密碼加以保護時，「定格私密相簿」正是為這類使用情境而設計的工具。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "「定格私密相簿」iPhone 英文介面的 Photos 檢視畫面，網格中顯示已匯入的照片與一段影片。"
+      ]
+    },
+    "ja": {
+      "title": "iPhoneのメモで写真をロックする方法",
+      "deck": "iPhoneのメモで画像をロックする手順と、複数の写真・スクリーンショット・動画を端末内で暗号化してオフライン管理できるFreezonの使い分けをまとめました。",
+      "download": "App Storeからダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "iPhoneのメモで写真をロックして非表示にするには、画像が入っているメモ自体をロックします。Appleの「メモ」は画像1枚単位ではなくメモ全体をロックする仕組みです。文章と一緒に1〜2枚の静止画を保護したい場合はこの方法で十分ですが、写真やスクリーンショット、動画をまとめて保管したい場合は、「Freezon」のような専用保管アプリを使うことで、iPhoneやiPadの端末内で暗号化したままオフラインで整理できます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "iPhoneのメモで写真を含むメモをロックする",
+          "paragraphs": [
+            "メモに1〜2枚の写真を添付している場合は、iPhoneのメモアプリからそのメモを直接ロックできます。",
+            "「メモ」では端末内またはiCloudに保存された対象メモをロックできますが、動画を含むメモはロックできません。また、メモに写真のコピーを追加しても、「写真」アプリから元の画像が自動的に削除されることはありません。"
+          ],
+          "bullets": [
+            "iPhoneで画像を含むメモを開きます。",
+            "「その他」→「ロック」をタップします。",
+            "初めて設定する場合は、画面の案内に従ってデバイスのパスコードを使用するか、メモ用のパスワードを作成します。",
+            "ロックを設定したら、開いた鍵のアイコンをタップして内容をすぐに非表示にします。"
+          ]
+        },
+        {
+          "heading": "1つのメモからメディアコレクション全体の管理へ",
+          "paragraphs": [
+            "近くにメモ書きを残しておきたいときは、1〜2枚の静止画をメモに添付するのが実用的です。しかし、まとめて保管したい写真やスクリーンショット、動画が増えてくると、そもそも動画を含むメモはロックできないこともあり、テキスト用のメモの中で管理するのは扱いにくくなります。そうしたコレクションを専用のメディア保管アプリへ移せば、メモの中にメディアライブラリを混在させず、1か所にまとめておけます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Freezonでメディアをオフラインで取り込み・閲覧する",
+          "paragraphs": [
+            "Freezonは、iPhoneとiPad向けのローカル暗号化対応の写真・動画保管アプリで、アカウント登録や広告はありません。メモから直接取り込むのではなく、Appleの「写真」ライブラリに保存されている写真やスクリーンショット、動画を選んで取り込みます。",
+            "取り込みが完了すると、対応ファイルは端末内で暗号化されてアルバムごとに整理され、オフラインで閲覧できるようになります。Freezonではライブラリやアクセスの管理もシンプルに保たれています。"
+          ],
+          "bullets": [
+            "元データの扱いを自分で選べる：取り込み時に「写真」アプリから元のコピーが黙って削除されることはありません。「写真」ライブラリに元データを残すか、取り込み後に削除を確認する手順を選ぶことができます。",
+            "1つのロック解除画面でアルバム別のパスワードを設定できる：普段使いのアルバムとプライベートアルバムに、同じロック解除画面上で異なるパスワードを設定でき、入力したパスワードに一致するアルバムが開きます。",
+            "プライベートアルバムを独立して設定できる：初期設定時または後からプライベートアルバムを構成でき、iPhoneのパスコードとは別の専用パスワードを設定できます。"
+          ]
+        },
+        {
+          "heading": "iPhoneのメモと専用保管アプリの使い分け",
+          "paragraphs": [
+            "文章の説明と一緒に1〜2枚の写真を添える程度であれば、端末内やiCloud上の対象メモをロックする運用が手軽です。一方で、写真やスクリーンショット、動画をまとめて保管し、iPhoneやiPadの端末内で暗号化し、オフライン閲覧向けにアルバム整理し、別のアルバムパスワードで保護したい場合は、Freezonがそのワークフローに適しています。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "英語表示のFreezonのiPhone用「Photos」画面で、取り込まれた写真と動画がグリッド状に表示されている様子。"
+      ]
+    },
+    "ko": {
+      "title": "아이폰 메모에서 사진 잠금 및 가리는 방법",
+      "deck": "아이폰 메모에서 이미지가 포함된 메모를 잠그는 방법과, 여러 사진·스크린샷·동영상을 기기에 암호화해 오프라인으로 정리하는 전용 보관함 사용법을 안내합니다.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "아이폰 메모에서 사진을 잠그고 가리려면 해당 사진이 들어 있는 메모 자체를 잠가야 합니다. Apple 메모는 개별 이미지가 아니라 메모 전체를 잠그기 때문입니다. 텍스트와 함께 스틸 이미지 한두 장을 보관할 때는 이 방식이 잘 맞지만, ‘Freezon’ 같은 전용 보관함을 사용하면 여러 사진, 스크린샷, 동영상 클립을 기기에 암호화해 보관하고 iPhone 및 iPad에서 오프라인으로 정리할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "아이폰 메모에서 사진이 포함된 메모 잠그기",
+          "paragraphs": [
+            "메모에 사진 한두 장이 첨부되어 있다면 Apple 메모에서 해당 메모를 바로 잠글 수 있습니다.",
+            "Apple 메모는 기기나 iCloud에 저장된 지원 대상 메모를 잠글 수 있지만, 동영상이 포함된 메모는 잠글 수 없으며 메모에 사본을 추가해도 사진 앱의 원본이 자동으로 삭제되지는 않습니다."
+          ],
+          "bullets": [
+            "iPhone에서 이미지가 포함된 메모를 엽니다.",
+            "‘더 보기’를 탭한 다음 ‘잠금’을 탭합니다.",
+            "처음 설정할 때는 화면 안내에 따라 기기 암호를 사용하거나 메모 암호를 생성합니다.",
+            "잠금이 설정되면 열린 자물쇠 아이콘을 탭해 내용을 즉시 가립니다."
+          ]
+        },
+        {
+          "heading": "단일 메모에서 전체 미디어 컬렉션으로 전환하기",
+          "paragraphs": [
+            "관련 글 옆에 스틸 이미지 한두 장을 첨부해 두는 것은 실용적입니다. 하지만 함께 보관하고 싶은 사진, 스크린샷, 동영상 클립이 늘어나면 특히 동영상이 포함된 메모는 잠글 수 없기 때문에 텍스트 메모 안에서 관리하기가 불편해집니다. 이러한 컬렉션을 전용 미디어 보관함으로 옮기면 메모 안에 미디어 라이브러리가 뒤섞이지 않고 모든 항목을 한곳에 깔끔하게 보관할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Freezon에서 오프라인으로 미디어 가져오기 및 탐색하기",
+          "paragraphs": [
+            "Freezon은 회원 가입이나 광고 없이 iPhone과 iPad에서 사진과 동영상을 로컬로 암호화해 보관하는 전용 보관함입니다. 메모에서 직접 가져오는 방식이 아니라, Apple 사진 보관함에 이미 저장되어 있는 사진, 스크린샷, 동영상 클립 중 선택한 항목을 가져옵니다.",
+            "가져오기를 완료하면 지원되는 파일이 기기에서 암호화되어 앨범별로 정리되며 오프라인에서도 바로 탐색할 수 있습니다. Freezon은 보관함과 접근 방식도 간편하게 제어할 수 있도록 지원합니다."
+          ],
+          "bullets": [
+            "원본 유지 여부 선택: 가져오기 과정에서 사진 앱의 원본 사본이 몰래 삭제되지 않습니다. 원본을 사진 보관함에 그대로 두거나, 가져오기 후 삭제 여부를 묻는 절차를 선택할 수 있습니다.",
+            "하나의 잠금 해제 화면에서 앨범별 비밀번호 분리: 일반 앨범과 비공개 앨범에 서로 다른 비밀번호를 설정해 같은 잠금 해제 화면에서 입력한 비밀번호와 일치하는 앨범을 열 수 있습니다.",
+            "독립적인 비공개 앨범 설정: 초기 설정 시 또는 나중에 비공개 앨범을 구성할 수 있으며, iPhone 기기 암호와는 별도로 고유한 비밀번호를 지정할 수 있습니다."
+          ]
+        },
+        {
+          "heading": "메모와 보관함 중 선택하기",
+          "paragraphs": [
+            "작성한 내용과 함께 사진 한두 장을 보관하는 경우라면 기기나 iCloud에 저장된 지원 대상 메모를 잠그는 편이 간편합니다. 여러 사진, 스크린샷, 동영상 클립을 iPhone이나 iPad에 로컬로 암호화해 함께 보관하고, 오프라인 탐색을 위해 앨범별로 정리하며 별도의 앨범 비밀번호로 보호하려면 Freezon이 이러한 작업 흐름에 맞게 설계되어 있습니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "가져온 사진들과 동영상 하나가 격자에 표시된 영문 Freezon iPhone의 Photos 보기 화면입니다."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo bloquear fotos en Notas en iPhone",
+      "deck": "Aprende a bloquear notas con fotos en Notas en iPhone y descubre cómo guardar colecciones de fotos y videos cifradas y sin conexión en una bóveda privada.",
+      "download": "Descargar en el App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Para bloquear y ocultar fotos en Notas de Apple en un iPhone, debes bloquear la nota que las contiene, ya que Notas bloquea la nota completa y no una imagen individual. Esto funciona bien para un par de imágenes fijas junto con texto, mientras que una bóveda dedicada como «Freezon» te permite mantener una colección de fotos, capturas de pantalla y clips de video cifrados en tu dispositivo y organizados sin conexión en iPhone y iPad."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bloquear una nota con fotos en iPhone",
+          "paragraphs": [
+            "Si tienes una o dos fotos adjuntas a una nota, puedes bloquear esa nota directamente en Notas de Apple:",
+            "Notas de Apple puede bloquear las notas compatibles guardadas en tu dispositivo o en iCloud, aunque las notas que contienen video no se pueden bloquear y agregar una copia a Notas no elimina automáticamente el original de Fotos."
+          ],
+          "bullets": [
+            "Abre una nota que contenga una imagen en tu iPhone.",
+            "Toca Más y luego toca Bloquear.",
+            "En la primera configuración, sigue las indicaciones para usar el código de tu dispositivo o crear una contraseña para Notas.",
+            "Una vez configurado el bloqueo, toca el ícono del candado abierto para ocultar el contenido de inmediato."
+          ]
+        },
+        {
+          "heading": "Pasar de una nota individual a una colección multimedia completa",
+          "paragraphs": [
+            "Adjuntar una o dos imágenes fijas a una nota resulta práctico cuando quieres tener contexto escrito cerca. Sin embargo, cuando tienes un grupo de fotos, capturas de pantalla y clips de video que quieres guardar juntos —sobre todo porque las notas que contienen video no se pueden bloquear—, administrarlos dentro de notas de texto se vuelve incómodo.",
+            "Mover esa colección a una bóveda multimedia dedicada mantiene todo en un solo lugar, en lugar de mezclar bibliotecas multimedia dentro de tus notas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Importar y explorar archivos sin conexión en Freezon",
+          "paragraphs": [
+            "Freezon es una bóveda cifrada localmente para fotos y videos en iPhone y iPad, sin registro ni publicidad. En lugar de importar directamente desde Notas, importas fotos, capturas de pantalla y clips de video seleccionados que ya están guardados en tu fototeca de Fotos de Apple.",
+            "Una vez importados, los archivos compatibles se cifran en tu dispositivo, se organizan en álbumes y quedan listos para explorarse sin conexión. Freezon también mantiene un control sencillo sobre tu fototeca y el acceso:"
+          ],
+          "bullets": [
+            "Tú decides sobre los originales: la importación no elimina silenciosamente las copias originales de Fotos. Puedes conservar los originales en tu fototeca de Fotos o elegir el flujo que pregunta si deseas eliminarlos después de importar.",
+            "Contraseñas separadas por álbum en una misma pantalla de desbloqueo: tu álbum cotidiano y tu álbum privado pueden usar contraseñas distintas en la misma pantalla de desbloqueo, abriendo el álbum que coincida con la contraseña que ingreses.",
+            "Configuración independiente del álbum privado: puedes configurar el álbum privado durante la configuración inicial o más adelante, con su propia contraseña elegida por separado del código de tu iPhone."
+          ]
+        },
+        {
+          "heading": "Elegir entre Notas y una bóveda",
+          "paragraphs": [
+            "Para una o dos fotos acompañadas de detalles escritos, bloquear una nota compatible en tu dispositivo o en iCloud mantiene todo simple. Cuando quieres conservar junta una colección de fotos, capturas de pantalla y clips de video —cifrada localmente en tu iPhone o iPad, organizada en álbumes para verla sin conexión y protegida con una contraseña de álbum independiente—, Freezon está diseñado para ese flujo de trabajo."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Vista de Fotos de Freezon en iPhone, en inglés, con fotos importadas y un video mostrados en la cuadrícula."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como bloquear fotos no Notas do iPhone",
+      "deck": "Veja como bloquear uma nota com imagens no Notas do iPhone e quando usar o Freezon para manter coleções de fotos e vídeos criptografadas e organizadas offline.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Para bloquear e ocultar fotos no Notas da Apple no iPhone, bloqueie a nota que as contém — o app Notas bloqueia uma nota inteira, e não uma imagem individual. Isso funciona bem para algumas imagens estáticas acompanhadas de texto, enquanto um cofre dedicado como o “Freezon” permite manter uma coleção de fotos, capturas de tela e videoclipes criptografada no seu dispositivo e organizada offline no iPhone e no iPad."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bloquear uma nota com fotos no iPhone",
+          "paragraphs": [
+            "Se você tiver uma ou duas fotos anexadas a uma nota, poderá bloqueá-la diretamente no Notas da Apple:",
+            "O Notas da Apple pode bloquear notas elegíveis armazenadas no seu dispositivo ou no iCloud, embora notas que contenham vídeo não possam ser bloqueadas, e adicionar uma cópia ao Notas não remove automaticamente o original do app Fotos."
+          ],
+          "bullets": [
+            "Abra uma nota que contenha uma imagem no seu iPhone.",
+            "Toque em Mais e depois em Bloquear.",
+            "Na primeira configuração, siga as instruções para usar o código do dispositivo ou criar uma senha do Notas.",
+            "Com o bloqueio configurado, toque no ícone de cadeado aberto para ocultar o conteúdo imediatamente."
+          ]
+        },
+        {
+          "heading": "Passar de uma única nota para uma coleção completa de mídia",
+          "paragraphs": [
+            "Anexar uma ou duas imagens estáticas a uma nota é prático quando você quer ter um contexto escrito por perto. Quando você tem um grupo de fotos, capturas de tela e videoclipes que deseja manter juntos — especialmente porque notas que contêm vídeo não podem ser bloqueadas —, gerenciá-los dentro de notas de texto fica pouco prático. Mover essa coleção para um cofre de mídia dedicado mantém tudo em um só lugar, em vez de misturar bibliotecas de mídia às suas notas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Importar e navegar por mídias offline no Freezon",
+          "paragraphs": [
+            "O Freezon é um cofre criptografado localmente para fotos e vídeos no iPhone e no iPad, sem cadastro nem anúncios. Em vez de importar diretamente do Notas, você importa fotos, capturas de tela e videoclipes selecionados que já estão armazenados na sua biblioteca do Fotos da Apple.",
+            "Depois de importados, os arquivos compatíveis são criptografados no seu dispositivo, organizados em álbuns e ficam prontos para navegação offline. O Freezon também mantém simples o controle da sua biblioteca e do acesso:"
+          ],
+          "bullets": [
+            "Sua escolha sobre os originais: a importação não remove silenciosamente as cópias originais do Fotos. Você pode manter os originais na sua biblioteca do Fotos ou escolher o fluxo que pergunta sobre a remoção após a importação.",
+            "Senhas de álbum separadas em uma única tela de desbloqueio: seu álbum do dia a dia e seu álbum privado podem usar senhas diferentes na mesma tela de desbloqueio, abrindo o álbum correspondente à senha digitada.",
+            "Configuração independente do álbum privado: você pode configurar o álbum privado durante a configuração inicial ou depois, com sua própria senha escolhida separadamente do código do iPhone."
+          ]
+        },
+        {
+          "heading": "Escolher entre o Notas e um cofre",
+          "paragraphs": [
+            "Para uma ou duas fotos acompanhadas de detalhes escritos, bloquear uma nota elegível no seu dispositivo ou no iCloud mantém tudo simples. Quando você quer manter uma coleção de fotos, capturas de tela e videoclipes reunida — criptografada localmente no seu iPhone ou iPad, organizada em álbuns para navegação offline e protegida por uma senha de álbum separada —, o Freezon foi projetado para esse fluxo de trabalho."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Tela Fotos do Freezon no iPhone em inglês, exibindo fotos importadas e um vídeo na grade."
+      ]
+    },
+    "de": {
+      "title": "Fotos sperren in iPhone-Notizen: So geht’s",
+      "deck": "Sperre einzelne Notizen direkt in iPhone-Notizen oder organisiere ganze Foto- und Videosammlungen lokal verschlüsselt in einem Medientresor.",
+      "download": "Im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Um Fotos in iPhone-Notizen zu sperren und auszublenden, sperrst du die jeweilige Notiz – Apple Notizen sperrt immer eine gesamte Notiz und kein einzelnes Bild. Für ein oder zwei Standbilder neben Text funktioniert das gut, während ein eigener Tresor wie „Freezon“ es dir ermöglicht, eine Sammlung aus Fotos, Bildschirmfotos und Videoclips auf deinem Gerät zu verschlüsseln und offline auf iPhone und iPad zu organisieren."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Notiz mit Fotos auf dem iPhone sperren",
+          "paragraphs": [
+            "Wenn du ein oder zwei Fotos an eine Notiz angehängt hast, kannst du diese Notiz direkt in iPhone-Notizen sperren. Die App kann geeignete Notizen sperren, die lokal auf deinem Gerät oder in iCloud gespeichert sind – Notizen mit Videos lassen sich jedoch nicht sperren, und das Hinzufügen einer Kopie in Notizen entfernt das Original nicht automatisch aus der Fotos-App.",
+            "So gehst du Schritt für Schritt vor:"
+          ],
+          "bullets": [
+            "Öffne auf deinem iPhone eine Notiz, die ein Bild enthält.",
+            "Tippe auf „Mehr“ und dann auf „Sperren“.",
+            "Folge bei der ersten Einrichtung den Hinweisen, um deinen Gerätecode zu verwenden oder ein Notizen-Passwort zu erstellen.",
+            "Sobald eine Sperre eingerichtet ist, tippe auf das geöffnete Schloss-Symbol, um den Inhalt sofort auszublenden."
+          ]
+        },
+        {
+          "heading": "Von einer einzelnen Notiz zur ganzen Mediensammlung",
+          "paragraphs": [
+            "Ein oder zwei Standbilder an eine Notiz anzuhängen ist praktisch, wenn du schriftlichen Kontext direkt daneben haben möchtest. Sobald du eine Gruppe aus Fotos, Bildschirmfotos und Videoclips zusammenhalten willst – zumal sich Notizen mit Videos nicht sperren lassen –, wird die Verwaltung in Textnotizen unhandlich. Wenn du diese Sammlung in einen eigenen Medientresor verlagerst, bleibt alles an einem Ort, statt Medienbibliotheken mit deinen Notizen zu vermischen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Medien in Freezon offline importieren und durchsuchen",
+          "paragraphs": [
+            "Freezon ist ein lokal verschlüsselter Tresor für Fotos und Videos auf iPhone und iPad, ohne Registrierung und ohne Werbung. Statt direkt aus Notizen zu importieren, übernimmst du ausgewählte Fotos, Bildschirmfotos und Videoclips, die bereits in deiner Apple-Fotos-Mediathek gespeichert sind.",
+            "Nach dem Import werden unterstützte Dateien auf deinem Gerät verschlüsselt, in Alben sortiert und stehen für das Durchsuchen offline bereit. Außerdem behältst du mit Freezon die volle Kontrolle über deine Mediathek und den Zugriff:"
+          ],
+          "bullets": [
+            "Deine Entscheidung über Originale: Beim Import werden Originalkopien nicht stillschweigend aus der Fotos-App entfernt. Du kannst die Originale in deiner Fotomediathek behalten oder den Ablauf wählen, bei dem nach dem Import wegen des Entfernens nachgefragt wird.",
+            "Getrennte Alben-Passwörter auf einem Entsperrbildschirm: Dein Alltags-Album und dein privates Album können auf demselben Entsperrbildschirm unterschiedliche Passwörter nutzen, sodass sich jeweils das zum eingegebenen Passwort passende Album öffnet.",
+            "Unabhängige Einrichtung des privaten Albums: Du kannst das private Album bei der Ersteinrichtung oder später konfigurieren – mit einem eigenen Passwort, das unabhängig von deinem iPhone-Code gewählt wird."
+          ]
+        },
+        {
+          "heading": "Zwischen iPhone-Notizen und einem Tresor wählen",
+          "paragraphs": [
+            "Für ein oder zwei Fotos zusammen mit schriftlichen Angaben bleibt das Sperren einer geeigneten Notiz auf dem Gerät oder in iCloud eine einfache Lösung. Wenn du jedoch eine Sammlung aus Fotos, Bildschirmfotos und Videoclips zusammen aufbewahren möchtest – lokal auf deinem iPhone oder iPad verschlüsselt, in Alben für das Offline-Durchsuchen organisiert und durch ein separates Alben-Passwort geschützt –, ist Freezon genau für diesen Ablauf ausgelegt."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Englische Fotos-Ansicht in Freezon auf dem iPhone mit importierten Fotos und einem Video im Raster."
+      ]
+    },
+    "fr": {
+      "title": "Comment verrouiller des photos dans Notes sur iPhone",
+      "deck": "Verrouillez une note dans Notes sur iPhone pour protéger une ou deux images, ou gardez vos photos, captures d’écran et vidéos chiffrées hors ligne dans Freezon.",
+      "download": "Télécharger dans l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Pour verrouiller et masquer des photos dans Notes sur iPhone, verrouillez la note qui les contient : Notes d’Apple verrouille une note entière plutôt qu’une image individuelle. Cette solution convient bien pour quelques images fixes accompagnées de texte, tandis qu’un coffre-fort dédié comme « Freezon » vous permet de conserver une collection de photos, de captures d’écran et de clips vidéo chiffrée sur votre appareil et organisée hors ligne sur iPhone et iPad."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Verrouiller une note contenant des photos sur iPhone",
+          "paragraphs": [
+            "Si vous avez joint une ou deux photos à une note, vous pouvez verrouiller cette note directement dans Notes d’Apple :",
+            "Notes d’Apple peut verrouiller les notes éligibles stockées sur votre appareil ou dans iCloud, mais les notes contenant une vidéo ne peuvent pas être verrouillées, et l’ajout d’une copie dans Notes ne supprime pas automatiquement l’original de Photos."
+          ],
+          "bullets": [
+            "Ouvrez une note contenant une image sur votre iPhone.",
+            "Touchez Plus, puis touchez Verrouiller.",
+            "Lors de la première configuration, suivez les instructions à l’écran pour utiliser le code de votre appareil ou créer un mot de passe Notes.",
+            "Une fois le verrouillage configuré, touchez l’icône de cadenas ouvert pour masquer immédiatement le contenu."
+          ]
+        },
+        {
+          "heading": "Passer d’une note isolée à une collection complète de médias",
+          "paragraphs": [
+            "Joindre une ou deux images fixes à une note est pratique lorsque vous souhaitez garder du contexte écrit à proximité. Dès que vous avez un ensemble de photos, de captures d’écran et de clips vidéo à conserver ensemble — d’autant plus que les notes contenant des vidéos ne peuvent pas être verrouillées —, les gérer dans des notes textuelles devient peu pratique. Déplacer cette collection dans un coffre-fort média dédié permet de tout regrouper au même endroit plutôt que de mélanger vos bibliothèques multimédias à vos notes."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Importer et consulter des médias hors ligne dans Freezon",
+          "paragraphs": [
+            "Freezon est un coffre-fort chiffré localement pour les photos et les vidéos sur iPhone et iPad, sans inscription ni publicité. Plutôt que d’importer directement depuis Notes, vous importez une sélection de photos, de captures d’écran et de clips vidéo déjà enregistrés dans votre photothèque Photos d’Apple.",
+            "Une fois importés, les fichiers pris en charge sont chiffrés sur votre appareil, organisés en albums et prêts à être consultés hors ligne. Freezon vous permet également de garder facilement le contrôle de votre bibliothèque et de vos accès :"
+          ],
+          "bullets": [
+            "Choix concernant les originaux : l’importation ne supprime pas silencieusement les copies originales de Photos. Vous pouvez conserver les originaux dans votre photothèque Photos ou choisir le parcours qui vous demande si vous souhaitez les supprimer après l’importation.",
+            "Mots de passe d’album distincts sur un seul écran de déverrouillage : votre album courant et votre album privé peuvent utiliser des mots de passe différents sur le même écran de déverrouillage, qui ouvre l’album correspondant au mot de passe saisi.",
+            "Configuration indépendante de l’album privé : vous pouvez configurer l’album privé dès l’installation ou plus tard, avec son propre mot de passe choisi indépendamment du code de votre iPhone."
+          ]
+        },
+        {
+          "heading": "Choisir entre Notes et un coffre-fort",
+          "paragraphs": [
+            "Pour une ou deux photos accompagnées d’informations écrites, verrouiller une note éligible sur votre appareil ou dans iCloud reste simple. Lorsque vous souhaitez regrouper une collection de photos, de captures d’écran et de clips vidéo — chiffrés localement sur votre iPhone ou iPad, organisés en albums pour une consultation hors ligne et protégés par un mot de passe d’album distinct —, Freezon est conçu pour cet usage."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Vue Photos de l’application Freezon sur iPhone (en anglais) affichant des photos importées et une vidéo dans la grille."
+      ]
+    },
+    "it": {
+      "title": "Come bloccare le foto in Note su iPhone",
+      "deck": "Scopri come bloccare una nota con foto in Note su iPhone o organizzare raccolte di immagini e clip video offline in un archivio cifrato sul dispositivo.",
+      "download": "Scarica su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Per bloccare e nascondere le foto in Note su iPhone, devi bloccare la nota che le contiene: Note su iPhone protegge infatti l’intera nota e non la singola immagine. Questa soluzione funziona bene per un paio di immagini statiche accompagnate da testo, mentre un archivio dedicato come «Freezon» ti permette di conservare una raccolta di foto, screenshot e clip video cifrata sul dispositivo e organizzata offline su iPhone e iPad."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bloccare una nota con foto su iPhone",
+          "paragraphs": [
+            "Se hai una o due foto allegate a una nota, puoi bloccare quella nota direttamente in Note su iPhone:",
+            "Note può bloccare le note idonee archiviate sul dispositivo o su iCloud; tuttavia, le note che contengono video non possono essere bloccate e aggiungere una copia in Note non rimuove automaticamente l’originale dall’app Foto."
+          ],
+          "bullets": [
+            "Apri su iPhone una nota che contiene un’immagine.",
+            "Tocca Altro, poi tocca Blocca.",
+            "Alla prima configurazione, segui le istruzioni per usare il codice del dispositivo o creare una password per Note.",
+            "Una volta impostato il blocco, tocca l’icona del lucchetto aperto per nascondere subito i contenuti."
+          ]
+        },
+        {
+          "heading": "Passare da una singola nota a una raccolta multimediale completa",
+          "paragraphs": [
+            "Allegare una o due immagini statiche a una nota è pratico quando vuoi avere del testo di riferimento accanto. Quando però hai un gruppo di foto, screenshot e clip video da tenere insieme, soprattutto perché le note con video non possono essere bloccate, gestirli dentro note di testo diventa scomodo. Spostare quella raccolta in un archivio multimediale dedicato mantiene tutto in un unico posto invece di mescolare librerie multimediali e note."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Importare e sfogliare contenuti multimediali offline in Freezon",
+          "paragraphs": [
+            "Freezon è un archivio cifrato localmente per foto e video su iPhone e iPad, senza registrazione né pubblicità. Invece di importare direttamente da Note, importi foto, screenshot e clip video selezionati già presenti nella libreria di Foto.",
+            "Una volta importati, i file supportati vengono cifrati sul dispositivo, organizzati in album e resi pronti per la consultazione offline. Freezon mantiene inoltre semplice il controllo della libreria e dell’accesso:"
+          ],
+          "bullets": [
+            "Scelta sugli originali: l’importazione non elimina in silenzio le copie originali da Foto. Puoi mantenere gli originali nella libreria di Foto oppure scegliere il flusso che chiede se rimuoverli dopo l’importazione.",
+            "Password separate per gli album in un’unica schermata di sblocco: l’album quotidiano e l’album privato possono usare password diverse nella stessa schermata di sblocco, aprendo l’album corrispondente alla password inserita.",
+            "Configurazione indipendente dell’album privato: puoi configurare l’album privato all’avvio iniziale o in seguito, scegliendo una password dedicata e separata dal codice dell’iPhone."
+          ]
+        },
+        {
+          "heading": "Scegliere tra Note e un archivio dedicato",
+          "paragraphs": [
+            "Per una o due foto abbinate a dettagli scritti, bloccare una nota idonea sul dispositivo o su iCloud rende tutto immediato. Quando invece vuoi tenere insieme una raccolta di foto, screenshot e clip video, cifrata localmente su iPhone o iPad, organizzata in album per la consultazione offline e protetta da una password separata per l’album, Freezon è progettato appositamente per questo flusso di lavoro."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Vista Foto di Freezon su iPhone in inglese con foto e un video importati nella griglia."
+      ]
+    }
+  },
+  "screenLocale": "en",
+  "screenSections": [
+    3
+  ]
+}
