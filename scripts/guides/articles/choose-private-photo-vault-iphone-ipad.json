@@ -25,18 +25,128 @@
           ],
           "bullets": [],
           "comparison": {
-            "columns": ["对比项","定格私密相册","苹果隐藏相册","Private Photo Vault","Keepsafe","SPV – Secret Photo Vault","Secret Photo Album – SA","PV 私密相册管家","Calculator#","Safe Lock"],
+            "columns": [
+              "对比项",
+              "定格私密相册",
+              "苹果隐藏相册",
+              "Private Photo Vault",
+              "Keepsafe",
+              "SPV – Secret Photo Vault",
+              "Secret Photo Album – SA",
+              "PV 私密相册管家",
+              "Calculator#",
+              "Safe Lock"
+            ],
             "scrollHint": "左右滑动查看全部 App。",
             "rows": [
-              ["独立相册保护","✓ 两套相册各有密码和密钥","× 使用设备认证","✓ 独立相册密码和备用密码","✓ Premium 支持独立相册 PIN","-","✓ 独立相册 PIN 和备用 PIN","✓ 单相册密码和备用密码","-","✓ 备用密码可打开另一图库"],
-              ["本机逐文件 AES‑256‑GCM","✓ 导入的照片和视频逐文件加密","-","-","-","-","-","-","-","-"],
-              ["备份","免费的加密备份，位置自选","随 iCloud 照片同步","付费 Cloud Vault 备份","Private Cloud 云备份","-","付费加密云同步","付费云同步和第三方备份","支持多种云服务备份","支持云端导入导出"],
-              ["广告","免费版无广告","无广告","可付费去广告","Premium 无广告","-","-","会员可去广告","免费版有广告","-"],
-              ["解锁方式","密码、Face ID 或 Touch ID（日常相册）","设备密码、Face ID 或 Touch ID","PIN 和备用密码","PIN 和生物识别","PIN","PIN 和生物识别","密码和 Face ID","计算器、PIN、图案和生物识别","PIN、图案、手势和生物识别"],
-              ["iOS 钥匙串保护","✓ 凭据仅存本机钥匙串","-","-","-","-","-","-","-","-"],
-              ["媒体格式","照片和视频; 实况照片、GIF、RAW 等","照片和视频; 实况照片、RAW 等","照片和视频","照片和视频","照片和视频; 也可存联系人","照片和视频","照片和视频","照片和视频; 也可存文档和笔记","照片和视频; 支持 GIF、PDF"],
-              ["密码与备份恢复","每套相册各有恢复码，可重设密码或恢复备份","-","Cloud Vault 使用独立密码","-","-","-","可设恢复邮箱","登记邮箱找回","-"],
-              ["账号要求","无需注册","本机使用无需登录；iCloud 照片需 Apple 账户","Cloud Vault 需要账号","-","-","云同步需登记邮箱","-","-","-"]
+              [
+                "独立相册保护",
+                "✓ 两套相册各有密码和密钥",
+                "× 使用设备认证",
+                "✓ 独立相册密码和备用密码",
+                "✓ Premium 支持独立相册 PIN",
+                "-",
+                "✓ 独立相册 PIN 和备用 PIN",
+                "✓ 单相册密码和备用密码",
+                "-",
+                "✓ 备用密码可打开另一图库"
+              ],
+              [
+                "本机逐文件 AES‑256‑GCM",
+                "✓ 导入的照片和视频逐文件加密",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "备份",
+                "免费的加密备份，位置自选",
+                "随 iCloud 照片同步",
+                "付费 Cloud Vault 备份",
+                "Private Cloud 云备份",
+                "-",
+                "付费加密云同步",
+                "付费云同步和第三方备份",
+                "支持多种云服务备份",
+                "支持云端导入导出"
+              ],
+              [
+                "广告",
+                "免费版无广告",
+                "无广告",
+                "可付费去广告",
+                "Premium 无广告",
+                "-",
+                "-",
+                "会员可去广告",
+                "免费版有广告",
+                "-"
+              ],
+              [
+                "解锁方式",
+                "密码、Face ID 或 Touch ID（日常相册）",
+                "设备密码、Face ID 或 Touch ID",
+                "PIN 和备用密码",
+                "PIN 和生物识别",
+                "PIN",
+                "PIN 和生物识别",
+                "密码和 Face ID",
+                "计算器、PIN、图案和生物识别",
+                "PIN、图案、手势和生物识别"
+              ],
+              [
+                "iOS 钥匙串保护",
+                "✓ 凭据仅存本机钥匙串",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "媒体格式",
+                "照片和视频; 实况照片、GIF、RAW 等",
+                "照片和视频; 实况照片、RAW 等",
+                "照片和视频",
+                "照片和视频",
+                "照片和视频; 也可存联系人",
+                "照片和视频",
+                "照片和视频",
+                "照片和视频; 也可存文档和笔记",
+                "照片和视频; 支持 GIF、PDF"
+              ],
+              [
+                "密码与备份恢复",
+                "每套相册各有恢复码，可重设密码或恢复备份",
+                "-",
+                "Cloud Vault 使用独立密码",
+                "-",
+                "-",
+                "-",
+                "可设恢复邮箱",
+                "登记邮箱找回",
+                "-"
+              ],
+              [
+                "账号要求",
+                "无需注册",
+                "本机使用无需登录；iCloud 照片需 Apple 账户",
+                "Cloud Vault 需要账号",
+                "-",
+                "-",
+                "云同步需登记邮箱",
+                "-",
+                "-",
+                "-"
+              ]
             ]
           },
           "pricing": {
@@ -44,15 +154,238 @@
             "choose": "选择对比对象",
             "defaultPeer": 6,
             "cards": [
-              [["免费版",["$0"],["日常相册 100 项，私密相册 10 项","照片和视频在本机逐文件加密","免费加密备份，保存位置自选","无广告","无需账号"]],["Pro 限时买断",["$6.99"],["解除两套相册容量限制","解锁全部相册布局：标准、大图、列表、紧凑","解锁全部 19 款主屏幕图标","后续更新将加入更多 Pro 功能","一次付费，无需续费"],"$9.99"]],
-              [["系统自带",["$0"],["隐藏照片和视频","使用设备认证","开启 iCloud 照片时可同步","无广告"]]],
-              [["免费版",["$0"],["容量有限","带广告","PIN 锁"]],["Premium",["$6.99–$39.99"],["更多存储空间","无广告"]]],
-              [["免费版",["$0"],["容量有限","带广告","需要账号"]],["Premium 订阅",["$9.99/月","$23.99/年"],["更多存储空间","云备份","独立相册 PIN","无广告"]]],
-              [["免费版",["$0"],["容量有限","带广告","PIN 锁"]],["Premium",["$4.99–$39.99"],["更多存储空间","无广告"]]],
-              [["免费版",["$0"],["容量有限","带广告","密码锁"]],["Premium",["$1.99–$51.99"],["更多存储空间","无广告"]]],
-              [["免费版",["$0"],["隐藏照片和视频","带广告","PIN 锁"]],["Premium 订阅",["$3.99/月","$17.99/年"],["无广告"]],["永久会员",["$41.99"],["一次付费，无需续费"]]],
-              [["免费版",["$0"],["隐藏照片和视频","计算器伪装","带广告"]],["年度订阅",["$4.99/年"],["无广告","更多功能"]],["高级功能包",["$4.99"],[]]],
-              [["免费版",["$0"],["隐藏照片和视频","带广告","PIN 锁"]],["App Store 内购",["$4.99–$29.99"],[]],["Premium 订阅参考",["$1.99/月","$5.99/半年","$8.99/年"],["无广告","云备份"]]]
+              [
+                [
+                  "免费版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "日常相册 100 项，私密相册 10 项",
+                    "照片和视频在本机逐文件加密",
+                    "免费加密备份，保存位置自选",
+                    "无广告",
+                    "无需账号"
+                  ]
+                ],
+                [
+                  "Pro 限时买断",
+                  [
+                    "$6.99"
+                  ],
+                  [
+                    "解除两套相册容量限制",
+                    "解锁全部相册布局：标准、大图、列表、紧凑",
+                    "解锁全部 19 款主屏幕图标",
+                    "后续更新将加入更多 Pro 功能",
+                    "一次付费，无需续费"
+                  ],
+                  "$9.99"
+                ]
+              ],
+              [
+                [
+                  "系统自带",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "隐藏照片和视频",
+                    "使用设备认证",
+                    "开启 iCloud 照片时可同步",
+                    "无广告"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "免费版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "容量有限",
+                    "带广告",
+                    "PIN 锁"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$6.99–$39.99"
+                  ],
+                  [
+                    "更多存储空间",
+                    "无广告"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "免费版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "容量有限",
+                    "带广告",
+                    "需要账号"
+                  ]
+                ],
+                [
+                  "Premium 订阅",
+                  [
+                    "$9.99/月",
+                    "$23.99/年"
+                  ],
+                  [
+                    "更多存储空间",
+                    "云备份",
+                    "独立相册 PIN",
+                    "无广告"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "免费版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "容量有限",
+                    "带广告",
+                    "PIN 锁"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$4.99–$39.99"
+                  ],
+                  [
+                    "更多存储空间",
+                    "无广告"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "免费版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "容量有限",
+                    "带广告",
+                    "密码锁"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$1.99–$51.99"
+                  ],
+                  [
+                    "更多存储空间",
+                    "无广告"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "免费版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "隐藏照片和视频",
+                    "带广告",
+                    "PIN 锁"
+                  ]
+                ],
+                [
+                  "Premium 订阅",
+                  [
+                    "$3.99/月",
+                    "$17.99/年"
+                  ],
+                  [
+                    "无广告"
+                  ]
+                ],
+                [
+                  "永久会员",
+                  [
+                    "$41.99"
+                  ],
+                  [
+                    "一次付费，无需续费"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "免费版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "隐藏照片和视频",
+                    "计算器伪装",
+                    "带广告"
+                  ]
+                ],
+                [
+                  "年度订阅",
+                  [
+                    "$4.99/年"
+                  ],
+                  [
+                    "无广告",
+                    "更多功能"
+                  ]
+                ],
+                [
+                  "高级功能包",
+                  [
+                    "$4.99"
+                  ],
+                  []
+                ]
+              ],
+              [
+                [
+                  "免费版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "隐藏照片和视频",
+                    "带广告",
+                    "PIN 锁"
+                  ]
+                ],
+                [
+                  "App Store 内购",
+                  [
+                    "$4.99–$29.99"
+                  ],
+                  []
+                ],
+                [
+                  "Premium 订阅参考",
+                  [
+                    "$1.99/月",
+                    "$5.99/半年",
+                    "$8.99/年"
+                  ],
+                  [
+                    "无广告",
+                    "云备份"
+                  ]
+                ]
+              ]
             ]
           }
         },
@@ -103,18 +436,128 @@
           ],
           "bullets": [],
           "comparison": {
-            "columns": ["Feature","Freezon","Apple Hidden album","Private Photo Vault","Keepsafe","SPV – Secret Photo Vault","Secret Photo Album – SA","PV – Secret Photo Album","Calculator#","Safe Lock"],
+            "columns": [
+              "Feature",
+              "Freezon",
+              "Apple Hidden album",
+              "Private Photo Vault",
+              "Keepsafe",
+              "SPV – Secret Photo Vault",
+              "Secret Photo Album – SA",
+              "PV – Secret Photo Album",
+              "Calculator#",
+              "Safe Lock"
+            ],
             "scrollHint": "Scroll sideways to see all apps.",
             "rows": [
-              ["Separate album protection","✓ Two albums with separate passwords and keys","× Uses device authentication","✓ Individual album and decoy passwords","✓ Individual album PINs with Premium","-","✓ Individual album PINs and a decoy PIN","✓ Individual album and decoy passwords","-","✓ Decoy password opens a second gallery"],
-              ["On-device AES‑256‑GCM per file","✓ Each imported photo and video file is encrypted","-","-","-","-","-","-","-","-"],
-              ["Backup","Free encrypted backup to a location you choose","Syncs with iCloud Photos","Paid Cloud Vault backup","Private Cloud backup","-","Paid encrypted cloud sync","Paid cloud sync and third-party backup","Backups with several cloud providers","Cloud import and export"],
-              ["Ads","Ad-free, including the free version","No ads","Paid ad removal","Ad-free with Premium","-","-","Paid ad removal","Ads in the free version","-"],
-              ["Unlock options","Password, Face ID or Touch ID (Everyday album)","Device passcode, Face ID or Touch ID","PIN and decoy password","PIN and biometrics","PIN","PIN and biometrics","Password and Face ID","Calculator, PIN, pattern and biometrics","PIN, pattern, gestures and biometrics"],
-              ["iOS Keychain protection","✓ Credentials stay in the device’s Keychain","-","-","-","-","-","-","-","-"],
-              ["Media types","Photos and videos; Live Photos, GIFs, RAW, and more","Photos and videos; Live Photos, RAW, and more","Photos and videos","Photos and videos","Photos and videos; Also stores contacts","Photos and videos","Photos and videos","Photos and videos; Also stores documents and notes","Photos and videos; Supports GIF and PDF"],
-              ["Password and backup recovery","One recovery code per album for password reset and backup restore","-","Separate Cloud Vault password","-","-","-","Optional recovery email","Recovery via registered email","-"],
-              ["Account required","No signup","No account for local use; iCloud Photos needs an Apple Account","Required for Cloud Vault","-","-","Registered email for cloud sync","-","-","-"]
+              [
+                "Separate album protection",
+                "✓ Two albums with separate passwords and keys",
+                "× Uses device authentication",
+                "✓ Individual album and decoy passwords",
+                "✓ Individual album PINs with Premium",
+                "-",
+                "✓ Individual album PINs and a decoy PIN",
+                "✓ Individual album and decoy passwords",
+                "-",
+                "✓ Decoy password opens a second gallery"
+              ],
+              [
+                "On-device AES‑256‑GCM per file",
+                "✓ Each imported photo and video file is encrypted",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Backup",
+                "Free encrypted backup to a location you choose",
+                "Syncs with iCloud Photos",
+                "Paid Cloud Vault backup",
+                "Private Cloud backup",
+                "-",
+                "Paid encrypted cloud sync",
+                "Paid cloud sync and third-party backup",
+                "Backups with several cloud providers",
+                "Cloud import and export"
+              ],
+              [
+                "Ads",
+                "Ad-free, including the free version",
+                "No ads",
+                "Paid ad removal",
+                "Ad-free with Premium",
+                "-",
+                "-",
+                "Paid ad removal",
+                "Ads in the free version",
+                "-"
+              ],
+              [
+                "Unlock options",
+                "Password, Face ID or Touch ID (Everyday album)",
+                "Device passcode, Face ID or Touch ID",
+                "PIN and decoy password",
+                "PIN and biometrics",
+                "PIN",
+                "PIN and biometrics",
+                "Password and Face ID",
+                "Calculator, PIN, pattern and biometrics",
+                "PIN, pattern, gestures and biometrics"
+              ],
+              [
+                "iOS Keychain protection",
+                "✓ Credentials stay in the device’s Keychain",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Media types",
+                "Photos and videos; Live Photos, GIFs, RAW, and more",
+                "Photos and videos; Live Photos, RAW, and more",
+                "Photos and videos",
+                "Photos and videos",
+                "Photos and videos; Also stores contacts",
+                "Photos and videos",
+                "Photos and videos",
+                "Photos and videos; Also stores documents and notes",
+                "Photos and videos; Supports GIF and PDF"
+              ],
+              [
+                "Password and backup recovery",
+                "One recovery code per album for password reset and backup restore",
+                "-",
+                "Separate Cloud Vault password",
+                "-",
+                "-",
+                "-",
+                "Optional recovery email",
+                "Recovery via registered email",
+                "-"
+              ],
+              [
+                "Account required",
+                "No signup",
+                "No account for local use; iCloud Photos needs an Apple Account",
+                "Required for Cloud Vault",
+                "-",
+                "-",
+                "Registered email for cloud sync",
+                "-",
+                "-",
+                "-"
+              ]
             ]
           },
           "pricing": {
@@ -122,15 +565,238 @@
             "choose": "Compare with",
             "defaultPeer": 6,
             "cards": [
-              [["Free",["$0"],["100 items in Everyday and 10 items in Private","On-device encryption for every imported photo and video","Free encrypted backup to a location you choose","No ads","No account required"]],["Pro lifetime offer",["$6.99"],["Removes the storage limits for both albums","All album layouts: standard, large photos, list, and compact","All 19 Home Screen icons","More Pro features in future updates","Pay once, with no renewals"],"$9.99"]],
-              [["Built in",["$0"],["Hide photos and videos","Uses device authentication","Syncs when iCloud Photos is on","No ads"]]],
-              [["Free",["$0"],["Limited storage","Contains ads","PIN lock"]],["Premium",["$6.99–$39.99"],["More storage","No ads"]]],
-              [["Free",["$0"],["Limited storage","Contains ads","Account required"]],["Premium subscription",["$9.99/month","$23.99/year"],["More storage","Cloud backup","Individual album PINs","No ads"]]],
-              [["Free",["$0"],["Limited storage","Contains ads","PIN lock"]],["Premium",["$4.99–$39.99"],["More storage","No ads"]]],
-              [["Free",["$0"],["Limited storage","Contains ads","Password lock"]],["Premium",["$1.99–$51.99"],["More storage","No ads"]]],
-              [["Free",["$0"],["Hide photos and videos","Contains ads","PIN lock"]],["Premium subscription",["$3.99/month","$17.99/year"],["No ads"]],["Lifetime membership",["$41.99"],["Pay once, with no renewals"]]],
-              [["Free",["$0"],["Hide photos and videos","Calculator disguise","Contains ads"]],["Annual subscription",["$4.99/year"],["No ads","Extra features"]],["Premium Features Pack",["$4.99"],[]]],
-              [["Free",["$0"],["Hide photos and videos","Contains ads","PIN lock"]],["App Store in-app purchases",["$4.99–$29.99"],[]],["Premium subscription reference",["$1.99/month","$5.99 per 6 months","$8.99/year"],["No ads","Cloud backup"]]]
+              [
+                [
+                  "Free",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "100 items in Everyday and 10 items in Private",
+                    "On-device encryption for every imported photo and video",
+                    "Free encrypted backup to a location you choose",
+                    "No ads",
+                    "No account required"
+                  ]
+                ],
+                [
+                  "Pro lifetime offer",
+                  [
+                    "$6.99"
+                  ],
+                  [
+                    "Removes the storage limits for both albums",
+                    "All album layouts: standard, large photos, list, and compact",
+                    "All 19 Home Screen icons",
+                    "More Pro features in future updates",
+                    "Pay once, with no renewals"
+                  ],
+                  "$9.99"
+                ]
+              ],
+              [
+                [
+                  "Built in",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Hide photos and videos",
+                    "Uses device authentication",
+                    "Syncs when iCloud Photos is on",
+                    "No ads"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Free",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Limited storage",
+                    "Contains ads",
+                    "PIN lock"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$6.99–$39.99"
+                  ],
+                  [
+                    "More storage",
+                    "No ads"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Free",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Limited storage",
+                    "Contains ads",
+                    "Account required"
+                  ]
+                ],
+                [
+                  "Premium subscription",
+                  [
+                    "$9.99/month",
+                    "$23.99/year"
+                  ],
+                  [
+                    "More storage",
+                    "Cloud backup",
+                    "Individual album PINs",
+                    "No ads"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Free",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Limited storage",
+                    "Contains ads",
+                    "PIN lock"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$4.99–$39.99"
+                  ],
+                  [
+                    "More storage",
+                    "No ads"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Free",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Limited storage",
+                    "Contains ads",
+                    "Password lock"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$1.99–$51.99"
+                  ],
+                  [
+                    "More storage",
+                    "No ads"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Free",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Hide photos and videos",
+                    "Contains ads",
+                    "PIN lock"
+                  ]
+                ],
+                [
+                  "Premium subscription",
+                  [
+                    "$3.99/month",
+                    "$17.99/year"
+                  ],
+                  [
+                    "No ads"
+                  ]
+                ],
+                [
+                  "Lifetime membership",
+                  [
+                    "$41.99"
+                  ],
+                  [
+                    "Pay once, with no renewals"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Free",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Hide photos and videos",
+                    "Calculator disguise",
+                    "Contains ads"
+                  ]
+                ],
+                [
+                  "Annual subscription",
+                  [
+                    "$4.99/year"
+                  ],
+                  [
+                    "No ads",
+                    "Extra features"
+                  ]
+                ],
+                [
+                  "Premium Features Pack",
+                  [
+                    "$4.99"
+                  ],
+                  []
+                ]
+              ],
+              [
+                [
+                  "Free",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Hide photos and videos",
+                    "Contains ads",
+                    "PIN lock"
+                  ]
+                ],
+                [
+                  "App Store in-app purchases",
+                  [
+                    "$4.99–$29.99"
+                  ],
+                  []
+                ],
+                [
+                  "Premium subscription reference",
+                  [
+                    "$1.99/month",
+                    "$5.99 per 6 months",
+                    "$8.99/year"
+                  ],
+                  [
+                    "No ads",
+                    "Cloud backup"
+                  ]
+                ]
+              ]
             ]
           }
         },
@@ -181,18 +847,128 @@
           ],
           "bullets": [],
           "comparison": {
-            "columns": ["比較項目","定格私密相簿","Apple 隱藏相簿","Private Photo Vault","Keepsafe","SPV – Secret Photo Vault","Secret Photo Album – SA","PV 私密相簿管家","Calculator#","Safe Lock"],
+            "columns": [
+              "比較項目",
+              "定格私密相簿",
+              "Apple 隱藏相簿",
+              "Private Photo Vault",
+              "Keepsafe",
+              "SPV – Secret Photo Vault",
+              "Secret Photo Album – SA",
+              "PV 私密相簿管家",
+              "Calculator#",
+              "Safe Lock"
+            ],
             "scrollHint": "左右滑動查看所有 App。",
             "rows": [
-              ["獨立相簿保護","✓ 兩本相簿各有密碼和金鑰","× 使用裝置驗證","✓ 個別相簿密碼、備用密碼","✓ Premium 支援個別相簿 PIN 碼","-","✓ 個別相簿 PIN 碼、備用 PIN 碼","✓ 支援個別相簿密碼、備用密碼","-","✓ 備用密碼可開啟另一個圖庫"],
-              ["裝置端逐檔 AES‑256‑GCM","✓ 匯入的照片與影片逐檔加密","-","-","-","-","-","-","-","-"],
-              ["備份","免費加密備份，可自選位置","隨 iCloud 照片同步","付費 Cloud Vault 備份","Private Cloud 雲端備份","-","付費加密雲端同步","付費雲端同步與第三方備份","支援多種雲端服務備份","支援雲端匯入與匯出"],
-              ["廣告","免費版無廣告","無廣告","可付費移除廣告","Premium 無廣告","-","-","會員可移除廣告","免費版有廣告","-"],
-              ["解鎖方式","密碼、Face ID 或 Touch ID（日常相簿）","裝置密碼、Face ID 或 Touch ID","PIN 碼與備用密碼","PIN 碼與生物辨識","PIN 碼","PIN 碼與生物辨識","密碼與 Face ID","計算機、PIN、圖形與生物辨識","PIN、圖形、手勢與生物辨識"],
-              ["iOS 鑰匙圈保護","✓ 憑證僅存於裝置的鑰匙圈","-","-","-","-","-","-","-","-"],
-              ["媒體格式","照片和影片; 原況照片、GIF、RAW 等","照片和影片; 原況照片、RAW 等","照片和影片","照片和影片","照片和影片; 也可存聯絡人","照片和影片","照片和影片","照片和影片; 也可存文件和筆記","照片和影片; 支援 GIF、PDF"],
-              ["密碼與備份復原","每本相簿各有復原碼，可重設密碼或還原備份","-","Cloud Vault 使用獨立密碼","-","-","-","可設定復原信箱","透過登記的信箱復原","-"],
-              ["帳號需求","不用註冊","本機使用不用登入；iCloud 照片需要 Apple 帳號","使用 Cloud Vault 需要帳號","-","-","雲端同步需要登記信箱","-","-","-"]
+              [
+                "獨立相簿保護",
+                "✓ 兩本相簿各有密碼和金鑰",
+                "× 使用裝置驗證",
+                "✓ 個別相簿密碼、備用密碼",
+                "✓ Premium 支援個別相簿 PIN 碼",
+                "-",
+                "✓ 個別相簿 PIN 碼、備用 PIN 碼",
+                "✓ 支援個別相簿密碼、備用密碼",
+                "-",
+                "✓ 備用密碼可開啟另一個圖庫"
+              ],
+              [
+                "裝置端逐檔 AES‑256‑GCM",
+                "✓ 匯入的照片與影片逐檔加密",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "備份",
+                "免費加密備份，可自選位置",
+                "隨 iCloud 照片同步",
+                "付費 Cloud Vault 備份",
+                "Private Cloud 雲端備份",
+                "-",
+                "付費加密雲端同步",
+                "付費雲端同步與第三方備份",
+                "支援多種雲端服務備份",
+                "支援雲端匯入與匯出"
+              ],
+              [
+                "廣告",
+                "免費版無廣告",
+                "無廣告",
+                "可付費移除廣告",
+                "Premium 無廣告",
+                "-",
+                "-",
+                "會員可移除廣告",
+                "免費版有廣告",
+                "-"
+              ],
+              [
+                "解鎖方式",
+                "密碼、Face ID 或 Touch ID（日常相簿）",
+                "裝置密碼、Face ID 或 Touch ID",
+                "PIN 碼與備用密碼",
+                "PIN 碼與生物辨識",
+                "PIN 碼",
+                "PIN 碼與生物辨識",
+                "密碼與 Face ID",
+                "計算機、PIN、圖形與生物辨識",
+                "PIN、圖形、手勢與生物辨識"
+              ],
+              [
+                "iOS 鑰匙圈保護",
+                "✓ 憑證僅存於裝置的鑰匙圈",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "媒體格式",
+                "照片和影片; 原況照片、GIF、RAW 等",
+                "照片和影片; 原況照片、RAW 等",
+                "照片和影片",
+                "照片和影片",
+                "照片和影片; 也可存聯絡人",
+                "照片和影片",
+                "照片和影片",
+                "照片和影片; 也可存文件和筆記",
+                "照片和影片; 支援 GIF、PDF"
+              ],
+              [
+                "密碼與備份復原",
+                "每本相簿各有復原碼，可重設密碼或還原備份",
+                "-",
+                "Cloud Vault 使用獨立密碼",
+                "-",
+                "-",
+                "-",
+                "可設定復原信箱",
+                "透過登記的信箱復原",
+                "-"
+              ],
+              [
+                "帳號需求",
+                "不用註冊",
+                "本機使用不用登入；iCloud 照片需要 Apple 帳號",
+                "使用 Cloud Vault 需要帳號",
+                "-",
+                "-",
+                "雲端同步需要登記信箱",
+                "-",
+                "-",
+                "-"
+              ]
             ]
           },
           "pricing": {
@@ -200,15 +976,238 @@
             "choose": "選擇比較對象",
             "defaultPeer": 6,
             "cards": [
-              [["免費版",["$0"],["日常相簿 100 項，私密相簿 10 項","照片和影片在裝置上逐檔加密","免費加密備份，可自選儲存位置","無廣告","不需註冊帳號"]],["Pro 限時買斷",["$6.99"],["解除兩本相簿的容量限制","解鎖所有相簿版面：標準、大圖、列表、緊湊","解鎖全部 19 款主畫面圖示","後續更新將加入更多 Pro 功能","一次付費，不需續訂"],"$9.99"]],
-              [["系統內建",["$0"],["隱藏照片和影片","使用裝置驗證","開啟 iCloud 照片時可同步","無廣告"]]],
-              [["免費版",["$0"],["儲存容量有限","含廣告","PIN 碼鎖"]],["Premium",["$6.99–$39.99"],["更多儲存空間","無廣告"]]],
-              [["免費版",["$0"],["儲存容量有限","含廣告","需要帳號"]],["Premium 訂閱",["$9.99/月","$23.99/年"],["更多儲存空間","雲端備份","個別相簿 PIN 碼","無廣告"]]],
-              [["免費版",["$0"],["儲存容量有限","含廣告","PIN 碼鎖"]],["Premium",["$4.99–$39.99"],["更多儲存空間","無廣告"]]],
-              [["免費版",["$0"],["儲存容量有限","含廣告","密碼鎖"]],["Premium",["$1.99–$51.99"],["更多儲存空間","無廣告"]]],
-              [["免費版",["$0"],["隱藏照片和影片","含廣告","PIN 碼鎖"]],["Premium 訂閱",["$3.99/月","$17.99/年"],["無廣告"]],["永久會員",["$41.99"],["一次付費，不需續訂"]]],
-              [["免費版",["$0"],["隱藏照片和影片","計算機偽裝","含廣告"]],["年度訂閱",["$4.99/年"],["無廣告","更多功能"]],["進階功能包",["$4.99"],[]]],
-              [["免費版",["$0"],["隱藏照片和影片","含廣告","PIN 碼鎖"]],["App Store 內購",["$4.99–$29.99"],[]],["Premium 訂閱參考",["$1.99/月","$5.99/半年","$8.99/年"],["無廣告","雲端備份"]]]
+              [
+                [
+                  "免費版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "日常相簿 100 項，私密相簿 10 項",
+                    "照片和影片在裝置上逐檔加密",
+                    "免費加密備份，可自選儲存位置",
+                    "無廣告",
+                    "不需註冊帳號"
+                  ]
+                ],
+                [
+                  "Pro 限時買斷",
+                  [
+                    "$6.99"
+                  ],
+                  [
+                    "解除兩本相簿的容量限制",
+                    "解鎖所有相簿版面：標準、大圖、列表、緊湊",
+                    "解鎖全部 19 款主畫面圖示",
+                    "後續更新將加入更多 Pro 功能",
+                    "一次付費，不需續訂"
+                  ],
+                  "$9.99"
+                ]
+              ],
+              [
+                [
+                  "系統內建",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "隱藏照片和影片",
+                    "使用裝置驗證",
+                    "開啟 iCloud 照片時可同步",
+                    "無廣告"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "免費版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "儲存容量有限",
+                    "含廣告",
+                    "PIN 碼鎖"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$6.99–$39.99"
+                  ],
+                  [
+                    "更多儲存空間",
+                    "無廣告"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "免費版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "儲存容量有限",
+                    "含廣告",
+                    "需要帳號"
+                  ]
+                ],
+                [
+                  "Premium 訂閱",
+                  [
+                    "$9.99/月",
+                    "$23.99/年"
+                  ],
+                  [
+                    "更多儲存空間",
+                    "雲端備份",
+                    "個別相簿 PIN 碼",
+                    "無廣告"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "免費版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "儲存容量有限",
+                    "含廣告",
+                    "PIN 碼鎖"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$4.99–$39.99"
+                  ],
+                  [
+                    "更多儲存空間",
+                    "無廣告"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "免費版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "儲存容量有限",
+                    "含廣告",
+                    "密碼鎖"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$1.99–$51.99"
+                  ],
+                  [
+                    "更多儲存空間",
+                    "無廣告"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "免費版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "隱藏照片和影片",
+                    "含廣告",
+                    "PIN 碼鎖"
+                  ]
+                ],
+                [
+                  "Premium 訂閱",
+                  [
+                    "$3.99/月",
+                    "$17.99/年"
+                  ],
+                  [
+                    "無廣告"
+                  ]
+                ],
+                [
+                  "永久會員",
+                  [
+                    "$41.99"
+                  ],
+                  [
+                    "一次付費，不需續訂"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "免費版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "隱藏照片和影片",
+                    "計算機偽裝",
+                    "含廣告"
+                  ]
+                ],
+                [
+                  "年度訂閱",
+                  [
+                    "$4.99/年"
+                  ],
+                  [
+                    "無廣告",
+                    "更多功能"
+                  ]
+                ],
+                [
+                  "進階功能包",
+                  [
+                    "$4.99"
+                  ],
+                  []
+                ]
+              ],
+              [
+                [
+                  "免費版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "隱藏照片和影片",
+                    "含廣告",
+                    "PIN 碼鎖"
+                  ]
+                ],
+                [
+                  "App Store 內購",
+                  [
+                    "$4.99–$29.99"
+                  ],
+                  []
+                ],
+                [
+                  "Premium 訂閱參考",
+                  [
+                    "$1.99/月",
+                    "$5.99/半年",
+                    "$8.99/年"
+                  ],
+                  [
+                    "無廣告",
+                    "雲端備份"
+                  ]
+                ]
+              ]
             ]
           }
         },
@@ -259,18 +1258,128 @@
           ],
           "bullets": [],
           "comparison": {
-            "columns": ["比較項目","Freezon","Appleの「非表示」","Private Photo Vault","Keepsafe","SPV – Secret Photo Vault","Secret Photo Album – SA","PV – Secret Photo Album","Calculator#","Safe Lock"],
+            "columns": [
+              "比較項目",
+              "Freezon",
+              "Appleの「非表示」",
+              "Private Photo Vault",
+              "Keepsafe",
+              "SPV – Secret Photo Vault",
+              "Secret Photo Album – SA",
+              "PV – Secret Photo Album",
+              "Calculator#",
+              "Safe Lock"
+            ],
             "scrollHint": "横にスクロールすると、すべてのアプリを比較できます。",
             "rows": [
-              ["アルバム別の保護","✓ 2つのアルバムに別々のパスワードと鍵","× 端末の認証を使用","✓ アルバム別パスワードとダミーパスワード","✓ Premiumでアルバム別PIN","-","✓ アルバム別PINとダミーPIN","✓ アルバム別パスワードとダミーパスワード","-","✓ ダミーパスワードで別のギャラリーを表示"],
-              ["端末内でファイル別に AES‑256‑GCM 暗号化","✓ 取り込んだ写真と動画をファイルごとに暗号化","-","-","-","-","-","-","-","-"],
-              ["バックアップ","保存先を選べる無料の暗号化バックアップ","iCloud写真で同期","有料のCloud Vaultバックアップ","Private Cloudバックアップ","-","有料の暗号化クラウド同期","有料のクラウド同期と外部サービスへのバックアップ","複数のクラウドサービスでバックアップ","クラウドでの入出力"],
-              ["広告","無料版も広告なし","広告なし","有料で広告非表示","Premiumで広告なし","-","-","有料で広告非表示","無料版は広告あり","-"],
-              ["ロック解除","パスワード、Face ID、Touch ID（日常用）","端末のパスコード、Face ID、Touch ID","PINとダミーパスワード","PINと生体認証","PIN","PINと生体認証","パスワードとFace ID","電卓、PIN、パターン、生体認証","PIN、パターン、ジェスチャー、生体認証"],
-              ["iOSキーチェーンの保護","✓ 認証情報は端末内のキーチェーンにのみ保存","-","-","-","-","-","-","-","-"],
-              ["対応メディア","写真と動画; Live Photos、GIF、RAWなど","写真と動画; Live Photos、RAWなど","写真と動画","写真と動画","写真と動画; 連絡先にも対応","写真と動画","写真と動画","写真と動画; 文書やメモにも対応","写真と動画; GIF、PDFに対応"],
-              ["パスワードとバックアップの復元","アルバムごとの復旧コードでパスワードやバックアップを復元","-","Cloud Vault専用パスワード","-","-","-","復旧用メールアドレスを設定可能","登録したメールアドレスで復旧","-"],
-              ["アカウント","登録不要","端末内の利用は不要。iCloud写真にはApple Accountが必要","Cloud Vaultの利用にはアカウントが必要","-","-","クラウド同期にはメールアドレスの登録が必要","-","-","-"]
+              [
+                "アルバム別の保護",
+                "✓ 2つのアルバムに別々のパスワードと鍵",
+                "× 端末の認証を使用",
+                "✓ アルバム別パスワードとダミーパスワード",
+                "✓ Premiumでアルバム別PIN",
+                "-",
+                "✓ アルバム別PINとダミーPIN",
+                "✓ アルバム別パスワードとダミーパスワード",
+                "-",
+                "✓ ダミーパスワードで別のギャラリーを表示"
+              ],
+              [
+                "端末内でファイル別に AES‑256‑GCM 暗号化",
+                "✓ 取り込んだ写真と動画をファイルごとに暗号化",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "バックアップ",
+                "保存先を選べる無料の暗号化バックアップ",
+                "iCloud写真で同期",
+                "有料のCloud Vaultバックアップ",
+                "Private Cloudバックアップ",
+                "-",
+                "有料の暗号化クラウド同期",
+                "有料のクラウド同期と外部サービスへのバックアップ",
+                "複数のクラウドサービスでバックアップ",
+                "クラウドでの入出力"
+              ],
+              [
+                "広告",
+                "無料版も広告なし",
+                "広告なし",
+                "有料で広告非表示",
+                "Premiumで広告なし",
+                "-",
+                "-",
+                "有料で広告非表示",
+                "無料版は広告あり",
+                "-"
+              ],
+              [
+                "ロック解除",
+                "パスワード、Face ID、Touch ID（日常用）",
+                "端末のパスコード、Face ID、Touch ID",
+                "PINとダミーパスワード",
+                "PINと生体認証",
+                "PIN",
+                "PINと生体認証",
+                "パスワードとFace ID",
+                "電卓、PIN、パターン、生体認証",
+                "PIN、パターン、ジェスチャー、生体認証"
+              ],
+              [
+                "iOSキーチェーンの保護",
+                "✓ 認証情報は端末内のキーチェーンにのみ保存",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "対応メディア",
+                "写真と動画; Live Photos、GIF、RAWなど",
+                "写真と動画; Live Photos、RAWなど",
+                "写真と動画",
+                "写真と動画",
+                "写真と動画; 連絡先にも対応",
+                "写真と動画",
+                "写真と動画",
+                "写真と動画; 文書やメモにも対応",
+                "写真と動画; GIF、PDFに対応"
+              ],
+              [
+                "パスワードとバックアップの復元",
+                "アルバムごとの復旧コードでパスワードやバックアップを復元",
+                "-",
+                "Cloud Vault専用パスワード",
+                "-",
+                "-",
+                "-",
+                "復旧用メールアドレスを設定可能",
+                "登録したメールアドレスで復旧",
+                "-"
+              ],
+              [
+                "アカウント",
+                "登録不要",
+                "端末内の利用は不要。iCloud写真にはApple Accountが必要",
+                "Cloud Vaultの利用にはアカウントが必要",
+                "-",
+                "-",
+                "クラウド同期にはメールアドレスの登録が必要",
+                "-",
+                "-",
+                "-"
+              ]
             ]
           },
           "pricing": {
@@ -278,15 +1387,238 @@
             "choose": "比較するアプリ",
             "defaultPeer": 6,
             "cards": [
-              [["無料版",["$0"],["日常用は100件、プライベート用は10件","取り込んだ写真や動画を端末内でファイルごとに暗号化","保存先を選べる無料の暗号化バックアップ","広告なし","アカウント不要"]],["Proの期間限定買い切り",["$6.99"],["両方のアルバムの容量制限を解除","すべてのアルバム表示：標準、大きな写真、リスト、コンパクト","全19種類のホーム画面アイコン","今後のアップデートでPro機能を追加","一度の支払いで更新料なし"],"$9.99"]],
-              [["標準機能",["$0"],["写真や動画の非表示","端末認証を使用","iCloud写真をオンにすると同期","広告なし"]]],
-              [["無料版",["$0"],["保存容量に制限あり","広告あり","PINでロック"]],["Premium",["$6.99–$39.99"],["保存容量を追加","広告なし"]]],
-              [["無料版",["$0"],["保存容量に制限あり","広告あり","アカウントが必要"]],["Premiumサブスクリプション",["月額 $9.99","年額 $23.99"],["保存容量を追加","クラウドバックアップ","アルバム別PIN","広告なし"]]],
-              [["無料版",["$0"],["保存容量に制限あり","広告あり","PINでロック"]],["Premium",["$4.99–$39.99"],["保存容量を追加","広告なし"]]],
-              [["無料版",["$0"],["保存容量に制限あり","広告あり","パスワードでロック"]],["Premium",["$1.99–$51.99"],["保存容量を追加","広告なし"]]],
-              [["無料版",["$0"],["写真や動画の非表示","広告あり","PINでロック"]],["Premiumサブスクリプション",["月額 $3.99","年額 $17.99"],["広告なし"]],["買い切り会員",["$41.99"],["一度の支払いで更新料なし"]]],
-              [["無料版",["$0"],["写真や動画の非表示","電卓に見せかける機能","広告あり"]],["年間サブスクリプション",["年額 $4.99"],["広告なし","追加機能"]],["プレミアム機能パック",["$4.99"],[]]],
-              [["無料版",["$0"],["写真や動画の非表示","広告あり","PINでロック"]],["App Storeのアプリ内課金",["$4.99–$29.99"],[]],["Premiumの参考価格",["月額 $1.99","半年 $5.99","年額 $8.99"],["広告なし","クラウドバックアップ"]]]
+              [
+                [
+                  "無料版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "日常用は100件、プライベート用は10件",
+                    "取り込んだ写真や動画を端末内でファイルごとに暗号化",
+                    "保存先を選べる無料の暗号化バックアップ",
+                    "広告なし",
+                    "アカウント不要"
+                  ]
+                ],
+                [
+                  "Proの期間限定買い切り",
+                  [
+                    "$6.99"
+                  ],
+                  [
+                    "両方のアルバムの容量制限を解除",
+                    "すべてのアルバム表示：標準、大きな写真、リスト、コンパクト",
+                    "全19種類のホーム画面アイコン",
+                    "今後のアップデートでPro機能を追加",
+                    "一度の支払いで更新料なし"
+                  ],
+                  "$9.99"
+                ]
+              ],
+              [
+                [
+                  "標準機能",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "写真や動画の非表示",
+                    "端末認証を使用",
+                    "iCloud写真をオンにすると同期",
+                    "広告なし"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "無料版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "保存容量に制限あり",
+                    "広告あり",
+                    "PINでロック"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$6.99–$39.99"
+                  ],
+                  [
+                    "保存容量を追加",
+                    "広告なし"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "無料版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "保存容量に制限あり",
+                    "広告あり",
+                    "アカウントが必要"
+                  ]
+                ],
+                [
+                  "Premiumサブスクリプション",
+                  [
+                    "月額 $9.99",
+                    "年額 $23.99"
+                  ],
+                  [
+                    "保存容量を追加",
+                    "クラウドバックアップ",
+                    "アルバム別PIN",
+                    "広告なし"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "無料版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "保存容量に制限あり",
+                    "広告あり",
+                    "PINでロック"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$4.99–$39.99"
+                  ],
+                  [
+                    "保存容量を追加",
+                    "広告なし"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "無料版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "保存容量に制限あり",
+                    "広告あり",
+                    "パスワードでロック"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$1.99–$51.99"
+                  ],
+                  [
+                    "保存容量を追加",
+                    "広告なし"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "無料版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "写真や動画の非表示",
+                    "広告あり",
+                    "PINでロック"
+                  ]
+                ],
+                [
+                  "Premiumサブスクリプション",
+                  [
+                    "月額 $3.99",
+                    "年額 $17.99"
+                  ],
+                  [
+                    "広告なし"
+                  ]
+                ],
+                [
+                  "買い切り会員",
+                  [
+                    "$41.99"
+                  ],
+                  [
+                    "一度の支払いで更新料なし"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "無料版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "写真や動画の非表示",
+                    "電卓に見せかける機能",
+                    "広告あり"
+                  ]
+                ],
+                [
+                  "年間サブスクリプション",
+                  [
+                    "年額 $4.99"
+                  ],
+                  [
+                    "広告なし",
+                    "追加機能"
+                  ]
+                ],
+                [
+                  "プレミアム機能パック",
+                  [
+                    "$4.99"
+                  ],
+                  []
+                ]
+              ],
+              [
+                [
+                  "無料版",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "写真や動画の非表示",
+                    "広告あり",
+                    "PINでロック"
+                  ]
+                ],
+                [
+                  "App Storeのアプリ内課金",
+                  [
+                    "$4.99–$29.99"
+                  ],
+                  []
+                ],
+                [
+                  "Premiumの参考価格",
+                  [
+                    "月額 $1.99",
+                    "半年 $5.99",
+                    "年額 $8.99"
+                  ],
+                  [
+                    "広告なし",
+                    "クラウドバックアップ"
+                  ]
+                ]
+              ]
             ]
           }
         },
@@ -337,18 +1669,128 @@
           ],
           "bullets": [],
           "comparison": {
-            "columns": ["비교 항목","Freezon","애플 가려진 앨범","Private Photo Vault","Keepsafe","SPV – Secret Photo Vault","Secret Photo Album – SA","PV – Secret Photo Album","Calculator#","Safe Lock"],
+            "columns": [
+              "비교 항목",
+              "Freezon",
+              "애플 가려진 앨범",
+              "Private Photo Vault",
+              "Keepsafe",
+              "SPV – Secret Photo Vault",
+              "Secret Photo Album – SA",
+              "PV – Secret Photo Album",
+              "Calculator#",
+              "Safe Lock"
+            ],
             "scrollHint": "옆으로 스크롤하면 모든 앱을 볼 수 있어요.",
             "rows": [
-              ["앨범별 보호","✓ 두 앨범에 각각 별도 암호와 키","× 기기 인증 사용","✓ 앨범별 암호와 위장용 암호","✓ Premium에서 앨범별 PIN","-","✓ 앨범별 PIN과 위장용 PIN","✓ 앨범별 암호와 위장용 암호","-","✓ 위장용 암호로 다른 갤러리 열기"],
-              ["기기 내 파일별 AES‑256‑GCM","✓ 가져온 사진과 동영상을 파일별로 암호화","-","-","-","-","-","-","-","-"],
-              ["백업","저장 위치를 고르는 무료 암호화 백업","iCloud 사진으로 동기화","유료 Cloud Vault 백업","Private Cloud 백업","-","유료 암호화 클라우드 동기화","유료 클라우드 동기화 및 외부 서비스 백업","여러 클라우드 서비스로 백업","클라우드 가져오기와 내보내기"],
-              ["광고","무료 버전도 광고 없음","광고 없음","유료 광고 제거","Premium에서 광고 제거","-","-","유료 광고 제거","무료 버전은 광고 있음","-"],
-              ["잠금 해제","암호, Face ID 또는 Touch ID (일상 앨범)","기기 암호, Face ID 또는 Touch ID","PIN과 위장용 암호","PIN과 생체 인증","PIN","PIN과 생체 인증","암호와 Face ID","계산기, PIN, 패턴, 생체 인증","PIN, 패턴, 제스처, 생체 인증"],
-              ["iOS 키체인 보호","✓ 인증 정보는 기기 키체인에만 저장","-","-","-","-","-","-","-","-"],
-              ["미디어 형식","사진과 동영상; Live Photos, GIF, RAW 등","사진과 동영상; Live Photos, RAW 등","사진과 동영상","사진과 동영상","사진과 동영상; 연락처도 저장","사진과 동영상","사진과 동영상","사진과 동영상; 문서와 메모도 저장","사진과 동영상; GIF와 PDF 지원"],
-              ["암호 및 백업 복구","앨범별 복구 코드로 암호 재설정 및 백업 복원","-","별도 Cloud Vault 암호","-","-","-","복구용 이메일 설정 가능","등록한 이메일로 복구","-"],
-              ["계정 필요 여부","가입 불필요","기기에서만 사용할 때는 불필요. iCloud 사진은 Apple 계정 필요","Cloud Vault 이용 시 계정 필요","-","-","클라우드 동기화 시 이메일 등록 필요","-","-","-"]
+              [
+                "앨범별 보호",
+                "✓ 두 앨범에 각각 별도 암호와 키",
+                "× 기기 인증 사용",
+                "✓ 앨범별 암호와 위장용 암호",
+                "✓ Premium에서 앨범별 PIN",
+                "-",
+                "✓ 앨범별 PIN과 위장용 PIN",
+                "✓ 앨범별 암호와 위장용 암호",
+                "-",
+                "✓ 위장용 암호로 다른 갤러리 열기"
+              ],
+              [
+                "기기 내 파일별 AES‑256‑GCM",
+                "✓ 가져온 사진과 동영상을 파일별로 암호화",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "백업",
+                "저장 위치를 고르는 무료 암호화 백업",
+                "iCloud 사진으로 동기화",
+                "유료 Cloud Vault 백업",
+                "Private Cloud 백업",
+                "-",
+                "유료 암호화 클라우드 동기화",
+                "유료 클라우드 동기화 및 외부 서비스 백업",
+                "여러 클라우드 서비스로 백업",
+                "클라우드 가져오기와 내보내기"
+              ],
+              [
+                "광고",
+                "무료 버전도 광고 없음",
+                "광고 없음",
+                "유료 광고 제거",
+                "Premium에서 광고 제거",
+                "-",
+                "-",
+                "유료 광고 제거",
+                "무료 버전은 광고 있음",
+                "-"
+              ],
+              [
+                "잠금 해제",
+                "암호, Face ID 또는 Touch ID (일상 앨범)",
+                "기기 암호, Face ID 또는 Touch ID",
+                "PIN과 위장용 암호",
+                "PIN과 생체 인증",
+                "PIN",
+                "PIN과 생체 인증",
+                "암호와 Face ID",
+                "계산기, PIN, 패턴, 생체 인증",
+                "PIN, 패턴, 제스처, 생체 인증"
+              ],
+              [
+                "iOS 키체인 보호",
+                "✓ 인증 정보는 기기 키체인에만 저장",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "미디어 형식",
+                "사진과 동영상; Live Photos, GIF, RAW 등",
+                "사진과 동영상; Live Photos, RAW 등",
+                "사진과 동영상",
+                "사진과 동영상",
+                "사진과 동영상; 연락처도 저장",
+                "사진과 동영상",
+                "사진과 동영상",
+                "사진과 동영상; 문서와 메모도 저장",
+                "사진과 동영상; GIF와 PDF 지원"
+              ],
+              [
+                "암호 및 백업 복구",
+                "앨범별 복구 코드로 암호 재설정 및 백업 복원",
+                "-",
+                "별도 Cloud Vault 암호",
+                "-",
+                "-",
+                "-",
+                "복구용 이메일 설정 가능",
+                "등록한 이메일로 복구",
+                "-"
+              ],
+              [
+                "계정 필요 여부",
+                "가입 불필요",
+                "기기에서만 사용할 때는 불필요. iCloud 사진은 Apple 계정 필요",
+                "Cloud Vault 이용 시 계정 필요",
+                "-",
+                "-",
+                "클라우드 동기화 시 이메일 등록 필요",
+                "-",
+                "-",
+                "-"
+              ]
             ]
           },
           "pricing": {
@@ -356,15 +1798,238 @@
             "choose": "비교할 앱 선택",
             "defaultPeer": 6,
             "cards": [
-              [["무료 버전",["$0"],["일상 앨범 100개, 비밀 앨범 10개","가져온 사진과 동영상을 기기에서 파일별로 암호화","저장 위치를 고르는 무료 암호화 백업","광고 없음","계정 불필요"]],["Pro 기간 한정 평생 이용",["$6.99"],["두 앨범의 용량 제한 해제","모든 앨범 레이아웃: 표준, 큰 사진, 목록, 컴팩트","홈 화면 아이콘 19종 모두 사용","향후 업데이트에서 더 많은 Pro 기능 추가","한 번만 결제, 갱신 없음"],"$9.99"]],
-              [["기본 기능",["$0"],["사진과 동영상 숨기기","기기 인증 사용","iCloud 사진이 켜져 있으면 동기화","광고 없음"]]],
-              [["무료 버전",["$0"],["저장 용량 제한","광고 있음","PIN 잠금"]],["Premium",["$6.99–$39.99"],["더 많은 저장 공간","광고 없음"]]],
-              [["무료 버전",["$0"],["저장 용량 제한","광고 있음","계정 필요"]],["Premium 구독",["월 $9.99","연 $23.99"],["더 많은 저장 공간","클라우드 백업","앨범별 PIN","광고 없음"]]],
-              [["무료 버전",["$0"],["저장 용량 제한","광고 있음","PIN 잠금"]],["Premium",["$4.99–$39.99"],["더 많은 저장 공간","광고 없음"]]],
-              [["무료 버전",["$0"],["저장 용량 제한","광고 있음","암호 잠금"]],["Premium",["$1.99–$51.99"],["더 많은 저장 공간","광고 없음"]]],
-              [["무료 버전",["$0"],["사진과 동영상 숨기기","광고 있음","PIN 잠금"]],["Premium 구독",["월 $3.99","연 $17.99"],["광고 없음"]],["평생 멤버십",["$41.99"],["한 번만 결제, 갱신 없음"]]],
-              [["무료 버전",["$0"],["사진과 동영상 숨기기","계산기 위장","광고 있음"]],["연간 구독",["연 $4.99"],["광고 없음","추가 기능"]],["프리미엄 기능 팩",["$4.99"],[]]],
-              [["무료 버전",["$0"],["사진과 동영상 숨기기","광고 있음","PIN 잠금"]],["App Store 앱 내 구입",["$4.99–$29.99"],[]],["Premium 구독 참고 가격",["월 $1.99","6개월 $5.99","연 $8.99"],["광고 없음","클라우드 백업"]]]
+              [
+                [
+                  "무료 버전",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "일상 앨범 100개, 비밀 앨범 10개",
+                    "가져온 사진과 동영상을 기기에서 파일별로 암호화",
+                    "저장 위치를 고르는 무료 암호화 백업",
+                    "광고 없음",
+                    "계정 불필요"
+                  ]
+                ],
+                [
+                  "Pro 기간 한정 평생 이용",
+                  [
+                    "$6.99"
+                  ],
+                  [
+                    "두 앨범의 용량 제한 해제",
+                    "모든 앨범 레이아웃: 표준, 큰 사진, 목록, 컴팩트",
+                    "홈 화면 아이콘 19종 모두 사용",
+                    "향후 업데이트에서 더 많은 Pro 기능 추가",
+                    "한 번만 결제, 갱신 없음"
+                  ],
+                  "$9.99"
+                ]
+              ],
+              [
+                [
+                  "기본 기능",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "사진과 동영상 숨기기",
+                    "기기 인증 사용",
+                    "iCloud 사진이 켜져 있으면 동기화",
+                    "광고 없음"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "무료 버전",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "저장 용량 제한",
+                    "광고 있음",
+                    "PIN 잠금"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$6.99–$39.99"
+                  ],
+                  [
+                    "더 많은 저장 공간",
+                    "광고 없음"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "무료 버전",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "저장 용량 제한",
+                    "광고 있음",
+                    "계정 필요"
+                  ]
+                ],
+                [
+                  "Premium 구독",
+                  [
+                    "월 $9.99",
+                    "연 $23.99"
+                  ],
+                  [
+                    "더 많은 저장 공간",
+                    "클라우드 백업",
+                    "앨범별 PIN",
+                    "광고 없음"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "무료 버전",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "저장 용량 제한",
+                    "광고 있음",
+                    "PIN 잠금"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$4.99–$39.99"
+                  ],
+                  [
+                    "더 많은 저장 공간",
+                    "광고 없음"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "무료 버전",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "저장 용량 제한",
+                    "광고 있음",
+                    "암호 잠금"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$1.99–$51.99"
+                  ],
+                  [
+                    "더 많은 저장 공간",
+                    "광고 없음"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "무료 버전",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "사진과 동영상 숨기기",
+                    "광고 있음",
+                    "PIN 잠금"
+                  ]
+                ],
+                [
+                  "Premium 구독",
+                  [
+                    "월 $3.99",
+                    "연 $17.99"
+                  ],
+                  [
+                    "광고 없음"
+                  ]
+                ],
+                [
+                  "평생 멤버십",
+                  [
+                    "$41.99"
+                  ],
+                  [
+                    "한 번만 결제, 갱신 없음"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "무료 버전",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "사진과 동영상 숨기기",
+                    "계산기 위장",
+                    "광고 있음"
+                  ]
+                ],
+                [
+                  "연간 구독",
+                  [
+                    "연 $4.99"
+                  ],
+                  [
+                    "광고 없음",
+                    "추가 기능"
+                  ]
+                ],
+                [
+                  "프리미엄 기능 팩",
+                  [
+                    "$4.99"
+                  ],
+                  []
+                ]
+              ],
+              [
+                [
+                  "무료 버전",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "사진과 동영상 숨기기",
+                    "광고 있음",
+                    "PIN 잠금"
+                  ]
+                ],
+                [
+                  "App Store 앱 내 구입",
+                  [
+                    "$4.99–$29.99"
+                  ],
+                  []
+                ],
+                [
+                  "Premium 구독 참고 가격",
+                  [
+                    "월 $1.99",
+                    "6개월 $5.99",
+                    "연 $8.99"
+                  ],
+                  [
+                    "광고 없음",
+                    "클라우드 백업"
+                  ]
+                ]
+              ]
             ]
           }
         },
@@ -415,18 +2080,128 @@
           ],
           "bullets": [],
           "comparison": {
-            "columns": ["Característica","Freezon","Álbum Oculto de Apple","Private Photo Vault","Keepsafe","SPV – Secret Photo Vault","Secret Photo Album – SA","PV – Secret Photo Album","Calculator#","Safe Lock"],
+            "columns": [
+              "Característica",
+              "Freezon",
+              "Álbum Oculto de Apple",
+              "Private Photo Vault",
+              "Keepsafe",
+              "SPV – Secret Photo Vault",
+              "Secret Photo Album – SA",
+              "PV – Secret Photo Album",
+              "Calculator#",
+              "Safe Lock"
+            ],
             "scrollHint": "Desliza la tabla hacia los lados para ver todas las apps.",
             "rows": [
-              ["Protección por álbum","✓ Dos álbumes con contraseñas y claves distintas","× Usa la autenticación del dispositivo","✓ Contraseñas por álbum y contraseña señuelo","✓ PIN por álbum con Premium","-","✓ PIN por álbum y PIN señuelo","✓ Contraseñas por álbum y contraseña señuelo","-","✓ Contraseña señuelo para otra galería"],
-              ["AES‑256‑GCM por archivo en el dispositivo","✓ Cifra cada foto y video que importas","-","-","-","-","-","-","-","-"],
-              ["Copias de seguridad","Copia cifrada gratis en la ubicación que elijas","Sincroniza con Fotos en iCloud","Copias con Cloud Vault de pago","Copias con Private Cloud","-","Sincronización cifrada de pago","Sincronización y copias con terceros de pago","Copias con varios servicios en la nube","Importación y exportación en la nube"],
-              ["Anuncios","Sin anuncios, incluso en la versión gratis","Sin anuncios","Se pueden quitar los anuncios pagando","Sin anuncios con Premium","-","-","Opción de pago sin anuncios","Anuncios en la versión gratis","-"],
-              ["Opciones de desbloqueo","Contraseña, Face ID o Touch ID (álbum diario)","Código del dispositivo, Face ID o Touch ID","PIN y contraseña señuelo","PIN y biometría","PIN","PIN y biometría","Contraseña y Face ID","Calculadora, PIN, patrón y biometría","PIN, patrón, gestos y biometría"],
-              ["Protección con el llavero de iOS","✓ Credenciales solo en el llavero del dispositivo","-","-","-","-","-","-","-","-"],
-              ["Tipos de archivos","Fotos y videos; Live Photos, GIF, RAW y más","Fotos y videos; Live Photos, RAW y más","Fotos y videos","Fotos y videos","Fotos y videos; También guarda contactos","Fotos y videos","Fotos y videos","Fotos y videos; También guarda documentos y notas","Fotos y videos; Admite GIF y PDF"],
-              ["Recuperación y restauración","Un código por álbum para restablecer la contraseña y restaurar la copia","-","Contraseña separada de Cloud Vault","-","-","-","Correo de recuperación opcional","Recuperación mediante correo registrado","-"],
-              ["Cuenta","No requiere registro","Sin cuenta para uso local; Fotos en iCloud requiere una cuenta de Apple","Cuenta para Cloud Vault","-","-","Correo registrado para la sincronización","-","-","-"]
+              [
+                "Protección por álbum",
+                "✓ Dos álbumes con contraseñas y claves distintas",
+                "× Usa la autenticación del dispositivo",
+                "✓ Contraseñas por álbum y contraseña señuelo",
+                "✓ PIN por álbum con Premium",
+                "-",
+                "✓ PIN por álbum y PIN señuelo",
+                "✓ Contraseñas por álbum y contraseña señuelo",
+                "-",
+                "✓ Contraseña señuelo para otra galería"
+              ],
+              [
+                "AES‑256‑GCM por archivo en el dispositivo",
+                "✓ Cifra cada foto y video que importas",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Copias de seguridad",
+                "Copia cifrada gratis en la ubicación que elijas",
+                "Sincroniza con Fotos en iCloud",
+                "Copias con Cloud Vault de pago",
+                "Copias con Private Cloud",
+                "-",
+                "Sincronización cifrada de pago",
+                "Sincronización y copias con terceros de pago",
+                "Copias con varios servicios en la nube",
+                "Importación y exportación en la nube"
+              ],
+              [
+                "Anuncios",
+                "Sin anuncios, incluso en la versión gratis",
+                "Sin anuncios",
+                "Se pueden quitar los anuncios pagando",
+                "Sin anuncios con Premium",
+                "-",
+                "-",
+                "Opción de pago sin anuncios",
+                "Anuncios en la versión gratis",
+                "-"
+              ],
+              [
+                "Opciones de desbloqueo",
+                "Contraseña, Face ID o Touch ID (álbum diario)",
+                "Código del dispositivo, Face ID o Touch ID",
+                "PIN y contraseña señuelo",
+                "PIN y biometría",
+                "PIN",
+                "PIN y biometría",
+                "Contraseña y Face ID",
+                "Calculadora, PIN, patrón y biometría",
+                "PIN, patrón, gestos y biometría"
+              ],
+              [
+                "Protección con el llavero de iOS",
+                "✓ Credenciales solo en el llavero del dispositivo",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Tipos de archivos",
+                "Fotos y videos; Live Photos, GIF, RAW y más",
+                "Fotos y videos; Live Photos, RAW y más",
+                "Fotos y videos",
+                "Fotos y videos",
+                "Fotos y videos; También guarda contactos",
+                "Fotos y videos",
+                "Fotos y videos",
+                "Fotos y videos; También guarda documentos y notas",
+                "Fotos y videos; Admite GIF y PDF"
+              ],
+              [
+                "Recuperación y restauración",
+                "Un código por álbum para restablecer la contraseña y restaurar la copia",
+                "-",
+                "Contraseña separada de Cloud Vault",
+                "-",
+                "-",
+                "-",
+                "Correo de recuperación opcional",
+                "Recuperación mediante correo registrado",
+                "-"
+              ],
+              [
+                "Cuenta",
+                "No requiere registro",
+                "Sin cuenta para uso local; Fotos en iCloud requiere una cuenta de Apple",
+                "Cuenta para Cloud Vault",
+                "-",
+                "-",
+                "Correo registrado para la sincronización",
+                "-",
+                "-",
+                "-"
+              ]
             ]
           },
           "pricing": {
@@ -434,15 +2209,238 @@
             "choose": "Comparar con",
             "defaultPeer": 6,
             "cards": [
-              [["Versión gratis",["$0"],["100 archivos en el álbum diario y 10 en el privado","Cifra cada foto y video importado en el dispositivo","Copia cifrada gratis en la ubicación que elijas","Sin anuncios","Sin cuenta"]],["Pro de por vida en oferta",["$6.99"],["Elimina los límites de los dos álbumes","Todos los diseños: estándar, fotos grandes, lista y compacto","Los 19 iconos de la pantalla de inicio","Más funciones Pro en futuras actualizaciones","Un solo pago, sin renovaciones"],"$9.99"]],
-              [["Incluido en el sistema",["$0"],["Oculta fotos y videos","Usa la autenticación del dispositivo","Sincroniza con Fotos en iCloud si está activado","Sin anuncios"]]],
-              [["Versión gratis",["$0"],["Almacenamiento limitado","Con anuncios","Bloqueo con PIN"]],["Premium",["$6.99–$39.99"],["Más almacenamiento","Sin anuncios"]]],
-              [["Versión gratis",["$0"],["Almacenamiento limitado","Con anuncios","Requiere cuenta"]],["Suscripción Premium",["$9.99 al mes","$23.99 al año"],["Más almacenamiento","Copias en la nube","PIN por álbum","Sin anuncios"]]],
-              [["Versión gratis",["$0"],["Almacenamiento limitado","Con anuncios","Bloqueo con PIN"]],["Premium",["$4.99–$39.99"],["Más almacenamiento","Sin anuncios"]]],
-              [["Versión gratis",["$0"],["Almacenamiento limitado","Con anuncios","Bloqueo con contraseña"]],["Premium",["$1.99–$51.99"],["Más almacenamiento","Sin anuncios"]]],
-              [["Versión gratis",["$0"],["Oculta fotos y videos","Con anuncios","Bloqueo con PIN"]],["Suscripción Premium",["$3.99 al mes","$17.99 al año"],["Sin anuncios"]],["Membresía de por vida",["$41.99"],["Un solo pago, sin renovaciones"]]],
-              [["Versión gratis",["$0"],["Oculta fotos y videos","Disfraz de calculadora","Con anuncios"]],["Suscripción anual",["$4.99 al año"],["Sin anuncios","Funciones adicionales"]],["Paquete prémium",["$4.99"],[]]],
-              [["Versión gratis",["$0"],["Oculta fotos y videos","Con anuncios","Bloqueo con PIN"]],["Compras dentro de la app",["$4.99–$29.99"],[]],["Precios Premium de referencia",["$1.99 al mes","$5.99 por 6 meses","$8.99 al año"],["Sin anuncios","Copias en la nube"]]]
+              [
+                [
+                  "Versión gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "100 archivos en el álbum diario y 10 en el privado",
+                    "Cifra cada foto y video importado en el dispositivo",
+                    "Copia cifrada gratis en la ubicación que elijas",
+                    "Sin anuncios",
+                    "Sin cuenta"
+                  ]
+                ],
+                [
+                  "Pro de por vida en oferta",
+                  [
+                    "$6.99"
+                  ],
+                  [
+                    "Elimina los límites de los dos álbumes",
+                    "Todos los diseños: estándar, fotos grandes, lista y compacto",
+                    "Los 19 iconos de la pantalla de inicio",
+                    "Más funciones Pro en futuras actualizaciones",
+                    "Un solo pago, sin renovaciones"
+                  ],
+                  "$9.99"
+                ]
+              ],
+              [
+                [
+                  "Incluido en el sistema",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Oculta fotos y videos",
+                    "Usa la autenticación del dispositivo",
+                    "Sincroniza con Fotos en iCloud si está activado",
+                    "Sin anuncios"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Versión gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Almacenamiento limitado",
+                    "Con anuncios",
+                    "Bloqueo con PIN"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$6.99–$39.99"
+                  ],
+                  [
+                    "Más almacenamiento",
+                    "Sin anuncios"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Versión gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Almacenamiento limitado",
+                    "Con anuncios",
+                    "Requiere cuenta"
+                  ]
+                ],
+                [
+                  "Suscripción Premium",
+                  [
+                    "$9.99 al mes",
+                    "$23.99 al año"
+                  ],
+                  [
+                    "Más almacenamiento",
+                    "Copias en la nube",
+                    "PIN por álbum",
+                    "Sin anuncios"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Versión gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Almacenamiento limitado",
+                    "Con anuncios",
+                    "Bloqueo con PIN"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$4.99–$39.99"
+                  ],
+                  [
+                    "Más almacenamiento",
+                    "Sin anuncios"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Versión gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Almacenamiento limitado",
+                    "Con anuncios",
+                    "Bloqueo con contraseña"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$1.99–$51.99"
+                  ],
+                  [
+                    "Más almacenamiento",
+                    "Sin anuncios"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Versión gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Oculta fotos y videos",
+                    "Con anuncios",
+                    "Bloqueo con PIN"
+                  ]
+                ],
+                [
+                  "Suscripción Premium",
+                  [
+                    "$3.99 al mes",
+                    "$17.99 al año"
+                  ],
+                  [
+                    "Sin anuncios"
+                  ]
+                ],
+                [
+                  "Membresía de por vida",
+                  [
+                    "$41.99"
+                  ],
+                  [
+                    "Un solo pago, sin renovaciones"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Versión gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Oculta fotos y videos",
+                    "Disfraz de calculadora",
+                    "Con anuncios"
+                  ]
+                ],
+                [
+                  "Suscripción anual",
+                  [
+                    "$4.99 al año"
+                  ],
+                  [
+                    "Sin anuncios",
+                    "Funciones adicionales"
+                  ]
+                ],
+                [
+                  "Paquete prémium",
+                  [
+                    "$4.99"
+                  ],
+                  []
+                ]
+              ],
+              [
+                [
+                  "Versión gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Oculta fotos y videos",
+                    "Con anuncios",
+                    "Bloqueo con PIN"
+                  ]
+                ],
+                [
+                  "Compras dentro de la app",
+                  [
+                    "$4.99–$29.99"
+                  ],
+                  []
+                ],
+                [
+                  "Precios Premium de referencia",
+                  [
+                    "$1.99 al mes",
+                    "$5.99 por 6 meses",
+                    "$8.99 al año"
+                  ],
+                  [
+                    "Sin anuncios",
+                    "Copias en la nube"
+                  ]
+                ]
+              ]
             ]
           }
         },
@@ -493,18 +2491,128 @@
           ],
           "bullets": [],
           "comparison": {
-            "columns": ["Recurso","Freezon","Álbum Ocultos da Apple","Private Photo Vault","Keepsafe","SPV – Secret Photo Vault","Secret Photo Album – SA","PV – Secret Photo Album","Calculator#","Safe Lock"],
+            "columns": [
+              "Recurso",
+              "Freezon",
+              "Álbum Ocultos da Apple",
+              "Private Photo Vault",
+              "Keepsafe",
+              "SPV – Secret Photo Vault",
+              "Secret Photo Album – SA",
+              "PV – Secret Photo Album",
+              "Calculator#",
+              "Safe Lock"
+            ],
             "scrollHint": "Deslize a tabela para os lados para ver todos os apps.",
             "rows": [
-              ["Proteção por álbum","✓ Dois álbuns com senhas e chaves próprias","× Usa a autenticação do aparelho","✓ Senhas por álbum e senha alternativa","✓ PIN por álbum com Premium","-","✓ PIN por álbum e PIN alternativo","✓ Senhas por álbum e senha alternativa","-","✓ Senha alternativa abre outra galeria"],
-              ["AES‑256‑GCM por arquivo no aparelho","✓ Criptografa cada foto e vídeo importado","-","-","-","-","-","-","-","-"],
-              ["Backup","Backup criptografado grátis onde você escolher","Sincroniza com o Fotos do iCloud","Backup pago com Cloud Vault","Backup com Private Cloud","-","Sincronização criptografada paga","Sincronização e backup de terceiros pagos","Backup com vários serviços de nuvem","Importação e exportação na nuvem"],
-              ["Anúncios","Sem anúncios, inclusive no plano gratuito","Sem anúncios","Opção paga para remover anúncios","Sem anúncios com Premium","-","-","Opção paga para remover anúncios","Anúncios na versão gratuita","-"],
-              ["Opções de desbloqueio","Senha, Face ID ou Touch ID (álbum de uso diário)","Código do aparelho, Face ID ou Touch ID","PIN e senha alternativa","PIN e biometria","PIN","PIN e biometria","Senha e Face ID","Calculadora, PIN, padrão e biometria","PIN, padrão, gestos e biometria"],
-              ["Proteção pelas Chaves do iOS","✓ Credenciais apenas nas Chaves do aparelho","-","-","-","-","-","-","-","-"],
-              ["Tipos de arquivo","Fotos e vídeos; Live Photos, GIF, RAW e mais","Fotos e vídeos; Live Photos, RAW e mais","Fotos e vídeos","Fotos e vídeos","Fotos e vídeos; Também guarda contatos","Fotos e vídeos","Fotos e vídeos","Fotos e vídeos; Também guarda documentos e notas","Fotos e vídeos; Aceita GIF e PDF"],
-              ["Recuperação de senha e backup","Um código por álbum para redefinir a senha e restaurar o backup","-","Senha separada para o Cloud Vault","-","-","-","E-mail de recuperação opcional","Recuperação pelo e-mail cadastrado","-"],
-              ["Conta","Não exige cadastro","Sem conta para uso local; Fotos do iCloud requer uma Conta Apple","Conta para o Cloud Vault","-","-","E-mail cadastrado para a sincronização","-","-","-"]
+              [
+                "Proteção por álbum",
+                "✓ Dois álbuns com senhas e chaves próprias",
+                "× Usa a autenticação do aparelho",
+                "✓ Senhas por álbum e senha alternativa",
+                "✓ PIN por álbum com Premium",
+                "-",
+                "✓ PIN por álbum e PIN alternativo",
+                "✓ Senhas por álbum e senha alternativa",
+                "-",
+                "✓ Senha alternativa abre outra galeria"
+              ],
+              [
+                "AES‑256‑GCM por arquivo no aparelho",
+                "✓ Criptografa cada foto e vídeo importado",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Backup",
+                "Backup criptografado grátis onde você escolher",
+                "Sincroniza com o Fotos do iCloud",
+                "Backup pago com Cloud Vault",
+                "Backup com Private Cloud",
+                "-",
+                "Sincronização criptografada paga",
+                "Sincronização e backup de terceiros pagos",
+                "Backup com vários serviços de nuvem",
+                "Importação e exportação na nuvem"
+              ],
+              [
+                "Anúncios",
+                "Sem anúncios, inclusive no plano gratuito",
+                "Sem anúncios",
+                "Opção paga para remover anúncios",
+                "Sem anúncios com Premium",
+                "-",
+                "-",
+                "Opção paga para remover anúncios",
+                "Anúncios na versão gratuita",
+                "-"
+              ],
+              [
+                "Opções de desbloqueio",
+                "Senha, Face ID ou Touch ID (álbum de uso diário)",
+                "Código do aparelho, Face ID ou Touch ID",
+                "PIN e senha alternativa",
+                "PIN e biometria",
+                "PIN",
+                "PIN e biometria",
+                "Senha e Face ID",
+                "Calculadora, PIN, padrão e biometria",
+                "PIN, padrão, gestos e biometria"
+              ],
+              [
+                "Proteção pelas Chaves do iOS",
+                "✓ Credenciais apenas nas Chaves do aparelho",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Tipos de arquivo",
+                "Fotos e vídeos; Live Photos, GIF, RAW e mais",
+                "Fotos e vídeos; Live Photos, RAW e mais",
+                "Fotos e vídeos",
+                "Fotos e vídeos",
+                "Fotos e vídeos; Também guarda contatos",
+                "Fotos e vídeos",
+                "Fotos e vídeos",
+                "Fotos e vídeos; Também guarda documentos e notas",
+                "Fotos e vídeos; Aceita GIF e PDF"
+              ],
+              [
+                "Recuperação de senha e backup",
+                "Um código por álbum para redefinir a senha e restaurar o backup",
+                "-",
+                "Senha separada para o Cloud Vault",
+                "-",
+                "-",
+                "-",
+                "E-mail de recuperação opcional",
+                "Recuperação pelo e-mail cadastrado",
+                "-"
+              ],
+              [
+                "Conta",
+                "Não exige cadastro",
+                "Sem conta para uso local; Fotos do iCloud requer uma Conta Apple",
+                "Conta para o Cloud Vault",
+                "-",
+                "-",
+                "E-mail cadastrado para a sincronização",
+                "-",
+                "-",
+                "-"
+              ]
             ]
           },
           "pricing": {
@@ -512,15 +2620,238 @@
             "choose": "Comparar com",
             "defaultPeer": 6,
             "cards": [
-              [["Versão grátis",["$0"],["100 itens no álbum diário e 10 no privado","Criptografa cada foto e vídeo importado no aparelho","Backup criptografado grátis onde você escolher","Sem anúncios","Sem cadastro"]],["Pro vitalício na promoção",["$6.99"],["Remove os limites dos dois álbuns","Todos os layouts: padrão, fotos grandes, lista e compacto","Todos os 19 ícones da Tela de Início","Mais recursos Pro em futuras atualizações","Compra única, sem renovação"],"$9.99"]],
-              [["Incluído no sistema",["$0"],["Oculta fotos e vídeos","Usa a autenticação do aparelho","Sincroniza se o Fotos do iCloud estiver ativo","Sem anúncios"]]],
-              [["Versão grátis",["$0"],["Armazenamento limitado","Com anúncios","Bloqueio por PIN"]],["Premium",["$6.99–$39.99"],["Mais espaço","Sem anúncios"]]],
-              [["Versão grátis",["$0"],["Armazenamento limitado","Com anúncios","Exige conta"]],["Assinatura Premium",["$9.99 por mês","$23.99 por ano"],["Mais espaço","Backup na nuvem","PIN por álbum","Sem anúncios"]]],
-              [["Versão grátis",["$0"],["Armazenamento limitado","Com anúncios","Bloqueio por PIN"]],["Premium",["$4.99–$39.99"],["Mais espaço","Sem anúncios"]]],
-              [["Versão grátis",["$0"],["Armazenamento limitado","Com anúncios","Bloqueio por senha"]],["Premium",["$1.99–$51.99"],["Mais espaço","Sem anúncios"]]],
-              [["Versão grátis",["$0"],["Oculta fotos e vídeos","Com anúncios","Bloqueio por PIN"]],["Assinatura Premium",["$3.99 por mês","$17.99 por ano"],["Sem anúncios"]],["Compra vitalícia",["$41.99"],["Compra única, sem renovação"]]],
-              [["Versão grátis",["$0"],["Oculta fotos e vídeos","Disfarce de calculadora","Com anúncios"]],["Assinatura anual",["$4.99 por ano"],["Sem anúncios","Recursos extras"]],["Pacote Premium",["$4.99"],[]]],
-              [["Versão grátis",["$0"],["Oculta fotos e vídeos","Com anúncios","Bloqueio por PIN"]],["Compras no app da App Store",["$4.99–$29.99"],[]],["Preços Premium de referência",["$1.99 por mês","$5.99 por 6 meses","$8.99 por ano"],["Sem anúncios","Backup na nuvem"]]]
+              [
+                [
+                  "Versão grátis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "100 itens no álbum diário e 10 no privado",
+                    "Criptografa cada foto e vídeo importado no aparelho",
+                    "Backup criptografado grátis onde você escolher",
+                    "Sem anúncios",
+                    "Sem cadastro"
+                  ]
+                ],
+                [
+                  "Pro vitalício na promoção",
+                  [
+                    "$6.99"
+                  ],
+                  [
+                    "Remove os limites dos dois álbuns",
+                    "Todos os layouts: padrão, fotos grandes, lista e compacto",
+                    "Todos os 19 ícones da Tela de Início",
+                    "Mais recursos Pro em futuras atualizações",
+                    "Compra única, sem renovação"
+                  ],
+                  "$9.99"
+                ]
+              ],
+              [
+                [
+                  "Incluído no sistema",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Oculta fotos e vídeos",
+                    "Usa a autenticação do aparelho",
+                    "Sincroniza se o Fotos do iCloud estiver ativo",
+                    "Sem anúncios"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Versão grátis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Armazenamento limitado",
+                    "Com anúncios",
+                    "Bloqueio por PIN"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$6.99–$39.99"
+                  ],
+                  [
+                    "Mais espaço",
+                    "Sem anúncios"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Versão grátis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Armazenamento limitado",
+                    "Com anúncios",
+                    "Exige conta"
+                  ]
+                ],
+                [
+                  "Assinatura Premium",
+                  [
+                    "$9.99 por mês",
+                    "$23.99 por ano"
+                  ],
+                  [
+                    "Mais espaço",
+                    "Backup na nuvem",
+                    "PIN por álbum",
+                    "Sem anúncios"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Versão grátis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Armazenamento limitado",
+                    "Com anúncios",
+                    "Bloqueio por PIN"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$4.99–$39.99"
+                  ],
+                  [
+                    "Mais espaço",
+                    "Sem anúncios"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Versão grátis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Armazenamento limitado",
+                    "Com anúncios",
+                    "Bloqueio por senha"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$1.99–$51.99"
+                  ],
+                  [
+                    "Mais espaço",
+                    "Sem anúncios"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Versão grátis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Oculta fotos e vídeos",
+                    "Com anúncios",
+                    "Bloqueio por PIN"
+                  ]
+                ],
+                [
+                  "Assinatura Premium",
+                  [
+                    "$3.99 por mês",
+                    "$17.99 por ano"
+                  ],
+                  [
+                    "Sem anúncios"
+                  ]
+                ],
+                [
+                  "Compra vitalícia",
+                  [
+                    "$41.99"
+                  ],
+                  [
+                    "Compra única, sem renovação"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Versão grátis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Oculta fotos e vídeos",
+                    "Disfarce de calculadora",
+                    "Com anúncios"
+                  ]
+                ],
+                [
+                  "Assinatura anual",
+                  [
+                    "$4.99 por ano"
+                  ],
+                  [
+                    "Sem anúncios",
+                    "Recursos extras"
+                  ]
+                ],
+                [
+                  "Pacote Premium",
+                  [
+                    "$4.99"
+                  ],
+                  []
+                ]
+              ],
+              [
+                [
+                  "Versão grátis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Oculta fotos e vídeos",
+                    "Com anúncios",
+                    "Bloqueio por PIN"
+                  ]
+                ],
+                [
+                  "Compras no app da App Store",
+                  [
+                    "$4.99–$29.99"
+                  ],
+                  []
+                ],
+                [
+                  "Preços Premium de referência",
+                  [
+                    "$1.99 por mês",
+                    "$5.99 por 6 meses",
+                    "$8.99 por ano"
+                  ],
+                  [
+                    "Sem anúncios",
+                    "Backup na nuvem"
+                  ]
+                ]
+              ]
             ]
           }
         },
@@ -544,6 +2875,1239 @@
           "heading": "Dois álbuns grátis e mais espaço com o Pro",
           "paragraphs": [
             "A versão grátis do Freezon inclui dois álbuns com senhas separadas e backup criptografado, sem anúncios. Quando precisar de mais espaço para fotos e vídeos, uma única compra do Pro remove os limites dos dois álbuns."
+          ],
+          "bullets": []
+        }
+      ]
+    },
+    "de": {
+      "title": "Fototresore für iPhone und iPad: Freezon und 7 weitere Apps im Vergleich",
+      "deck": "Acht Fototresor-Apps und Apples Album „Ausgeblendet“ im Vergleich: Passwörter, Verschlüsselung, Backups, Werbung und Preise im US-App-Store.",
+      "download": "Freezon im App Store laden",
+      "captions": [],
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Du suchst einen privaten Fototresor für iPhone oder iPad? Hier vergleichen wir Freezon, Apples Album „Ausgeblendet“, Private Photo Vault, Keepsafe, SPV – Secret Photo Vault, Secret Photo Album – SA, PV – Secret Photo Album, Calculator# und Safe Lock. Sieh dir an, welche eigenen Passwörter, lokale Verschlüsselung, Backups und werbefreie Nutzung sie bieten und was sie kosten.",
+            "Möchtest du nur ein paar Bilder aus der normalen Mediathek ausblenden, reicht Apples Album „Ausgeblendet“. Für Fotos und Videos mit eigenem Passwort kannst du Freezon ausprobieren. Ein anderes Passwort öffnet ein anderes Album. Jede importierte Datei wird auf deinem Gerät verschlüsselt. Verschlüsselte Backups gibt es schon in der kostenlosen, werbefreien App.",
+            "**Freezon Pro kostet im Angebot einmalig $6.99 auf Lebenszeit** (regulär ~~$9.99~~). Einmal zahlen, ohne Verlängerungen. Nach dem Angebot gilt wieder der reguläre Preis."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Funktionsvergleich",
+          "paragraphs": [
+            "Preise im US-App-Store in US-Dollar, geprüft am 27. November 2026. Preisspannen entsprechen den aufgeführten In-App-Käufen. Die Abopreise von Safe Lock dienen als Orientierung."
+          ],
+          "bullets": [],
+          "comparison": {
+            "columns": [
+              "Funktion",
+              "Freezon",
+              "Apple „Ausgeblendet“",
+              "Private Photo Vault",
+              "Keepsafe",
+              "SPV – Secret Photo Vault",
+              "Secret Photo Album – SA",
+              "PV – Secret Photo Album",
+              "Calculator#",
+              "Safe Lock"
+            ],
+            "scrollHint": "Seitlich scrollen, um alle Apps zu sehen.",
+            "rows": [
+              [
+                "Getrennter Albumschutz",
+                "✓ Zwei Alben mit eigenen Passwörtern und Schlüsseln",
+                "× Nutzt die Geräteauthentifizierung",
+                "✓ Eigene Albumpasswörter und Tarnpasswort",
+                "✓ Eigene Album-PINs mit Premium",
+                "-",
+                "✓ Eigene Album-PINs und Tarn-PIN",
+                "✓ Eigene Albumpasswörter und Tarnpasswort",
+                "-",
+                "✓ Tarnpasswort öffnet eine zweite Galerie"
+              ],
+              [
+                "Lokales AES‑256‑GCM pro Datei",
+                "✓ Jede importierte Foto- und Videodatei wird verschlüsselt",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Backup",
+                "Kostenloses verschlüsseltes Backup am Ort deiner Wahl",
+                "Synchronisierung mit iCloud-Fotos",
+                "Kostenpflichtiges Cloud-Vault-Backup",
+                "Backup in Private Cloud",
+                "-",
+                "Kostenpflichtige verschlüsselte Cloud-Synchronisierung",
+                "Kostenpflichtige Cloud-Synchronisierung und externe Backups",
+                "Backups bei mehreren Cloudanbietern",
+                "Cloudimport und -export"
+              ],
+              [
+                "Werbung",
+                "Werbefrei, auch in der kostenlosen Version",
+                "Keine Werbung",
+                "Werbung kostenpflichtig entfernen",
+                "Werbefrei mit Premium",
+                "-",
+                "-",
+                "Werbung kostenpflichtig entfernen",
+                "Werbung in der kostenlosen Version",
+                "-"
+              ],
+              [
+                "Entsperrmethoden",
+                "Passwort, Face ID oder Touch ID (Alltagsalbum)",
+                "Gerätecode, Face ID oder Touch ID",
+                "PIN und Tarnpasswort",
+                "PIN und Biometrie",
+                "PIN",
+                "PIN und Biometrie",
+                "Passwort und Face ID",
+                "Taschenrechner, PIN, Muster und Biometrie",
+                "PIN, Muster, Gesten und Biometrie"
+              ],
+              [
+                "Schutz durch den iOS-Schlüsselbund",
+                "✓ Zugangsdaten bleiben im Schlüsselbund des Geräts",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Medientypen",
+                "Fotos und Videos; Live Photos, GIF, RAW und mehr",
+                "Fotos und Videos; Live Photos, RAW und mehr",
+                "Fotos und Videos",
+                "Fotos und Videos",
+                "Fotos und Videos; speichert auch Kontakte",
+                "Fotos und Videos",
+                "Fotos und Videos",
+                "Fotos und Videos; speichert auch Dokumente und Notizen",
+                "Fotos und Videos; unterstützt GIF und PDF"
+              ],
+              [
+                "Passwort- und Backupwiederherstellung",
+                "Ein Code pro Album zum Zurücksetzen des Passworts und Wiederherstellen von Backups",
+                "-",
+                "Eigenes Cloud-Vault-Passwort",
+                "-",
+                "-",
+                "-",
+                "Optionale Wiederherstellungs-E-Mail",
+                "Wiederherstellung über registrierte E-Mail",
+                "-"
+              ],
+              [
+                "Konto erforderlich",
+                "Keine Registrierung",
+                "Lokal kein Konto; iCloud-Fotos benötigt einen Apple Account",
+                "Für Cloud Vault erforderlich",
+                "-",
+                "-",
+                "Registrierte E-Mail für Cloud-Synchronisierung",
+                "-",
+                "-",
+                "-"
+              ]
+            ]
+          },
+          "pricing": {
+            "heading": "Was ist kostenlos und was schaltet ein Kauf frei?",
+            "choose": "Vergleichen mit",
+            "defaultPeer": 6,
+            "cards": [
+              [
+                [
+                  "Kostenlos",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "100 Inhalte im Alltagsalbum und 10 im privaten Album",
+                    "Lokale Verschlüsselung für jedes importierte Foto und Video",
+                    "Kostenloses verschlüsseltes Backup am Ort deiner Wahl",
+                    "Keine Werbung",
+                    "Kein Konto nötig"
+                  ]
+                ],
+                [
+                  "Pro auf Lebenszeit im Angebot",
+                  [
+                    "$6.99"
+                  ],
+                  [
+                    "Hebt die Mengenlimits für beide Alben auf",
+                    "Alle Albumansichten: Standard, große Fotos, Liste und kompakt",
+                    "Alle 19 App-Symbole für den Home-Bildschirm",
+                    "Weitere Pro-Funktionen in künftigen Updates",
+                    "Einmal zahlen, ohne Verlängerungen"
+                  ],
+                  "$9.99"
+                ]
+              ],
+              [
+                [
+                  "Integriert",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Fotos und Videos ausblenden",
+                    "Nutzt die Geräteauthentifizierung",
+                    "Synchronisiert bei aktiviertem iCloud-Fotos",
+                    "Keine Werbung"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Kostenlos",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Begrenzter Speicher",
+                    "Enthält Werbung",
+                    "PIN-Sperre"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$6.99–$39.99"
+                  ],
+                  [
+                    "Mehr Speicher",
+                    "Keine Werbung"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Kostenlos",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Begrenzter Speicher",
+                    "Enthält Werbung",
+                    "Konto erforderlich"
+                  ]
+                ],
+                [
+                  "Premium-Abo",
+                  [
+                    "$9.99/Monat",
+                    "$23.99/Jahr"
+                  ],
+                  [
+                    "Mehr Speicher",
+                    "Cloudbackup",
+                    "Eigene Album-PINs",
+                    "Keine Werbung"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Kostenlos",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Begrenzter Speicher",
+                    "Enthält Werbung",
+                    "PIN-Sperre"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$4.99–$39.99"
+                  ],
+                  [
+                    "Mehr Speicher",
+                    "Keine Werbung"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Kostenlos",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Begrenzter Speicher",
+                    "Enthält Werbung",
+                    "Passwortsperre"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$1.99–$51.99"
+                  ],
+                  [
+                    "Mehr Speicher",
+                    "Keine Werbung"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Kostenlos",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Fotos und Videos ausblenden",
+                    "Enthält Werbung",
+                    "PIN-Sperre"
+                  ]
+                ],
+                [
+                  "Premium-Abo",
+                  [
+                    "$3.99/Monat",
+                    "$17.99/Jahr"
+                  ],
+                  [
+                    "Keine Werbung"
+                  ]
+                ],
+                [
+                  "Lebenslange Mitgliedschaft",
+                  [
+                    "$41.99"
+                  ],
+                  [
+                    "Einmal zahlen, ohne Verlängerungen"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Kostenlos",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Fotos und Videos ausblenden",
+                    "Taschenrechner-Tarnung",
+                    "Enthält Werbung"
+                  ]
+                ],
+                [
+                  "Jahresabo",
+                  [
+                    "$4.99/Jahr"
+                  ],
+                  [
+                    "Keine Werbung",
+                    "Zusatzfunktionen"
+                  ]
+                ],
+                [
+                  "Premium-Funktionspaket",
+                  [
+                    "$4.99"
+                  ],
+                  []
+                ]
+              ],
+              [
+                [
+                  "Kostenlos",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Fotos und Videos ausblenden",
+                    "Enthält Werbung",
+                    "PIN-Sperre"
+                  ]
+                ],
+                [
+                  "In-App-Käufe im App Store",
+                  [
+                    "$4.99–$29.99"
+                  ],
+                  []
+                ],
+                [
+                  "Premium-Abo zur Orientierung",
+                  [
+                    "$1.99/Monat",
+                    "$5.99 pro 6 Monate",
+                    "$8.99/Jahr"
+                  ],
+                  [
+                    "Keine Werbung",
+                    "Cloudbackup"
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Gemeinsames iPad? Zwei Alben, zwei Passwörter",
+          "paragraphs": [
+            "Den Code eines Familien-iPads kennen oft alle. Apples Album „Ausgeblendet“ nutzt diese Geräteauthentifizierung. In Freezon kommen häufig angesehene Fotos ins Alltagsalbum und Bilder mit zusätzlichem Schutz ins private Album. Beide öffnen sich über denselben Bildschirm: Dein eingegebenes Passwort entscheidet, welche Fotos erscheinen.",
+            "Aktiviere auf Wunsch Face ID oder Touch ID für das Alltagsalbum. Das private Album hat sein eigenes Passwort. Importierte Fotos und Videos sind auf iPhone und iPad auch offline verfügbar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Neues Handy? Nimm dein verschlüsseltes Backup mit",
+          "paragraphs": [
+            "Für Cloudbackups bieten sich etwa Keepsafes Private Cloud oder die Cloudsynchronisierung von PV an. In Freezon kann jedes Album eine eigene verschlüsselte Backupdatei haben. Speichere sie über „Dateien“ am gewünschten Ort. Wähle sie auf dem neuen Gerät aus und gib den Wiederherstellungscode dieses Albums ein.",
+            "Importiere Fotos und Videos direkt aus Apple Fotos in Freezon. Danach kannst du die Originale in Fotos behalten oder sie nach Aufforderung entfernen. Du wechselst von einem anderen Fototresor? Exportiere die gewünschten Inhalte zuerst nach Apple Fotos und importiere sie anschließend in Freezon."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Zwei Alben kostenlos, mehr Platz mit Pro",
+          "paragraphs": [
+            "Freezons kostenlose Version bietet zwei Alben mit eigenen Passwörtern und verschlüsselten Backups, ganz ohne Werbung. Brauchst du mehr Platz, hebt ein einmaliger Pro-Kauf die Mengenlimits beider Alben auf."
+          ],
+          "bullets": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Coffres photo pour iPhone et iPad : Freezon face à 7 autres apps",
+      "deck": "Comparez huit coffres photo et l’album Masquées d’Apple : mots de passe, chiffrement, sauvegardes, publicité et tarifs de l’App Store américain.",
+      "download": "Télécharger Freezon sur l’App Store",
+      "captions": [],
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Vous cherchez un coffre photo pour iPhone ou iPad ? Ce guide compare Freezon, l’album Masquées d’Apple, Private Photo Vault, Keepsafe, SPV – Secret Photo Vault, Secret Photo Album – SA, PV – Secret Photo Album, Calculator# et Safe Lock. Découvrez les mots de passe distincts, le chiffrement local, les sauvegardes, l’absence de publicité et les tarifs proposés.",
+            "Pour retirer quelques images de la photothèque principale, Masquées d’Apple suffit. Pour des photos et vidéos protégées par un mot de passe distinct, essayez Freezon. Un autre mot de passe ouvre un autre album. Chaque fichier importé est chiffré sur l’appareil, et les sauvegardes chiffrées sont disponibles dans l’app gratuite, sans publicité.",
+            "**Freezon Pro est à $6.99 à vie pendant l’offre** (au lieu de ~~$9.99~~). Un seul paiement, sans renouvellement. Le tarif normal s’appliquera à la fin de l’offre."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comparaison des fonctions",
+          "paragraphs": [
+            "Tarifs de l’App Store américain en dollars US, vérifiés le 27 novembre 2026. Les fourchettes correspondent aux achats intégrés affichés. Les abonnements Safe Lock sont indiqués à titre de référence."
+          ],
+          "bullets": [],
+          "comparison": {
+            "columns": [
+              "Fonction",
+              "Freezon",
+              "Masquées d’Apple",
+              "Private Photo Vault",
+              "Keepsafe",
+              "SPV – Secret Photo Vault",
+              "Secret Photo Album – SA",
+              "PV – Secret Photo Album",
+              "Calculator#",
+              "Safe Lock"
+            ],
+            "scrollHint": "Faites défiler horizontalement pour voir toutes les apps.",
+            "rows": [
+              [
+                "Protection distincte des albums",
+                "✓ Deux albums, mots de passe et clés distincts",
+                "× Utilise l’authentification de l’appareil",
+                "✓ Mots de passe par album et mot de passe leurre",
+                "✓ Codes PIN par album avec Premium",
+                "-",
+                "✓ Codes PIN par album et code PIN leurre",
+                "✓ Mots de passe par album et mot de passe leurre",
+                "-",
+                "✓ Le mot de passe leurre ouvre une seconde galerie"
+              ],
+              [
+                "AES‑256‑GCM local par fichier",
+                "✓ Chaque photo et vidéo importée est chiffrée",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Sauvegarde",
+                "Sauvegarde chiffrée gratuite à l’emplacement choisi",
+                "Synchronisation avec Photos iCloud",
+                "Sauvegarde Cloud Vault payante",
+                "Sauvegarde Private Cloud",
+                "-",
+                "Synchronisation cloud chiffrée payante",
+                "Synchronisation cloud et sauvegarde tierce payantes",
+                "Sauvegardes avec plusieurs fournisseurs cloud",
+                "Importation et exportation cloud"
+              ],
+              [
+                "Publicité",
+                "Sans publicité, même dans la version gratuite",
+                "Sans publicité",
+                "Suppression des publicités payante",
+                "Sans publicité avec Premium",
+                "-",
+                "-",
+                "Suppression des publicités payante",
+                "Publicités dans la version gratuite",
+                "-"
+              ],
+              [
+                "Déverrouillage",
+                "Mot de passe, Face ID ou Touch ID (album quotidien)",
+                "Code de l’appareil, Face ID ou Touch ID",
+                "Code PIN et mot de passe leurre",
+                "Code PIN et biométrie",
+                "PIN",
+                "Code PIN et biométrie",
+                "Mot de passe et Face ID",
+                "Calculatrice, code PIN, schéma et biométrie",
+                "Code PIN, schéma, gestes et biométrie"
+              ],
+              [
+                "Protection par le trousseau iOS",
+                "✓ Identifiants conservés dans le trousseau de l’appareil",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Types de médias",
+                "Photos et vidéos ; Live Photos, GIF, RAW et autres",
+                "Photos et vidéos ; Live Photos, RAW et autres",
+                "Photos et vidéos",
+                "Photos et vidéos",
+                "Photos et vidéos ; stocke aussi les contacts",
+                "Photos et vidéos",
+                "Photos et vidéos",
+                "Photos et vidéos ; stocke aussi documents et notes",
+                "Photos et vidéos ; prend en charge GIF et PDF"
+              ],
+              [
+                "Récupération du mot de passe et des sauvegardes",
+                "Un code par album pour réinitialiser le mot de passe et restaurer la sauvegarde",
+                "-",
+                "Mot de passe Cloud Vault distinct",
+                "-",
+                "-",
+                "-",
+                "Adresse e-mail de récupération facultative",
+                "Récupération par l’adresse e-mail enregistrée",
+                "-"
+              ],
+              [
+                "Compte requis",
+                "Sans inscription",
+                "Sans compte en local ; compte Apple requis pour Photos iCloud",
+                "Requis pour Cloud Vault",
+                "-",
+                "-",
+                "E-mail enregistré pour la synchronisation cloud",
+                "-",
+                "-",
+                "-"
+              ]
+            ]
+          },
+          "pricing": {
+            "heading": "Quelles fonctions sont gratuites et que débloque le paiement ?",
+            "choose": "Comparer avec",
+            "defaultPeer": 6,
+            "cards": [
+              [
+                [
+                  "Gratuit",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "100 éléments dans l’album quotidien et 10 dans l’album privé",
+                    "Chiffrement local de chaque photo et vidéo importée",
+                    "Sauvegarde chiffrée gratuite à l’emplacement choisi",
+                    "Sans publicité",
+                    "Aucun compte nécessaire"
+                  ]
+                ],
+                [
+                  "Offre Pro à vie",
+                  [
+                    "$6.99"
+                  ],
+                  [
+                    "Supprime les limites des deux albums",
+                    "Toutes les présentations : standard, grandes photos, liste et compacte",
+                    "Les 19 icônes pour l’écran d’accueil",
+                    "D’autres fonctions Pro dans les prochaines mises à jour",
+                    "Paiement unique, sans renouvellement"
+                  ],
+                  "$9.99"
+                ]
+              ],
+              [
+                [
+                  "Intégré",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Masquer photos et vidéos",
+                    "Utilise l’authentification de l’appareil",
+                    "Synchronisation quand Photos iCloud est activé",
+                    "Sans publicité"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Gratuit",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Stockage limité",
+                    "Contient des publicités",
+                    "Verrouillage par code PIN"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$6.99–$39.99"
+                  ],
+                  [
+                    "Plus de stockage",
+                    "Sans publicité"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Gratuit",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Stockage limité",
+                    "Contient des publicités",
+                    "Compte requis"
+                  ]
+                ],
+                [
+                  "Abonnement Premium",
+                  [
+                    "$9.99/mois",
+                    "$23.99/an"
+                  ],
+                  [
+                    "Plus de stockage",
+                    "Sauvegarde cloud",
+                    "Codes PIN par album",
+                    "Sans publicité"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Gratuit",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Stockage limité",
+                    "Contient des publicités",
+                    "Verrouillage par code PIN"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$4.99–$39.99"
+                  ],
+                  [
+                    "Plus de stockage",
+                    "Sans publicité"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Gratuit",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Stockage limité",
+                    "Contient des publicités",
+                    "Verrouillage par mot de passe"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$1.99–$51.99"
+                  ],
+                  [
+                    "Plus de stockage",
+                    "Sans publicité"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Gratuit",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Masquer photos et vidéos",
+                    "Contient des publicités",
+                    "Verrouillage par code PIN"
+                  ]
+                ],
+                [
+                  "Abonnement Premium",
+                  [
+                    "$3.99/mois",
+                    "$17.99/an"
+                  ],
+                  [
+                    "Sans publicité"
+                  ]
+                ],
+                [
+                  "Accès à vie",
+                  [
+                    "$41.99"
+                  ],
+                  [
+                    "Paiement unique, sans renouvellement"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Gratuit",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Masquer photos et vidéos",
+                    "App déguisée en calculatrice",
+                    "Contient des publicités"
+                  ]
+                ],
+                [
+                  "Abonnement annuel",
+                  [
+                    "$4.99/an"
+                  ],
+                  [
+                    "Sans publicité",
+                    "Fonctions supplémentaires"
+                  ]
+                ],
+                [
+                  "Pack de fonctions Premium",
+                  [
+                    "$4.99"
+                  ],
+                  []
+                ]
+              ],
+              [
+                [
+                  "Gratuit",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Masquer photos et vidéos",
+                    "Contient des publicités",
+                    "Verrouillage par code PIN"
+                  ]
+                ],
+                [
+                  "Achats intégrés de l’App Store",
+                  [
+                    "$4.99–$29.99"
+                  ],
+                  []
+                ],
+                [
+                  "Abonnement Premium à titre de référence",
+                  [
+                    "$1.99/mois",
+                    "$5.99 pour 6 mois",
+                    "$8.99/an"
+                  ],
+                  [
+                    "Sans publicité",
+                    "Sauvegarde cloud"
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Un iPad partagé ? Deux albums, deux mots de passe",
+          "paragraphs": [
+            "Tout le monde connaît souvent le code de l’iPad familial. Masquées d’Apple utilise cette authentification. Dans Freezon, gardez les photos courantes dans l’album quotidien et celles à verrouiller séparément dans l’album privé. Les deux s’ouvrent depuis le même écran : le mot de passe saisi détermine les photos affichées.",
+            "Vous pouvez activer Face ID ou Touch ID pour l’album quotidien. L’album privé possède son propre mot de passe. Sur iPhone comme sur iPad, les photos et vidéos importées restent disponibles hors ligne."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Vous changez de téléphone ? Emportez votre sauvegarde chiffrée",
+          "paragraphs": [
+            "Si vous préférez la sauvegarde cloud, regardez Private Cloud de Keepsafe ou la synchronisation cloud de PV. Avec Freezon, chaque album peut avoir son propre fichier de sauvegarde chiffré. Enregistrez-le où vous voulez dans Fichiers, puis sélectionnez-le sur le nouvel appareil et saisissez le code de récupération de l’album.",
+            "Importez les photos et vidéos directement de Photos d’Apple dans Freezon. Ensuite, gardez les originaux dans Photos ou suivez la demande de suppression. Vous venez d’un autre coffre ? Exportez d’abord les éléments vers Photos d’Apple, puis importez-les dans Freezon."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Deux albums gratuits, plus de place avec Pro",
+          "paragraphs": [
+            "La version gratuite de Freezon offre deux albums avec mots de passe distincts et sauvegardes chiffrées, sans publicité. Si vous avez besoin de plus de place, un achat Pro unique supprime les limites des deux albums."
+          ],
+          "bullets": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Album privati per iPhone e iPad: Freezon e altre 7 app a confronto",
+      "deck": "Confronta otto app per foto private e Nascosti di Apple: password, crittografia, backup, pubblicità e prezzi in dollari dell’App Store USA.",
+      "download": "Scarica Freezon su App Store",
+      "captions": [],
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Cerchi un album protetto per iPhone o iPad? Questa guida confronta Freezon, Nascosti di Apple, Private Photo Vault, Keepsafe, SPV – Secret Photo Vault, Secret Photo Album – SA, PV – Secret Photo Album, Calculator# e Safe Lock. Scopri quali offrono password separate, crittografia sul dispositivo, backup e uso senza pubblicità, e quanto costano.",
+            "Se vuoi soltanto togliere alcune immagini dalla libreria principale, Nascosti di Foto di Apple può bastare. Per proteggere foto e video con una password separata, prova Freezon: una password diversa apre un album diverso. Ogni file importato è crittografato sul dispositivo e il backup crittografato è incluso nella versione gratuita, senza pubblicità.",
+            "**Freezon Pro costa $6.99 a vita durante l’offerta**, anziché ~~$9.99~~. Paghi una volta, senza rinnovi. Al termine dell’offerta torna il prezzo normale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Funzioni a confronto",
+          "paragraphs": [
+            "Prezzi in USD dell’App Store USA, controllati il 27 novembre 2026. Gli intervalli corrispondono agli acquisti in-app elencati. Le tariffe degli abbonamenti di Safe Lock sono indicative."
+          ],
+          "bullets": [],
+          "comparison": {
+            "columns": [
+              "Funzione",
+              "Freezon",
+              "Nascosti di Apple",
+              "Private Photo Vault",
+              "Keepsafe",
+              "SPV – Secret Photo Vault",
+              "Secret Photo Album – SA",
+              "PV – Secret Photo Album",
+              "Calculator#",
+              "Safe Lock"
+            ],
+            "scrollHint": "Scorri lateralmente per vedere tutte le app.",
+            "rows": [
+              [
+                "Protezione separata degli album",
+                "✓ Due album con password e chiavi separate",
+                "× Usa l’autenticazione del dispositivo",
+                "✓ Password per singoli album e password esca",
+                "✓ PIN per singoli album con Premium",
+                "-",
+                "✓ PIN per singoli album e PIN esca",
+                "✓ Password per singoli album e password esca",
+                "-",
+                "✓ La password esca apre una seconda galleria"
+              ],
+              [
+                "AES‑256‑GCM sul dispositivo per ogni file",
+                "✓ Ogni foto e video importato viene crittografato",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Backup",
+                "Backup crittografato gratuito dove scegli tu",
+                "Sincronizzazione con Foto di iCloud",
+                "Backup Cloud Vault a pagamento",
+                "Backup su Private Cloud",
+                "-",
+                "Sincronizzazione cloud crittografata a pagamento",
+                "Sincronizzazione cloud e backup di terzi a pagamento",
+                "Backup con diversi servizi cloud",
+                "Importazione ed esportazione cloud"
+              ],
+              [
+                "Pubblicità",
+                "Assente anche nella versione gratuita",
+                "Nessuna pubblicità",
+                "Rimozione a pagamento",
+                "Assente con Premium",
+                "-",
+                "-",
+                "Rimozione a pagamento",
+                "Presente nella versione gratuita",
+                "-"
+              ],
+              [
+                "Metodi di sblocco",
+                "Password, Face ID o Touch ID (album Quotidiano)",
+                "Codice del dispositivo, Face ID o Touch ID",
+                "PIN e password esca",
+                "PIN e biometria",
+                "PIN",
+                "PIN e biometria",
+                "Password e Face ID",
+                "Calcolatrice, PIN, sequenza e biometria",
+                "PIN, sequenza, gesti e biometria"
+              ],
+              [
+                "Protezione con il portachiavi iOS",
+                "✓ Le credenziali restano nel portachiavi del dispositivo",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Tipi di contenuto",
+                "Foto e video; Live Photo, GIF, RAW e altri",
+                "Foto e video; Live Photo, RAW e altri",
+                "Foto e video",
+                "Foto e video",
+                "Foto e video; anche contatti",
+                "Foto e video",
+                "Foto e video",
+                "Foto e video; anche documenti e note",
+                "Foto e video; supporta GIF e PDF"
+              ],
+              [
+                "Recupero password e backup",
+                "Un codice per album per reimpostare la password e ripristinare il backup",
+                "-",
+                "Password separata per Cloud Vault",
+                "-",
+                "-",
+                "-",
+                "Email di recupero facoltativa",
+                "Recupero tramite email registrata",
+                "-"
+              ],
+              [
+                "Account richiesto",
+                "Nessuna registrazione",
+                "No per l’uso locale; Foto di iCloud richiede un Apple Account",
+                "Richiesto per Cloud Vault",
+                "-",
+                "-",
+                "Email registrata per la sincronizzazione cloud",
+                "-",
+                "-",
+                "-"
+              ]
+            ]
+          },
+          "pricing": {
+            "heading": "Cosa puoi fare gratis e cosa sblocchi pagando?",
+            "choose": "Confronta con",
+            "defaultPeer": 6,
+            "cards": [
+              [
+                [
+                  "Gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "100 elementi in Quotidiano e 10 in Privato",
+                    "Crittografia sul dispositivo per ogni foto e video importato",
+                    "Backup crittografato gratuito dove scegli tu",
+                    "Nessuna pubblicità",
+                    "Nessun account richiesto"
+                  ]
+                ],
+                [
+                  "Offerta Pro a vita",
+                  [
+                    "$6.99"
+                  ],
+                  [
+                    "Rimuove i limiti di archiviazione di entrambi gli album",
+                    "Tutti i layout: standard, foto grandi, elenco e compatto",
+                    "Tutte le 19 icone per la schermata Home",
+                    "Altre funzioni Pro nei prossimi aggiornamenti",
+                    "Un solo pagamento, senza rinnovi"
+                  ],
+                  "$9.99"
+                ]
+              ],
+              [
+                [
+                  "Incluso nel sistema",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Nasconde foto e video",
+                    "Usa l’autenticazione del dispositivo",
+                    "Si sincronizza con Foto di iCloud attivo",
+                    "Nessuna pubblicità"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Spazio limitato",
+                    "Con pubblicità",
+                    "Blocco con PIN"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$6.99–$39.99"
+                  ],
+                  [
+                    "Più spazio",
+                    "Nessuna pubblicità"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Spazio limitato",
+                    "Con pubblicità",
+                    "Account richiesto"
+                  ]
+                ],
+                [
+                  "Abbonamento Premium",
+                  [
+                    "$9.99/mese",
+                    "$23.99/anno"
+                  ],
+                  [
+                    "Più spazio",
+                    "Backup cloud",
+                    "PIN per singoli album",
+                    "Nessuna pubblicità"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Spazio limitato",
+                    "Con pubblicità",
+                    "Blocco con PIN"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$4.99–$39.99"
+                  ],
+                  [
+                    "Più spazio",
+                    "Nessuna pubblicità"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Spazio limitato",
+                    "Con pubblicità",
+                    "Blocco con password"
+                  ]
+                ],
+                [
+                  "Premium",
+                  [
+                    "$1.99–$51.99"
+                  ],
+                  [
+                    "Più spazio",
+                    "Nessuna pubblicità"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Nasconde foto e video",
+                    "Con pubblicità",
+                    "Blocco con PIN"
+                  ]
+                ],
+                [
+                  "Abbonamento Premium",
+                  [
+                    "$3.99/mese",
+                    "$17.99/anno"
+                  ],
+                  [
+                    "Nessuna pubblicità"
+                  ]
+                ],
+                [
+                  "Acquisto a vita",
+                  [
+                    "$41.99"
+                  ],
+                  [
+                    "Un solo pagamento, senza rinnovi"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "Gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Nasconde foto e video",
+                    "Aspetto da calcolatrice",
+                    "Con pubblicità"
+                  ]
+                ],
+                [
+                  "Abbonamento annuale",
+                  [
+                    "$4.99/anno"
+                  ],
+                  [
+                    "Nessuna pubblicità",
+                    "Funzioni aggiuntive"
+                  ]
+                ],
+                [
+                  "Pacchetto funzioni Premium",
+                  [
+                    "$4.99"
+                  ],
+                  []
+                ]
+              ],
+              [
+                [
+                  "Gratis",
+                  [
+                    "$0"
+                  ],
+                  [
+                    "Nasconde foto e video",
+                    "Con pubblicità",
+                    "Blocco con PIN"
+                  ]
+                ],
+                [
+                  "Acquisti in-app su App Store",
+                  [
+                    "$4.99–$29.99"
+                  ],
+                  []
+                ],
+                [
+                  "Abbonamento Premium indicativo",
+                  [
+                    "$1.99/mese",
+                    "$5.99 ogni 6 mesi",
+                    "$8.99/anno"
+                  ],
+                  [
+                    "Nessuna pubblicità",
+                    "Backup cloud"
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Condividi un iPad? Due album, due password",
+          "paragraphs": [
+            "Spesso tutta la famiglia conosce il codice dell’iPad di casa. Nascosti di Apple usa l’autenticazione del dispositivo. In Freezon puoi mettere le foto che consulti spesso nell’album Quotidiano e quelle da proteggere separatamente in Privato. Si aprono dalla stessa schermata: la password che inserisci decide quali foto vedi.",
+            "Se vuoi, usa Face ID o Touch ID per Quotidiano. Privato ha una password propria. Su iPhone come su iPad, le foto e i video importati si vedono anche offline."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cambi telefono? Porta con te il backup crittografato",
+          "paragraphs": [
+            "Se preferisci i backup cloud, puoi valutare Private Cloud di Keepsafe o la sincronizzazione cloud di PV. Con Freezon, ogni album può avere un proprio file di backup crittografato. Salvalo dove preferisci tramite File, poi selezionalo sul nuovo dispositivo e inserisci il codice di recupero di quell’album.",
+            "Importa foto e video direttamente da Foto di Apple in Freezon. Dopo l’importazione, puoi conservare gli originali in Foto oppure seguire la richiesta per rimuoverli. Arrivi da un’altra app per foto private? Esporta prima gli elementi in Foto di Apple, poi importali in Freezon."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Due album gratis, più spazio con Pro",
+          "paragraphs": [
+            "La versione gratuita di Freezon offre due album con password separate e backup crittografati, senza pubblicità. Quando ti serve più spazio, un unico acquisto Pro rimuove i limiti di entrambi gli album."
           ],
           "bullets": []
         }

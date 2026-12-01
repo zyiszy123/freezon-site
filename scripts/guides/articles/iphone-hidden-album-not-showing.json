@@ -305,6 +305,135 @@
       "captions": [
         "A tela de bloqueio do Freezon com um campo de senha e o botão Unlock."
       ]
+    },
+    "de": {
+      "title": "Album „Ausgeblendet“ auf dem iPhone fehlt? So findest du es",
+      "deck": "Finde das ausgeblendete Album in Apple Fotos oder richte für ausgewählte Fotos und Videos ein privates Album mit eigenem Passwort ein.",
+      "download": "Im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Suche in Apple Fotos unter „Sonstige“ nach „Ausgeblendet“. Fehlt der Eintrag, öffne Einstellungen → Apps → Fotos und aktiviere „Ausgeblendetes Album anzeigen“. Auf dem iPad findest du „Sonstige“ in der Seitenleiste von Fotos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wenn du ein Album mit eigenem Passwort möchtest",
+          "paragraphs": [
+            "Das Album „Ausgeblendet“ zu finden bringt deine verborgenen Bilder zurück, gibt dem Album aber kein eigenes Passwort. Kennt jemand in der Familie deinen iPhone-Code, möchtest du vielleicht einen separaten Ort für einige persönliche Fotos oder Videos. Dafür gibt es das private Album in „Freezon“.",
+            "Die Fotos, die du normalerweise ansiehst und teilst, kannst du weiter in Apple Fotos lassen. Übertrage nur die Inhalte in Freezon, die du mit einem eigenen Passwort schützen möchtest. Die App verschlüsselt die importierten Kopien auf dem Gerät. Nach abgeschlossenem Import lassen sie sich auch offline öffnen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Dein privates Album in Freezon einrichten",
+          "paragraphs": [
+            "Richte Freezon ein und erstelle das private Album. Wähle ein anderes Passwort als deinen Gerätecode und das Passwort des Alltagsalbums. Gib dieses private Passwort auf Freezons Sperrbildschirm ein, wenn du das private Album öffnen möchtest."
+          ],
+          "bullets": [
+            "Öffne das private Album und wähle über das Pluszeichen in „Fotos“ die gewünschten Fotos oder Videos zum Importieren aus.",
+            "Warte auf das Ende des Imports und öffne einige Inhalte, um sie im Album anzusehen.",
+            "Entscheide, welche Originale in Apple Fotos bleiben sollen. Wenn du die übrigen über Freezon entfernen lässt, bestätige die Löschung in iOS."
+          ]
+        },
+        {
+          "heading": "Alltagsfotos bleiben leicht zu finden",
+          "paragraphs": [
+            "Mit den zwei Alben entscheidest du, was zusammengehört. Zum Beispiel bleiben normale Urlaubsbilder in Apple Fotos, während nur ein persönliches Video oder das Foto eines wichtigen Dokuments im privaten Album liegt. Auch auf einem gemeinsam genutzten iPad bekommen ausgewählte Inhalte so ihren eigenen Platz, ohne dass die Familie Apple Fotos anders nutzen muss."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Freezons Sperrbildschirm mit einem Passwortfeld und einer Taste zum Entsperren."
+      ]
+    },
+    "fr": {
+      "title": "Album Masquées introuvable sur iPhone ? Voici où le retrouver",
+      "deck": "Retrouvez l’album Masquées dans Photos d’Apple ou créez un album privé avec son propre mot de passe pour certaines photos et vidéos.",
+      "download": "Télécharger sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Dans Photos d’Apple, cherchez Masquées dans la rubrique Autres. Si l’album n’apparaît pas, ouvrez Réglages → Apps → Photos et activez « Afficher l’album Masquées ». Sur iPad, la rubrique Autres se trouve dans la barre latérale de Photos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand vous voulez un album avec son propre mot de passe",
+          "paragraphs": [
+            "Retrouver l’album Masquées permet de consulter les éléments cachés, mais ne lui donne pas de mot de passe distinct. Si quelqu’un dans votre famille connaît le code de votre iPhone, vous pouvez vouloir un autre endroit pour quelques photos ou vidéos personnelles. C’est le rôle de l’album privé de « Freezon ».",
+            "Continuez à utiliser Photos d’Apple pour les images que vous regardez et partagez habituellement. Déplacez seulement dans Freezon les éléments à protéger avec un mot de passe distinct. L’app chiffre les copies importées sur l’appareil et permet de les consulter hors ligne une fois l’importation terminée."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Configurer l’album privé dans Freezon",
+          "paragraphs": [
+            "Configurez Freezon et créez l’album privé. Choisissez un mot de passe différent du code de votre appareil et de celui de l’album quotidien. Saisissez ce mot de passe sur l’écran de déverrouillage de Freezon pour ouvrir l’album privé."
+          ],
+          "bullets": [
+            "Ouvrez l’album privé, puis utilisez le bouton plus dans Photos pour sélectionner les photos ou vidéos à importer.",
+            "Attendez la fin de l’importation et ouvrez quelques éléments pour les retrouver dans l’album.",
+            "Choisissez les originaux que vous voulez garder dans Photos d’Apple. Si vous utilisez Freezon pour supprimer les autres, confirmez la suppression dans iOS."
+          ]
+        },
+        {
+          "heading": "Retrouver facilement les photos du quotidien",
+          "paragraphs": [
+            "Laissez les photos de vacances dans Photos d’Apple et gardez une vidéo personnelle ou la photo d’un document dans l’album privé de Freezon. Même sur un iPad partagé, vos images personnelles restent protégées par un mot de passe distinct, tandis que le reste de la famille utilise Photos d’Apple comme d’habitude."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "L’écran verrouillé de Freezon avec un champ de mot de passe et un bouton de déverrouillage."
+      ]
+    },
+    "it": {
+      "title": "L’album Nascosti non compare su iPhone? Dove trovarlo e come creare un album privato",
+      "deck": "Trova Nascosti in Foto di Apple e crea un album separato con una propria password per le foto e i video che scegli.",
+      "download": "Scarica su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "In Foto di Apple, cerca Nascosti nella sezione Altro. Se non compare, vai in Impostazioni → App → Foto e attiva Mostra album Nascosti. Su iPad trovi Altro nella barra laterale di Foto."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando vuoi un album con una password tutta sua",
+          "paragraphs": [
+            "Ritrovare Nascosti ti permette di vedere gli elementi che hai nascosto, ma non assegna all’album una password separata. Se qualcuno in famiglia conosce il codice del tuo iPhone, potresti volere uno spazio diverso per alcune foto o video personali. È proprio a questo che serve l’album Privato di «Freezon».",
+            "Continua a usare Foto di Apple per le immagini che sfogli e condividi normalmente. Sposta in Freezon soltanto quelle da proteggere con una password separata. L’app crittografa le copie importate sul dispositivo e, finita l’importazione, puoi aprirle anche offline."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Configura il tuo album Privato in Freezon",
+          "paragraphs": [
+            "Configura Freezon e crea l’album Privato. Scegli una password diversa sia dal codice del dispositivo sia dalla password dell’album Quotidiano. Quando vuoi aprire Privato, inserisci la sua password nella schermata di sblocco di Freezon."
+          ],
+          "bullets": [
+            "Apri l’album Privato, quindi usa il pulsante più in Foto per selezionare le foto o i video da importare.",
+            "Attendi la fine dell’importazione e apri alcuni elementi per ritrovarli nell’album.",
+            "Scegli quali originali vuoi ancora conservare in Foto di Apple. Se usi l’opzione di rimozione di Freezon per gli altri, conferma l’eliminazione in iOS."
+          ]
+        },
+        {
+          "heading": "Le foto di tutti i giorni restano facili da trovare",
+          "paragraphs": [
+            "Puoi lasciare le foto di viaggio in Foto di Apple e tenere un video personale o la foto di un documento nell’album Privato di Freezon. Anche sull’iPad condiviso, le tue foto personali restano protette da una password separata mentre la famiglia continua a usare Foto di Apple come sempre."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "La schermata di blocco di Freezon con il campo della password e il pulsante Sblocca."
+      ]
     }
   },
   "screenLocale": "en",

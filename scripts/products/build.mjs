@@ -145,3 +145,58 @@ for (const product of products) {
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, page.replace(/^[ \t]+\n/gm, ''));
 }
+
+// Additional vault languages use one shared English artwork set.
+// Keep the translated landing content in the HTML so it is crawlable without JS.
+const vaultLocales = JSON.parse(read('scripts/products/vault-locales.json'));
+for (const [lang, copy] of Object.entries(vaultLocales)) {
+  const route = `/${lang}/`;
+  const url = origin + route;
+  const sourceText = [...read('index.html').matchAll(/<span data-lang-content="en">([\s\S]*?)<\/span>/g)].map(match => match[1]);
+  if (sourceText.length !== copy.text.length) throw new Error(`Vault text count changed for ${lang}; update scripts/products/vault-locales.json`);
+  const translatedText = new Map(sourceText.map((text, index) => [text, copy.text[index]]));
+  const metadata = {
+    description: copy.description, 'og:url': url, 'og:title': copy.title,
+    'og:description': copy.summary, 'og:locale': copy.og, 'og:image:alt': copy.alt,
+    'twitter:title': copy.title, 'twitter:description': copy.summary,
+  };
+  const localizedLabels = {
+    'Primary navigation': copy.ui.primary, 'Mobile navigation': copy.ui.mobile,
+    'Open navigation': copy.ui.open, 'Language': copy.ui.language,
+    'Language selector': copy.ui.language, 'Display device': copy.gallery.device,
+    'Feature topics': copy.gallery.topics, 'Previous poster': copy.gallery.previous,
+    'Next poster': copy.gallery.next, 'Enlarge poster': copy.gallery.open,
+    'Close preview': copy.gallery.close, 'Poster preview': copy.gallery.preview,
+    'Freezon’s two encrypted photo albums': copy.alt,
+    'Freezon’s two encrypted photo albums on iPhone Duo': copy.alt,
+  };
+  let page = read('en/index.html')
+    .replace('<html lang="en" data-fixed-language="en">', `<html lang="${lang}" data-fixed-language="${lang}">`)
+    .replace(/<title>[^<]*<\/title>/, `<title>${escape(copy.title)}</title>`)
+    .replace(/<link rel="canonical" href="[^"]+">/, `<link rel="canonical" href="${url}">`)
+    .replace(/(<meta (?:name|property)="([^"]+)" content=")[^"]*(")/g, (tag, start, key, end) =>
+      Object.hasOwn(metadata, key) ? start + escape(metadata[key]) + end : tag)
+    .replace(`<meta property="og:locale:alternate" content="${copy.og}">`, '<meta property="og:locale:alternate" content="en_US">')
+    .replace(/<span data-lang-content="en">([\s\S]*?)<\/span>/g, (_, text) => {
+      if (!translatedText.has(text)) throw new Error(`Missing ${lang} vault translation: ${text}`);
+      return `<span data-lang-content="${lang}">${translatedText.get(text)}</span>`;
+    })
+    .replace(/<script type="application\/ld\+json">([^<]+)<\/script>/, (_, data) =>
+      '<script type="application/ld+json">' + JSON.stringify({ ...JSON.parse(data), description: copy.description, url }) + '</script>')
+    .replace(/\b(aria-label|alt)="([^"]+)"/g, (attr, key, value) =>
+      Object.hasOwn(localizedLabels, value) ? key + '="' + escape(localizedLabels[value]) + '"' : attr)
+    .replace('https://apps.apple.com/us/app/id6810494416', `https://apps.apple.com/${copy.country}/app/id6810494416`)
+    .replace(/(<option value="en") selected>/g, '$1>')
+    .replace(new RegExp(`(<option value="${lang}")>`, 'g'), '$1 selected>')
+    .replace(/(<a href="\/guides\/" data-guide-link[^>]*>)[^<]*(<\/a>)/g,
+      (_, opening, closing) => opening.replace('href="/guides/"', `href="/guides/${lang}/"`).replace('lang="en"', `lang="${lang}"`).replace('hreflang="en"', `hreflang="${lang}"`) + copy.guide + closing)
+    .replace(/(<nav id="mobile-menu"[^]*?<\/nav>)/, nav => nav.replace(/>(Two albums|Core features|Banner|Privacy|Support)</g, (_, text) =>
+      '>' + ({ 'Two albums': copy.text[2], 'Core features': copy.text[3], Banner: copy.text[4], Privacy: copy.text[5], Support: copy.text[6] })[text] + '<'))
+    .replace(/(<div class="footer-links">)([\s\S]*?)(<\/div>)/, (_, opening, body, closing) => opening + body.replace(/>(支持|隐私政策)</g, (tag, label) => '>' + (label === '支持' ? copy.ui.docs[0] : copy.text[30]) + '<') + closing)
+    .replace(/(data-vault-caption[^>]*>)[^<]*/, '$1' + copy.gallery.titles[0])
+    .replace(/(data-vault-description[^>]*>)[^<]*/, '$1' + copy.gallery.descriptions[0])
+    .replace('<p class="vault-locale-note"></p>', `<p class="vault-locale-note"><span data-lang-content="${lang}">${copy.note}</span></p>`);
+  const file = fileURLToPath(new URL(route.slice(1) + 'index.html', root));
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, page);
+}

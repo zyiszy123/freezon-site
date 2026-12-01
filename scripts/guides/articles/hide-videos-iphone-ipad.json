@@ -312,6 +312,138 @@
       "captions": [
         "A fototeca do Freezon em inglês, com um pequeno ícone de câmera de vídeo na miniatura de um vídeo."
       ]
+    },
+    "de": {
+      "title": "Videos auf iPhone oder iPad mit einem eigenen Passwort schützen",
+      "deck": "Schütze Videos mit einem anderen Passwort als deinem iPhone- oder iPad-Code. Importiere sie in Freezons privates Album und sieh sie dir auch offline an.",
+      "download": "Im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Du möchtest Videos mit einem anderen Passwort als deinem Gerätecode schützen? Importiere sie in das private Album von „Freezon“. Die App verschlüsselt die Kopien auf deinem iPhone oder iPad, wo du sie auch offline abspielen kannst. Apple Fotos blendet Videos aus der normalen Mediathek aus, bietet für „Ausgeblendet“ aber kein separates Passwort."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ein eigenes Passwort für deine Videos",
+          "paragraphs": [
+            "Vielleicht liegt ein persönliches Video auf dem iPad, auf dem deine Familie ihre Urlaubsfotos ansieht. Die Clips für alle können in Apple Fotos bleiben; das private Video kommt in Freezon. Richte dafür das private Album mit einem anderen Passwort als dem Gerätecode ein.",
+            "Freezon hat außerdem ein Alltagsalbum mit eigenem Passwort. Beide Alben öffnen sich über denselben Sperrbildschirm: Gib das Passwort des gewünschten Albums ein. Bewahre das Passwort und den Wiederherstellungscode des privaten Albums an einem Ort auf, an dem du sie wiederfindest."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Das Video importieren und abspielen",
+          "paragraphs": [
+            "Öffne das private Album und wähle die Videos aus, die du importieren möchtest. Du findest sie anschließend im Album, getrennt von deiner normalen Mediathek in Apple Fotos."
+          ],
+          "bullets": [
+            "Tippe in Freezons Fotoansicht auf das Pluszeichen und wähle dein Video aus Apple Fotos aus.",
+            "Warte, bis der Import fertig ist. Öffne das Video anschließend in Freezon und spiele es ab.",
+            "Das importierte Video ist auch im Flugmodus verfügbar, ganz ohne Internetverbindung."
+          ]
+        },
+        {
+          "heading": "Entscheiden, wo das Original bleibt",
+          "paragraphs": [
+            "Das Original kann in Apple Fotos bleiben, wenn du eine Kopie an beiden Orten möchtest. Soll das Video nur in Freezon liegen, sieh es dir nach dem Import an und entferne anschließend die Kopie aus Apple Fotos. Wenn du Freezons Löschoption nutzt, bittet iOS dich um Bestätigung.",
+            "Freezon funktioniert auf iPhone und iPad. Die Schritte sind auf dem Gerät gleich, auf dem sich das zu schützende Video befindet."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Freezons Fotomediathek auf Englisch mit einer Videovorschau und kleinem Videokamera-Symbol."
+      ]
+    },
+    "fr": {
+      "title": "Verrouiller une vidéo avec un mot de passe distinct sur iPhone ou iPad",
+      "deck": "Protégez vos vidéos avec un mot de passe différent du code de votre iPhone ou iPad. Importez-les dans l’album privé de Freezon et regardez-les aussi hors ligne.",
+      "download": "Télécharger sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Pour protéger vos vidéos avec un mot de passe différent du code de votre appareil, importez-les dans l’album privé de « Freezon ». Les copies sont chiffrées sur votre iPhone ou iPad, prêtes à être regardées même hors ligne. Photos d’Apple permet de masquer les vidéos, mais son album Masquées ne possède pas de mot de passe distinct du code de l’appareil."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Un mot de passe distinct pour vos vidéos",
+          "paragraphs": [
+            "Vous avez peut-être une vidéo personnelle sur l’iPad que votre famille utilise pour regarder les photos de vacances. Vous pouvez laisser les clips destinés à tous dans Photos d’Apple et placer la vidéo privée dans Freezon. Configurez l’album privé avec un mot de passe différent du code de déverrouillage de l’appareil.",
+            "Freezon possède aussi un album quotidien avec son propre mot de passe. Les deux albums s’ouvrent depuis le même écran : saisissez le mot de passe de celui que vous voulez consulter. Conservez le mot de passe de l’album privé et son code de récupération dans un endroit où vous pourrez les retrouver."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Importer et lire la vidéo",
+          "paragraphs": [
+            "Ouvrez l’album privé et choisissez les vidéos à importer. Vous les retrouverez dans cet album, à l’écart de votre photothèque habituelle dans Photos d’Apple."
+          ],
+          "bullets": [
+            "Dans la vue Photos de Freezon, touchez le bouton plus et sélectionnez votre vidéo dans Photos d’Apple.",
+            "Attendez la fin de l’importation, puis ouvrez la vidéo dans Freezon pour la lire.",
+            "La vidéo importée reste disponible en mode Avion, sans connexion internet."
+          ]
+        },
+        {
+          "heading": "Choisir où conserver l’original",
+          "paragraphs": [
+            "Gardez l’original dans Photos d’Apple si vous souhaitez une copie dans les deux apps. Pour conserver la vidéo uniquement dans Freezon, ouvrez la copie importée, puis retirez l’original de Photos d’Apple. Si vous utilisez l’option de suppression de Freezon, confirmez la demande d’iOS.",
+            "Freezon fonctionne sur iPhone et iPad. Suivez ces mêmes étapes sur l’appareil où se trouve la vidéo à protéger."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "La photothèque de Freezon en anglais, avec une vignette vidéo et une petite icône de caméra."
+      ]
+    },
+    "it": {
+      "title": "Come proteggere i video con una password separata su iPhone o iPad",
+      "deck": "Proteggi i video con una password diversa dal codice del tuo iPhone o iPad. Importali nell’album Privato di Freezon e guardali anche offline.",
+      "download": "Scarica su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Per proteggere i video con una password diversa dal codice del dispositivo, importali nell’album Privato di «Freezon». La copia viene crittografata sul tuo iPhone o iPad, pronta da riprodurre anche offline. Foto di Apple può nascondere i video dalla libreria principale, ma l’album Nascosti usa l’autenticazione del dispositivo e non ha una password separata."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Una password separata per i tuoi video",
+          "paragraphs": [
+            "Immagina di avere un video sullo stesso iPad che la famiglia usa per sfogliare le foto delle vacanze. Puoi lasciare i video per tutti in Foto di Apple e mettere quello personale in Freezon. Configura l’album Privato con una password diversa dal codice con cui sblocchi il dispositivo.",
+            "Freezon ha anche l’album Quotidiano, con una sua password. Entrambi si aprono dalla stessa schermata: inserisci la password dell’album che vuoi vedere. Conserva la password di Privato e il relativo codice di recupero in un posto dove puoi ritrovarli."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Importa il video e aprilo in Freezon",
+          "paragraphs": [
+            "Sblocca l’album Privato e scegli i video da importare. Li ritroverai nell’album, separati dalla libreria principale di Foto di Apple."
+          ],
+          "bullets": [
+            "Nella vista Foto di Freezon, tocca il pulsante più e seleziona il video da Foto di Apple.",
+            "Attendi la fine dell’importazione, poi apri il video in Freezon e riproducilo.",
+            "Il video importato resta disponibile anche in modalità Aereo, senza connessione a internet."
+          ]
+        },
+        {
+          "heading": "Scegli dove conservare l’originale",
+          "paragraphs": [
+            "Puoi conservare l’originale in Foto di Apple se vuoi una copia in entrambe le app. Se invece vuoi tenere il video soltanto in Freezon, aprilo prima nell’app e poi rimuovi la copia da Foto di Apple. Se scegli l’opzione di rimozione di Freezon, iOS ti chiede di confermare l’eliminazione.",
+            "Freezon funziona sia su iPhone sia su iPad. I passaggi sono gli stessi sul dispositivo che contiene il video da proteggere."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "La libreria Foto di Freezon in inglese, con la miniatura di un video contrassegnata da una piccola videocamera."
+      ]
     }
   },
   "screenLocale": "en",

@@ -1,7 +1,7 @@
 (() => {
-  const supported = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "es-419", "pt-BR"];
-  const aliases = { "zh-cn": "zh-Hans", "zh-sg": "zh-Hans", "zh-hans": "zh-Hans", "zh-tw": "zh-Hant", "zh-hk": "zh-Hant", "zh-hant": "zh-Hant", en: "en", ja: "ja", ko: "ko", es: "es-419", "es-419": "es-419", pt: "pt-BR", "pt-br": "pt-BR" };
-  const locales = { "zh-Hans": "zh_CN", "zh-Hant": "zh_TW", en: "en_US", ja: "ja_JP", ko: "ko_KR", "es-419": "es_MX", "pt-BR": "pt_BR" };
+  const supported = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "es-419", "pt-BR", "de", "fr", "it"];
+  const aliases = { de: "de", fr: "fr", it: "it", "zh-cn": "zh-Hans", "zh-sg": "zh-Hans", "zh-hans": "zh-Hans", "zh-tw": "zh-Hant", "zh-hk": "zh-Hant", "zh-hant": "zh-Hant", en: "en", ja: "ja", ko: "ko", es: "es-419", "es-419": "es-419", pt: "pt-BR", "pt-br": "pt-BR" };
+  const locales = { de: "de_DE", fr: "fr_FR", it: "it_IT", "zh-Hans": "zh_CN", "zh-Hant": "zh_TW", en: "en_US", ja: "ja_JP", ko: "ko_KR", "es-419": "es_MX", "pt-BR": "pt_BR" };
   const pagePaths = {
     home: "/",
     "home-banner": "/freezon-banner/",
@@ -11,10 +11,15 @@
     "privacy-banner": "/privacy/freezon-banner/"
   };
   const englishProductRoutes = { "/": "/en/", "/freezon-banner/": "/en/freezon-banner/" };
+  const vaultProductRoutes = { en: "/en/", de: "/de/", fr: "/fr/", it: "/it/" };
   const imageAlts = { "zh-Hans": "Freezon / 定格 App 图标", "zh-Hant": "Freezon / 定格 App 圖示", en: "Freezon app icon", ja: "FreezonのAppアイコン", ko: "Freezon 앱 아이콘", "es-419": "Ícono de Freezon", "pt-BR": "Ícone do Freezon" };
   const bannerImageAlts = { "zh-Hans": "定格手持弹幕 App 图标", "zh-Hant": "定格手持彈幕 App 圖示", en: "Handheld Banner app icon", ja: "定格手持弹幕 App アイコン", ko: "Freezon Banner 앱 아이콘" };
   const pageContent = {
     home: {
+      de: ["Freezon: Privater Fototresor für iPhone und iPad","Bewahre Fotos und Videos auf iPhone, iPhone Duo und iPad verschlüsselt auf. Zwei Alben mit eigenen Passwörtern, lokale Verschlüsselung und verschlüsselte Backups.","Zwei getrennte Alben, Verschlüsselung auf deinem Gerät und verschlüsselte Backups. Ohne Konto und Werbung."],
+      fr: ["Freezon : coffre photo privé pour iPhone et iPad","Gardez vos photos et vidéos chiffrées sur iPhone, iPhone Duo et iPad. Deux albums avec leurs propres mots de passe, chiffrement local et sauvegardes chiffrées.","Deux albums séparés, chiffrement sur votre appareil et sauvegardes chiffrées. Sans compte ni publicité."],
+      it: ["Freezon: cassaforte per foto private su iPhone e iPad","Conserva foto e video crittografati su iPhone, iPhone Duo e iPad. Due album con password indipendenti, crittografia locale e backup crittografati.","Due album separati, crittografia sul dispositivo e backup crittografati. Senza account né pubblicità."],
+
       "ko": ["Freezon - iPhone, iPhone Duo, iPad용 암호화 사진 앨범","Freezon은 iPhone과 iPad에서 사진과 비디오를 암호화하며 iPhone Duo의 접힌 화면과 펼친 화면도 지원합니다. 앨범별 비밀번호와 암호화 백업 및 복원을 제공하며 계정 가입은 필요 없습니다.","iPhone, iPhone Duo, iPad에서 두 앨범을 별도의 비밀번호로 보호하세요. 기기 내 암호화와 백업 및 복원, 광고와 계정 가입 없이."],
       "es-419": ["Freezon - Álbumes cifrados para iPhone, iPhone Duo y iPad","Freezon cifra fotos y videos en iPhone y iPad, con soporte para iPhone Duo abierto o cerrado. Contraseñas separadas por álbum, respaldo cifrado y restauración. Sin crear una cuenta.","Para iPhone, iPhone Duo y iPad. Contraseñas separadas, cifrado en el dispositivo, respaldo y restauración. Sin cuenta ni anuncios."],
       "pt-BR": ["Freezon - Álbuns criptografados para iPhone, iPhone Duo e iPad","O Freezon criptografa fotos e vídeos no iPhone e iPad, com suporte ao iPhone Duo aberto ou fechado. Senhas separadas por álbum, backup criptografado e restauração. Sem criar conta.","Para iPhone, iPhone Duo e iPad. Senhas separadas, criptografia no dispositivo, backup e restauração. Sem conta nem anúncios."],
@@ -64,6 +69,10 @@
     }
   };
   const interfaceLabels = {
+    de: {"primary":"Hauptnavigation","mobile":"Mobile Navigation","language":"Sprache auswählen","open":"Menü öffnen","close":"Menü schließen","previous":"Vorheriges Bild","next":"Nächstes Bild","carousel":"App-Ansichten","pause":"Automatische Wiedergabe pausieren","play":"Automatische Wiedergabe fortsetzen","docs":["Support","Datenschutz"]},
+    fr: {"primary":"Navigation principale","mobile":"Navigation mobile","language":"Choisir la langue","open":"Ouvrir le menu","close":"Fermer le menu","previous":"Image précédente","next":"Image suivante","carousel":"Écrans de l’app","pause":"Suspendre le défilement automatique","play":"Reprendre le défilement automatique","docs":["Assistance","Confidentialité"]},
+    it: {"primary":"Navigazione principale","mobile":"Menu mobile","language":"Scegli la lingua","open":"Apri il menu","close":"Chiudi il menu","previous":"Immagine precedente","next":"Immagine successiva","carousel":"Schermate dell’app","pause":"Pausa scorrimento automatico","play":"Riprendi scorrimento automatico","docs":["Assistenza","Privacy"]},
+
     "ko": {"primary":"주 메뉴","mobile":"모바일 메뉴","language":"언어","open":"메뉴 열기","close":"메뉴 닫기","previous":"이전 화면","next":"다음 화면","carousel":"앱 화면","pause":"자동 재생 일시 정지","play":"자동 재생 계속","docs":["지원","개인정보 처리방침"]},
     "es-419": {"primary":"Navegación principal","mobile":"Menú móvil","language":"Idioma","open":"Abrir menú","close":"Cerrar menú","previous":"Pantalla anterior","next":"Pantalla siguiente","carousel":"Pantallas de la app","pause":"Pausar reproducción automática","play":"Reanudar reproducción automática","docs":["Soporte","Privacidad"]},
     "pt-BR": {"primary":"Navegação principal","mobile":"Menu móvel","language":"Idioma","open":"Abrir menu","close":"Fechar menu","previous":"Tela anterior","next":"Próxima tela","carousel":"Telas do app","pause":"Pausar reprodução automática","play":"Retomar reprodução automática","docs":["Suporte","Privacidade"]},
@@ -133,7 +142,7 @@
   };
 
   const updateInterfaceLabels = (lang) => {
-    const labels = interfaceLabels[lang];
+    const labels = interfaceLabels[lang] || interfaceLabels.en;
     document.querySelectorAll("[data-language-select]").forEach(select => { select.value = lang; select.setAttribute("aria-label", labels.language); });
     document.querySelector(".desktop-nav, .primary-nav")?.setAttribute("aria-label", labels.primary);
     document.querySelector(".mobile-menu")?.setAttribute("aria-label", labels.mobile);
@@ -149,12 +158,13 @@
     const productHome = isProductHome();
     const fixedLanguage = document.documentElement.dataset.fixedLanguage;
     const location = new URL(window.location.href);
-    if (productHome && (lang === "en" || fixedLanguage)) {
+    const standaloneRoute = pageName() === "home" ? vaultProductRoutes[lang] : lang === "en" ? englishProductRoutes[pagePaths[pageName()]] : null;
+    if (productHome && (standaloneRoute || fixedLanguage)) {
       const base = pagePaths[pageName()];
-      const route = lang === "en" ? englishProductRoutes[base] : base;
+      const route = standaloneRoute || base;
       location.pathname = route;
       location.searchParams.delete("lang");
-      if (lang !== "en" && lang !== "zh-Hans") location.searchParams.set("lang", lang);
+      if (!standaloneRoute && lang !== "zh-Hans") location.searchParams.set("lang", lang);
       if (!fixedLanguage || lang !== fixedLanguage) {
         if (persist) {
           try { window.localStorage.setItem("freezon-language", lang); } catch (error) {}
@@ -183,18 +193,28 @@
       if (!raw || raw.startsWith("#")) return;
       try {
         const destination = new URL(raw, window.location.href);
-        const productPath = destination.pathname.startsWith("/en/") ? destination.pathname.slice(3) : destination.pathname;
-        if (Object.hasOwn(englishProductRoutes, productPath)) {
-          destination.pathname = lang === "en" ? englishProductRoutes[productPath] : productPath;
-          if (lang === "en" || lang === "zh-Hans") destination.searchParams.delete("lang");
+        const productPath = destination.pathname.replace(/^\/(?:en|de|fr|it)\//, "/");
+        const extraVaultLanguage = ["de", "fr", "it"].includes(lang);
+        if (productPath === "/") {
+          destination.pathname = vaultProductRoutes[lang] || "/";
+          if (vaultProductRoutes[lang] || lang === "zh-Hans") destination.searchParams.delete("lang");
           else destination.searchParams.set("lang", lang);
+        } else if (productPath === "/freezon-banner/") {
+          const targetLanguage = extraVaultLanguage ? "en" : lang;
+          destination.pathname = targetLanguage === "en" ? "/en/freezon-banner/" : productPath;
+          if (targetLanguage === "en" || targetLanguage === "zh-Hans") destination.searchParams.delete("lang");
+          else destination.searchParams.set("lang", targetLanguage);
         } else {
-          destination.searchParams.set("lang", lang);
+          destination.searchParams.set("lang", extraVaultLanguage ? "en" : lang);
         }
         link.setAttribute("href", `${destination.pathname}${destination.search}${destination.hash}`);
       } catch (error) {}
     });
     const menuLabels = {
+      de: ["Zwei Alben","Funktionen","Banner","Datenschutz","Support"],
+      fr: ["Deux albums","Fonctionnalités","Banner","Confidentialité","Assistance"],
+      it: ["Due album","Funzionalità","Banner","Privacy","Assistenza"],
+
       "ko": ["두 앨범","주요 기능","배너","개인정보","지원"],
       "es-419": ["Dos álbumes","Funciones","Banner","Privacidad","Soporte"],
       "pt-BR": ["Dois álbuns","Recursos","Banner","Privacidade","Suporte"],
@@ -205,7 +225,7 @@
     };
     if (pageName() === "home") {
       document.querySelectorAll("#mobile-menu > a").forEach((link, index) => { if (menuLabels[lang]?.[index]) link.textContent = menuLabels[lang][index]; });
-      const guideLabels = { en: "Guides", "zh-Hans": "使用指南", "zh-Hant": "使用指南", ja: "ガイド", ko: "가이드", "es-419": "Guías", "pt-BR": "Guias" };
+      const guideLabels = { de: "Anleitungen", fr: "Guides", it: "Guide", en: "Guides", "zh-Hans": "使用指南", "zh-Hant": "使用指南", ja: "ガイド", ko: "가이드", "es-419": "Guías", "pt-BR": "Guias" };
       document.querySelectorAll('a[href="./guides/"], [data-guide-link]').forEach(link => {
         link.dataset.guideLink = "";
         link.href = lang === "en" ? "/guides/" : `/guides/${lang}/`;
@@ -214,7 +234,7 @@
         link.textContent = guideLabels[lang];
       });
     }
-    const footerLabels = { "ko": ["지원","개인정보 처리방침"], "es-419": ["Soporte","Política de privacidad"], "pt-BR": ["Suporte","Política de privacidade"], "zh-Hans": ["支持", "隐私政策"], "zh-Hant": ["支援", "隱私權政策"], en: ["Support", "Privacy policy"], ja: ["サポート", "プライバシー"] };
+    const footerLabels = { de: ["Support","Datenschutzerklärung"], fr: ["Assistance","Politique de confidentialité"], it: ["Assistenza","Informativa sulla privacy"], "ko": ["지원","개인정보 처리방침"], "es-419": ["Soporte","Política de privacidad"], "pt-BR": ["Suporte","Política de privacidade"], "zh-Hans": ["支持", "隐私政策"], "zh-Hant": ["支援", "隱私權政策"], en: ["Support", "Privacy policy"], ja: ["サポート", "プライバシー"] };
     document.querySelectorAll(".footer-links a").forEach((link, index) => { if (footerLabels[lang]?.[index]) link.textContent = footerLabels[lang][index]; });
     updateMetadata(lang);
     updateInterfaceLabels(lang);
@@ -236,7 +256,7 @@
     const fallback = () => { window.location.href = `mailto:${email}`; };
     if (!navigator.clipboard?.writeText) return fallback();
     navigator.clipboard.writeText(email).then(() => {
-      const messages = { "zh-Hans": "支持邮箱已复制到剪贴板", "zh-Hant": "支援信箱已複製至剪貼簿", en: "Support email copied", ja: "サポートメールをコピーしました", ko: "지원 이메일 주소를 복사했습니다", "es-419": "Correo de soporte copiado", "pt-BR": "E-mail de suporte copiado" };
+      const messages = { de: "Support-E-Mail kopiert", fr: "Adresse d’assistance copiée", it: "Indirizzo email di assistenza copiato", "zh-Hans": "支持邮箱已复制到剪贴板", "zh-Hant": "支援信箱已複製至剪貼簿", en: "Support email copied", ja: "サポートメールをコピーしました", ko: "지원 이메일 주소를 복사했습니다", "es-419": "Correo de soporte copiado", "pt-BR": "E-mail de suporte copiado" };
       window.showToast(messages[document.documentElement.lang] || messages["zh-Hans"]);
     }).catch(fallback);
   };

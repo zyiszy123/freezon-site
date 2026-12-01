@@ -66,6 +66,8 @@ header, main, footer, .skip-link {
 }
 
 [data-lang-content] { display: none; }
+html[lang="de"] [data-lang-content="de"], html[lang="fr"] [data-lang-content="fr"], html[lang="it"] [data-lang-content="it"] { display: block; }
+html[lang="de"] span[data-lang-content="de"], html[lang="fr"] span[data-lang-content="fr"], html[lang="it"] span[data-lang-content="it"] { display: inline; }
 html[lang="ko"] { word-break: keep-all; overflow-wrap: break-word; }
 html[lang="zh-Hans"] [data-lang-content="zh-Hans"], html[lang="zh-Hant"] [data-lang-content="zh-Hant"], html[lang="en"] [data-lang-content="en"], html[lang="ja"] [data-lang-content="ja"] { display: block; }
 html[lang="zh-Hans"] span[data-lang-content="zh-Hans"], html[lang="zh-Hant"] span[data-lang-content="zh-Hant"], html[lang="en"] span[data-lang-content="en"], html[lang="ja"] span[data-lang-content="ja"] { display: inline; }

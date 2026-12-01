@@ -1,18 +1,18 @@
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { locales } from './locales.mjs';
+import { guideLanguages, locales, vaultOnlyLanguages } from './locales.mjs';
 
 export const products = {
   vault: { route: '/', anchor: 'app-ui', key: 'freezon', app: 6810494416, icon: 'freezon-icon.png' },
   banner: { route: '/freezon-banner/', anchor: 'features', key: 'freezon-banner', app: 6810290208, icon: 'freezon-banner-icon.png' },
 };
 
-export const productLanguage = (lang, product) => product === 'banner' && ['es-419', 'pt-BR'].includes(lang) ? 'en' : lang;
+export const productLanguage = (lang, product) => product === 'banner' && ['es-419', 'pt-BR', ...vaultOnlyLanguages].includes(lang) ? 'en' : lang;
 export const productURL = (lang, product) => {
   const route = products[product].route;
   const locale = productLanguage(lang, product);
-  return locale === 'en' ? `/en${route}` : locale === 'zh-Hans' ? route : `${route}?lang=${locale}`;
+  return locale === 'en' || vaultOnlyLanguages.includes(locale) ? `/${locale}${route}` : locale === 'zh-Hans' ? route : `${route}?lang=${locale}`;
 };
 export const campaignToken = slug => `web_${slug.slice(0, 17)}_${createHash('sha256').update(slug).digest('hex').slice(0, 8)}`;
 export const appStoreURL = (slug, product, lang) => {
@@ -32,8 +32,9 @@ export function guideBundles(dir, reservedSlug) {
     check(screenLocale === undefined || (screenLocale === 'en' && screens.length > 0), 'invalid shared screenshot language');
     const screenSections = plannedSections === undefined ? screens.map((_, i) => i + 1) : plannedSections;
     check(Array.isArray(screenSections) && screenSections.length === screens.length && new Set(screenSections).size === screenSections.length && screenSections.every(i => Number.isInteger(i) && i >= 0), 'invalid screenshot sections');
-    check(content && Object.keys(content).length === Object.keys(locales).length, 'all site languages are required');
-    for (const lang of Object.keys(locales)) {
+    const languages = guideLanguages(product);
+    check(content && Object.keys(content).length === languages.length, `required languages for ${product}: ${languages.join(', ')}`);
+    for (const lang of languages) {
       const entry = content[lang];
       check(entry && plain(entry.title, 150) && plain(entry.deck, 240) && plain(entry.download, 80) && Array.isArray(entry.sections) && entry.sections.length > 1 && entry.sections.length <= 12, `invalid article header or sections for ${lang}`);
       check(Array.isArray(entry.captions) && entry.captions.length === screens.length && entry.captions.every(caption => plain(caption, 240)), `missing screenshot captions for ${lang}`);

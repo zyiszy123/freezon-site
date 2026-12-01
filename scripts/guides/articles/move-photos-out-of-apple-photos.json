@@ -503,6 +503,228 @@
         }
       ],
       "captions": []
+    },
+    "de": {
+      "title": "Private Fotos aus Apple Fotos in einen Fototresor auf dem iPhone übertragen",
+      "deck": "Übertrage persönliche Fotos aus Apple Fotos in Freezon und schütze sie mit einem eigenen Passwort. Danach entscheidest du, ob die Originale bleiben sollen.",
+      "download": "Im App Store ansehen",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Wenn du persönliche Bilder aus deiner normalen Fotomediathek nehmen und mit einem eigenen Passwort schützen möchtest, kannst du sie in einen verschlüsselten Fototresor auf dem iPhone übertragen. „Freezon“ speichert eine verschlüsselte Kopie lokal auf dem Gerät. So entsteht dein persönliches Archiv, ohne die Dateien in die Cloud zu senden.",
+            "Importiere die Fotos, die du schützen möchtest, und öffne sie in deinem Freezon-Album. Sollen sie nur noch dort liegen, entferne die Originale aus Apple Fotos und bestätige die Nachfrage von iOS."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Schritt 1: Fotos zum Importieren auswählen",
+          "paragraphs": [
+            "Wähle die Fotos und Videos aus, die du außerhalb deiner normalen Mediathek aufbewahren möchtest. Du kannst sie direkt aus Apple Fotos ins gewünschte Freezon-Album importieren."
+          ],
+          "bullets": [
+            "Öffne Freezon und starte einen neuen Import.",
+            "Wähle bei der Systemabfrage „Fotos auswählen …“, um nur eingeschränkten Fotozugriff zu erlauben. So kann Freezon nur die von dir ausgewählten Inhalte sehen; der Rest deiner Mediathek bleibt privat.",
+            "Wähle deine Fotos und Videos aus und schließe den Import in Freezon ab. Du kannst die Originale zunächst in Apple Fotos behalten und später entscheiden, ob du sie entfernst."
+          ]
+        },
+        {
+          "heading": "Schritt 2: Die Medien in Freezon öffnen",
+          "paragraphs": [
+            "Nach dem Import sind deine Fotos und Videos im Freezon-Album bereit:",
+            "Die importierten Kopien sind auf deinem Gerät verschlüsselt und auch ohne Internet verfügbar. Als Nächstes entscheidest du, was mit den Originalen in Apple Fotos passiert."
+          ],
+          "bullets": [
+            "Öffne Freezon und gib dein eigenes Albumpasswort ein.",
+            "Tippe auf ein Foto, um es in voller Größe anzusehen.",
+            "Öffne ein Video und spiele es direkt im Album ab."
+          ]
+        },
+        {
+          "heading": "Schritt 3: Über die Originale entscheiden",
+          "paragraphs": [
+            "Nach dem Import entscheidest du, wie du die Originaldateien in Apple Fotos weiterverwenden möchtest:",
+            "Apple schützt deine Mediathek vor versehentlichem Löschen. Deshalb fordert iOS eine eigene Bestätigung an, bevor eine App Medien entfernen kann. Mit dieser Bestätigung verschwinden die Originale aus der normalen Mediathekansicht."
+          ],
+          "bullets": [
+            "Option A – Originale entfernen: Wenn du private Fotos vollständig aus der normalen Mediathek nehmen möchtest, öffne für die zuvor behaltene und angesehene Auswahl in Freezon Einstellungen → Originale bereinigen und wähle die gewünschten Inhalte. Tippe bei der iOS-Systemabfrage auf „Löschen“.",
+            "Option B – Originale behalten: Wenn du eine verschlüsselte Kopie möchtest, die Dateien aber noch für geteilte Alben oder andere Apps brauchst, lass die Originale in Apple Fotos. Später kannst du sie über Einstellungen → Originale bereinigen in Freezon auswählen und entfernen."
+          ]
+        },
+        {
+          "heading": "Schritt 4: „Zuletzt gelöscht“ in Apple Fotos verwalten",
+          "paragraphs": [
+            "Das Entfernen über Freezon löscht die Originale nicht sofort endgültig vom iPhone. Apple Fotos verarbeitet die Löschung separat:"
+          ],
+          "bullets": [
+            "Nach deiner Bestätigung verschiebt Apple Fotos die Originaldateien nach „Zuletzt gelöscht“.",
+            "Normale Löschungen bleiben dort nach den üblichen Regeln von Apple Fotos bis zu 30 Tage, sofern du sie nicht vorher manuell entfernst.",
+            "Für eine sofortige endgültige Entfernung öffne Apple Fotos, suche unter „Sonstige“ nach „Zuletzt gelöscht“, authentifiziere dich und wähle „Löschen“. Einzelheiten zu den Systemregeln findest du im offiziellen Apple-Support-Leitfaden.",
+            "Das Löschen aus Apple Fotos entfernt nicht automatisch alle bereits vorhandenen oder geteilten Kopien."
+          ]
+        },
+        {
+          "heading": "Häufige Fragen",
+          "paragraphs": [
+            "Kann ich Fotos importieren, ohne Zugriff auf die ganze Mediathek zu geben?",
+            "Ja. Freezon unterstützt eingeschränkten Fotozugriff. Du wählst nur die Fotos und Videos aus, die du importieren möchtest; der Rest deiner Mediathek bleibt privat.",
+            "Was mache ich, wenn ich die Originale behalten habe und sie später entfernen möchte?",
+            "Öffne in Freezon Einstellungen → Originale bereinigen. Dort findest du importierte Medien, deren Originale behalten wurden, und kannst die spätere Entfernung über die Löschbestätigung von Apple veranlassen.",
+            "Warum fragt Apple Fotos beim Entfernen der Originale noch einmal nach?",
+            "Apple Fotos verlangt eine separate Bestätigung, um die Mediathek vor unbeabsichtigten Löschungen zu schützen. So wird keine Datei ohne deine ausdrückliche Zustimmung entfernt."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "fr": {
+      "title": "Transférer ses photos privées de Photos d’Apple vers un coffre photo sur iPhone",
+      "deck": "Transférez vos photos personnelles de Photos d’Apple vers Freezon et protégez-les avec un mot de passe distinct. Puis choisissez si vous gardez les originaux.",
+      "download": "Voir sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Pour retirer des images personnelles de votre photothèque habituelle et les protéger avec un mot de passe distinct, vous pouvez les déplacer vers un coffre photo chiffré sur iPhone. « Freezon » en conserve une copie chiffrée localement sur l’appareil : une archive personnelle sans envoi des fichiers dans le cloud.",
+            "Importez les photos à protéger et retrouvez-les dans votre album Freezon. Pour les garder uniquement dans Freezon, supprimez les originaux de Photos d’Apple en confirmant la demande d’iOS."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Étape 1 : choisir les photos à protéger",
+          "paragraphs": [
+            "Choisissez les photos et vidéos que vous souhaitez garder à l’écart de votre photothèque habituelle. Importez-les directement de Photos d’Apple dans l’album Freezon de votre choix."
+          ],
+          "bullets": [
+            "Ouvrez Freezon et commencez une nouvelle importation.",
+            "À la demande d’autorisation du système, choisissez « Sélectionner des photos… » pour limiter l’accès. Freezon ne pourra voir que les éléments choisis ; le reste de votre photothèque restera privé.",
+            "Sélectionnez les photos et vidéos, puis terminez leur importation dans Freezon. Vous pouvez conserver les originaux dans Photos d’Apple et décider plus tard de les supprimer."
+          ]
+        },
+        {
+          "heading": "Étape 2 : ouvrir les médias dans Freezon",
+          "paragraphs": [
+            "Après l’importation, vos photos et vidéos sont prêtes à être ouvertes dans votre album Freezon :",
+            "Les copies importées sont chiffrées sur votre appareil et disponibles même sans internet. Vous pouvez maintenant choisir ce que deviennent les originaux dans Photos d’Apple."
+          ],
+          "bullets": [
+            "Ouvrez Freezon et saisissez votre mot de passe d’album distinct.",
+            "Touchez une photo pour l’afficher en plein écran.",
+            "Ouvrez une vidéo pour la lire directement dans l’album."
+          ]
+        },
+        {
+          "heading": "Étape 3 : choisir quoi faire des originaux",
+          "paragraphs": [
+            "Une fois vos médias retrouvés dans Freezon, choisissez ce que vous voulez faire des originaux dans Photos d’Apple :",
+            "Photos d’Apple protège la photothèque contre les suppressions accidentelles. iOS exige donc une confirmation séparée avant qu’une app puisse retirer des médias. En la confirmant, vous retirez les originaux de la vue principale de la photothèque."
+          ],
+          "bullets": [
+            "Option A – Supprimer les originaux : pour sortir entièrement les photos privées de la photothèque habituelle, ouvrez dans Freezon Réglages → Nettoyer les originaux et sélectionnez les éléments que vous aviez conservés et ouverts. Quand iOS affiche la confirmation, touchez « Supprimer ».",
+            "Option B – Conserver les originaux : si vous voulez une copie chiffrée tout en gardant les fichiers pour des albums partagés ou d’autres apps, laissez-les dans Photos d’Apple. Vous pourrez les sélectionner et les supprimer plus tard dans Freezon via Réglages → Nettoyer les originaux."
+          ]
+        },
+        {
+          "heading": "Étape 4 : gérer Suppressions récentes dans Photos d’Apple",
+          "paragraphs": [
+            "La suppression via Freezon n’efface pas immédiatement et définitivement les originaux de l’iPhone. Photos d’Apple suit sa propre procédure :"
+          ],
+          "bullets": [
+            "Après votre confirmation, Photos d’Apple déplace les fichiers originaux dans Suppressions récentes.",
+            "Selon les règles habituelles de Photos d’Apple, ils y restent jusqu’à 30 jours, sauf si vous les effacez manuellement avant.",
+            "Pour les effacer définitivement sans attendre, ouvrez Photos d’Apple, cherchez Suppressions récentes dans Autres, authentifiez-vous et choisissez « Supprimer ». Le guide officiel de l’assistance Apple détaille les règles de suppression du système.",
+            "Supprimer les originaux de Photos d’Apple n’efface pas toutes les copies existantes ou partagées."
+          ]
+        },
+        {
+          "heading": "Questions fréquentes",
+          "paragraphs": [
+            "Puis-je importer des photos sans donner accès à toute ma photothèque ?",
+            "Oui. Freezon prend en charge l’accès limité à Photos : sélectionnez uniquement les photos et vidéos à importer, tout en gardant le reste de la photothèque privé.",
+            "Que faire si j’ai conservé les originaux et souhaite les supprimer plus tard ?",
+            "Dans Freezon, ouvrez Réglages → Nettoyer les originaux. Cette fonction retrouve les médias importés dont les originaux ont été conservés et permet de les supprimer plus tard avec la confirmation du système Apple.",
+            "Pourquoi Photos d’Apple me demande-t-il de confirmer la suppression des originaux ?",
+            "Photos d’Apple exige une confirmation séparée pour éviter les suppressions involontaires. Aucun fichier n’est ainsi retiré sans votre accord explicite."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "it": {
+      "title": "Come spostare le foto private da Foto di Apple a un album protetto su iPhone",
+      "deck": "Sposta le foto personali da Foto di Apple a Freezon e proteggile con una password separata. Poi scegli se conservare gli originali.",
+      "download": "Scarica su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Per togliere le foto personali dalla libreria principale e proteggerle con una password indipendente, puoi spostarle in un album crittografato sul tuo iPhone. «Freezon» conserva una copia crittografata sul dispositivo, creando un archivio personale senza inviare i file nel cloud.",
+            "Importa le foto che vuoi proteggere e ritrovale nel tuo album Freezon. Se preferisci tenerle soltanto lì, rimuovi gli originali da Foto di Apple confermando la richiesta di iOS."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Passaggio 1: scegli le foto da proteggere",
+          "paragraphs": [
+            "Scegli le foto e i video che vuoi tenere fuori dalla libreria principale. Puoi importarli direttamente da Foto di Apple nell’album Freezon che preferisci."
+          ],
+          "bullets": [
+            "Apri Freezon e avvia una nuova importazione.",
+            "Quando compare la richiesta di autorizzazione del sistema, scegli Seleziona foto… per consentire un accesso limitato. Freezon vedrà solo gli elementi scelti, mentre il resto della libreria rimarrà privato.",
+            "Seleziona gli elementi e completa l’importazione in Freezon. Puoi conservare gli originali in Foto di Apple e decidere in seguito se rimuoverli."
+          ]
+        },
+        {
+          "heading": "Passaggio 2: apri foto e video in Freezon",
+          "paragraphs": [
+            "Dopo l’importazione, foto e video sono pronti da aprire nel tuo album Freezon:",
+            "Le copie importate sono crittografate sul dispositivo e puoi aprirle anche senza connessione. Ora scegli come gestire gli originali in Foto di Apple."
+          ],
+          "bullets": [
+            "Apri Freezon e inserisci la password indipendente.",
+            "Tocca una foto per aprirla a schermo intero.",
+            "Apri un video per riprodurlo direttamente nell’album."
+          ]
+        },
+        {
+          "heading": "Passaggio 3: scegli cosa fare con gli originali",
+          "paragraphs": [
+            "Dopo aver aperto i contenuti in Freezon, scegli come gestire gli originali in Foto di Apple:",
+            "Per proteggere la libreria dalle eliminazioni involontarie, iOS richiede una conferma separata prima che un’app possa eliminare foto o video. Confermando la finestra, gli originali vengono rimossi dalla vista principale della libreria."
+          ],
+          "bullets": [
+            "Opzione A, rimuovere gli originali: scegli questa strada se vuoi togliere del tutto le foto private dalla libreria principale. Per gli elementi già importati, conservati e controllati, vai in Impostazioni → Pulisci originali in Freezon e seleziona quelli da rimuovere. Quando iOS mostra la richiesta di conferma, tocca Elimina.",
+            "Opzione B, conservare gli originali: utile se vuoi una copia crittografata ma ti servono ancora i file per album condivisi o altre app. Lasciali in Foto di Apple. Se vorrai rimuoverli in seguito, usa Impostazioni → Pulisci originali in Freezon e seleziona gli elementi."
+          ]
+        },
+        {
+          "heading": "Passaggio 4: gestisci Eliminati di recente in Foto",
+          "paragraphs": [
+            "Eliminare gli originali tramite Freezon non li cancella subito in modo definitivo dall’iPhone. Foto di Apple gestisce l’eliminazione tramite il sistema:"
+          ],
+          "bullets": [
+            "Quando confermi la rimozione, Foto di Apple sposta gli originali nell’album Eliminati di recente.",
+            "Normalmente gli elementi rimangono in Eliminati di recente fino a 30 giorni, salvo eliminazione manuale anticipata.",
+            "Per rimuoverli subito dal dispositivo, apri Foto di Apple, trova Eliminati di recente in Altro, autenticati e scegli Elimina. Per tutti i dettagli sulle regole del sistema, consulta la guida ufficiale del supporto Apple.",
+            "Eliminare gli originali da Foto di Apple non cancella tutte le eventuali copie già esistenti o condivise."
+          ]
+        },
+        {
+          "heading": "Domande frequenti",
+          "paragraphs": [
+            "Posso importare le foto senza consentire l’accesso all’intera libreria?",
+            "Sì. Freezon supporta l’accesso limitato a Foto: puoi selezionare soltanto le foto e i video da importare, mantenendo riservato il resto della libreria.",
+            "Ho conservato gli originali: come li rimuovo in seguito?",
+            "Apri Freezon e vai in Impostazioni → Pulisci originali. La funzione individua i contenuti importati di cui hai conservato gli originali e avvia la richiesta di eliminazione del sistema Apple.",
+            "Perché Foto di Apple chiede conferma quando rimuovo gli originali?",
+            "Foto di Apple richiede una conferma separata per evitare eliminazioni involontarie: nessun file viene rimosso senza il tuo consenso esplicito."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
     }
   },
   "screenSections": []

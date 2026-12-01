@@ -7,6 +7,9 @@
   const copy = {
     'zh-Hans': ['扫码下载', '定格相册', '定格手持弹幕'],
     'zh-Hant': ['掃碼下載', '定格相簿', '定格手持彈幕'],
+    de: ["Zum Herunterladen scannen", 'Freezon', 'Freezon Banner'],
+    fr: ["Scanner pour télécharger", 'Freezon', 'Freezon Banner'],
+    it: ["Scansiona per scaricare", 'Freezon', 'Freezon Banner'],
     en: ['Scan to download', 'Freezon', 'Freezon Banner'],
     ja: ['QRコードでダウンロード', 'Freezon', 'Freezon Banner'],
     ko: ['QR 코드로 다운로드', 'Freezon', 'Freezon Banner'],

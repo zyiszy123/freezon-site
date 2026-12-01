@@ -345,6 +345,153 @@
         }
       ],
       "captions": []
+    },
+    "de": {
+      "title": "Offline-Fototresor für iPhone und iPad: Private Fotos auf dem Gerät behalten",
+      "deck": "Speichere ausgewählte Fotos, Videos und Live Photos verschlüsselt auf dem Gerät und öffne sie nach dem Import auch ohne Internet.",
+      "download": "Im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Private Fotos auch ohne Internet ansehen? „Freezon“ bewahrt Fotos, Videos und Live Photos verschlüsselt auf deinem iPhone auf, ohne dass du ein Konto brauchst. Importiere die gewünschten Inhalte aus Apple Fotos. Danach sind sie auch offline bereit."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Vom Import zum Flugmodus",
+          "paragraphs": [
+            "Wähle zuerst die Fotos, Videos oder Live Photos aus, die du aus Apple Fotos importieren möchtest. Nicht jedes Original aus Apple Fotos ist bereits auf das Gerät geladen. Warte deshalb bis zum Ende des Imports: Erst erfolgreich importierte Inhalte sind auf dem Gerät verschlüsselt gespeichert und offline zu öffnen. Die Kopien in Apple Fotos bleiben erhalten, solange du ihre Entfernung nicht bestätigst.",
+            "Alltagsalbum und privates Album haben eigene Passwörter. Für häufig angesehene Fotos kannst du im Alltagsalbum zusätzlich Face ID oder Touch ID aktivieren. Das private Album öffnest du immer mit seinem Passwort. Auch im Flugmodus kommst du in beide Alben und kannst bereits importierte Fotos, Videos und Live Photos ansehen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fotos vor der Reise mitnehmen",
+          "paragraphs": [
+            "Im Flugzeug, unterwegs oder im Funkloch bleiben bereits importierte Inhalte griffbereit. Schließe vor der Abreise den Import der Fotos und Videos ab, die du mitnehmen möchtest."
+          ],
+          "bullets": [
+            "Import abschließen: Liegen die Originale in iCloud, bleib mit dem Internet verbunden, bis Freezon den Import beendet hat.",
+            "Fotos mitnehmen: Importierte Inhalte öffnen sich auch im Flugmodus. Funktionen wie Karten, die Internet brauchen, sind wieder verfügbar, sobald du online bist.",
+            "Das passende Album öffnen: Nutze das Passwort des Alltagsalbums, bei Bedarf Face ID oder Touch ID, oder das eigene Passwort des privaten Albums.",
+            "Über die Kopien in Apple Fotos entscheiden: Sobald sich die Importe offline öffnen lassen, kannst du wählen, ob die Originale in Apple Fotos bleiben. Ohne deine Löschbestätigung werden sie nicht entfernt."
+          ]
+        },
+        {
+          "heading": "Was auf dem iPad gilt",
+          "paragraphs": [
+            "Freezon ist auf iPad und iPhone verfügbar und verschlüsselt ausgewählte Medien jeweils auf dem Gerät. Eine Installation ist aber keine gemeinsame Mediathek: Inhalte werden nicht automatisch zwischen den Installationen synchronisiert. Auf dem iPhone importierte Medien bleiben von den auf dem iPad importierten getrennt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Was beim Sichern mit den App-Inhalten passiert",
+          "paragraphs": [
+            "Ein Backup ändert nichts daran, wie deine Medien in der App gespeichert sind. Freezon schreibt eine verschlüsselte Datei in einen von dir gewählten Ordner in „Dateien“, wahlweise auf iCloud Drive. Deine importierten Inhalte bleiben dabei innerhalb der App auf dem Gerät verschlüsselt. Bewahre Backupdatei und passenden Wiederherstellungscode sicher auf; zusammen ermöglichen sie die Wiederherstellung."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "fr": {
+      "title": "Coffre photo hors ligne pour iPhone et iPad : vos photos privées sur votre appareil",
+      "deck": "Conservez des photos, vidéos et Live Photos chiffrées sur votre appareil et consultez-les hors ligne après leur importation.",
+      "download": "Télécharger sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Vous voulez regarder vos photos privées même sans internet ? « Freezon » conserve vos photos, vidéos et Live Photos chiffrées sur votre iPhone, sans inscription. Importez les éléments de votre choix depuis Photos d’Apple : une fois l’importation terminée, ils sont prêts à être ouverts hors ligne."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "De l’importation au mode Avion",
+          "paragraphs": [
+            "Commencez par sélectionner les photos, vidéos ou Live Photos à importer depuis Photos d’Apple. Tous les originaux ne sont pas forcément déjà téléchargés sur votre appareil : attendez donc la fin de l’importation. Seuls les éléments correctement importés sont chiffrés sur l’appareil et accessibles hors ligne. Les copies de Photos d’Apple restent présentes tant que vous ne confirmez pas leur suppression.",
+            "L’album quotidien et l’album privé ont chacun leur mot de passe. Pour les photos que vous consultez souvent, activez Face ID ou Touch ID dans l’album quotidien ; l’album privé s’ouvre toujours avec son mot de passe. Même en mode Avion, vous pouvez accéder aux deux albums et regarder les photos, vidéos et Live Photos déjà importées."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Préparer ses photos avant de partir",
+          "paragraphs": [
+            "En voyage, en avion ou dans une zone sans réseau, les contenus déjà importés restent à portée de main. Avant de partir, terminez l’importation des photos et vidéos que vous souhaitez emporter."
+          ],
+          "bullets": [
+            "Terminez les importations : si les originaux sont sur iCloud, gardez votre appareil connecté jusqu’à la fin de l’importation dans Freezon.",
+            "Emportez vos photos : les contenus importés s’ouvrent même en mode Avion. Les fonctions qui nécessitent internet, comme les cartes, redeviennent disponibles lorsque vous êtes connecté.",
+            "Ouvrez l’album de votre choix : utilisez le mot de passe de l’album quotidien, Face ID ou Touch ID si activé, ou le mot de passe distinct de l’album privé.",
+            "Choisissez quoi faire des copies dans Photos d’Apple : vous pouvez les conserver ou les supprimer. Elles restent en place tant que vous ne confirmez pas leur suppression."
+          ]
+        },
+        {
+          "heading": "Et sur iPad ?",
+          "paragraphs": [
+            "Freezon existe sur iPad comme sur iPhone, avec le même chiffrement local des médias sélectionnés. Une installation ne crée toutefois pas de photothèque partagée : les collections ne se synchronisent pas automatiquement entre installations. Les éléments importés sur votre iPhone restent distincts de ceux de votre iPad."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ce que la sauvegarde change au stockage dans l’app",
+          "paragraphs": [
+            "Créer une sauvegarde ne change pas la façon dont vos médias sont conservés dans l’app. Freezon écrit un fichier chiffré dans le dossier de votre choix dans Fichiers, éventuellement sur iCloud Drive. Les contenus importés restent chiffrés sur l’appareil à l’intérieur de l’app. Gardez le fichier et son code de récupération correspondant en lieu sûr : ils permettent ensemble de restaurer l’album."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "it": {
+      "title": "Album privato offline per iPhone e iPad: conserva le foto sul tuo dispositivo",
+      "deck": "Conserva foto, video e Live Photo crittografati sul dispositivo e guardali offline dopo aver completato l’importazione.",
+      "download": "Scarica su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Vuoi vedere le tue foto private anche senza internet? «Freezon» conserva foto, video e Live Photo crittografati sul tuo iPhone, senza registrazione. Importa gli elementi che scegli da Foto di Apple: una volta completata l’importazione, sono pronti da aprire offline."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Dall’importazione alla modalità Aereo",
+          "paragraphs": [
+            "Per iniziare, seleziona da Foto di Apple le foto, i video o le Live Photo da importare. Non tutti gli originali di Foto sono già scaricati sul dispositivo, quindi attendi la fine dell’importazione: gli elementi vengono crittografati sul dispositivo e si possono aprire offline dopo che l’importazione è riuscita. Le copie in Foto di Apple restano al loro posto finché non ne confermi la rimozione.",
+            "Quotidiano e Privato usano password separate. Puoi tenere le immagini che consulti spesso in Quotidiano e attivare Face ID o Touch ID per aprirlo più rapidamente; per Privato usi sempre la sua password. Anche in modalità Aereo puoi entrare nei due album e vedere foto, video e Live Photo già importati."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Prepara le foto prima di partire",
+          "paragraphs": [
+            "In viaggio, in aereo o dove il segnale non arriva, i contenuti già importati restano a portata di mano. Prima di partire, completa l’importazione delle foto e dei video che vuoi avere con te."
+          ],
+          "bullets": [
+            "Completa le importazioni: se gli originali sono su iCloud, lascia il dispositivo connesso finché Freezon non ha finito di importarli.",
+            "Porta le foto con te: i contenuti importati si aprono anche in modalità Aereo. Le funzioni che richiedono internet, come le mappe, restano disponibili quando torni online.",
+            "Entra nell’album che preferisci: usa la password di Quotidiano, Face ID o Touch ID se attivi, oppure la password separata di Privato.",
+            "Scegli cosa fare con le copie in Foto di Apple: dopo aver aperto i contenuti offline, decidi se conservarle. Rimangono in Foto finché non ne confermi la rimozione."
+          ]
+        },
+        {
+          "heading": "E se usi un iPad?",
+          "paragraphs": [
+            "Freezon è disponibile su iPad oltre che su iPhone e usa la stessa crittografia locale per i contenuti scelti. Ogni installazione ha però una propria raccolta: gli album non vengono sincronizzati automaticamente, quindi ciò che importi sull’iPhone rimane distinto da ciò che importi sull’iPad."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Il backup cambia dove sono conservate le foto?",
+          "paragraphs": [
+            "Creare un backup non cambia il modo in cui sono conservati i contenuti nell’app. Freezon scrive un file crittografato nella cartella scelta tramite File, anche in iCloud Drive se lo desideri; gli elementi importati rimangono crittografati sul dispositivo all’interno dell’app. Conserva al sicuro il file e il relativo codice di recupero: insieme permettono di ripristinare l’album."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
     }
   },
   "screenSections": []

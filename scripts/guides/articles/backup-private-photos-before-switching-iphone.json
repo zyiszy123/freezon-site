@@ -610,6 +610,267 @@
       "captions": [
         "A tela de backup criptografado do Freezon."
       ]
+    },
+    "de": {
+      "title": "Private Fotos sichern und auf ein neues iPhone übertragen",
+      "deck": "Erstelle in Freezon ein verschlüsseltes Backup deiner privaten Fotos und stelle es auf dem neuen iPhone mit deinem Wiederherstellungscode wieder her.",
+      "download": "Im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Du wechselst dein iPhone und möchtest deine privaten Fotos mitnehmen? Erstelle auf dem bisherigen Gerät ein verschlüsseltes Backup in „Freezon“ und bewahre den Wiederherstellungscode des Albums auf. Beim Einrichten auf dem neuen iPhone wählst du diese Datei aus. Deine Fotos und Videos bleiben verschlüsselt, und du entscheidest, wo du das Backup speicherst.",
+            "Mit Freezon nimmst du deine Sammlung auf das neue Gerät mit, ohne sie auf Server des Entwicklers hochzuladen. Das verschlüsselte Backup enthält deine Fotos und Videos in einer Datei, die du am gewünschten Ort speichern kannst."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Zwei Dinge, die du vor dem Wechsel brauchst",
+          "paragraphs": [
+            "Lege vor der Übertragung diese beiden Dinge bereit:",
+            "Wenn du in Freezon sowohl das Alltagsalbum als auch das private Album nutzt, sicherst du sie getrennt. Jedes Album hat seine eigene Backupdatei und den dazugehörigen Wiederherstellungscode."
+          ],
+          "bullets": [
+            "Eine erreichbare Backupdatei (.pvb): Dieses verschlüsselte Archiv enthält deine Fotos und Videos. Speichere es an einem Ort, den das neue Gerät über die App „Dateien“ erreichen kann, etwa in einem Ordner auf iCloud Drive.",
+            "Den passenden Wiederherstellungscode: Zum Entschlüsseln und Wiederherstellen des Archivs brauchst du den Code des zugehörigen Albums. Bewahre ihn sicher in einem Passwortmanager oder als schriftliche Aufzeichnung auf."
+          ]
+        },
+        {
+          "heading": "Das Backup erstellen und speichern",
+          "paragraphs": [
+            "Öffne auf deinem bisherigen iPhone oder iPad Freezon und dann das Album, das du übertragen möchtest. Öffne dort die verschlüsselte Sicherung. Über die Dateiauswahl des Systems wählst du den Speicherort.",
+            "Wähle einen Ordner, den auch das neue Gerät gut erreichen kann, zum Beispiel auf iCloud Drive. Dort ist die .pvb-Datei über „Dateien“ auf deinen Geräten verfügbar. Eine gespeicherte Datei ist aber keine Albumsynchronisierung: iCloud Drive speichert und überträgt die .pvb-Datei; Freezon synchronisiert deine Alben nicht automatisch über die Cloud.",
+            "Bleibe in Freezon, bis die App die fertige Sicherung bestätigt. Lege anschließend den passenden Wiederherstellungscode des Albums bereit. Notiere ihn vollständig und halte ihn für die Einrichtung des neuen Geräts griffbereit."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fotos auf dem neuen iPhone wiederherstellen",
+          "paragraphs": [
+            "Sobald dein neues iPhone bereit ist, gehst du so vor:"
+          ],
+          "bullets": [
+            "Die Datei in „Dateien“ bereitstellen: Öffne „Dateien“ auf dem neuen iPhone und gehe zum gewählten Backupordner, etwa auf iCloud Drive. Die .pvb-Datei muss sichtbar, vollständig heruntergeladen und zugänglich sein.",
+            "Das Album in Freezon einrichten: Öffne Freezon auf dem neuen iPhone und wähle bei der ersten Albumeinrichtung die Wiederherstellung aus einem verschlüsselten Backup.",
+            "Datei auswählen und Code eingeben: Wähle deine .pvb-Datei in der Dateiauswahl und gib den dazugehörigen Wiederherstellungscode vom bisherigen Gerät ein.",
+            "Ein neues Albumpasswort festlegen: Nach der Wiederherstellung legst du auf dem neuen iPhone ein neues Passwort zum täglichen Öffnen dieses Albums fest."
+          ]
+        },
+        {
+          "heading": "Beide Alben getrennt übertragen",
+          "paragraphs": [
+            "Freezon trennt das Alltagsalbum und das private Album voneinander. Wenn du Medien in beiden aufbewahrst, sicherst und überträgst du jedes Album einzeln:",
+            "Dadurch bleiben die Passwörter, geschützten Bereiche und Einstellungen beider Alben voneinander getrennt."
+          ],
+          "bullets": [
+            "Erstelle eine .pvb-Sicherung des Alltagsalbums und bewahre dessen Wiederherstellungscode auf.",
+            "Erstelle eine eigene .pvb-Sicherung des privaten Albums und bewahre dessen separaten Wiederherstellungscode auf.",
+            "Stelle auf dem neuen iPhone jedes Album mit seiner jeweiligen Backupdatei und dem passenden Code wieder her."
+          ]
+        },
+        {
+          "heading": "Vor dem Löschen des alten Geräts kurz nachsehen",
+          "paragraphs": [
+            "Bevor du dein bisheriges Gerät löschst, zurücksetzt oder in Zahlung gibst, sieh auf dem neuen iPhone nach, ob alles angekommen ist:",
+            "Wenn sich deine Fotos und Videos wie erwartet öffnen lassen, kannst du das bisherige Gerät löschen oder außer Betrieb nehmen."
+          ],
+          "bullets": [
+            "Fotos öffnen: Blättere auf dem neuen iPhone durch das wiederhergestellte Album und öffne deine Bilder.",
+            "Neueste Inhalte finden: Achte auch auf die Fotos und Videos, die du kurz vor dem Wechsel hinzugefügt hast.",
+            "Videos ansehen: Öffne auch die Videos, die du auf dein neues iPhone mitnehmen möchtest.",
+            "Beide Alben öffnen: Hast du das Alltagsalbum und das private Album übertragen, sieh in beiden nach deinen Inhalten."
+          ]
+        },
+        {
+          "heading": "Häufige Fragen",
+          "paragraphs": [
+            "Was tun, wenn das neue iPhone die Backupdatei nicht findet?",
+            "Öffne zuerst „Dateien“ direkt auf dem neuen iPhone, bevor du das Album in Freezon einrichtest. Gehe zum gespeicherten Backup, etwa in deinem iCloud-Drive-Ordner, und suche die .pvb-Datei. Zeigt sie ein Wolkensymbol zum Laden, tippe darauf und lade sie auf das Gerät, damit Freezon sie beim Wiederherstellen öffnen kann.",
+            "Kann ich statt des Wiederherstellungscodes mein normales Albumpasswort verwenden?",
+            "Nein. Das normale Albumpasswort dient nur dem täglichen Zugriff auf das jeweilige Gerät und kann ein exportiertes Archiv nicht entschlüsseln. Dafür brauchst du den Wiederherstellungscode, der zur .pvb-Datei gehört. Suche den beim Sichern auf dem alten Gerät aufbewahrten Code und gib ihn bei der Einrichtung ein.",
+            "Was ist, wenn seit dem letzten Backup neue Fotos hinzugekommen sind?",
+            "Aktualisiere das Backup auf dem bisherigen Gerät, bevor du die Einrichtung auf dem neuen iPhone abschließt. Öffne dazu Freezon auf dem alten iPhone, führe die verschlüsselte Sicherung erneut aus und warte auf die Bestätigung, dass sie abgeschlossen ist. Halte den passenden Wiederherstellungscode bereit. Anschließend kannst du die aktualisierte .pvb-Datei auf dem neuen Gerät wiederherstellen."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Die Ansicht für verschlüsselte Backups in Freezon."
+      ]
+    },
+    "fr": {
+      "title": "Sauvegarder et transférer ses photos privées vers un nouvel iPhone",
+      "deck": "Créez une sauvegarde chiffrée dans Freezon, puis restaurez vos photos privées sur votre nouvel iPhone avec le code de récupération correspondant.",
+      "download": "Télécharger sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Vous changez d’iPhone et voulez emporter vos photos privées ? Créez une sauvegarde chiffrée dans « Freezon » sur votre appareil actuel et conservez le code de récupération de l’album. Sur le nouveau téléphone, choisissez ce fichier pendant la configuration. Vos photos et vidéos restent chiffrées, et vous décidez où enregistrer la sauvegarde.",
+            "Avec Freezon, emportez votre collection sur le nouvel appareil sans la confier aux serveurs du développeur. La sauvegarde chiffrée réunit vos photos et vidéos dans un fichier que vous pouvez conserver où vous voulez."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Deux éléments à préparer avant de commencer",
+          "paragraphs": [
+            "Avant de transférer vos photos, préparez ces deux éléments :",
+            "Si vous utilisez l’album quotidien et l’album privé de Freezon, sauvegardez-les séparément. Chaque album possède son propre fichier de sauvegarde et son code de récupération."
+          ],
+          "bullets": [
+            "Un fichier de sauvegarde accessible (.pvb) : cette archive chiffrée contient vos photos et vidéos. Enregistrez-la dans un emplacement accessible au nouvel appareil depuis l’app Fichiers, par exemple un dossier iCloud Drive.",
+            "Le code de récupération correspondant : il est nécessaire pour déverrouiller et restaurer l’archive de cet album. Conservez-le dans un gestionnaire de mots de passe ou dans un document écrit gardé en lieu sûr."
+          ]
+        },
+        {
+          "heading": "Créer et enregistrer la sauvegarde",
+          "paragraphs": [
+            "Sur votre iPhone ou iPad actuel, ouvrez Freezon et entrez dans l’album à transférer. Lancez la sauvegarde chiffrée, puis choisissez où l’enregistrer dans l’app Fichiers.",
+            "Choisissez un dossier facilement accessible depuis votre nouvel appareil, par exemple sur iCloud Drive. Le fichier .pvb sera ainsi disponible sur vos appareils dans Fichiers. Il faut distinguer le stockage du fichier de la synchronisation des albums : iCloud Drive conserve et transfère le fichier .pvb, tandis que Freezon ne synchronise pas automatiquement vos albums dans le cloud.",
+            "Restez dans Freezon jusqu’à ce que l’app confirme la fin de la sauvegarde. Assurez-vous ensuite d’avoir le code de récupération correspondant à cet album. Notez-le intégralement et gardez-le à portée de main pour configurer le nouvel appareil."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Restaurer les photos sur le nouvel iPhone",
+          "paragraphs": [
+            "Une fois votre nouvel iPhone prêt, procédez ainsi :"
+          ],
+          "bullets": [
+            "Rendez le fichier disponible dans Fichiers : sur le nouvel iPhone, ouvrez l’app Fichiers et retrouvez le dossier choisi, par exemple sur iCloud Drive. Le fichier .pvb doit être visible, entièrement téléchargé et accessible.",
+            "Commencez la configuration de l’album dans Freezon : ouvrez Freezon sur le nouvel iPhone et choisissez la restauration depuis une sauvegarde chiffrée pendant la configuration initiale de l’album.",
+            "Sélectionnez le fichier et saisissez le code : choisissez votre sauvegarde .pvb dans le sélecteur de fichiers, puis entrez le code de récupération correspondant, conservé depuis l’ancien appareil.",
+            "Définissez un nouveau mot de passe : une fois le contenu restauré, choisissez sur le nouveau téléphone le mot de passe qui servira à ouvrir cet album au quotidien."
+          ]
+        },
+        {
+          "heading": "Transférer les deux albums séparément",
+          "paragraphs": [
+            "Freezon sépare l’album quotidien de l’album privé pour préserver la confidentialité de chaque espace. Si vous utilisez les deux, effectuez la sauvegarde et la restauration de chacun séparément :",
+            "En traitant chaque album indépendamment, leurs mots de passe, leurs espaces protégés et leurs réglages restent distincts."
+          ],
+          "bullets": [
+            "Créez une sauvegarde .pvb de l’album quotidien et conservez son code de récupération.",
+            "Créez une autre sauvegarde .pvb pour l’album privé et conservez son code de récupération distinct.",
+            "Sur le nouvel iPhone, restaurez chaque album avec son propre fichier et le code correspondant."
+          ]
+        },
+        {
+          "heading": "Avant d’effacer l’ancien appareil",
+          "paragraphs": [
+            "Avant d’effacer, de réinitialiser ou de faire reprendre votre ancien appareil, vérifiez sur le nouvel iPhone que vos médias ont bien été restaurés :",
+            "Une fois vos photos et vidéos accessibles comme prévu, vous pouvez effacer ou mettre de côté l’ancien appareil."
+          ],
+          "bullets": [
+            "Ouvrez vos photos : parcourez l’album restauré sur le nouvel iPhone et retrouvez vos images.",
+            "Retrouvez les ajouts récents : pensez aux photos et vidéos importées juste avant le changement de téléphone.",
+            "Ouvrez aussi vos vidéos : lancez celles que vous souhaitez emporter sur le nouvel iPhone.",
+            "Ouvrez les deux albums : si vous avez transféré l’album quotidien et l’album privé, retrouvez vos contenus dans chacun."
+          ]
+        },
+        {
+          "heading": "Questions fréquentes",
+          "paragraphs": [
+            "Que faire si le nouvel iPhone ne trouve pas le fichier de sauvegarde ?",
+            "Ouvrez directement Fichiers sur le nouvel iPhone avant de configurer Freezon. Retrouvez l’emplacement de sauvegarde, par exemple votre dossier iCloud Drive, et cherchez le fichier .pvb. S’il porte une icône de téléchargement depuis le cloud, touchez-la pour télécharger le fichier sur l’appareil afin que Freezon puisse l’ouvrir pendant la restauration.",
+            "Puis-je restaurer l’album avec son mot de passe habituel plutôt qu’avec le code de récupération ?",
+            "Non. Le mot de passe habituel sert uniquement à ouvrir l’album sur cet appareil et ne permet pas de déchiffrer une archive exportée. La restauration exige le code de récupération correspondant au fichier .pvb. Retrouvez le code conservé lors de la sauvegarde sur l’ancien appareil et saisissez-le pendant la configuration.",
+            "Et si j’ai ajouté des photos depuis ma dernière sauvegarde ?",
+            "Actualisez la sauvegarde sur l’ancien appareil avant de terminer la configuration du nouveau. Ouvrez Freezon sur l’ancien iPhone, relancez la sauvegarde chiffrée, attendez la confirmation de sa fin et préparez le code de récupération correspondant. Vous pourrez alors restaurer le fichier .pvb actualisé sur le nouvel appareil."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "L’écran de sauvegarde chiffrée de Freezon."
+      ]
+    },
+    "it": {
+      "title": "Come trasferire le foto private su un nuovo iPhone con un backup crittografato",
+      "deck": "Per trasferire le foto private su un nuovo iPhone, crea un backup crittografato in Freezon e ripristinalo con il codice di recupero.",
+      "download": "Scarica su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Per trasferire le foto private su un nuovo iPhone, crea un backup crittografato in «Freezon» sul dispositivo attuale e conserva il codice di recupero dell’album. Sul nuovo telefono, scegli il backup durante la configurazione. Foto e video restano crittografati: scegli tu dove salvare il file da portare sul nuovo iPhone.",
+            "Stai per cambiare iPhone? Con Freezon puoi portare con te la tua raccolta senza caricarla sui server dello sviluppatore. Il backup crittografato raccoglie foto e video in un file che puoi salvare dove preferisci."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Le due cose da preparare prima di iniziare",
+          "paragraphs": [
+            "Prima di iniziare il trasferimento, prepara questi due elementi:",
+            "Se in Freezon usi sia l’album Quotidiano sia l’album Privato, gestiscili come due raccolte distinte. Ogni album ha un proprio file di backup e il relativo codice di recupero."
+          ],
+          "bullets": [
+            "Un file di backup accessibile (.pvb): questo archivio crittografato contiene foto e video. Salvalo in una posizione raggiungibile dal nuovo dispositivo tramite l’app File, per esempio una cartella di iCloud Drive.",
+            "Il codice di recupero corrispondente: per aprire e ripristinare l’archivio serve il codice di recupero di quell’album. Conservalo al sicuro in un gestore di password o annotalo in un posto sicuro."
+          ]
+        },
+        {
+          "heading": "Creare e salvare il backup",
+          "paragraphs": [
+            "Sul tuo iPhone o iPad, apri Freezon ed entra nell’album da trasferire. Avvia il backup crittografato e scegli dove salvarlo nell’app File.",
+            "Scegli una cartella facilmente raggiungibile dal nuovo dispositivo, per esempio una cartella dedicata in iCloud Drive. Salvando lì il file .pvb, potrai accedervi dagli altri dispositivi tramite File. Il salvataggio del file e la sincronizzazione dell’album sono due cose diverse: iCloud Drive conserva e trasferisce il file .pvb, mentre Freezon non sincronizza automaticamente gli album nel cloud.",
+            "Resta in Freezon finché l’app non conferma che il backup è completo. Poi assicurati di avere il codice di recupero corrispondente all’album. Annotalo correttamente e tienilo a portata di mano per la configurazione sul nuovo dispositivo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ripristinare le foto sul nuovo iPhone",
+          "paragraphs": [
+            "Quando il nuovo iPhone è pronto, completa il ripristino così:"
+          ],
+          "bullets": [
+            "Controlla il file in File: apri l’app File sul nuovo iPhone e raggiungi la cartella scelta per il backup, per esempio in iCloud Drive. Assicurati che il file .pvb sia visibile, scaricato e accessibile.",
+            "Avvia la configurazione dell’album in Freezon: apri Freezon sul nuovo iPhone. Durante la configurazione iniziale dell’album, scegli il ripristino da un backup crittografato.",
+            "Seleziona il file e inserisci il codice di recupero: scegli il backup .pvb e inserisci il codice di recupero corrispondente, conservato dal vecchio dispositivo.",
+            "Imposta una nuova password per l’album: una volta ripristinati i contenuti, scegli la password con cui aprirai quell’album sul nuovo telefono."
+          ]
+        },
+        {
+          "heading": "Trasferire separatamente i due album",
+          "paragraphs": [
+            "Freezon mantiene separati l’album Quotidiano e quello Privato. Se i tuoi contenuti sono distribuiti tra i due, esegui backup e ripristino per ciascun album:",
+            "Gestire ogni album separatamente mantiene distinti password, contenuti privati e configurazioni."
+          ],
+          "bullets": [
+            "Esporta un backup .pvb e conserva il codice di recupero dell’album Quotidiano.",
+            "Esporta un altro backup .pvb e conserva il diverso codice di recupero dell’album Privato.",
+            "Sul nuovo iPhone, ripristina ogni album usando il suo file e il codice corrispondente."
+          ]
+        },
+        {
+          "heading": "Prima di inizializzare il vecchio dispositivo",
+          "paragraphs": [
+            "Prima di cancellare, inizializzare o dare in permuta il vecchio dispositivo, controlla che i contenuti siano stati ripristinati sul nuovo iPhone:",
+            "Dopo aver verificato che foto e video si aprano normalmente, puoi procedere con l’inizializzazione o la dismissione del vecchio dispositivo."
+          ],
+          "bullets": [
+            "Apri le foto: sfoglia l’album ripristinato sul nuovo iPhone e ritrova le tue immagini.",
+            "Ritrova gli ultimi contenuti: le foto e i video aggiunti più di recente devono essere inclusi nel backup che hai trasferito.",
+            "Apri anche i video: riproduci quelli che vuoi portare con te sul nuovo iPhone.",
+            "Apri entrambi gli album: se hai trasferito Quotidiano e Privato, ritrova i tuoi contenuti in ciascuno dei due."
+          ]
+        },
+        {
+          "heading": "Domande frequenti",
+          "paragraphs": [
+            "Cosa faccio se il nuovo iPhone non trova il file di backup?",
+            "Prima di iniziare la configurazione in Freezon, apri File sul nuovo iPhone. Raggiungi la posizione in cui hai salvato il backup, per esempio la cartella di iCloud Drive, e verifica che il file .pvb sia presente. Se compare l’icona di download dal cloud, toccala per scaricare il file sul dispositivo, così Freezon potrà aprirlo durante il ripristino.",
+            "Posso ripristinare l’album con la password che uso di solito invece del codice di recupero?",
+            "No. La normale password dell’album serve per accedervi su quel dispositivo e non decifra un archivio esportato. Per ripristinare l’album occorre il codice di recupero corrispondente al backup .pvb. Recupera il codice salvato quando hai creato il backup sul vecchio dispositivo e inseriscilo durante la configurazione.",
+            "Cosa faccio se ho aggiunto foto dopo l’ultimo backup?",
+            "Se dopo il backup hai importato nuove foto o video, aggiorna il backup sul vecchio dispositivo prima di completare la configurazione sul nuovo. Apri Freezon sul vecchio iPhone, esegui di nuovo il backup crittografato, attendi la conferma di completamento e conserva il codice di recupero corrispondente. Potrai quindi ripristinare il file .pvb aggiornato sul nuovo dispositivo."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "La schermata del backup crittografato di Freezon."
+      ]
     }
   },
   "screenSections": [

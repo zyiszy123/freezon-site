@@ -332,6 +332,144 @@
         }
       ],
       "captions": []
+    },
+    "de": {
+      "title": "iPhone-Fotos vom gemeinsam genutzten Familien-iPad fernhalten",
+      "deck": "Deaktiviere iCloud-Fotos nur auf dem gemeinsamen iPad oder behalte die Synchronisierung und bewahre ausgewählte Fotos separat auf.",
+      "download": "Im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Eine typische Situation zu Hause: Du gibst deinem Kind das Familien-iPad für Zeichentrickfilme und merkst dann, dass persönliche iPhone-Bilder in der Fotos-App zu sehen sind – von medizinischen Unterlagen bis zu Screenshots mit Geschenkideen. Nutzen beide Geräte denselben Apple Account und ist iCloud-Fotos aktiviert, zeigen sie dieselbe Mediathek. Die Familienfreigabe allein teilt deine persönlichen Fotos nicht automatisch. Sieh deshalb zuerst nach, welcher Account und welche iCloud-Fotos-Einstellung auf dem iPad verwendet werden.",
+            "Du musst iCloud-Fotos dafür nicht überall abschalten. Du kannst die synchronisierte Mediathek nur vom gemeinsamen iPad entfernen oder die Synchronisierung beibehalten und lediglich ausgewählte Fotos separat aufbewahren."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Weg 1: Fotosynchronisierung auf dem gemeinsamen iPad ausschalten",
+          "paragraphs": [
+            "Wenn das gemeinsame iPad deine persönliche Mediathek nicht braucht, schaltest du die Fotosynchronisierung am einfachsten nur dort aus. Dein iPhone kann weiter normal mit iCloud synchronisieren, während die synchronisierten Kopien vom Familien-Tablet verschwinden.",
+            "1. Öffne auf dem gemeinsamen iPad „Einstellungen“ und tippe auf [dein Name].",
+            "2. Tippe auf „iCloud“ und dann auf „Fotos“.",
+            "3. Deaktiviere „Dieses iPad synchronisieren“.",
+            "4. Wenn du gefragt wirst, wähle „Vom iPad entfernen“, um die synchronisierten Cloudfotos vom Tablet zu entfernen.",
+            "Ändere das nur auf dem iPad. Lass iCloud-Fotos für deinen Account und dein iPhone eingeschaltet.",
+            "Mit „Vom iPad entfernen“ löschst du die synchronisierten Cloudfotos vom Tablet. Kopien, die du außerhalb von Apple Fotos separat gespeichert hast, bleiben erhalten. Die offiziellen Schritte findest du bei Apple unter [iCloud-Fotos einrichten und verwenden](https://support.apple.com/en-us/guide/icloud/mm08b49040b5/icloud) und [iCloud-Fotos deaktivieren](https://support.apple.com/en-us/102179)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Weg 2: Bestimmte Fotos privat halten und weiter synchronisieren",
+          "paragraphs": [
+            "Sollen auf dem Familien-iPad weiterhin geteilte Alben und Urlaubsfotos erscheinen, ist das vollständige Abschalten womöglich unpraktisch. Das integrierte Album „Ausgeblendet“ ist kein separater Tresor: Ausgeblendete Fotos bleiben in der Mediathek, die iCloud-Fotos synchronisiert.",
+            "Um einzelne Bilder, etwa einen Screenshot mit einer Geschenkidee oder einen persönlichen Beleg, vom gemeinsamen iPad fernzuhalten, kannst du sie in „Freezon“ aufbewahren. Freezon importiert ausgewählte Fotos und Videos, verschlüsselt sie lokal auf deinem iPhone und funktioniert offline, ohne Werbung und ohne automatische Synchronisierung zwischen Geräten.",
+            "So gehst du vor:",
+            "1. In Freezon importieren: Öffne Freezon auf deinem iPhone und importiere die Fotos, die du schützen möchtest.",
+            "2. Fotos in Freezon öffnen: Sieh dir die importierten Fotos und Videos in deinem Album an.",
+            "3. Bei Bedarf ein Backup anlegen: Hast du keine weitere Kopie, erstelle in Freezon über „Dateien“ eine verschlüsselte Sicherung. Sie kann auf iCloud Drive liegen und bleibt eine eigenständige verschlüsselte Datei, getrennt von iCloud-Fotos.",
+            "4. Originale aus Apple Fotos entfernen: Lösche die Originale auf dem iPhone aus Apple Fotos und bestätige die Systemabfrage.",
+            "5. Nach der Synchronisierung auf dem iPad nachsehen: Sobald iCloud über das Netzwerk synchronisiert hat, sieh nach, ob die Fotos aus der Mediathek des iPads verschwunden sind.",
+            "Gelöschte Inhalte bleiben in Apple Fotos bis zu 30 Tage im Album „Zuletzt gelöscht“, bevor sie endgültig entfernt werden. Sollen sie auf dem gemeinsamen iPad sofort nicht mehr zugänglich sein, entferne dort gezielt diese Inhalte aus „Zuletzt gelöscht“. Du brauchst dafür nicht das ganze Album zu leeren.",
+            "Die einzelnen Übertragungsschritte erklärt unser Leitfaden [Private Fotos aus Apple Fotos übertragen](https://freezonapp.com/guides/de/move-photos-out-of-apple-photos/).",
+            "Du möchtest ein paar Fotos auf deinem iPhone behalten, ohne sie in der Familienmediathek zu zeigen? Probiere Freezon aus."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "fr": {
+      "title": "Empêcher ses photos iPhone d’apparaître sur l’iPad familial partagé",
+      "deck": "Désactivez Photos iCloud sur l’iPad partagé, ou gardez la synchronisation et rangez certaines photos de l’iPhone à part.",
+      "download": "Télécharger sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Une scène familière : vous prêtez l’iPad familial à votre enfant pour regarder des dessins animés, puis vous réalisez que vos photos personnelles de l’iPhone apparaissent dans Photos, qu’il s’agisse de documents médicaux ou de captures d’idées cadeaux. Si les deux appareils utilisent le même compte Apple avec Photos iCloud activé, ils affichent la même photothèque. Le partage familial ne partage pas automatiquement vos photos personnelles : commencez par vérifier le compte et les réglages Photos iCloud de l’iPad.",
+            "Inutile de désactiver Photos iCloud partout. Vous pouvez retirer la photothèque synchronisée de ce seul iPad ou conserver la synchronisation et mettre uniquement certaines photos à part."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Option 1 : désactiver la synchronisation des photos sur l’iPad partagé",
+          "paragraphs": [
+            "Si l’iPad partagé n’a pas besoin de votre photothèque personnelle, le plus simple est de couper la synchronisation sur cet appareil. Votre iPhone continue à se synchroniser normalement avec iCloud, tandis que les copies synchronisées peuvent être retirées de la tablette familiale.",
+            "1. Sur l’iPad partagé, ouvrez Réglages et touchez [votre nom].",
+            "2. Touchez iCloud, puis Photos.",
+            "3. Désactivez « Synchroniser cet iPad ».",
+            "4. Si l’option vous est proposée, choisissez « Supprimer de l’iPad » pour retirer de la tablette les photos synchronisées depuis le cloud.",
+            "Faites cette modification uniquement sur l’iPad. Laissez Photos iCloud activé pour votre compte et sur votre iPhone.",
+            "« Supprimer de l’iPad » retire les photos synchronisées de la tablette, mais laisse les copies enregistrées séparément en dehors de Photos d’Apple. Consultez les instructions officielles d’Apple pour [configurer et utiliser Photos iCloud](https://support.apple.com/en-us/guide/icloud/mm08b49040b5/icloud) et [désactiver Photos iCloud](https://support.apple.com/en-us/102179)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Option 2 : garder la synchronisation et protéger certaines photos",
+          "paragraphs": [
+            "Si vous souhaitez garder les albums partagés et les photos de vacances sur l’iPad familial, couper toute la synchronisation n’est pas forcément pratique. L’album Masquées d’Apple n’est pas un coffre séparé : masquer une photo ne la retire pas de la photothèque synchronisée par Photos iCloud.",
+            "Pour éviter que certaines images, comme une capture d’idée cadeau ou un reçu personnel, apparaissent sur l’iPad partagé, vous pouvez les conserver dans « Freezon ». L’app importe les photos et vidéos sélectionnées, les chiffre localement sur votre iPhone et fonctionne hors ligne, sans publicité ni synchronisation automatique entre appareils.",
+            "Voici la marche à suivre :",
+            "1. Importez les photos dans Freezon : ouvrez Freezon sur votre iPhone et importez les images à protéger.",
+            "2. Retrouvez vos photos dans Freezon : ouvrez votre album et parcourez les photos et vidéos importées.",
+            "3. Créez une sauvegarde si nécessaire : si vous n’avez aucune autre copie, créez une sauvegarde chiffrée dans Freezon via Fichiers. Vous pouvez l’enregistrer sur iCloud Drive : elle reste un fichier chiffré indépendant, entièrement distinct de Photos iCloud.",
+            "4. Supprimez les originaux dans Photos d’Apple : effacez les originaux sur l’iPhone et confirmez la demande du système.",
+            "5. Regardez l’iPad après la synchronisation : une fois iCloud synchronisé via le réseau, vérifiez que les photos ne sont plus dans sa photothèque.",
+            "Quand vous supprimez un élément dans Photos d’Apple, iOS le conserve jusqu’à 30 jours dans Suppressions récentes avant son effacement définitif. Pour le retirer immédiatement de l’iPad partagé, supprimez uniquement les éléments concernés de cet album, sans devoir le vider entièrement.",
+            "Pour les étapes détaillées, consultez notre guide [Déplacer des photos privées hors de Photos d’Apple](https://freezonapp.com/guides/fr/move-photos-out-of-apple-photos/).",
+            "Vous voulez garder quelques photos sur votre iPhone sans les montrer dans la photothèque familiale ? Essayez Freezon."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "it": {
+      "title": "Come evitare che le foto dell’iPhone compaiano sull’iPad di famiglia",
+      "deck": "Disattiva Foto di iCloud sull’iPad condiviso, oppure mantieni la sincronizzazione e conserva separatamente alcune foto dell’iPhone.",
+      "download": "Visualizza su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "È una scena familiare: passi l’iPad a tuo figlio per guardare i cartoni, poi ti accorgi che in Foto compaiono anche immagini personali dell’iPhone, dai documenti medici agli screenshot delle idee regalo. Se i due dispositivi usano lo stesso Apple Account e hanno Foto di iCloud attivo, mostrano la stessa libreria. Far parte di un gruppo In famiglia non condivide automaticamente le foto personali: controlla prima l’account e le impostazioni di Foto di iCloud sull’iPad.",
+            "Non serve disattivare Foto di iCloud ovunque. Puoi togliere la libreria sincronizzata soltanto dall’iPad condiviso, oppure continuare a sincronizzare e conservare a parte soltanto alcune foto personali."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Soluzione 1: disattiva la sincronizzazione delle foto sull’iPad condiviso",
+          "paragraphs": [
+            "Se l’iPad di famiglia non ha bisogno della tua libreria personale, la soluzione più semplice è interrompere la sincronizzazione su quel dispositivo. L’iPhone continuerà a sincronizzarsi normalmente con iCloud, mentre potrai togliere le copie sincronizzate dal tablet.",
+            "1. Sull’iPad condiviso, apri Impostazioni e tocca il tuo nome.",
+            "2. Tocca iCloud, poi Foto.",
+            "3. Disattiva Sincronizza questo iPad.",
+            "4. Se richiesto, scegli Rimuovi da iPad per togliere dal tablet le foto sincronizzate dal cloud.",
+            "Esegui questa modifica soltanto sull’iPad. Lascia Foto di iCloud attivo sul tuo account e sull’iPhone.",
+            "Rimuovi da iPad cancella dal tablet le foto sincronizzate dal cloud; le copie salvate separatamente fuori da Foto di Apple restano al loro posto. Per le istruzioni ufficiali, consulta le guide Apple su come [Configurare e usare Foto di iCloud](https://support.apple.com/en-us/guide/icloud/mm08b49040b5/icloud) e [Disattivare Foto di iCloud](https://support.apple.com/en-us/102179)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Soluzione 2: tieni private alcune foto senza interrompere la sincronizzazione",
+          "paragraphs": [
+            "Se vuoi continuare a vedere album condivisi e foto delle vacanze sull’iPad di famiglia, disattivare tutta la sincronizzazione può essere scomodo. L’album Nascosti integrato di Apple non è un archivio separato: nascondere le foto non le toglie dalla libreria sincronizzata da Foto di iCloud.",
+            "Per evitare che alcune immagini, come lo screenshot di un regalo o una ricevuta personale, compaiano sull’iPad condiviso, puoi conservarle in «Freezon». L’app importa le foto e i video scelti, li crittografa localmente sull’iPhone e funziona offline, senza pubblicità né sincronizzazione automatica tra dispositivi.",
+            "Ecco come procedere:",
+            "1. Importa le foto in Freezon: apri Freezon sull’iPhone e importa gli elementi che vuoi proteggere.",
+            "2. Ritrova le foto in Freezon: apri l’album e sfoglia le foto e i video che hai importato.",
+            "3. Crea un backup facoltativo: se non hai altre copie, crea un backup crittografato in Freezon tramite File. Puoi salvarlo anche su iCloud Drive: rimane un file crittografato indipendente, completamente separato da Foto di iCloud.",
+            "4. Elimina gli originali da Foto di Apple: rimuovili dall’iPhone e conferma la richiesta di eliminazione del sistema.",
+            "5. Controlla l’iPad dopo la sincronizzazione: una volta completata la sincronizzazione tramite internet, verifica che le foto non compaiano più nella libreria dell’iPad.",
+            "Quando elimini un elemento da Foto di Apple, iOS lo conserva in Eliminati di recente fino a 30 giorni prima di cancellarlo definitivamente. Se vuoi rimuoverlo subito dall’iPad condiviso, apri Eliminati di recente ed elimina quegli elementi specifici: non serve svuotare tutto l’album.",
+            "Per tutti i passaggi, leggi la guida su come [Spostare le foto private da Foto di Apple](https://freezonapp.com/guides/move-photos-out-of-apple-photos/).",
+            "Vuoi tenere alcune foto sull’iPhone fuori dalla libreria di famiglia? Prova Freezon."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
     }
   },
   "screenSections": []

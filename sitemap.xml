@@ -3,6 +3,9 @@
   <url><loc>https://freezonapp.com/</loc><lastmod>2026-10-27</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://freezonapp.com/?lang=zh-Hant</loc><lastmod>2026-10-27</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://freezonapp.com/en/</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://freezonapp.com/de/</loc></url>
+  <url><loc>https://freezonapp.com/fr/</loc></url>
+  <url><loc>https://freezonapp.com/it/</loc></url>
   <url><loc>https://freezonapp.com/?lang=ja</loc><lastmod>2026-10-27</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://freezonapp.com/freezon-banner/</loc><lastmod>2026-10-28</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://freezonapp.com/freezon-banner/?lang=zh-Hant</loc><lastmod>2026-10-28</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -51,6 +54,12 @@
   <url><loc>https://freezonapp.com/guides/es-419/iphone-hidden-album-vs-photo-vault/</loc></url>
   <url><loc>https://freezonapp.com/guides/pt-BR/</loc></url>
   <url><loc>https://freezonapp.com/guides/pt-BR/iphone-hidden-album-vs-photo-vault/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/iphone-hidden-album-vs-photo-vault/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/iphone-hidden-album-vs-photo-vault/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/iphone-hidden-album-vs-photo-vault/</loc></url>
 <!-- localized-guides:end -->
 <!-- article-bundles:start -->
   <url><loc>https://freezonapp.com/guides/backup-private-photos-before-switching-iphone/</loc></url>
@@ -60,6 +69,9 @@
   <url><loc>https://freezonapp.com/guides/ko/backup-private-photos-before-switching-iphone/</loc></url>
   <url><loc>https://freezonapp.com/guides/es-419/backup-private-photos-before-switching-iphone/</loc></url>
   <url><loc>https://freezonapp.com/guides/pt-BR/backup-private-photos-before-switching-iphone/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/backup-private-photos-before-switching-iphone/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/backup-private-photos-before-switching-iphone/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/backup-private-photos-before-switching-iphone/</loc></url>
   <url><loc>https://freezonapp.com/guides/choose-private-photo-vault-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hans/choose-private-photo-vault-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hant/choose-private-photo-vault-iphone-ipad/</loc></url>
@@ -67,6 +79,9 @@
   <url><loc>https://freezonapp.com/guides/ko/choose-private-photo-vault-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/es-419/choose-private-photo-vault-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/pt-BR/choose-private-photo-vault-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/choose-private-photo-vault-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/choose-private-photo-vault-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/choose-private-photo-vault-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/concert-sign-message-ideas/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hans/concert-sign-message-ideas/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hant/concert-sign-message-ideas/</loc></url>
@@ -95,6 +110,9 @@
   <url><loc>https://freezonapp.com/guides/ko/forgot-freezon-album-password/</loc></url>
   <url><loc>https://freezonapp.com/guides/es-419/forgot-freezon-album-password/</loc></url>
   <url><loc>https://freezonapp.com/guides/pt-BR/forgot-freezon-album-password/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/forgot-freezon-album-password/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/forgot-freezon-album-password/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/forgot-freezon-album-password/</loc></url>
   <url><loc>https://freezonapp.com/guides/hide-videos-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hans/hide-videos-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hant/hide-videos-iphone-ipad/</loc></url>
@@ -102,6 +120,9 @@
   <url><loc>https://freezonapp.com/guides/ko/hide-videos-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/es-419/hide-videos-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/pt-BR/hide-videos-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/hide-videos-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/hide-videos-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/hide-videos-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/ipad-full-screen-led-sign/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hans/ipad-full-screen-led-sign/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hant/ipad-full-screen-led-sign/</loc></url>
@@ -130,6 +151,9 @@
   <url><loc>https://freezonapp.com/guides/ko/iphone-hidden-album-not-showing/</loc></url>
   <url><loc>https://freezonapp.com/guides/es-419/iphone-hidden-album-not-showing/</loc></url>
   <url><loc>https://freezonapp.com/guides/pt-BR/iphone-hidden-album-not-showing/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/iphone-hidden-album-not-showing/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/iphone-hidden-album-not-showing/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/iphone-hidden-album-not-showing/</loc></url>
   <url><loc>https://freezonapp.com/guides/move-photos-out-of-apple-photos/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hans/move-photos-out-of-apple-photos/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hant/move-photos-out-of-apple-photos/</loc></url>
@@ -137,6 +161,9 @@
   <url><loc>https://freezonapp.com/guides/ko/move-photos-out-of-apple-photos/</loc></url>
   <url><loc>https://freezonapp.com/guides/es-419/move-photos-out-of-apple-photos/</loc></url>
   <url><loc>https://freezonapp.com/guides/pt-BR/move-photos-out-of-apple-photos/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/move-photos-out-of-apple-photos/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/move-photos-out-of-apple-photos/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/move-photos-out-of-apple-photos/</loc></url>
   <url><loc>https://freezonapp.com/guides/offline-photo-vault-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hans/offline-photo-vault-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hant/offline-photo-vault-iphone-ipad/</loc></url>
@@ -144,6 +171,9 @@
   <url><loc>https://freezonapp.com/guides/ko/offline-photo-vault-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/es-419/offline-photo-vault-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/pt-BR/offline-photo-vault-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/offline-photo-vault-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/offline-photo-vault-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/offline-photo-vault-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/private-iphone-photos-shared-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hans/private-iphone-photos-shared-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hant/private-iphone-photos-shared-ipad/</loc></url>
@@ -151,6 +181,9 @@
   <url><loc>https://freezonapp.com/guides/ko/private-iphone-photos-shared-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/es-419/private-iphone-photos-shared-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/pt-BR/private-iphone-photos-shared-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/private-iphone-photos-shared-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/private-iphone-photos-shared-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/private-iphone-photos-shared-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/separate-password-for-iphone-photos/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hans/separate-password-for-iphone-photos/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hant/separate-password-for-iphone-photos/</loc></url>
@@ -158,6 +191,9 @@
   <url><loc>https://freezonapp.com/guides/ko/separate-password-for-iphone-photos/</loc></url>
   <url><loc>https://freezonapp.com/guides/es-419/separate-password-for-iphone-photos/</loc></url>
   <url><loc>https://freezonapp.com/guides/pt-BR/separate-password-for-iphone-photos/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/separate-password-for-iphone-photos/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/separate-password-for-iphone-photos/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/separate-password-for-iphone-photos/</loc></url>
   <url><loc>https://freezonapp.com/guides/share-led-banner-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hans/share-led-banner-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hant/share-led-banner-iphone-ipad/</loc></url>

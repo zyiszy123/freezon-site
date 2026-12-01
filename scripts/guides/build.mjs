@@ -1,7 +1,7 @@
 import { accessSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
-import { englishScreenshotNotes, guideActionLabels, guidePagerLabels, locales } from './locales.mjs';
+import { englishScreenshotNotes, guideActionLabels, guideLanguages, guidePagerLabels, locales, vaultOnlyLanguages } from './locales.mjs';
 import { article } from './photo-vault.mjs';
 import { appStoreURL, guideBundles, productLanguage, products, productURL } from './bundles.mjs';
 
@@ -12,13 +12,13 @@ const flagship = {
   title: 'iPhone Hidden Album vs. Photo Vault: Which One Do You Actually Need?',
   deck: 'Compare how Apple Photos and Freezon unlock, store, and back up your photos.',
 };
-const languages = Object.keys(locales);
+const languages = guideLanguages('vault');
 const guidePath = (lang, topic = '') => `/guides/${lang === 'en' ? '' : `${lang}/`}${topic ? `${topic}/` : ''}`;
 const html = (value) => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[c]);
-const alternates = (topic) => [...languages, 'x-default'].map(lang =>
+const alternates = (topic, product = 'vault') => [...guideLanguages(product), 'x-default'].map(lang =>
   `<link rel="alternate" hreflang="${lang}" href="${origin}${guidePath(lang === 'x-default' ? 'en' : lang, topic)}">`).join('\n  ');
-const languageNav = (current, topic) => `<nav class="guide-languages" aria-label="${html(locales[current][9])}">
-  ${languages.map(lang => `<a href="${guidePath(lang, topic)}" lang="${lang}" hreflang="${lang}"${current === lang ? ' aria-current="page"' : ''}>${html(locales[lang][0])}</a>`).join('\n  ')}
+const languageNav = (current, topic, product = 'vault') => `<nav class="guide-languages" aria-label="${html(locales[current][9])}">
+  ${guideLanguages(product).map(lang => `<a href="${guidePath(lang, topic)}" lang="${lang}" hreflang="${lang}"${current === lang ? ' aria-current="page"' : ''}>${html(locales[lang][0])}</a>`).join('\n  ')}
 </nav>`;
 const p = (value) => `<p>${html(value)}</p>`;
 function guideParagraph(value) {
@@ -83,7 +83,8 @@ const coverMeta = cover => cover ? `<meta property="og:image" content="${origin}
 const coverImage = (cover, thumbnail = false) => cover
   ? `<img${thumbnail ? ' loading="lazy"' : ' class="guide-cover"'} src="${cover}" width="1200" height="630" decoding="async" alt="">`
   : '';
-const appleSupport = { 'zh-Hans': 'zh-cn', 'zh-Hant': 'zh-tw', ja: 'ja-jp', ko: 'ko-kr', 'es-419': 'es-lamr', 'pt-BR': 'pt-br' };
+const appleSupport = { 'zh-Hans': 'zh-cn', 'zh-Hant': 'zh-tw', ja: 'ja-jp', ko: 'ko-kr', 'es-419': 'es-lamr', 'pt-BR': 'pt-br', de: 'de-de', fr: 'fr-fr', it: 'it-it' };
+const screenshotNote = lang => `<p class="guide-screenshot-note">${html(englishScreenshotNotes[lang])}</p>`;
 
 function write(path, contents) {
   const file = resolve(root, path.replace(/^\//, ''));
@@ -105,7 +106,7 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   const [ , , guides, , , , support, privacy, skip ] = locales[lang];
   const canonical = origin + guidePath(lang, topic);
   const { icon, key } = products[product];
-  const productLang = productLanguage(lang, product);
+  const productLang = vaultOnlyLanguages.includes(lang) ? 'en' : productLanguage(lang, product);
   const cover = guideCover(topic);
   return `<!doctype html>
 <html lang="${lang}">
@@ -115,7 +116,7 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   <title>${html(title)}${topic ? ' | Freezon' : ''}</title>
   <meta name="description" content="${html(description)}">
   <link rel="canonical" href="${canonical}">
-  ${alternates(topic)}
+  ${alternates(topic, product)}
   <meta property="og:type" content="${topic ? 'article' : 'website'}">
   <meta property="og:site_name" content="Freezon">
   <meta property="og:title" content="${html(title)}">
@@ -153,13 +154,13 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
 `.replace(/^[ \t]+$/gm, '');
 }
 
-function heading(title, description, lang, topic) {
+function heading(title, description, lang, topic, product = 'vault') {
   return `<header class="guide-header"><h1>${html(title)}</h1><p class="guide-deck">${html(description)}</p>
-    ${languageNav(lang, topic)}</header>`;
+    ${languageNav(lang, topic, product)}</header>`;
 }
 
 function figure(lang, screen, caption, product = 'vault', topic, screenLocale) {
-  const imageLang = screenLocale ?? lang;
+  const imageLang = screenLocale ?? (vaultOnlyLanguages.includes(lang) ? 'en' : lang);
   const articleImage = topic && [imageLang, productLanguage(imageLang, product)]
     .map(mediaLang => `/guides/media/${topic}/${mediaLang}/${screen}.webp`)
     .find(url => existsSync(resolve(root, url.slice(1))));
@@ -216,7 +217,7 @@ function localizedArticle(lang, data) {
       <p><a href="https://support.apple.com/${appleSupport[lang]}/104987">${html(appleSource)}</a></p>
     </section>
     <section><h2>${html(situation2)}</h2>${p(vault)}<ul><li>${html(daily)}</li><li>${html(privateAlbum)}</li></ul>
-      ${figure(lang, 'unlock', unlockCaption)}
+      ${vaultOnlyLanguages.includes(lang) ? `${screenshotNote(lang)}\n      ` : ''}${figure(lang, 'unlock', unlockCaption)}
     </section>
     <section><h2>${html(originals)}</h2><p><strong>${html(originalLead)}</strong></p>${p(originalCopy)}</section>
     <section><h2>${html(backups)}</h2>${p(backupCopy)}
@@ -265,21 +266,21 @@ function guidePager(lang, topic, product) {
     </nav>` : '';
 }
 
-const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLocale, screenSections, content }) => languages.map(lang => {
+const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLocale, screenSections, content }) => guideLanguages(product).map(lang => {
   const { title, deck, sections, download, captions } = content[lang];
   const hasComparison = sections.some(section => section.comparison);
   const images = new Map(screenSections.map((section, i) => [section, figure(lang, screens[i], captions[i], product, topic, screenLocale)]));
-  const firstScreenshot = screenLocale === 'en' ? Math.min(...screenSections) : -1;
+  const firstScreenshot = screenLocale === 'en' || vaultOnlyLanguages.includes(lang) ? Math.min(...screenSections) : -1;
   const pager = guidePager(lang, topic, product);
   const cover = coverImage(guideCover(topic));
   const body = `<article class="guide-article">
-    ${heading(title, deck, lang, topic)}${hasComparison ? '' : `\n    ${cover}`}
+    ${heading(title, deck, lang, topic, product)}${hasComparison ? '' : `\n    ${cover}`}
     ${sections.map(({ heading: title, paragraphs, bullets, comparison, pricing }, i) => `${pricing ? `${guidePricing(pricing, comparison.columns.slice(1), `pricing-${i}`, paragraphs)}
     ` : ''}<section>
       ${title ? `<h2${comparison ? ` id="comparison-${i}"` : ''}>${html(title)}</h2>` : ''}${comparison ? `\n      ${guideComparison(comparison, `comparison-${i}`)}` : ''}
       ${pricing ? '' : paragraphs.map(guideParagraph).join('\n      ')}
       ${bullets.length ? `<ul>${bullets.map(item => `<li>${html(item)}</li>`).join('')}</ul>` : ''}
-      ${i === firstScreenshot ? `<p class="guide-screenshot-note">${html(englishScreenshotNotes[lang])}</p>\n      ` : ''}${images.get(i) ?? ''}
+      ${i === firstScreenshot ? `${screenshotNote(lang)}\n      ` : ''}${images.get(i) ?? ''}
     </section>${hasComparison && i === 0 && cover ? `\n    ${cover}` : ''}`).join('\n    ')}
     <div class="guide-download">${downloadActions(lang, download, appStoreURL(topic, product, lang), product)}</div>${pager ? `\n    ${pager}` : ''}
   </article>${sections.some(section => section.pricing) ? '\n    <script defer src="/assets/guide-price-picker.js?v=20261127-1"></script>' : ''}`;
@@ -295,6 +296,7 @@ function guideCard(lang, topic, { title, deck }) {
 
 function bundleCards(lang, product) {
   return bundlesByProduct[product]
+    .filter(({content}) => Object.hasOwn(content, lang))
     .map(({ slug: topic, content }) => guideCard(lang, topic, content[lang])).join('\n');
 }
 
@@ -336,5 +338,5 @@ replaceRegion(`guides/${slug}/index.html`, 'guide-download-actions', downloadAct
 replaceRegion(`guides/${slug}/index.html`, 'guide-related-links', guidePager('en', slug, 'vault'));
 replaceRegion('sitemap.xml', 'localized-guides', languages.filter(lang => lang !== 'en').flatMap(lang =>
   ['', slug].map(topic => `  <url><loc>${origin}${guidePath(lang, topic)}</loc></url>`)).join('\n'));
-replaceRegion('sitemap.xml', 'article-bundles', bundles.flatMap(({ slug: topic }) => languages.map(lang =>
+replaceRegion('sitemap.xml', 'article-bundles', bundles.flatMap(({ slug: topic, product }) => guideLanguages(product).map(lang =>
   `  <url><loc>${origin}${guidePath(lang, topic)}</loc></url>`)).join('\n'));

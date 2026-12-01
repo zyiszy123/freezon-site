@@ -186,4 +186,97 @@ Se quiser colocar essa segunda trava nas fotos, experimente o Freezon no iPhone 
 Ver o Freezon na App Store
 Veja como ocultar fotos no guia da Apple
 `,
+  de: `
+Album „Ausgeblendet“ oder Fototresor auf dem iPhone: Was passt zu dir?
+Wann reicht Apples ausgeblendetes Album, und wann lohnt sich ein eigenes Passwort für deine Fotos?
+Wenn du nur die Fotomediathek aufräumen oder persönliche Bilder aus der normalen Rasteransicht nehmen möchtest, reicht Apples Album „Ausgeblendet“. Willst du deine Fotos mit einem eigenen Passwort schützen, damit auch jemand mit deinem Gerätecode sie nicht öffnen kann, ist eine separate Fototresor-App die bessere Wahl.
+Stell dir vor, du gibst dein entsperrtes iPhone einem Freund, um Partyfotos zu zeigen, oder einem Kollegen, damit er ein Dokument ansieht. Das allein öffnet das Album „Ausgeblendet“ nicht. Entscheidend ist, ob die andere Person auch deinen Gerätecode kennt: Damit lässt sich das ausgeblendete Album öffnen. Ein Fototresor mit eigenem Passwort hält sensible Bilder auch dann verschlossen, wenn du dein Handy weitergibst.
+Entsperren, Speichern und Sichern im Überblick
+Vergleich|Album „Ausgeblendet“ in Apple Fotos|„Freezon“
+Entsperren|Face ID, Touch ID oder Gerätecode|Eigenes Albumpasswort; Biometrie optional für das Alltagsalbum
+Speichern|Bleibt als ausgeblendet markiert in der Systemmediathek|Ausgewählte Inhalte lokal verschlüsselt, ohne Konto
+Backup|Synchronisierung bei aktiviertem iCloud-Fotos mit demselben Apple Account|Verschlüsseltes Backup in „Dateien“ oder iCloud Drive; Wiederherstellung per Code
+Situation 1: Das Handy Freunden oder Familie leihen
+Seit iOS 16 sperrt Apple das ausgeblendete Album standardmäßig mit Face ID oder Touch ID. Wenn du dein bereits entsperrtes iPhone jemandem gibst, wird dieses Album nicht automatisch mit entsperrt. Soll nur beim beiläufigen Blättern nichts Privates auftauchen, reicht das oft aus.
+Kennt die Person auch deinen Gerätecode, sieht es anders aus. Wenn das System eine Codeeingabe erlaubt, lässt sich das ausgeblendete Album damit öffnen. Es blendet Fotos aus, bietet aber kein eigenes Passwort unabhängig vom Sperrcode.
+Situation 2: Ein eigenes Passwort für private Fotos
+„Freezon“ unterstützt iPhone und iPad. Ausgewählte Fotos, Videos und Live Photos werden beim Import auf dem Gerät verschlüsselt gespeichert, ohne Kontoregistrierung. Du kannst zwei Bereiche passend zu deinen Inhalten nutzen:
+Alltagsalbum: Für häufig angesehene Fotos. Auf Wunsch mit Face ID oder Touch ID schnell entsperren.
+Privates Album: Mit einem selbst gewählten, separaten Passwort. Der iPhone-Gerätecode öffnet dieses Album nicht.
+Der Sperrbildschirm von Freezon. Das eingegebene Passwort öffnet das jeweils zugehörige Album.
+Über die Originale in Apple Fotos entscheiden
+Der Import speichert zunächst verschlüsselte Kopien. Ob die Originale entfernt werden, bestätigst du selbst.
+Nach dem Import kannst du Freezon das Entfernen der geprüften Originale beim System anfordern lassen oder sie behalten. iOS erlaubt Drittanbieter-Apps keine heimliche Löschung aus Fotos und bittet dich deshalb um Bestätigung. Für eine sofortige endgültige Entfernung musst du die Originale auch aus „Zuletzt gelöscht“ in Apple Fotos entfernen.
+Welche Sicherung passt zu dir?
+Apple Fotos synchronisiert die Mediathek zwischen Geräten mit aktiviertem iCloud-Fotos. In Freezon wählst du den Ort deiner verschlüsselten Sicherung selbst, etwa einen Ordner in „Dateien“ oder auf iCloud Drive. Auf einem neuen iPhone oder iPad stellst du die Inhalte mit dem Backup und dem passenden Wiederherstellungscode wieder her. Freezon synchronisiert Alben nicht automatisch zwischen Geräten; ob Backupdateien synchronisiert werden, hängt vom gewählten Speicherdienst ab.
+Freezon auf dem iPhone: verschlüsseltes Backup
+Was solltest du wählen?
+Wenn du nur einige Fotos aus der normalen Ansicht ausblenden möchtest und nur du den Gerätecode kennst, nutze Apples ausgeblendetes Album.
+Wenn auch andere deinen Gerätecode kennen oder du Fotos mit eigenem Passwort und verschlüsseltem Backup getrennt verwalten möchtest, probiere einen Fototresor aus.
+Für Fotos mit eigenem Passwort kannst du Freezon auf dem iPhone oder iPad ausprobieren.
+Freezon im App Store ansehen
+Apples Anleitung zum Ausblenden von Fotos lesen
+`,
+  fr: `
+Album Masquées ou coffre photo sur iPhone : que choisir ?
+Quand l’album Masquées d’Apple suffit-il, et quand vaut-il mieux un mot de passe distinct pour vos photos ?
+Pour ranger la photothèque ou retirer des images personnelles de la grille principale, l’album Masquées d’Apple suffit. Mais si vous voulez un mot de passe distinct pour empêcher quelqu’un qui connaît le code de votre appareil d’ouvrir ces photos, une app de coffre photo séparée est plus adaptée.
+Imaginez que vous prêtiez votre iPhone déverrouillé à un ami pour regarder des photos de soirée, ou à un collègue pour consulter un document. Cela ne déverrouille pas automatiquement Masquées. Le problème se pose si cette personne connaît aussi le code de l’appareil : celui-ci peut ouvrir l’album. Un coffre photo avec son propre mot de passe garde les images sensibles verrouillées même quand vous prêtez le téléphone.
+Déverrouillage, stockage et sauvegarde en un coup d’œil
+Critère|Album Masquées de Photos d’Apple|« Freezon »
+Déverrouillage|Face ID, Touch ID ou code de l’appareil|Mot de passe d’album distinct ; biométrie facultative pour l’album quotidien
+Stockage|Photos marquées comme masquées dans la photothèque système|Éléments sélectionnés chiffrés sur l’appareil, sans compte
+Sauvegarde|Synchronisation avec Photos iCloud et le même compte Apple|Sauvegarde chiffrée dans Fichiers ou iCloud Drive ; restauration avec le code de récupération
+Situation 1 : prêter son téléphone à un proche
+Depuis iOS 16, Apple verrouille par défaut Masquées avec Face ID ou Touch ID. Passer votre iPhone déjà déverrouillé à quelqu’un ne déverrouille pas cet album. Pour éviter qu’une personne tombe sur des photos privées en faisant simplement défiler les images, cela suffit souvent.
+En revanche, si cette personne connaît le code de l’appareil, elle peut l’utiliser pour ouvrir Masquées quand le système permet cette authentification. L’album masque les photos, mais ne propose pas de mot de passe différent du code de l’iPhone.
+Situation 2 : un mot de passe distinct pour ses photos privées
+« Freezon » fonctionne sur iPhone et iPad. Les photos, vidéos et Live Photos sélectionnées et importées sont chiffrées sur l’appareil, sans création de compte. Vous pouvez utiliser deux espaces selon vos besoins :
+Album quotidien : pour les photos consultées régulièrement, avec Face ID ou Touch ID si vous le souhaitez.
+Album privé : avec un mot de passe distinct que vous choisissez. Le code de l’iPhone ne permet pas d’ouvrir cet album.
+L’écran de déverrouillage de Freezon. Le mot de passe saisi ouvre l’album correspondant.
+Choisir le sort des originaux dans Photos d’Apple
+L’importation conserve d’abord des copies chiffrées. Vous choisissez ensuite si les originaux doivent être supprimés.
+Après l’importation, Freezon peut demander au système de supprimer les originaux vérifiés, ou vous pouvez les conserver. iOS ne permet pas aux apps tierces d’effacer discrètement des éléments de Photos : le système vous demande donc de confirmer. Pour un effacement définitif immédiat, retirez aussi ces originaux de Suppressions récentes dans Photos d’Apple.
+Quelle sauvegarde choisir ?
+Photos d’Apple peut synchroniser la photothèque entre appareils avec Photos iCloud activé. Freezon vous laisse choisir l’emplacement de sa sauvegarde chiffrée, par exemple un dossier dans Fichiers ou iCloud Drive. Sur un nouvel iPhone ou iPad, restaurez-la avec le code de récupération correspondant. Freezon ne synchronise pas automatiquement les albums entre appareils ; la synchronisation du fichier de sauvegarde dépend du service de stockage choisi.
+Freezon sur iPhone : sauvegarde chiffrée
+Quelle solution vous convient ?
+Si vous voulez simplement retirer quelques photos de la vue principale et que vous seul connaissez le code de l’appareil, utilisez l’album Masquées d’Apple.
+Si d’autres connaissent aussi le code de votre appareil, ou si vous voulez gérer des photos à part avec leur propre mot de passe et leurs sauvegardes chiffrées, essayez une app de coffre photo.
+Pour donner un mot de passe distinct à vos photos, essayez Freezon sur iPhone ou iPad.
+Voir Freezon sur l’App Store
+Lire les instructions d’Apple pour masquer des photos
+`,
+  it: `
+Album Nascosti dell’iPhone o app per foto private: quale scegliere?
+Quando basta Foto di Apple e quando conviene una password separata per le tue foto.
+Se vuoi soltanto ordinare la libreria o togliere alcune foto personali dalla vista principale, l’album Nascosti di Apple può bastare. Se invece vuoi una password esclusiva, così chi conosce il codice del dispositivo non può aprire quelle foto, un’app dedicata è la scelta più adatta.
+Pensa a quando presti l’iPhone sbloccato a un amico per vedere le foto di una festa o a un collega per consultare un documento. Il solo fatto di avere in mano il telefono sbloccato non apre Nascosti: il punto è se quella persona conosce anche il codice del dispositivo. Poiché Nascosti si apre con lo stesso codice, chi lo conosce può accedervi. Un’app separata ti permette invece di proteggere le foto più personali anche quando condividi il dispositivo.
+Sblocco, archiviazione e backup a confronto
+Funzione|Album Nascosti di Foto|Album protetto Freezon
+Sblocco|Face ID, Touch ID o codice del dispositivo|Password propria dell’album; biometria facoltativa per Quotidiano
+Archiviazione|Le foto rimangono nella libreria di sistema, contrassegnate come nascoste|Gli elementi scelti sono crittografati sul dispositivo, senza account
+Backup|Foto di iCloud sincronizza i dispositivi con la funzione attiva e lo stesso Apple Account|Backup crittografato in File o iCloud Drive; ripristino con codice di recupero
+Situazione 1: prestare l’iPhone ad amici o familiari
+Da iOS 16, l’album Nascosti è bloccato per impostazione predefinita con Face ID o Touch ID. Passare a qualcuno un iPhone già sbloccato non apre quell’album. Se vuoi soltanto evitare che le foto compaiano mentre si sfoglia la libreria, di solito è sufficiente.
+La situazione cambia se l’altra persona conosce anche il codice del dispositivo. Quando il sistema consente di autenticarsi con il codice, questo apre anche Nascosti. Puoi togliere le foto dalla vista normale, ma Foto non permette di proteggerle con una password diversa.
+Situazione 2: proteggere le foto private con un’altra password
+Freezon crittografa sull’iPhone o iPad le foto, i video e le Live Photo che importi. Non serve creare un account. Puoi usare due album in base ai contenuti:
+Album Quotidiano: per le foto che consulti spesso, con la possibilità di usare Face ID o Touch ID.
+Album Privato: protetto da una password scelta da te. Il codice dell’iPhone non apre questo album.
+La schermata di sblocco di «Freezon». La password inserita apre l’album corrispondente.
+Importare non elimina gli originali
+Prima vengono salvate le copie crittografate. Poi scegli se eliminare gli originali.
+Dopo l’importazione, puoi conservare gli originali oppure chiedere a Freezon di avviare la rimozione degli elementi verificati tramite iOS. Il sistema richiede la tua conferma perché le app non possono cancellare in silenzio i contenuti di Foto. Per eliminarli subito in modo definitivo, rimuovili anche da Eliminati di recente in Foto.
+Scegli tu anche dove salvare il backup
+Foto di Apple sincronizza la libreria tra dispositivi con lo stesso Apple Account se Foto di iCloud è attivo su ciascuno. In Freezon scegli dove conservare il backup crittografato, per esempio una cartella di File o di iCloud Drive. Per ripristinarlo su un altro iPhone o iPad servono il backup e il codice di recupero corrispondente. Freezon non sincronizza automaticamente gli album tra dispositivi; la sincronizzazione del file di backup dipende dal servizio scelto.
+Freezon su iPhone: backup crittografato
+Quale soluzione fa per te?
+Usa Nascosti se non condividi il codice del dispositivo e vuoi soltanto togliere alcune foto dalla vista principale.
+Scegli un’app dedicata se altre persone conoscono il tuo codice, vuoi una password diversa per alcune foto o preferisci gestire i backup crittografati.
+Se vuoi una password separata per le tue foto, prova Freezon su iPhone o iPad.
+Visualizza Freezon su App Store
+Scopri come nascondere le foto nella guida Apple
+`,
 };
