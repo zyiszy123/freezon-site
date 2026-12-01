@@ -171,6 +171,7 @@ for (const [lang, copy] of Object.entries(vaultLocales)) {
     'Freezon’s two encrypted photo albums on iPhone Duo': copy.alt,
   };
   let page = read('en/index.html')
+    .replace(/(\/(?:support|privacy)\/freezon\/\?lang=)en(?=")/g, (_, prefix) => prefix + lang)
     .replace('<html lang="en" data-fixed-language="en">', `<html lang="${lang}" data-fixed-language="${lang}">`)
     .replace(/<title>[^<]*<\/title>/, `<title>${escape(copy.title)}</title>`)
     .replace(/<link rel="canonical" href="[^"]+">/, `<link rel="canonical" href="${url}">`)

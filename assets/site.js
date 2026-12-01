@@ -36,6 +36,9 @@
       ja: ["Freezon Banner - スマホを会場のバナーに", "iPhoneとiPadで大きな文字やスクロール表示を作成。方向、速度、フォント、効果、色を調整し、編集と全画面表示はオフラインで使えます。", "大きな文字、スクロール、ネオン効果、LEDドットで、iPhoneやiPadを会場のバナーに。", "Freezon Bannerのキャンペーンアート：人物がiPhoneとiPadのバナーを持つ様子"]
     },
     support: {
+      de: ["Support - Freezon","Antworten zu Geräten, Passwörtern, Import, verschlüsselten Backups und Wiederherstellung.","Antworten zu Geräten, Passwörtern, Import, verschlüsselten Backups und Wiederherstellung."],
+      fr: ["Assistance - Freezon","Retrouvez les réponses sur les appareils, les mots de passe, l’importation et les sauvegardes chiffrées.","Retrouvez les réponses sur les appareils, les mots de passe, l’importation et les sauvegardes chiffrées."],
+      it: ["Assistenza - Freezon","Risposte su dispositivi, password, importazione, backup crittografati e ripristino.","Risposte su dispositivi, password, importazione, backup crittografati e ripristino."],
       "ko": ["지원 - Freezon","Freezon의 지원 기기, 비밀번호, 복구 코드, 가져오기, 백업과 복원에 관한 도움말입니다.","Freezon의 비밀번호, 백업, 복원, 가져오기 및 진단 정보에 관한 도움말입니다."],
       "es-419": ["Soporte - Freezon","Ayuda de Freezon sobre dispositivos, contraseñas, códigos de recuperación, importación, respaldos y diagnóstico.","Consulta cómo importar, respaldar y recuperar tus fotos, o cómo enviar un diagnóstico a soporte."],
       "pt-BR": ["Suporte - Freezon","Ajuda do Freezon sobre dispositivos, senhas, códigos de recuperação, importação, backup e diagnóstico.","Saiba como importar, fazer backup e recuperar suas fotos, ou enviar um diagnóstico ao suporte."],
@@ -45,6 +48,9 @@
       ja: ["サポート - Freezon", "Freezonのパスワード、リカバリーコード、バックアップ、読み込み、診断情報に関するサポート。", "Freezonのパスワード、バックアップ、復元、読み込み、診断情報についてご案内します。"]
     },
     privacy: {
+      de: ["Datenschutzerklärung - Freezon","Diese Erklärung gilt für Freezon auf iPhone und iPad. Sie beschreibt die Daten auf deinem Gerät, die Nutzung von Systemdiensten und welche Informationen beim Kontakt mit dem Support übertragen werden.","Freezon betreibt keinen Server für Albuminhalte. Fotos, Videos, Albumdatenbanken, Passwörter, Schlüssel und Backups werden nicht an den Entwickler übertragen."],
+      fr: ["Politique de confidentialité - Freezon","Cette politique s’applique à Freezon sur iPhone et iPad. Elle décrit les données conservées sur l’appareil, les services système utilisés et les informations envoyées à l’assistance.","Freezon n’héberge pas le contenu de vos albums. Les photos, vidéos, bases de données d’albums, mots de passe, clés et sauvegardes ne sont pas envoyés au développeur."],
+      it: ["Informativa sulla privacy - Freezon","Questa informativa riguarda Freezon su iPhone e iPad. Spiega quali dati restano sul dispositivo, quali servizi di sistema vengono usati e quali informazioni invii quando contatti l’assistenza.","Freezon non ospita su server il contenuto degli album. Foto, video, database degli album, password, chiavi e backup non vengono inviati allo sviluppatore."],
       "ko": ["개인정보 처리방침 - Freezon","Freezon 개인정보 처리방침. 기기에 보관되는 데이터와 사용자가 확인 후 전송하는 정보를 설명합니다.","Freezon의 기기 내 데이터, 선택적 진단 정보 및 지원 정보 처리 방법입니다."],
       "es-419": ["Política de privacidad - Freezon","Política de privacidad de Freezon: qué datos se guardan en tu dispositivo y qué información se envía solo cuando tú lo confirmas.","Cómo Freezon trata los datos locales, los diagnósticos opcionales y la información que envías a soporte."],
       "pt-BR": ["Política de privacidade - Freezon","Política de privacidade do Freezon: quais dados ficam no dispositivo e quais informações só são enviadas após sua confirmação.","Como o Freezon trata os dados locais, os diagnósticos opcionais e as informações que você envia ao suporte."],
@@ -205,7 +211,8 @@
           if (targetLanguage === "en" || targetLanguage === "zh-Hans") destination.searchParams.delete("lang");
           else destination.searchParams.set("lang", targetLanguage);
         } else {
-          destination.searchParams.set("lang", extraVaultLanguage ? "en" : lang);
+          const isBannerDocument = [pagePaths["support-banner"], pagePaths["privacy-banner"]].includes(productPath);
+          destination.searchParams.set("lang", extraVaultLanguage && isBannerDocument ? "en" : lang);
         }
         link.setAttribute("href", `${destination.pathname}${destination.search}${destination.hash}`);
       } catch (error) {}
