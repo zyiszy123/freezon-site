@@ -12,18 +12,26 @@
 .vault-language-select { min-height: 44px; width: 176px; max-width: 100%; padding: 8px 12px; border: 1px solid #383d44; border-radius: 6px; color: var(--paper); background: #1b1e22; font: inherit; font-size: 13px; color-scheme: dark; cursor: pointer; }
 .vault-home .desktop-nav { gap: 20px; }
 .vault-home .site-nav-link { white-space: nowrap; }
-.vault-hero { padding-top: 34px; text-align: center; }
+.vault-hero { padding-top: 28px; text-align: center; }
 .vault-hero-intro { width: min(100% - 40px, 790px); margin: 0 auto; }
-.vault-hero h1 { margin: 0; font-size: 64px; line-height: 1.08; font-weight: 650; }
-.vault-tagline { margin: 16px 0 0; font-size: 26px; font-weight: 550; line-height: 1.4; text-wrap: balance; }
+.vault-hero h1 { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 0; font-size: 60px; line-height: 1.1; font-weight: 650; }
+.vault-hero-icon { display: block; width: 56px; height: 56px; border-radius: 12px; }
+.vault-tagline { margin: 14px 0 0; font-size: 24px; font-weight: 550; line-height: 1.4; text-wrap: balance; }
 .vault-hero-copy { max-width: 62ch; margin: 14px auto 0; color: var(--paper-dim); font-size: 15px; line-height: 1.65; text-wrap: pretty; }
 .vault-hero-actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 24px; margin-top: 22px; }
 .vault-compatibility { margin: 12px 0 0; color: var(--paper-dim); font-size: 12px; }
 .vault-compatibility span { padding-inline: 8px; color: #727a83; }
-.vault-hero-media { margin: 14px auto 0; width: min(100% - 32px, 780px); }
-.vault-hero-media picture { display: block; }
-.vault-hero-media picture:has(img:not([src])) { display: none; }
-.vault-hero-media img { display: block; width: 100%; height: auto; max-height: 46svh; object-fit: contain; }
+.vault-product-view { display: grid; grid-template-columns: minmax(0, 1fr) 200px 200px minmax(0, 1fr); align-items: center; gap: 32px; width: min(100% - 48px, 1040px); margin: 36px auto 56px; }
+.vault-native-screen { min-width: 0; margin: 0; }
+.vault-native-screen img { display: block; width: 100%; height: auto; aspect-ratio: 1206 / 2622; object-fit: contain; border: 1px solid #2c3036; border-radius: 20px; }
+.vault-native-screen figcaption { margin-top: 10px; color: var(--paper-dim); font-size: 12px; line-height: 1.5; }
+.vault-view-note { margin: 0; font-size: 18px; line-height: 1.65; font-weight: 500; text-wrap: balance; }
+.vault-view-note-left { text-align: right; }
+.vault-view-note-right { text-align: left; }
+.vault-home .store-download-group { display: flex; justify-content: center; align-items: center; gap: 24px; max-width: 100%; margin-top: 20px; }
+.vault-home .store-download-group .vault-hero-actions { flex-direction: row; align-items: center; gap: 24px; }
+.vault-home .store-qr-download, .vault-home .store-qr-code { width: 64px; }
+.vault-home .store-qr-download figcaption { font-size: 10px; font-weight: 400; }
 .vault-section { width: min(100% - 48px, 1140px); margin: 0 auto; padding-block: 92px; scroll-margin-top: 90px; }
 .vault-section h2 { font-size: 44px; line-height: 1.2; font-weight: 600; margin: 0; text-wrap: balance; }
 .vault-section p { color: var(--paper-dim); line-height: 1.75; font-size: 16px; max-width: 65ch; }
@@ -32,7 +40,7 @@
 .vault-albums > div > p { max-width: 40ch; margin: 24px 0 0; }
 .vault-album-details article + article { margin-top: 30px; padding-top: 30px; border-top: 1px solid var(--line); }
 .vault-album-details p { margin: 0; }
-.vault-showcase { padding-top: 40px; }
+.vault-showcase { padding-top: 64px; border-top: 1px solid var(--line); }
 .vault-showcase-heading { display: grid; grid-template-columns: 1.2fr 1fr; align-items: end; gap: 60px; margin-bottom: 40px; }
 .vault-showcase-heading p { margin: 0; max-width: 37ch; }
 .vault-gallery-toolbar { display: flex; align-items: center; justify-content: space-between; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
@@ -41,8 +49,11 @@
 .vault-device-switch button[aria-pressed="true"] { background: var(--paper); color: var(--ink); }
 .vault-device-switch button:hover { color: var(--accent-strong); }
 .vault-gallery-count, .vault-lightbox-navigation { color: var(--paper-dim); font-size: 14px; font-variant-numeric: tabular-nums; }
+.vault-playback { display: flex; align-items: center; gap: 16px; }
+.vault-play-icon { width: 12px; height: 16px; border-inline: 4px solid currentColor; }
+[data-vault-autoplay][aria-pressed="false"] .vault-play-icon { width: 0; height: 0; border: 7px solid transparent; border-left: 11px solid currentColor; border-right: 0; }
 .vault-campaign-figure { margin: 0; }
-.vault-poster-open { display: block; width: 100%; margin: 0 auto; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.vault-poster-open { display: block; width: 100%; margin: 0 auto; padding: 0; border: 0; background: transparent; cursor: zoom-in; touch-action: pan-y; }
 .vault-poster-open img { display: block; width: 100%; height: auto; object-fit: contain; aspect-ratio: 4 / 3; }
 .vault-poster-open > img:not([src]) { display: none; }
 .vault-gallery[data-device="iphone"] .vault-poster-open { max-width: 340px; }
@@ -81,7 +92,6 @@ html:has(.vault-lightbox[open]) { overflow: hidden; }
 }
 @media (min-width: 1600px) {
   .vault-hero { padding-top: 44px; }
-  .vault-hero-media { width: 920px; max-width: calc(100% - 48px); }
 }
 @media (max-width: 1000px) {
   .vault-section { padding-block: 64px; }
@@ -89,33 +99,41 @@ html:has(.vault-lightbox[open]) { overflow: hidden; }
   .vault-albums, .vault-privacy, .vault-help { gap: 48px; }
   .vault-showcase-heading { gap: 32px; }
   .vault-hero { padding-top: 30px; }
-  .vault-hero-media img { max-height: 42svh; }
+  .vault-product-view { grid-template-columns: repeat(2, minmax(0, 200px)); justify-content: center; gap: 20px 28px; margin-block: 32px 48px; }
+  .vault-native-photos { grid-area: 1 / 1; }
+  .vault-native-albums { grid-area: 1 / 2; }
+  .vault-view-note { font-size: 15px; text-align: center; }
+  .vault-view-note-left { grid-area: 2 / 1; }
+  .vault-view-note-right { grid-area: 2 / 2; }
 }
 @media (min-width: 601px) and (max-height: 900px) {
-  .vault-hero-media img { max-height: min(42svh, calc(100svh - 510px)); }
 }
 @media (max-width: 600px) {
   .vault-hero { padding-top: 28px; }
   .vault-hero h1 { font-size: 46px; }
+  .vault-hero-icon { width: 44px; height: 44px; border-radius: 10px; }
   .vault-tagline { font-size: 20px; margin-top: 12px; }
   .vault-hero-copy { font-size: 14px; margin-top: 12px; }
   .vault-hero-actions { gap: 18px; margin-top: 18px; }
   .vault-hero-actions .button { font-size: 13px; padding-inline: 16px; min-height: 44px; }
   .vault-hero-actions .text-link { font-size: 13px; }
-  .vault-hero-media { width: 220px; max-width: calc(100% - 36px); margin-top: 8px; }
-  .vault-hero-media img { max-height: 38svh; aspect-ratio: 1320 / 2868; width: 100%; height: auto; }
+  .vault-home .store-qr-download { display: none; }
+  .vault-home .store-download-group .vault-hero-actions { gap: 20px; justify-content: center; }
+  .vault-product-view { width: min(100% - 36px, 354px); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-block: 30px 40px; }
+  .vault-native-screen img { border-radius: 16px; }
   .vault-section { width: calc(100% - 36px); padding-block: 48px; }
   .vault-section h2 { font-size: 30px; }
   .vault-section p { font-size: 15px; }
   .vault-albums, .vault-privacy, .vault-help, .vault-showcase-heading { grid-template-columns: 1fr; gap: 30px; }
   .vault-albums > div > p { margin-top: 18px; }
   .vault-albums { padding-top: 36px; }
-  .vault-showcase { padding-top: 24px; }
+  .vault-showcase { padding-top: 40px; }
   .vault-showcase-heading { margin-bottom: 26px; }
   .vault-gallery-toolbar { padding-bottom: 16px; flex-wrap: wrap; gap: 12px; }
   .vault-device-switch { display: grid; grid-template-columns: 1fr 1.4fr 1fr; width: 100%; }
   .vault-device-switch button { min-width: 0; padding-inline: 8px; font-size: 14px; white-space: nowrap; }
   .vault-gallery-count { margin-left: auto; }
+  .vault-playback { margin-left: auto; }
   .vault-gallery[data-device="iphone"] .vault-poster-open { max-width: 280px; }
   .vault-campaign-figure figcaption { grid-template-columns: 1fr; gap: 12px; min-height: 190px; padding-block: 22px; }
   .vault-campaign-figure figcaption h3 { font-size: 23px; }
@@ -127,7 +145,6 @@ html:has(.vault-lightbox[open]) { overflow: hidden; }
   .vault-lightbox { padding: 10px 12px; }
 }
 @media (max-width: 600px) and (max-height: 740px) {
-  .vault-hero-media img { max-height: 30svh; }
 }
 @media (prefers-reduced-motion: reduce) {
   .vault-home *, .vault-home *::before, .vault-home *::after { scroll-behavior: auto; transition: none; }

@@ -994,6 +994,8 @@ html[lang="en"] .ui-caption-en, html[lang="ja"] .ui-caption-en { display: inline
 .document-body h1, .document-body h2, .document-body h3, .document-body p, .document-body ul { margin-top: 0; }
 .document-body h1 {
   max-width: 18ch;
+  overflow-wrap: anywhere;
+  hyphens: auto;
   margin-bottom: 22px;
   font-size: 52px;
   line-height: 1.08;

@@ -1,0 +1,284 @@
+{
+  "images": [
+    {
+      "locale": "zh-Hans",
+      "file": "photos-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 111676
+    },
+    {
+      "locale": "zh-Hans",
+      "file": "photos-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 262652
+    },
+    {
+      "locale": "zh-Hans",
+      "file": "albums-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 51424
+    },
+    {
+      "locale": "zh-Hans",
+      "file": "albums-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 108842
+    },
+    {
+      "locale": "zh-Hant",
+      "file": "photos-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 111656
+    },
+    {
+      "locale": "zh-Hant",
+      "file": "photos-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 263200
+    },
+    {
+      "locale": "zh-Hant",
+      "file": "albums-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 52912
+    },
+    {
+      "locale": "zh-Hant",
+      "file": "albums-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 111430
+    },
+    {
+      "locale": "en",
+      "file": "photos-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 112538
+    },
+    {
+      "locale": "en",
+      "file": "photos-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 264178
+    },
+    {
+      "locale": "en",
+      "file": "albums-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 53272
+    },
+    {
+      "locale": "en",
+      "file": "albums-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 111532
+    },
+    {
+      "locale": "ja",
+      "file": "photos-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 111298
+    },
+    {
+      "locale": "ja",
+      "file": "photos-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 262376
+    },
+    {
+      "locale": "ja",
+      "file": "albums-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 53818
+    },
+    {
+      "locale": "ja",
+      "file": "albums-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 112496
+    },
+    {
+      "locale": "ko",
+      "file": "photos-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 115576
+    },
+    {
+      "locale": "ko",
+      "file": "photos-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 270766
+    },
+    {
+      "locale": "ko",
+      "file": "albums-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 49690
+    },
+    {
+      "locale": "ko",
+      "file": "albums-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 104564
+    },
+    {
+      "locale": "es-419",
+      "file": "photos-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 117274
+    },
+    {
+      "locale": "es-419",
+      "file": "photos-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 273970
+    },
+    {
+      "locale": "es-419",
+      "file": "albums-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 54392
+    },
+    {
+      "locale": "es-419",
+      "file": "albums-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 114356
+    },
+    {
+      "locale": "pt-BR",
+      "file": "photos-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 116940
+    },
+    {
+      "locale": "pt-BR",
+      "file": "photos-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 273004
+    },
+    {
+      "locale": "pt-BR",
+      "file": "albums-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 52086
+    },
+    {
+      "locale": "pt-BR",
+      "file": "albums-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 110198
+    },
+    {
+      "locale": "de",
+      "file": "photos-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 111830
+    },
+    {
+      "locale": "de",
+      "file": "photos-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 260588
+    },
+    {
+      "locale": "de",
+      "file": "albums-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 58644
+    },
+    {
+      "locale": "de",
+      "file": "albums-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 120166
+    },
+    {
+      "locale": "fr",
+      "file": "photos-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 111738
+    },
+    {
+      "locale": "fr",
+      "file": "photos-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 260588
+    },
+    {
+      "locale": "fr",
+      "file": "albums-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 60430
+    },
+    {
+      "locale": "fr",
+      "file": "albums-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 122220
+    },
+    {
+      "locale": "it",
+      "file": "photos-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 110796
+    },
+    {
+      "locale": "it",
+      "file": "photos-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 258336
+    },
+    {
+      "locale": "it",
+      "file": "albums-480.webp",
+      "width": 480,
+      "height": 1044,
+      "bytes": 59302
+    },
+    {
+      "locale": "it",
+      "file": "albums-800.webp",
+      "width": 800,
+      "height": 1739,
+      "bytes": 119946
+    }
+  ]
+}
