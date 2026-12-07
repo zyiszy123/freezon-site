@@ -1,0 +1,523 @@
+{
+  "slug": "edit-private-photos-iphone-ipad",
+  "product": "vault",
+  "screens": [
+    "photo-editor-mosaic"
+  ],
+  "content": {
+    "en": {
+      "title": "How to Blur or Pixelate Part of a Photo on iPhone or iPad",
+      "deck": "Add mosaic or blur on iPhone or iPad, share the edited photo, and keep the original in your encrypted vault.",
+      "download": "Download Freezon on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "To blur or pixelate part of a photo on your iPhone or iPad, import it into “Freezon”, tap Edit, and choose Cover → Mosaic. Brush over the area you want to hide. Freezon is an on-device encrypted photo vault with a built-in editor, so you can share the edited image right away and keep the original in your vault.",
+            "Say a friend asks where you're meeting this weekend. A chat screenshot has the time and place, along with other people's names and profile pictures. Brush over those details and send the screenshot without having to type everything out again."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "How to add a mosaic or blur in three steps",
+          "paragraphs": [
+            "1. Import the photo or screenshot, open it in Freezon, and tap Edit.",
+            "2. Go to Cover → Mosaic, select Grid or Soft Blur, then brush over what you want to hide.",
+            "3. Tap the checkmark and choose Share Edited Photo. To keep the edited version in your vault too, choose Save as New Photo so it's ready next time."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When to use a mosaic, a blur, or a solid cover",
+          "paragraphs": [
+            "**Use Grid for a chat screenshot.** Pixelate names, profile pictures, or the few messages you don't need to forward, leaving the part you want to share easy to read.",
+            "**Use Soft Blur for faces in the background.** If a passerby appears in a group photo, you can blur their face and keep the rest of the shot as it is.",
+            "**Use Solid Cover for an address or tracking number.** If you're sharing a photo of a shipping label, switch to Solid Cover and add a block over the entire address or tracking number."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Share the edited photo and keep the original in your vault",
+          "paragraphs": [
+            "You can have two versions of the same photo: the one you've edited to share, and the complete original to refer to later. If you need to send an order screenshot, for example, you can cover the phone number and share it. The original is still there when you need to check the order yourself."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Keep private photos and videos in Freezon every day",
+          "paragraphs": [
+            "Import pictures of documents, family videos, or screenshots you prefer to keep separate. Freezon stores them encrypted on your device. You can open them offline, with no account and no ads.",
+            "Use the Everyday Album for photos you open often. If you want another set locked separately, keep them in the Private Album. Each album has its own password. Enter it on the same unlock screen to open the corresponding album. Before switching to a new iPhone or iPad, you can make an encrypted backup and restore your album on the new device with your recovery code."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "The Freezon photo editor uses Grid mosaic to cover part of a sample chat screenshot."
+      ]
+    },
+    "zh-Hans": {
+      "title": "iPhone 或 iPad 上怎么给照片打码？",
+      "deck": "用「定格私密相册」给 iPhone 或 iPad 上的照片加马赛克，再分享打码图，原图仍留在加密相册里。",
+      "download": "在 App Store 下载「定格私密相册」",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "在 iPhone 或 iPad 上给照片打码，可以把照片导入「定格私密相册」，点「编辑」，在「遮挡」里选「马赛克」，用手指涂过想遮住的地方。定格是一款自带照片编辑功能的本机加密相册，打完码就能直接分享，原图还在相册里。",
+            "比如朋友问你周末在哪儿集合。你只想把聊天里的时间和地点发给他，截图里却还有别人的昵称和头像。把这些地方打个码，截图就能发出去，也省得重新打一遍字。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "给照片打马赛克，三步就够了",
+          "paragraphs": [
+            "1. 导入照片或截图，在「定格私密相册」里打开它，点「编辑」。",
+            "2. 点「遮挡」→「马赛克」，选「方格」或「柔和模糊」，在想遮住的地方涂抹。",
+            "3. 点勾确认，选择「分享编辑后的照片」。想把打过码的版本也留在相册里，就选「另存为新照片」，以后不用再做一遍。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "方格、模糊、实色遮挡，什么时候用？",
+          "paragraphs": [
+            "**聊天截图用方格。** 发一段聊天给朋友时，可以把昵称、头像和不想一起转发的几句消息涂上马赛克，让对方一眼看到你想分享的内容。",
+            "**合照背景用柔和模糊。** 想发一张和朋友的合影，但背景里拍进了路人，可以只模糊对方的脸，保留其他画面。",
+            "**地址和单号用实色遮挡。** 拍了快递面单要发给别人看时，切到「实色遮挡」，加一个遮挡块，把地址或单号整段盖住。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "发出去的是打码图，原图还在加密相册里",
+          "paragraphs": [
+            "同一张图可以有两个版本：一张打过码，发给别人；一张完整的，自己下次还能查。比如要给别人看订单截图，可以遮住手机号再分享，回头自己核对订单时，原图还在。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "平时也能用它保管私密照片和视频",
+          "paragraphs": [
+            "证件照片、家庭视频，还有不想和普通照片混在一起的截图，都可以导入「定格私密相册」，加密保存在自己的设备上。没网也能打开，无需注册，没有广告。",
+            "平时常看的照片可以放在日常相册，想另外锁起来的内容就放进私密相册。两个相册各有自己的密码，在同一个解锁页输哪个密码，就打开哪个相册。换 iPhone 或 iPad 前，还可以做一份加密备份，拿到新设备后用安全恢复码恢复相册。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "用方格马赛克遮住示例聊天截图中的部分内容。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "如何在 iPhone 或 iPad 上模糊照片局部或加上馬賽克",
+      "deck": "在 iPhone 或 iPad 上為照片局部加上馬賽克或模糊效果，分享編輯後的圖片，並將原圖保留在本機加密私密相簿中。",
+      "download": "下載「定格私密相簿」",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "想在 iPhone 或 iPad 上模糊照片局部或加上馬賽克，可以先將照片匯入「定格私密相簿」，點一下「編輯」，再選擇「遮蔽」→「馬賽克」。用筆刷塗抹想隱藏的區域。「定格私密相簿」是內建編輯器的本機加密私密相簿，讓你能立即分享編輯後的圖片，並將原圖保留在相簿中。",
+            "假設朋友問你週末在哪裡碰面。聊天截圖中有時間和地點，也有其他人的姓名和頭像。將這些資料塗抹遮住，就能直接傳送截圖，不必重新打字說明。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "三個步驟，為照片加上馬賽克或模糊效果",
+          "paragraphs": [
+            "1. 匯入照片或截圖，在「定格私密相簿」中開啟，然後點一下「編輯」。",
+            "2. 進入「遮蔽」→「馬賽克」，選擇「方格」或「柔和模糊」，再用筆刷塗抹想隱藏的內容。",
+            "3. 點一下勾號，選擇「分享編輯後的照片」。如果也想將編輯後的版本保留在相簿中，請選擇「另存為新照片」，下次就能直接使用。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "什麼時候適合用馬賽克、模糊或純色遮蔽",
+          "paragraphs": [
+            "**聊天截圖適合用「方格」。** 為姓名、頭像，或不需要轉傳的幾則訊息加上馬賽克，讓想分享的部分依然清楚易讀。",
+            "**背景中的人臉適合用「柔和模糊」。** 如果合照中出現路人，可以模糊對方的臉，保留照片其餘部分的原貌。",
+            "**地址或包裹追蹤號碼適合用「純色遮蔽」。** 分享寄件標籤的照片時，可以切換到「純色遮蔽」，用色塊蓋住完整地址或包裹追蹤號碼。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "分享編輯後的照片，將原圖留在私密相簿",
+          "paragraphs": [
+            "同一張照片可以保留兩個版本：編輯後用來分享的版本，以及方便日後查閱的完整原圖。例如需要傳送訂單截圖時，可以先遮住電話號碼再分享。之後自己要查看訂單，原圖仍然保留著。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "平時也用「定格私密相簿」保存私人照片與影片",
+          "paragraphs": [
+            "將證件照片、家庭影片，或想分開保存的截圖匯入。「定格私密相簿」會將它們加密儲存在裝置本機，離線也能開啟，不需要帳號，也沒有廣告。",
+            "經常開啟的照片可以放在日常相簿。如果想讓另一組照片獨立上鎖，可以放進私密相簿。兩個相簿各有自己的密碼，在同一個解鎖畫面輸入對應密碼，就能開啟相應的相簿。換新 iPhone 或 iPad 前，可以先製作加密備份，再使用復原碼將相簿還原到新裝置。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "範例聊天截圖套用「方格」馬賽克後的效果。"
+      ]
+    },
+    "ja": {
+      "title": "iPhone・iPadで写真の一部をぼかす・モザイクをかける方法",
+      "deck": "iPhone・iPadで写真の一部をぼかしたり、モザイクで隠したりする方法。編集した画像を共有し、元の写真は端末内の暗号化プライベートアルバムに残せます。",
+      "download": "Freezonをダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "iPhoneやiPadで写真の一部をぼかしたり、モザイクをかけたりするには、写真を「Freezon」に読み込み、「編集」をタップして「隠す」→「モザイク」を選びます。隠したい部分をブラシでなぞってください。Freezonは、編集機能を備えた、端末内で写真を暗号化して保存するプライベートアルバムです。編集した画像をすぐに共有し、元の写真はアルバムに残せます。",
+            "たとえば、友人から週末の待ち合わせ場所を聞かれたとします。チャットのスクリーンショットには時間と場所だけでなく、ほかの人の名前やプロフィール画像も写っています。その部分をブラシでなぞって隠せば、内容を打ち直さずにスクリーンショットを送れます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "3ステップでモザイクやぼかしを入れる",
+          "paragraphs": [
+            "1. 写真やスクリーンショットを読み込み、Freezonで開いて「編集」をタップします。",
+            "2. 「隠す」→「モザイク」に進み、「四角」または「ソフトぼかし」を選んで、隠したい部分をブラシでなぞります。",
+            "3. チェックマークをタップし、「編集した写真を共有」を選びます。編集後の画像もアルバムに残したい場合は、「新しい写真として保存」を選ぶと、次回もそのまま使えます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "モザイク・ぼかし・単色の使い分け",
+          "paragraphs": [
+            "**チャットのスクリーンショットには「四角」。** 名前やプロフィール画像、転送する必要のないメッセージにモザイクをかければ、共有したい部分は読みやすいまま残せます。",
+            "**背景に写った顔には「ソフトぼかし」。** 集合写真に通行人が写り込んだときは、その人の顔をぼかし、写真のほかの部分はそのまま残せます。",
+            "**住所や荷物の追跡番号には「単色で隠す」。** 配送ラベルの写真を共有するときは、「単色で隠す」に切り替え、住所や追跡番号の全体を色のブロックで覆います。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "編集した写真を共有し、元の写真はアルバムに残す",
+          "paragraphs": [
+            "同じ写真を、共有用に編集した画像と、あとで確認するための元の写真の2つの形で残せます。たとえば注文画面のスクリーンショットを送る場合は、電話番号を隠して共有できます。自分で注文内容を確認したくなったときも、元の写真はそのまま残っています。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "普段のプライベートな写真や動画もFreezonに保存",
+          "paragraphs": [
+            "書類の写真や家族の動画、ほかの写真と分けておきたいスクリーンショットを読み込めます。Freezonは、それらを端末内に暗号化して保存します。オフラインでも開くことができ、アカウントは不要で、広告もありません。",
+            "よく開く写真は日常用アルバムに保存しましょう。別の写真を個別にロックしたい場合は、プライベートアルバムに保存できます。それぞれのアルバムに専用のパスワードがあり、同じロック解除画面で入力すると、対応するアルバムが開きます。新しいiPhoneやiPadに買い替える前に暗号化バックアップを作成し、復元コードを使って新しい端末にアルバムを復元できます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "チャットのサンプルスクリーンショットに「四角」のモザイクを適用した例。"
+      ]
+    },
+    "ko": {
+      "title": "iPhone이나 iPad에서 사진 일부를 흐리게 하거나 모자이크 처리하는 방법",
+      "deck": "iPhone이나 iPad에서 사진 일부에 흐림 효과나 모자이크를 적용해 보세요. 편집한 이미지를 공유하고 원본은 기기 내 암호화 사진 보관함에 보관할 수 있습니다.",
+      "download": "Freezon 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "iPhone이나 iPad에서 사진 일부를 흐리게 하거나 모자이크 처리하려면 사진을 ‘Freezon’으로 가져온 뒤 ‘편집’을 누르고 ‘가리기’ → ‘모자이크’를 선택하세요. 숨기고 싶은 부분을 브러시로 칠하면 됩니다. Freezon은 편집기가 내장된 비공개 사진 보관함으로, 사진을 기기에 암호화해 저장합니다. 편집한 이미지는 바로 공유하고 원본은 보관함에 남겨둘 수 있습니다.",
+            "친구가 이번 주말에 어디서 만나는지 물었다고 해볼게요. 채팅 스크린샷에는 시간과 장소뿐 아니라 다른 사람들의 이름과 프로필 사진도 담겨 있습니다. 그런 부분을 브러시로 가린 뒤 스크린샷을 보내면 내용을 다시 입력할 필요가 없습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "세 단계로 모자이크나 흐림 효과 적용하기",
+          "paragraphs": [
+            "1. 사진이나 스크린샷을 가져와 Freezon에서 연 뒤 ‘편집’을 누르세요.",
+            "2. ‘가리기’ → ‘모자이크’로 이동해 ‘격자’ 또는 ‘부드러운 흐림’을 선택한 뒤, 숨기고 싶은 부분을 브러시로 칠하세요.",
+            "3. 체크 표시를 누르고 ‘편집한 사진 공유’를 선택하세요. 편집한 버전도 보관함에 남겨두려면 ‘새 사진으로 저장’을 선택하세요. 다음에 필요할 때 바로 사용할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "모자이크, 흐림 효과, 단색 가리기는 언제 사용하면 좋을까요?",
+          "paragraphs": [
+            "**채팅 스크린샷에는 ‘격자’를 사용하세요.** 이름이나 프로필 사진, 전달할 필요가 없는 메시지 몇 개를 모자이크 처리하면 공유하려는 내용은 읽기 쉽게 남길 수 있습니다.",
+            "**배경에 나온 얼굴에는 ‘부드러운 흐림’을 사용하세요.** 단체 사진에 지나가던 사람이 찍혔다면 그 사람의 얼굴만 흐리게 처리하고 나머지 부분은 그대로 유지할 수 있습니다.",
+            "**주소나 운송장 번호에는 ‘단색 가리기’를 사용하세요.** 배송 라벨 사진을 공유할 때는 ‘단색 가리기’로 전환해 주소나 운송장 번호 전체를 색상 블록으로 덮으세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "편집한 사진은 공유하고 원본은 보관함에 남겨두세요",
+          "paragraphs": [
+            "같은 사진을 두 가지 버전으로 보관할 수 있습니다. 하나는 공유하기 위해 편집한 사진이고, 다른 하나는 나중에 확인할 수 있는 전체 원본입니다. 예를 들어 주문 내역 스크린샷을 보내야 한다면 전화번호를 가리고 공유하면 됩니다. 나중에 직접 주문 내용을 확인해야 할 때도 원본은 그대로 남아 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "평소에도 개인 사진과 동영상을 Freezon에 보관하세요",
+          "paragraphs": [
+            "문서 사진이나 가족 동영상, 따로 보관하고 싶은 스크린샷을 가져오세요. Freezon은 이 파일들을 기기에 암호화해 저장합니다. 오프라인에서도 열 수 있고, 계정이 필요하지 않으며 광고도 없습니다.",
+            "자주 여는 사진은 일상 앨범에 보관하세요. 다른 사진들을 별도로 잠가두고 싶다면 비공개 앨범에 보관할 수 있습니다. 각 앨범에는 고유한 비밀번호가 있습니다. 같은 잠금 해제 화면에서 비밀번호를 입력하면 해당 앨범이 열립니다. 새 iPhone이나 iPad로 바꾸기 전에 암호화된 백업을 만들고, 복구 코드를 사용해 새 기기에서 앨범을 복원할 수 있습니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "‘격자’ 모자이크를 적용한 예시 채팅 스크린샷."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo difuminar o pixelar parte de una foto en iPhone o iPad",
+      "deck": "Difumina o pixela parte de una foto en iPhone o iPad, comparte la imagen editada y conserva la original en una bóveda de fotos cifrada en tu dispositivo.",
+      "download": "Descargar Freezon",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Para difuminar o pixelar parte de una foto en tu iPhone o iPad, impórtala a «Freezon», toca Editar y selecciona Cubrir → Mosaico. Pasa el pincel por el área que quieres ocultar. Freezon es una bóveda de fotos cifrada en el dispositivo con un editor integrado, así que puedes compartir la imagen editada de inmediato y conservar la original en tu bóveda.",
+            "Imagina que un amigo te pregunta dónde se van a reunir este fin de semana. Una captura de pantalla del chat tiene la hora y el lugar, junto con los nombres y las fotos de perfil de otras personas. Pasa el pincel por esos datos y envía la captura sin tener que escribir todo de nuevo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cómo agregar un mosaico o desenfoque en tres pasos",
+          "paragraphs": [
+            "1. Importa la foto o captura de pantalla, ábrela en Freezon y toca Editar.",
+            "2. Ve a Cubrir → Mosaico, selecciona Cuadrícula o Desenfoque suave y pasa el pincel por lo que quieres ocultar.",
+            "3. Toca la marca de verificación y selecciona Compartir foto editada. Si también quieres conservar la versión editada en tu bóveda, selecciona Guardar como foto nueva para tenerla lista la próxima vez."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo usar mosaico, desenfoque o color sólido",
+          "paragraphs": [
+            "**Usa Cuadrícula para una captura de pantalla de un chat.** Pixela los nombres, las fotos de perfil o los mensajes que no necesitas reenviar, dejando fácil de leer la parte que quieres compartir.",
+            "**Usa Desenfoque suave para los rostros del fondo.** Si una persona que pasaba aparece en una foto de grupo, puedes difuminar su rostro y dejar el resto de la imagen como está.",
+            "**Usa Color sólido para una dirección o un número de rastreo.** Si vas a compartir una foto de una etiqueta de envío, cambia a Color sólido y coloca un bloque sobre toda la dirección o el número de rastreo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comparte la foto editada y conserva la original en tu bóveda",
+          "paragraphs": [
+            "Puedes tener dos versiones de la misma foto: la que editaste para compartir y la original completa para consultarla después. Por ejemplo, si necesitas enviar una captura de pantalla de un pedido, puedes cubrir el número de teléfono y compartirla. La original seguirá ahí cuando necesites revisar el pedido."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Guarda tus fotos y videos privados en Freezon todos los días",
+          "paragraphs": [
+            "Importa fotos de documentos, videos familiares o capturas de pantalla que prefieras guardar por separado. Freezon los almacena cifrados en tu dispositivo. Puedes abrirlos sin conexión, sin cuenta y sin anuncios.",
+            "Usa el álbum de uso diario para las fotos que abres con frecuencia. Si quieres mantener otro grupo de fotos bajo un bloqueo separado, guárdalas en el álbum privado. Cada álbum tiene su propia contraseña. Ingresa la contraseña en la misma pantalla de desbloqueo para abrir el álbum correspondiente. Antes de cambiar a un nuevo iPhone o iPad, puedes crear una copia de seguridad cifrada y restaurar tu álbum en el nuevo dispositivo con tu código de recuperación."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Captura de pantalla de ejemplo de un chat con el mosaico Cuadrícula aplicado."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como desfocar ou pixelizar parte de uma foto no iPhone ou iPad",
+      "deck": "Desfoque ou pixelize parte de uma foto no iPhone ou iPad, compartilhe a imagem editada e mantenha a original em um cofre de fotos criptografado no seu dispositivo.",
+      "download": "Baixar Freezon",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Para desfocar ou pixelizar parte de uma foto no iPhone ou iPad, importe-a para o “Freezon”, toque em Editar e escolha Cobrir → Mosaico. Passe o pincel sobre a área que deseja ocultar. O Freezon é um cofre de fotos com criptografia no próprio dispositivo e editor integrado, para você compartilhar a imagem editada na hora e manter a original no cofre.",
+            "Imagine que um amigo pergunte onde vocês vão se encontrar no fim de semana. Uma captura de tela da conversa mostra o horário e o local, além dos nomes e das fotos de perfil de outras pessoas. Passe o pincel sobre esses dados e envie a captura sem precisar digitar tudo de novo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Como aplicar mosaico ou desfoque em três passos",
+          "paragraphs": [
+            "1. Importe a foto ou captura de tela, abra-a no Freezon e toque em Editar.",
+            "2. Acesse Cobrir → Mosaico, selecione Grade ou Desfoque suave e passe o pincel sobre o que deseja ocultar.",
+            "3. Toque na marca de seleção e escolha Compartilhar foto editada. Para manter a versão editada no cofre também, escolha Salvar como nova foto. Assim, ela estará pronta para a próxima vez."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando usar mosaico, desfoque ou cor sólida",
+          "paragraphs": [
+            "**Use Grade em capturas de tela de conversas.** Pixelize nomes, fotos de perfil ou as mensagens que não precisa encaminhar, mantendo fácil de ler a parte que deseja compartilhar.",
+            "**Use Desfoque suave em rostos ao fundo.** Se alguém que estava passando aparecer em uma foto de grupo, você pode desfocar o rosto dessa pessoa e manter o restante da foto como está.",
+            "**Use Cor sólida em endereços ou códigos de rastreamento.** Ao compartilhar a foto de uma etiqueta de envio, mude para Cor sólida e coloque um bloco sobre todo o endereço ou código de rastreamento."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Compartilhe a foto editada e mantenha a original no cofre",
+          "paragraphs": [
+            "Você pode ter duas versões da mesma foto: a que editou para compartilhar e a original completa para consultar depois. Se precisar enviar uma captura de tela de um pedido, por exemplo, pode cobrir o número de telefone e compartilhá-la. A original continua lá quando você precisar conferir o pedido."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Guarde fotos e vídeos privados no Freezon no dia a dia",
+          "paragraphs": [
+            "Importe fotos de documentos, vídeos de família ou capturas de tela que prefere guardar separadamente. O Freezon armazena esses arquivos criptografados no seu dispositivo. Você pode abri-los offline, sem conta e sem anúncios.",
+            "Use o álbum do dia a dia para as fotos que abre com frequência. Se quiser manter outro grupo de fotos com um bloqueio separado, guarde-as no álbum privado. Cada álbum tem sua própria senha. Digite-a na mesma tela de desbloqueio para abrir o álbum correspondente. Antes de trocar de iPhone ou iPad, você pode criar um backup criptografado e restaurar o álbum no novo dispositivo com seu código de recuperação."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Captura de tela de exemplo de uma conversa com o mosaico Grade aplicado."
+      ]
+    },
+    "de": {
+      "title": "Fotos auf iPhone oder iPad teilweise verpixeln oder unscharf machen",
+      "deck": "Verpixle oder verwische einzelne Fotobereiche auf iPhone oder iPad, teile das bearbeitete Bild und bewahre das Original im verschlüsselten Fototresor auf deinem Gerät auf.",
+      "download": "Freezon laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Um einen Teil eines Fotos auf deinem iPhone oder iPad zu verpixeln oder unscharf zu machen, importiere es in „Freezon“, tippe auf „Bearbeiten“ und wähle „Abdecken“ → „Mosaik“. Streiche mit dem Pinsel über den Bereich, den du verbergen möchtest. Freezon ist ein Fototresor mit Verschlüsselung auf deinem Gerät und integriertem Editor. So kannst du das bearbeitete Bild sofort teilen und das Original im Tresor behalten.",
+            "Angenommen, ein Freund fragt, wo ihr euch am Wochenende trefft. Ein Chat-Screenshot enthält Uhrzeit und Ort, aber auch die Namen und Profilbilder anderer Personen. Übermale diese Angaben mit dem Pinsel und verschicke den Screenshot, ohne alles noch einmal tippen zu müssen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "In drei Schritten ein Mosaik oder einen Unschärfeeffekt hinzufügen",
+          "paragraphs": [
+            "1. Importiere das Foto oder den Screenshot, öffne es in Freezon und tippe auf „Bearbeiten“.",
+            "2. Gehe zu „Abdecken“ → „Mosaik“, wähle „Raster“ oder „Weichzeichnen“ und übermale mit dem Pinsel die Inhalte, die du verbergen möchtest.",
+            "3. Tippe auf das Häkchen und wähle „Bearbeitetes Foto teilen“. Wenn du die bearbeitete Version auch im Tresor behalten möchtest, wähle „Als neues Foto sichern“. So liegt sie für das nächste Mal bereit."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann Mosaik, Unschärfe oder eine Farbfläche sinnvoll sind",
+          "paragraphs": [
+            "**Verwende „Raster“ für einen Chat-Screenshot.** Verpixle Namen, Profilbilder oder die wenigen Nachrichten, die du nicht weiterleiten musst. Der Teil, den du teilen möchtest, bleibt dabei gut lesbar.",
+            "**Verwende „Weichzeichnen“ für Gesichter im Hintergrund.** Wenn auf einem Gruppenfoto jemand im Vorbeigehen mit ins Bild geraten ist, kannst du das Gesicht unscharf machen und den Rest der Aufnahme so lassen, wie er ist.",
+            "**Verwende „Farbfläche“ für eine Adresse oder Sendungsnummer.** Wenn du ein Foto eines Versandetiketts teilst, wechsle zu „Farbfläche“ und decke die gesamte Adresse oder Sendungsnummer mit einem Farbblock ab."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Das bearbeitete Foto teilen und das Original im Tresor behalten",
+          "paragraphs": [
+            "Du kannst zwei Versionen desselben Fotos aufbewahren: die bearbeitete Version zum Teilen und das vollständige Original zum späteren Nachsehen. Wenn du zum Beispiel einen Screenshot einer Bestellung verschicken musst, kannst du die Telefonnummer abdecken und den Screenshot teilen. Das Original ist weiterhin da, wenn du die Bestellung selbst prüfen möchtest."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Private Fotos und Videos auch im Alltag in Freezon aufbewahren",
+          "paragraphs": [
+            "Importiere Fotos von Dokumenten, Familienvideos oder Screenshots, die du lieber getrennt aufbewahrst. Freezon speichert sie verschlüsselt auf deinem Gerät. Du kannst sie offline öffnen, ohne Konto und ohne Werbung.",
+            "Nutze das Alltagsalbum für Fotos, die du häufig öffnest. Wenn du eine weitere Gruppe von Fotos separat sperren möchtest, bewahre sie im privaten Album auf. Jedes Album hat ein eigenes Passwort. Gib es auf demselben Entsperrbildschirm ein, um das entsprechende Album zu öffnen. Bevor du zu einem neuen iPhone oder iPad wechselst, kannst du ein verschlüsseltes Backup erstellen und dein Album mit deinem Wiederherstellungscode auf dem neuen Gerät wiederherstellen."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Beispiel eines Chat-Screenshots mit „Raster“-Mosaik."
+      ]
+    },
+    "fr": {
+      "title": "Comment flouter ou pixelliser une partie d’une photo sur iPhone ou iPad",
+      "deck": "Floutez ou pixellisez une partie d’une photo sur iPhone ou iPad, partagez l’image modifiée et gardez l’original dans un coffre-fort photo chiffré sur votre appareil.",
+      "download": "Télécharger Freezon",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Pour flouter ou pixelliser une partie d’une photo sur votre iPhone ou iPad, importez-la dans « Freezon », appuyez sur « Modifier », puis choisissez « Masquer » → « Mosaïque ». Passez le pinceau sur la zone à cacher. Freezon est un coffre-fort photo chiffré sur votre appareil, avec un éditeur intégré. Vous pouvez ainsi partager immédiatement l’image modifiée et conserver l’original dans votre coffre-fort.",
+            "Imaginons qu’un ami vous demande où vous avez rendez-vous ce week-end. Une capture d’écran de la conversation contient l’heure et le lieu, ainsi que les noms et les photos de profil d’autres personnes. Passez le pinceau sur ces informations, puis envoyez la capture sans avoir à tout retaper."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ajouter une mosaïque ou un flou en trois étapes",
+          "paragraphs": [
+            "1. Importez la photo ou la capture d’écran, ouvrez-la dans Freezon et appuyez sur « Modifier ».",
+            "2. Allez dans « Masquer » → « Mosaïque », sélectionnez « Grille » ou « Flou doux », puis passez le pinceau sur ce que vous souhaitez cacher.",
+            "3. Appuyez sur la coche et choisissez « Partager la photo modifiée ». Pour conserver aussi la version modifiée dans votre coffre-fort, choisissez « Enregistrer comme nouvelle photo ». Elle sera prête pour la prochaine fois."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand utiliser une mosaïque, un flou ou un aplat",
+          "paragraphs": [
+            "**Utilisez « Grille » pour une capture d’écran de conversation.** Pixellisez les noms, les photos de profil ou les quelques messages que vous n’avez pas besoin de transférer, tout en gardant bien lisible la partie à partager.",
+            "**Utilisez « Flou doux » pour les visages en arrière-plan.** Si un passant apparaît sur une photo de groupe, vous pouvez flouter son visage et conserver le reste de la photo tel quel.",
+            "**Utilisez « Aplat » pour une adresse ou un numéro de suivi.** Pour partager la photo d’une étiquette d’expédition, passez à « Aplat » et recouvrez entièrement l’adresse ou le numéro de suivi avec un bloc de couleur."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Partager la photo modifiée et garder l’original dans votre coffre-fort",
+          "paragraphs": [
+            "Vous pouvez conserver deux versions d’une même photo : celle que vous avez modifiée pour la partager et l’original complet à consulter plus tard. Si vous devez envoyer une capture d’écran de commande, par exemple, vous pouvez masquer le numéro de téléphone avant de la partager. L’original reste disponible lorsque vous avez besoin de vérifier vous-même la commande."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Garder vos photos et vidéos privées dans Freezon au quotidien",
+          "paragraphs": [
+            "Importez des photos de documents, des vidéos de famille ou des captures d’écran que vous préférez conserver à part. Freezon les stocke sous forme chiffrée sur votre appareil. Vous pouvez les ouvrir hors ligne, sans compte et sans publicité.",
+            "Utilisez l’album du quotidien pour les photos que vous ouvrez souvent. Si vous souhaitez verrouiller séparément un autre groupe de photos, placez-les dans l’album privé. Chaque album possède son propre mot de passe. Saisissez-le sur le même écran de déverrouillage pour ouvrir l’album correspondant. Avant de passer à un nouvel iPhone ou iPad, vous pouvez créer une sauvegarde chiffrée et restaurer votre album sur le nouvel appareil avec votre code de récupération."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Capture d’écran d’un exemple de conversation avec la mosaïque « Grille » appliquée."
+      ]
+    },
+    "it": {
+      "title": "Come sfocare o pixelare una parte di una foto su iPhone o iPad",
+      "deck": "Sfoca o pixela una parte di una foto su iPhone o iPad, condividi l’immagine modificata e conserva l’originale in una cassaforte per foto crittografata sul dispositivo.",
+      "download": "Scarica Freezon",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Per sfocare o pixelare una parte di una foto su iPhone o iPad, importala in «Freezon», tocca «Modifica» e scegli «Copri» → «Mosaico». Passa il pennello sull’area che vuoi nascondere. Freezon è una cassaforte per foto con crittografia sul dispositivo e un editor integrato: puoi condividere subito l’immagine modificata e conservare l’originale nella cassaforte.",
+            "Immagina che un amico ti chieda dove vi incontrerete questo fine settimana. Uno screenshot della chat contiene l’orario e il luogo, insieme ai nomi e alle foto profilo di altre persone. Passa il pennello su questi dettagli e invia lo screenshot senza dover riscrivere tutto."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Come aggiungere un mosaico o una sfocatura in tre passaggi",
+          "paragraphs": [
+            "1. Importa la foto o lo screenshot, aprilo in Freezon e tocca «Modifica».",
+            "2. Vai su «Copri» → «Mosaico», seleziona «Griglia» o «Sfocatura» e passa il pennello su ciò che vuoi nascondere.",
+            "3. Tocca il segno di spunta e scegli «Condividi la foto modificata». Per conservare anche la versione modificata nella cassaforte, scegli «Salva come nuova foto»: sarà pronta per la prossima volta."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando usare mosaico, sfocatura o tinta unita",
+          "paragraphs": [
+            "**Usa «Griglia» per lo screenshot di una chat.** Pixela i nomi, le foto profilo o i pochi messaggi che non devi inoltrare, lasciando ben leggibile la parte che vuoi condividere.",
+            "**Usa «Sfocatura» per i volti sullo sfondo.** Se in una foto di gruppo compare un passante, puoi sfocargli il volto e mantenere il resto della foto così com’è.",
+            "**Usa «Tinta unita» per un indirizzo o un numero di tracciamento.** Se condividi la foto di un’etichetta di spedizione, passa a «Tinta unita» e applica un blocco di colore che copra tutto l’indirizzo o il numero di tracciamento."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Condividi la foto modificata e conserva l’originale nella cassaforte",
+          "paragraphs": [
+            "Puoi conservare due versioni della stessa foto: quella modificata da condividere e l’originale completo da consultare in seguito. Se devi inviare lo screenshot di un ordine, per esempio, puoi coprire il numero di telefono e condividerlo. L’originale resta disponibile quando hai bisogno di controllare personalmente l’ordine."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Conserva ogni giorno foto e video privati in Freezon",
+          "paragraphs": [
+            "Importa foto di documenti, video di famiglia o screenshot che preferisci tenere separati. Freezon li conserva crittografati sul tuo dispositivo. Puoi aprirli offline, senza account e senza pubblicità.",
+            "Usa l’album di uso quotidiano per le foto che apri spesso. Se vuoi tenere un altro gruppo di foto sotto un blocco separato, conservale nell’album privato. Ogni album ha la propria password. Inseriscila nella stessa schermata di sblocco per aprire l’album corrispondente. Prima di passare a un nuovo iPhone o iPad, puoi creare un backup crittografato e ripristinare l’album sul nuovo dispositivo con il tuo codice di recupero."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Screenshot di esempio di una chat con il mosaico «Griglia» applicato."
+      ]
+    }
+  },
+  "screenLocale": "en",
+  "screenSections": [
+    1
+  ]
+}
