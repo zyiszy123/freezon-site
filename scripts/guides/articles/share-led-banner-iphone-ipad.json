@@ -1,7 +1,9 @@
 {
   "slug": "share-led-banner-iphone-ipad",
   "product": "banner",
-  "screens": [],
+  "screens": ["share-options"],
+  "screenLocale": "en",
+  "screenKind": "render",
   "content": {
     "en": {
       "title": "How to Share an LED Text Banner Between iPhone and iPad",
@@ -68,7 +70,9 @@
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "The Share Banner menu in the editor, with Copy Share Code and Share Banner File."
+      ]
     },
     "zh-Hans": {
       "title": "如何在 iPhone 和 iPad 之间共享 LED 文字横幅",
@@ -135,7 +139,9 @@
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "编辑页的分享菜单：可以复制分享码，或分享灯牌文件。"
+      ]
     },
     "zh-Hant": {
       "title": "如何在 iPhone 與 iPad 之間分享 LED 跑馬燈文字看板",
@@ -202,7 +208,9 @@
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "編輯頁的分享選單：可複製分享碼，或分享燈牌檔案。"
+      ]
     },
     "ja": {
       "title": "iPhoneとiPadの間でLEDテキストバナーを共有する方法",
@@ -269,7 +277,9 @@
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "作成画面の共有メニュー。共有コードをコピーするか、ファイルを共有できます。"
+      ]
     },
     "ko": {
       "title": "iPhone과 iPad 간에 LED 전광판을 공유하는 방법",
@@ -336,7 +346,9 @@
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "만들기 화면의 공유 메뉴에서 공유 코드를 복사하거나 전광판 파일을 공유할 수 있습니다."
+      ]
     },
     "es-419": {
       "title": "Cómo compartir un letrero de texto LED entre iPhone y iPad",
@@ -403,7 +415,9 @@
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "Menú del editor para copiar el código de uso compartido o enviar el archivo del letrero."
+      ]
     },
     "pt-BR": {
       "title": "Como compartilhar um letreiro de texto LED entre iPhone e iPad",
@@ -470,8 +484,10 @@
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "Menu do editor para copiar o código de compartilhamento ou enviar o arquivo do letreiro."
+      ]
     }
   },
-  "screenSections": []
+  "screenSections": [3]
 }
