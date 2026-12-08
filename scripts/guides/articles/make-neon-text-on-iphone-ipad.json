@@ -1,0 +1,294 @@
+{
+  "slug": "make-neon-text-on-iphone-ipad",
+  "product": "banner",
+  "screens": [
+    "neon-result"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    1
+  ],
+  "content": {
+    "en": {
+      "title": "How to Make Neon Text on iPhone or iPad: Type a Glowing Sign",
+      "deck": "Open “Freezon Banner” on iPhone or iPad, type a short message, and pick the Neon text effect for a glowing fullscreen sign. Basic neon is free with no sign-in required.",
+      "download": "Download on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Want the words on your screen to glow like a real neon sign? Open “Freezon Banner”, type a short line, pick Neon under Text Effect, and tap Fullscreen. You can make one just by typing on your iPhone or iPad, and the basic neon effect is free with no sign-in required."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Start with a short line, then pick glowing colors",
+          "paragraphs": [
+            "Set up the text, effect, and colors in this order."
+          ],
+          "bullets": [
+            "Type a short phrase. Pick something people can read at a glance, like “Happy Birthday” or “Meet Here”, increase the text size, and choose Static so it stays lit on screen.",
+            "Tap Neon under Text Effect. A bright tube-like glow wraps around the letters, turning just a few words into an eye-catching sign.",
+            "Make bright text pop against a dark background. Choose black or another dark shade for the background and a bright color for the text. Tap Fullscreen, place your device where you plan to use it, and check from a few steps away that the words stay clear."
+          ]
+        },
+        {
+          "heading": "Three color pairs you can copy right away",
+          "paragraphs": [
+            "To help people read your sign faster at night, cut any extra words and make the remaining text larger. A counter sign only needs “Open Now”, while the full menu stays on the table so passersby catch the key message from a few steps back.",
+            "Regular Neon keeps a steady glow. If you want the light to brighten and dim gently as if breathing, you can choose Breathing Neon in Pro."
+          ],
+          "bullets": [
+            "Meeting friends at an event: “Meet Here”, black background with bright cyan text",
+            "Celebrating a friend's birthday: “Happy Birthday”, deep blue background with bright pink text",
+            "Night market booth sign: “Open Now”, charcoal gray background with warm yellow text"
+          ]
+        }
+      ],
+      "captions": [
+        "Fullscreen neon text effect showing glowing English words against a dark background."
+      ]
+    },
+    "zh-Hans": {
+      "title": "iPhone 或 iPad 怎么做霓虹字？打字就能做发光灯牌",
+      "deck": "在 iPhone 或 iPad 上打开「定格手持弹幕」，输入短句并选择「霓虹」文字效果，即可全屏展示发光灯牌。基础霓虹效果免费，无需登录。",
+      "download": "前往 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "想让屏幕上的字像霓虹灯一样亮起来？打开「定格手持弹幕」，输入一句话，在「文字效果」里选「霓虹」，再点「全屏展示」。用 iPhone 或 iPad 打字就能做，基础霓虹效果免费，无需登录。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "先写一句短的，再选发光颜色",
+          "paragraphs": [
+            "按这个顺序调好文字、特效和颜色。"
+          ],
+          "bullets": [
+            "输入短句。「生日快乐」「这边集合」这种一眼能读完的话，调大字号，选「静态」让它一直亮在屏幕上。",
+            "点「文字效果」里的「霓虹」。文字会多一圈像灯管一样的光，简单的几个字就能有灯牌效果。",
+            "用深底把亮字衬出来。背景选黑色或深色，文字选亮一些的颜色。点「全屏展示」，把屏幕放到实际要用的位置，从几步外看看字还清不清楚。"
+          ]
+        },
+        {
+          "heading": "三组配色，可以直接套用",
+          "paragraphs": [
+            "晚上想让人更快看出内容，可以先删掉多余的字，把剩下的字放大。比如桌边那块灯牌只需要写「营业中」，详细菜单留在桌上，隔几步就能看到重点。",
+            "普通「霓虹」是持续发光的效果。想让光像在呼吸一样慢慢变亮、变暗，可以选 Pro 的「呼吸霓虹」。"
+          ],
+          "bullets": [
+            "和朋友在活动现场碰头：写「这边集合」，黑底配亮青",
+            "给朋友过生日：写「生日快乐」，深蓝底配亮粉",
+            "夜间市集的摊位提示：写「营业中」，炭灰底配暖黄"
+          ]
+        }
+      ],
+      "captions": [
+        "全屏霓虹文字效果示例，深色背景下亮起发光的英文短句。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "iPhone 或 iPad 怎麼做霓虹字？打字就能做發光燈牌",
+      "deck": "在 iPhone 或 iPad 上打開「定格手持彈幕」，輸入短句並選擇「霓虹」文字效果，即可全螢幕展示發光燈牌。基礎霓虹效果免費，無需登入。",
+      "download": "前往 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "想讓螢幕上的字像霓虹燈一樣亮起來？打開「定格手持彈幕」，輸入一句話，在「文字效果」裡選「霓虹」，再點「全螢幕展示」。用 iPhone 或 iPad 打字就能做，基礎霓虹效果免費，無需登入。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "先寫一句短的，再選發光顏色",
+          "paragraphs": [
+            "照這個順序設定文字、特效和顏色。"
+          ],
+          "bullets": [
+            "輸入短句。「生日快樂」「這邊集合」這種一眼能讀完的話，調大字號，選「靜態」讓它一直亮在螢幕上。",
+            "點「文字效果」裡的「霓虹」。文字會多一圈像燈管一樣的光，簡單的幾個字就能有燈牌效果。",
+            "用深底把亮字襯出來。背景選黑色或深色，文字選亮一點的顏色。點「全螢幕展示」，把螢幕放到實際要用的位置，從幾步外看看字還清不清楚。"
+          ]
+        },
+        {
+          "heading": "三組配色，可以直接套用",
+          "paragraphs": [
+            "晚上想讓人更快看出內容，可以先刪掉多餘的字，把剩下的字放大。比如桌邊那塊燈牌只需要寫「營業中」，詳細菜單留在桌上，隔幾步就能看到重點。",
+            "普通「霓虹」是持續發光的效果。想讓光像在呼吸一樣慢慢變亮、變暗，可以選 Pro 的「呼吸霓虹」。"
+          ],
+          "bullets": [
+            "和朋友在活動現場碰頭：寫「這邊集合」，黑底配亮青",
+            "給朋友過生日：寫「生日快樂」，深藍底配亮粉",
+            "夜間市集的攤位提示：寫「營業中」，炭灰底配暖黃"
+          ]
+        }
+      ],
+      "captions": [
+        "全螢幕霓虹文字效果範例，深色背景下亮起發光的英文短句。"
+      ]
+    },
+    "ja": {
+      "title": "iPhone・iPadでネオン文字を作る方法：入力するだけで光る文字を表示",
+      "deck": "iPhoneやiPadで「Freezon Banner」を開き、短い言葉を入力して「ネオン」を選ぶだけで光る看板を全画面表示できます。基本のネオン効果は無料で、ログインも不要です。",
+      "download": "App Store でダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "画面の文字をネオンサインのように光らせたいときは、「Freezon Banner」を開いて一言入力し、「文字効果」から「ネオン」を選んで「全画面表示」をタップします。iPhoneやiPadで文字を打つだけで作れ、基本のネオン効果は無料でログインも不要です。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "短い言葉を入力して、光る色を選ぶ",
+          "paragraphs": [
+            "文字、エフェクト、色の順に設定します。"
+          ],
+          "bullets": [
+            "短いフレーズを入力する。「お誕生日おめでとう」「ここに集合」のようにひと目で読める言葉を選び、文字サイズを大きくして「静止」にすると画面にずっと表示されます。",
+            "「文字効果」の「ネオン」をタップする。文字のまわりにネオン管のような光が加わり、短い言葉だけでも看板らしい見た目になります。",
+            "暗い背景で明るい文字を引き立てる。背景は黒などの濃い色、文字は明るい色を選びます。「全画面表示」をタップして実際に使う場所に置き、数歩離れた位置から読みやすさを確かめましょう。"
+          ]
+        },
+        {
+          "heading": "そのまま使える3つの配色例",
+          "paragraphs": [
+            "暗い場所で内容をすぐ伝えてたいときは、余分な言葉を省いて残りの文字を大きくします。たとえばテーブルの案内板なら「営業中」だけを表示し、詳しいメニューは机に置いておくと、数歩先からでも要点が伝わります。",
+            "通常の「ネオン」は一定の明るさで光り続けます。呼吸するようにゆっくり明るくしたり暗くしたりしたい場合は、Proの「呼吸ネオン」を選べます。"
+          ],
+          "bullets": [
+            "イベント会場で友だちと合流するとき：「ここに集合」、黒背景に明るいシアン",
+            "友だちの誕生日祝い：「お誕生日おめでとう」、濃紺背景に明るいピンク",
+            "ナイトマーケットの屋台の案内：「営業中」、チャコールグレー背景に暖かいイエロー"
+          ]
+        }
+      ],
+      "captions": [
+        "暗い背景に短い英語のネオン文字が光る全画面表示のプレビュー。"
+      ]
+    },
+    "ko": {
+      "title": "아이폰·아이패드 네온 글씨 만들기: 입력만으로 빛나는 전광판 완성",
+      "deck": "아이폰이나 아이패드에서 ‘Freezon Banner’를 열고 짧은 문장을 입력한 뒤 ‘네온’ 효과를 고르면 전체 화면 발광 전광판이 완성됩니다. 기본 네온 효과는 무료이며 로그인도 필요 없습니다.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "화면 속 글자를 네온사인처럼 환하게 밝히고 싶다면 ‘Freezon Banner’를 열어 한 문장을 입력하고 ‘텍스트 효과’에서 ‘네온’을 고른 뒤 ‘전체 화면 표시’를 누르세요. 아이폰이나 아이패드에서 글자만 입력하면 바로 만들 수 있고, 기본 네온 효과는 무료이며 로그인도 필요 없습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "짧은 문장을 먼저 적고 발광 색상 고르기",
+          "paragraphs": [
+            "문구, 효과, 색상 순서로 설정해 보세요."
+          ],
+          "bullets": [
+            "짧은 문장 입력하기. ‘생일 축하해’나 ‘여기로 모이세요’처럼 한눈에 읽히는 말을 적고 글자 크기를 키운 뒤 ‘정적’을 선택하면 화면에 계속 켜져 있습니다.",
+            "‘텍스트 효과’에서 ‘네온’ 누르기. 글자 둘레에 네온관 같은 빛이 번지며 짧은 몇 글자만으로도 전광판 느낌이 납니다.",
+            "어두운 배경으로 밝은 글자 살리기. 배경은 검은색이나 어두운 색으로, 글자는 밝은 색으로 고르세요. ‘전체 화면 표시’를 누른 다음 실제로 쓸 위치에 두고 몇 걸음 떨어져서 글자가 선명하게 보이는지 확인해 보세요."
+          ]
+        },
+        {
+          "heading": "바로 따라 쓸 수 있는 세 가지 배색 조합",
+          "paragraphs": [
+            "밤에 내용을 더 빨리 알아보게 하려면 불필요한 말을 줄이고 남은 글자를 크게 키우는 것이 좋습니다. 예를 들어 테이블 앞 전광판에는 ‘영업 중’만 크게 띄우고 자세한 메뉴는 테이블 위에 두면 몇 걸음 밖에서도 핵심이 한눈에 들어옵니다.",
+            "기본 ‘네온’은 빛이 일정하게 유지되는 효과입니다. 빛이 숨을 쉬듯 천천히 밝아졌다 어두워지게 하려면 Pro의 ‘호흡 네온’을 선택할 수 있습니다."
+          ],
+          "bullets": [
+            "행사장에서 친구와 만날 때: ‘여기로 모이세요’, 검은 배경에 밝은 시안",
+            "친구 생일을 축하할 때: ‘생일 축하해’, 짙은 남색 배경에 밝은 핑크",
+            "야시장 부스 안내: ‘영업 중’, 차콜 그레이 배경에 따뜻한 옐로"
+          ]
+        }
+      ],
+      "captions": [
+        "어두운 배경 위에 짧은 영어 네온 글씨가 빛나는 전체 화면 표시 예시."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo hacer texto neón en iPhone o iPad: crea un letrero luminoso al instante",
+      "deck": "Abre «Freezon Banner» en tu iPhone o iPad, escribe una frase corta y elige el efecto Neón para mostrar un letrero luminoso en pantalla completa. El neón básico es gratis y sin registro.",
+      "download": "Descargar en App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "¿Quieres que las palabras en tu pantalla brillen como un letrero de neón? Abre «Freezon Banner», escribe una frase, elige Neón en Efecto de texto y toca Pantalla completa. Puedes crearlo escribiendo desde tu iPhone o iPad; el efecto neón básico es gratis y no requiere iniciar sesión."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Escribe una frase corta y elige colores que brillen",
+          "paragraphs": [
+            "Configura el texto, el efecto y los colores en ese orden."
+          ],
+          "bullets": [
+            "Escribe una frase corta. Usa algo fácil de leer de un vistazo, como «Feliz cumpleaños» o «Nos vemos aquí», aumenta el tamaño del texto y selecciona Estático para que quede fijo y encendido en pantalla.",
+            "Toca Neón dentro de Efecto de texto. Las letras quedarán rodeadas de un brillo similar al de un tubo de luz, logrando un efecto de letrero con solo unas palabras.",
+            "Usa un fondo oscuro para resaltar el texto brillante. Elige negro o un tono oscuro para el fondo y un color vivo para las letras. Toca Pantalla completa, coloca la pantalla donde la vas a usar y comprueba a unos pasos de distancia que se lea con claridad."
+          ]
+        },
+        {
+          "heading": "Tres combinaciones de color listas para usar",
+          "paragraphs": [
+            "Si quieres que la gente lea tu letrero más rápido de noche, quita las palabras que sobren y agranda el texto restante. Por ejemplo, el letrero junto a tu mesa solo necesita decir «Abierto», dejando el menú completo sobre la mesa para que lo principal se vea desde varios pasos atrás.",
+            "El efecto Neón normal mantiene un brillo continuo. Si prefieres que la luz suba y baje suavemente como si respirara, puedes elegir Neón respiración en Pro."
+          ],
+          "bullets": [
+            "Encontrarse con amigos en un evento: «Nos vemos aquí», fondo negro con texto cian brillante",
+            "Celebrar el cumpleaños de un amigo: «Feliz cumpleaños», fondo azul oscuro con texto rosa brillante",
+            "Aviso para puesto en mercado nocturno: «Abierto», fondo gris carbón con texto amarillo cálido"
+          ]
+        }
+      ],
+      "captions": [
+        "Vista en pantalla completa del efecto neón con texto corto en inglés brillando sobre un fondo oscuro."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como fazer letreiro neon no iPhone ou iPad: digite e crie texto brilhante",
+      "deck": "Abra o “Freezon Banner” no iPhone ou iPad, digite uma frase curta e escolha o efeito Neon para exibir um letreiro brilhante em tela cheia. O efeito básico é gratuito e não exige login.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Quer deixar as palavras na tela brilhando como um letreiro de neon? Abra o “Freezon Banner”, digite uma frase, escolha Neon em Efeito de texto e toque em Tela cheia. Você faz tudo digitando no iPhone ou iPad, e o efeito neon básico é gratuito e dispensa login."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comece com uma frase curta e escolha cores luminosas",
+          "paragraphs": [
+            "Ajuste o texto, o efeito e as cores nessa ordem."
+          ],
+          "bullets": [
+            "Digite uma frase curta. Escolha algo fácil de ler de relance, como “Feliz aniversário” ou “Ponto de encontro”, aumente o tamanho da fonte e selecione Estático para manter o texto aceso na tela.",
+            "Toque em Neon dentro de Efeito de texto. As letras ganham um contorno luminoso parecido com um tubo de luz, transformando poucas palavras em um letreiro.",
+            "Destaque o texto claro com um fundo escuro. Selecione preto ou outro tom escuro para o fundo e uma cor vibrante para as letras. Toque em Tela cheia, posicione o aparelho onde ele será usado e dê alguns passos para trás para conferir se a leitura está nítida."
+          ]
+        },
+        {
+          "heading": "Três combinações de cores para aplicar na hora",
+          "paragraphs": [
+            "À noite, para que as pessoas entendam o recado mais rápido, corte palavras extras e deixe o texto restante maior. Em uma barraca, por exemplo, o letreiro na mesa só precisa mostrar “Aberto”, enquanto o cardápio completo fica sobre o balcão para que o essencial apareça de longe.",
+            "O Neon comum mantém um brilho contínuo. Se quiser que a luz aumente e diminua aos poucos como se estivesse respirando, você pode escolher o Neon pulsante do Pro."
+          ],
+          "bullets": [
+            "Encontrar amigos em um evento: “Ponto de encontro”, fundo preto com texto ciano brilhante",
+            "Comemorar o aniversário de um amigo: “Feliz aniversário”, fundo azul-escuro com texto rosa brilhante",
+            "Aviso para barraca em feira noturna: “Aberto”, fundo cinza-carvão com texto amarelo quente"
+          ]
+        }
+      ],
+      "captions": [
+        "Prévia em tela cheia do efeito neon com texto curto em inglês brilhando sobre um fundo escuro."
+      ]
+    }
+  },
+  "screenKind": "render"
+}

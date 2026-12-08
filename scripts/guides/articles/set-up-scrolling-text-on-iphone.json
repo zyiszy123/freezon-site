@@ -1,0 +1,296 @@
+{
+  "slug": "set-up-scrolling-text-on-iphone",
+  "product": "banner",
+  "screens": [
+    "direction-speed",
+    "scrolling-result"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    1,
+    2
+  ],
+  "content": {
+    "en": {
+      "title": "How to Set Up Scrolling Text on iPhone: Direction and Speed",
+      "deck": "Set up scrolling text on iPhone or iPad in Freezon Banner: pick Scroll mode, choose horizontal or vertical direction, adjust speed, and tap Fullscreen. Free basic scrolling with no sign-in.",
+      "download": "Download Freezon Banner",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "To set up scrolling text on iPhone, open “Freezon Banner”, enter your text, set Mode to Scroll, pick a direction and speed, and tap Fullscreen. The same steps work on iPad, and basic scrolling text is free with no sign-in required.",
+            "Whether you want passersby at a market booth to catch your prices at a glance or guests at an event to find the check-in desk, decide one thing first: should your message roll across as one line, or move up item by item?"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "One line scrolling sideways, multiple items stacked vertically",
+          "paragraphs": [
+            "Under Direction, pick Horizontal and then Left or Right; any line breaks you typed will join into a single continuous line. Short details like prices and booth numbers work best scrolling sideways. To separate each part clearly, add spaces and a slash between items, such as “Cold Brew $5 / 2nd Cup 50% Off / Booth B12”.",
+            "For check-in steps or an event schedule, choose Vertical and then Up or Down. Vertical scrolling keeps your line breaks intact so people can immediately tell which line is the location and which is the next step, for example:"
+          ],
+          "bullets": [
+            "Table B Check-In",
+            "Have your registration QR code ready",
+            "Pick up your wristband and turn right to enter"
+          ]
+        },
+        {
+          "heading": "Match the scrolling text speed to walking pace",
+          "paragraphs": [
+            "Make the text large enough to read first, then adjust Speed. If your screen sits beside a booth, walk past your table to test it: if your eyes struggle to keep up, slow it down; if you pass by before finishing the line, shorten the wording and put the price or booth number first.",
+            "If someone stops in front of the fullscreen display to read, tap the screen to bring up the control bar and then tap Pause; tap Play when you want it moving again. To change text size or speed, go back to the editor page, adjust it, and preview fullscreen once more.",
+            "For short, large notices that already fit on a single screen, like “Pickup on the Right” or “Table B Check-In”, switch Mode directly to Static. When people can read it in one glance, they will not have to wait for the text to scroll back around."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "The editor shows Scroll mode, the Vertical path, and the current speed percentage.",
+        "Fullscreen scrolling text displayed on screen."
+      ]
+    },
+    "zh-Hans": {
+      "title": "iPhone 滚动字幕怎么设置？方向和速度这样调",
+      "deck": "在 iPhone 或 iPad 上打开「定格手持弹幕」，选好「滚动」模式、方向和速度，即可全屏展示滚动字幕。基础滚动字幕免费，无需登录。",
+      "download": "下载定格手持弹幕",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "在 iPhone 上做滚动字幕，打开「定格手持弹幕」输入文字，把「模式」设为「滚动」，选好方向和速度，再点「全屏展示」。iPad 也能用同样的方法，基础滚动字幕免费，无需登录。",
+            "摆摊时想让路过的人一眼看到价格，或办活动时想让人找到签到处，先想清楚一件事：这段话适合连成一句滚过去，还是一条一条往上放？"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "一句话横着滚，几条信息竖着放",
+          "paragraphs": [
+            "在「方式」里选「左右」，再选「向左」或「向右」，换行会接成一整行。价格、摊位号这种短信息适合横着滚；想让每段分得清楚，可以在中间加个空格和斜杠，比如「手工冷萃 25 元 / 第二杯半价 / B12 摊位」。",
+            "如果是签到步骤或活动安排，选「上下」里的「向上」或「向下」。竖着滚会保留你打的换行，一眼就能分清哪句是地点、哪句是下一步。比如："
+          ],
+          "bullets": [
+            "B 桌签到处",
+            "请先出示报名二维码",
+            "领取手环后右转入场"
+          ]
+        },
+        {
+          "heading": "速度调到路过的人能看完",
+          "paragraphs": [
+            "先让字够大，再调「速度」。如果屏幕放在摊位边，自己从桌前走一遍：眼睛跟不上字幕，就放慢一点；走过去之前还没看完，就把句子缩短，让价格或摊位号先出现。",
+            "全屏时有人停下来读，轻点屏幕叫出控制栏，再点「暂停」；需要继续就点「播放」。要改字号或速度，回到创作页调整，再全屏看一遍。",
+            "像「取餐在右边」「B 桌签到」这种一屏就能放下的大字，可以直接把「模式」改为「静态」。一眼就能读完，就不用等字幕再滚回来。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "创作页选中了「滚动」和「上下」，右侧显示当前速度百分比。",
+        "全屏展示时的实际滚动字幕效果。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "iPhone 跑馬燈怎麼用？方向與速度這樣調",
+      "deck": "在 iPhone 或 iPad 上打開「定格手持彈幕」，選好「滾動」模式、方向與速度，就能全螢幕展示跑馬燈字幕。基礎滾動字幕免費，免登入即可使用。",
+      "download": "下載定格手持彈幕",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "想在 iPhone 上製作跑馬燈字幕，打開「定格手持彈幕」輸入文字，將「模式」設為「滾動」，選好方向和速度，再點「全螢幕展示」。iPad 也能用同樣的方式操作，基礎滾動字幕免費，不需登入。",
+            "擺攤時想讓路過的人一眼看到價格，或辦活動時想引導大家找到報到處，先想清楚一件事：這段話適合連成一句橫著滾過去，還是一條一條往上放？"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "一句話橫著滾，幾條資訊豎著放",
+          "paragraphs": [
+            "在「方式」裡選「左右」，再選「向左」或「向右」，換行會接成一整行。價格、攤位號碼這類短資訊適合橫著滾；想讓每段分得清楚，可以在中間加上空格與斜線，例如「手工冷萃 120 元 / 第二杯半價 / B12 攤位」。",
+            "如果是報到步驟或活動流程，就選「上下」裡的「向上」或「向下」。豎著滾會保留你輸入的換行，一眼就能分清哪句是地點、哪句是下一步，例如："
+          ],
+          "bullets": [
+            "B 桌報到處",
+            "請先出示報名 QR Code",
+            "領取手環後右轉入場"
+          ]
+        },
+        {
+          "heading": "跑馬燈速度調到路過的人能看完",
+          "paragraphs": [
+            "先讓字夠大，再調「速度」。如果螢幕放在攤位旁，自己從桌前走過一遍測試：眼睛跟不上字幕，就調慢一點；還沒走過去就沒看完，就把句子縮短，讓價格或攤位號碼先出現。",
+            "全螢幕顯示時若有人停下來細讀，輕點螢幕叫出控制欄，再點「暫停」；需要繼續時就點「播放」。想調整字號或速度，回到創作頁修改後，再全螢幕看一次效果。",
+            "像「取餐在右邊」「B 桌報到」這類一頁就放得下的大字，可以直接把「模式」改成「靜態」。一眼就能讀完，就不用等跑馬燈再滾回來。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "創作頁選了「捲動」和「上下」，右側可看到目前的速度百分比。",
+        "全螢幕顯示時的實際跑馬燈滾動效果。"
+      ]
+    },
+    "ja": {
+      "title": "iPhoneで電光掲示板の流れる文字を設定する方法：向きと速さの調整",
+      "deck": "iPhoneやiPadで「Freezon Banner」を使い、スクロールモードで向きと速さを設定すれば、全画面で電光掲示板の流れる文字を表示できます。基本機能は無料、ログイン不要です。",
+      "download": "Freezon Banner をダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "iPhoneで電光掲示板のように文字を流すには、「Freezon Banner」を開いて文字を入力し、モードを「スクロール」に設定して向きと速さを選び、全画面表示をタップします。iPadでも手順は同じで、基本的なスクロール表示はログイン不要かつ無料で使えます。",
+            "露店やマルシェで通りがかりの人に価格をパッと見せたいときや、イベントで受付の場所を案内したいときは、まず「1行で横へ流すか、項目ごとに縦へ流すか」を決めましょう。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "1行の案内は横向き、複数の項目は縦向きで流す",
+          "paragraphs": [
+            "向きで「左右」を選び、「左」または「右」を指定すると、入力した改行がつながって1行で流れます。価格やブース番号など短い情報は横向きが向いています。区切りを見やすくしたいときは、「水出しコーヒー 500円 / 2杯目半額 / B12ブース」のようにスペースとスラッシュを挟むと読みやすくなります。",
+            "受付の手順やスケジュールを案内したい場合は、「上下」から「上」または「下」を選びます。縦向きのスクロールでは改行がそのまま保たれるため、どこが場所で次は何をすべきかが一目で分かります。たとえば次のように書けます。"
+          ],
+          "bullets": [
+            "Bテーブル受付",
+            "お申し込みのQRコードをご提示ください",
+            "リストバンドを受け取って右へお進みください"
+          ]
+        },
+        {
+          "heading": "通り過ぎる前に読み切れる速さに調整する",
+          "paragraphs": [
+            "まず文字サイズを十分に大きくしてから、流れる文字の速さを調整します。テーブルの横に画面を置くなら、実際に前を歩いて確認してみてください。目で追いにくければ少し遅くし、通り過ぎるまでに読み切れない場合は文を短くして価格やブース番号を先頭に出します。",
+            "全画面表示の途中で立ち止まって読む人がいたら、画面をタップしてコントロールバーを出し、「一時停止」をタップします。再開するときは「再生」をタップしてください。文字サイズや速さを変えたいときは作成画面に戻って調整し、もう一度全画面で確認します。",
+            "「お受け取りは右側」「Bテーブル受付」のように1画面にそのまま収まる大きな文字なら、モードを「静止」に切り替えるのも手です。ひと目で読める案内なら、文字が流れて戻ってくるのを待つ必要がありません。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "作成画面でスクロールと縦方向を選んだ状態。右側に速度がパーセントで表示されます。",
+        "全画面表示で実際に文字が流れている画面。"
+      ]
+    },
+    "ko": {
+      "title": "아이폰 전광판 글자 설정 방법: 방향과 속도 조절하기",
+      "deck": "iPhone이나 iPad에서 ‘Freezon Banner’를 열고 스크롤 모드에서 방향과 속도를 정한 뒤 전체 화면으로 전광판 글자를 띄울 수 있습니다. 기본 기능은 로그인 없이 무료로 쓸 수 있습니다.",
+      "download": "Freezon Banner 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "아이폰 전광판 글자를 설정하려면 ‘Freezon Banner’를 열어 문구를 입력한 뒤 모드를 ‘스크롤’로 맞추고 방향과 속도를 골라 전체 화면으로 띄우면 됩니다. 아이패드에서도 같은 방법으로 쓸 수 있고, 기본 스크롤 기능은 로그인 없이 무료입니다.",
+            "부스나 매대 앞에서 지나가는 사람에게 가격을 한눈에 보여 주거나 행사에서 등록 데스크 위치를 안내할 때는 먼저 한 가지를 정하세요. 한 줄로 이어서 옆으로 흘려보낼지, 여러 줄을 위로 올려 보여 줄지입니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "한 문장은 가로로, 여러 안내는 세로로 흐르게 하기",
+          "paragraphs": [
+            "방향에서 ‘가로’를 고른 뒤 ‘왼쪽’ 또는 ‘오른쪽’을 선택하면 줄바꿈이 한 줄로 이어져 흐릅니다. 가격이나 부스 번호처럼 짧은 안내는 가로 스크롤이 알맞습니다. 항목 사이를 또렷하게 나누고 싶다면 ‘콜드브루 4,500원 / 두 번째 잔 50% 할인 / B12 부스’처럼 띄어쓰기와 슬래시를 넣어 보세요.",
+            "등록 절차나 행사 일정처럼 순서가 있는 안내는 ‘세로’에서 ‘위’ 또는 ‘아래’를 고릅니다. 세로 스크롤은 입력한 줄바꿈을 그대로 살려 주므로 어느 줄이 장소이고 어느 줄이 다음 단계인지 한눈에 들어옵니다. 예를 들면 아래와 같습니다."
+          ],
+          "bullets": [
+            "B 테이블 등록처",
+            "신청 QR 코드를 먼저 보여 주세요",
+            "손목띠를 받은 뒤 오른쪽으로 입장하세요"
+          ]
+        },
+        {
+          "heading": "지나가는 속도에 맞춰 전광판 속도 조절하기",
+          "paragraphs": [
+            "먼저 글자를 충분히 크게 키운 다음 속도를 조절하세요. 매대 옆에 화면을 세워 둔다면 직접 앞을 지나가 보면서 확인하는 것이 좋습니다. 눈이 글자를 못 따라가면 속도를 조금 낮추고, 지나가기 전에 다 못 읽겠다면 문장을 줄여 가격이나 부스 번호가 먼저 나오게 바꾸세요.",
+            "전체 화면으로 띄운 상태에서 멈춰 서서 읽는 사람이 있다면 화면을 가볍게 눌러 제어 막대를 연 다음 ‘일시 정지’를 누르세요. 다시 흘려보내려면 ‘재생’을 누르면 됩니다. 글자 크기나 속도를 바꾸려면 편집 화면으로 돌아가 손본 뒤 전체 화면으로 다시 확인하세요.",
+            "‘픽업은 오른쪽’, ‘B 테이블 등록’처럼 한 화면에 넉넉히 들어가는 큰 글자는 모드를 바로 ‘고정’으로 바꿔도 좋습니다. 한눈에 다 읽히는 문구는 글자가 다시 돌아올 때까지 기다릴 필요가 없습니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "만들기 화면에서 스크롤 모드와 세로 방식을 선택한 모습. 오른쪽 숫자는 현재 속도입니다.",
+        "전체 화면으로 실제 스크롤 글자가 표시된 모습."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo poner texto en movimiento en iPhone: dirección y velocidad",
+      "deck": "Pon texto en movimiento en iPhone o iPad con «Freezon Banner»: elige el modo desplazamiento, ajusta dirección y velocidad, y muéstralo en pantalla completa. Básico gratis y sin registro.",
+      "download": "Descargar Freezon Banner",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Para poner texto en movimiento en iPhone, abre «Freezon Banner», escribe tu mensaje, cambia el modo a Desplazamiento, elige la dirección y la velocidad, y toca Pantalla completa. En iPad funciona igual, y el texto en movimiento básico es gratis y no pide iniciar sesión.",
+            "Si tienes un puesto y quieres que quien pase vea el precio al instante, o estás organizando un evento y necesitas señalar el registro, decide algo primero: ¿conviene que el mensaje corra seguido en una sola línea o que suba punto por punto?"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Una frase en horizontal, varios datos en vertical",
+          "paragraphs": [
+            "En Dirección, elige Horizontal y luego Izquierda o Derecha; los saltos de línea se unirán en una sola fila continua. Los mensajes cortos como precios o números de puesto funcionan mejor en horizontal. Para separar bien cada dato, agrega espacios y una diagonal, por ejemplo: «Café frío $5 / 2.º a mitad de precio / Puesto B12».",
+            "Si vas a mostrar pasos de registro o el programa del evento, elige Vertical y luego Arriba o Abajo. El desplazamiento vertical conserva los saltos de línea que escribiste, así se distingue de inmediato qué línea indica el lugar y cuál el siguiente paso. Por ejemplo:"
+          ],
+          "bullets": [
+            "Mesa B de registro",
+            "Muestra primero tu código QR de inscripción",
+            "Recoge tu pulsera y gira a la derecha para entrar"
+          ]
+        },
+        {
+          "heading": "Ajusta la velocidad para que se alcance a leer al pasar",
+          "paragraphs": [
+            "Primero haz que las letras se vean bien grandes y después ajusta la velocidad. Si vas a dejar la pantalla junto al mostrador, pasa caminando frente a ella para probarla: si la vista no alcanza a seguir el texto, bájale la velocidad; si terminas de cruzar antes de leerlo todo, acorta la frase y pon primero el precio o el número de puesto.",
+            "Si alguien se detiene a leer cuando está en pantalla completa, toca la pantalla para abrir la barra de controles y luego toca Pausa; cuando quieras continuar, toca Reproducir. Si necesitas cambiar el tamaño de letra o la velocidad, vuelve a la pantalla de edición, ajústalo y revisa otra vez en pantalla completa.",
+            "Para avisos cortos y grandes que caben de una vez en la pantalla, como «Entrega a la derecha» o «Registro Mesa B», cambia el modo directamente a Estático. Si se lee de un vistazo, no hace falta esperar a que el texto vuelva a pasar."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "El editor muestra el modo de desplazamiento, la ruta vertical y el porcentaje de velocidad actual.",
+        "Texto en movimiento mostrado en pantalla completa."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como colocar texto rolante no iPhone: direção e velocidade",
+      "deck": "Coloque texto rolante no iPhone ou iPad com o “Freezon Banner”: escolha o modo rolagem, defina direção e velocidade e exiba em tela cheia. O modo básico é gratuito e dispensa login.",
+      "download": "Baixar Freezon Banner",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Para colocar texto rolante no iPhone, abra o “Freezon Banner”, digite a mensagem, defina o modo como Rolagem, escolha a direção e a velocidade e toque em Tela cheia. No iPad o caminho é o mesmo, e a rolagem básica é gratuita e não exige login.",
+            "Na hora de mostrar preços em uma barraca para quem passa ou indicar o credenciamento de um evento, vale decidir antes: essa frase funciona melhor correndo em uma linha só ou subindo item por item?"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Uma frase na horizontal, vários avisos na vertical",
+          "paragraphs": [
+            "Em Direção, escolha Horizontal e depois Esquerda ou Direita; as quebras de linha são unidas em uma única linha contínua. Avisos curtos como preço e número da barraca combinam com a rolagem horizontal. Para separar cada parte com clareza, coloque espaço e barra entre os trechos, como em “Café gelado R$ 15 / 2º pela metade / Barraca B12”.",
+            "Já para etapas de credenciamento ou horários do evento, escolha Vertical e depois Cima ou Baixo. A rolagem vertical mantém as quebras de linha que você digitou, deixando claro de primeira qual linha mostra o local e qual indica o próximo passo. Por exemplo:"
+          ],
+          "bullets": [
+            "Credenciamento Mesa B",
+            "Apresente primeiro o QR code da inscrição",
+            "Retire a pulseira e vire à direita para entrar"
+          ]
+        },
+        {
+          "heading": "Ajuste a velocidade para dar tempo de ler passando",
+          "paragraphs": [
+            "Deixe a letra grande primeiro e só então regule a velocidade. Se a tela ficar ao lado do balcão, passe andando na frente para testar: se os olhos não acompanharem o texto, diminua a velocidade; se você passar antes de terminar de ler, encurte a frase e coloque o preço ou o número da barraca na frente.",
+            "Se alguém parar para ler durante a exibição em tela cheia, toque na tela para abrir a barra de controles e depois toque em Pausar; para continuar, toque em Reproduzir. Se precisar mudar o tamanho da fonte ou a velocidade, volte à tela de criação, ajuste e confira em tela cheia de novo.",
+            "Em avisos grandes que cabem inteiros em uma tela só, como “Retirada à direita” ou “Credenciamento Mesa B”, mude o modo direto para Estático. Quando dá para ler de uma vez, não precisa esperar o texto dar a volta."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "O editor mostra o modo de rolagem, o trajeto vertical e a porcentagem da velocidade atual.",
+        "Texto rolante exibido em tela cheia."
+      ]
+    }
+  },
+  "screenKind": "render"
+}

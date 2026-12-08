@@ -1,7 +1,7 @@
 import { accessSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
-import { englishScreenshotNotes, guideActionLabels, guideLanguages, guidePagerLabels, locales, vaultOnlyLanguages } from './locales.mjs';
+import { englishRenderNotes, englishScreenshotNotes, guideActionLabels, guideLanguages, guidePagerLabels, locales, vaultOnlyLanguages } from './locales.mjs';
 import { article } from './photo-vault.mjs';
 import { appStoreURL, guideBundles, productLanguage, products, productURL } from './bundles.mjs';
 
@@ -84,7 +84,7 @@ const coverImage = (cover, thumbnail = false) => cover
   ? `<img${thumbnail ? ' loading="lazy"' : ' class="guide-cover"'} src="${cover}" width="1200" height="630" decoding="async" alt="">`
   : '';
 const appleSupport = { 'zh-Hans': 'zh-cn', 'zh-Hant': 'zh-tw', ja: 'ja-jp', ko: 'ko-kr', 'es-419': 'es-lamr', 'pt-BR': 'pt-br', de: 'de-de', fr: 'fr-fr', it: 'it-it' };
-const screenshotNote = lang => `<p class="guide-screenshot-note">${html(englishScreenshotNotes[lang])}</p>`;
+const screenshotNote = (lang, kind) => `<p class="guide-screenshot-note">${html(kind === 'render' ? englishRenderNotes[lang] : englishScreenshotNotes[lang])}</p>`;
 
 function write(path, contents) {
   const file = resolve(root, path.replace(/^\//, ''));
@@ -266,7 +266,7 @@ function guidePager(lang, topic, product) {
     </nav>` : '';
 }
 
-const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLocale, screenSections, content }) => guideLanguages(product).map(lang => {
+const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLocale, screenKind, screenSections, content }) => guideLanguages(product).map(lang => {
   const { title, deck, sections, download, captions } = content[lang];
   const hasComparison = sections.some(section => section.comparison);
   const images = new Map(screenSections.map((section, i) => [section, figure(lang, screens[i], captions[i], product, topic, screenLocale)]));
@@ -280,7 +280,7 @@ const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLoca
       ${title ? `<h2${comparison ? ` id="comparison-${i}"` : ''}>${html(title)}</h2>` : ''}${comparison ? `\n      ${guideComparison(comparison, `comparison-${i}`)}` : ''}
       ${pricing ? '' : paragraphs.map(guideParagraph).join('\n      ')}
       ${bullets.length ? `<ul>${bullets.map(item => `<li>${html(item)}</li>`).join('')}</ul>` : ''}
-      ${i === firstScreenshot ? `${screenshotNote(lang)}\n      ` : ''}${images.get(i) ?? ''}
+      ${i === firstScreenshot ? `${screenshotNote(lang, screenKind)}\n      ` : ''}${images.get(i) ?? ''}
     </section>${hasComparison && i === 0 && cover ? `\n    ${cover}` : ''}`).join('\n    ')}
     <div class="guide-download">${downloadActions(lang, download, appStoreURL(topic, product, lang), product)}</div>${pager ? `\n    ${pager}` : ''}
   </article>${sections.some(section => section.pricing) ? '\n    <script defer src="/assets/guide-price-picker.js?v=20261127-1"></script>' : ''}`;

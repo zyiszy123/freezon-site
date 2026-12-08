@@ -53,3 +53,16 @@ export const englishScreenshotNotes = {
   fr: 'Les captures montrent l’interface en anglais. L’app est aussi disponible en français.',
   it: 'Le schermate mostrano l’interfaccia in inglese. L’app è disponibile anche in italiano.',
 };
+
+export const englishRenderNotes = {
+  en: 'Interface illustrations show the app in English. The app supports multiple languages.',
+  'zh-Hans': '本文配图为英文界面示意。App 支持多种语言。',
+  'zh-Hant': '本文配圖為英文介面示意。App 支援多種語言。',
+  ja: '図は英語表示の画面例です。アプリは複数の言語に対応しています。',
+  ko: '그림은 영어 화면 예시입니다. 앱은 여러 언어를 지원합니다.',
+  'es-419': 'Las ilustraciones muestran la interfaz en inglés. La app está disponible en varios idiomas.',
+  'pt-BR': 'As ilustrações mostram a interface em inglês. O app está disponível em vários idiomas.',
+  de: 'Die Abbildungen zeigen die englische Oberfläche. Die App ist auch auf Deutsch verfügbar.',
+  fr: 'Les illustrations montrent l’interface en anglais. L’app est aussi disponible en français.',
+  it: 'Le illustrazioni mostrano l’interfaccia in inglese. L’app è disponibile anche in italiano.',
+};

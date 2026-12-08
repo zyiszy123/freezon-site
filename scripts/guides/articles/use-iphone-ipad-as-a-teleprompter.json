@@ -1,0 +1,336 @@
+{
+  "slug": "use-iphone-ipad-as-a-teleprompter",
+  "product": "banner",
+  "screens": [
+    "script-preview"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    1
+  ],
+  "content": {
+    "en": {
+      "title": "How to Use an iPhone or iPad as a Teleprompter With Scrolling Text",
+      "deck": "Paste your script into “Freezon Banner”, set a slow upward scroll, and enter fullscreen to turn an iPhone or iPad into a simple teleprompter for talking-head videos or speech practice.",
+      "download": "Download Freezon Banner",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Open “Freezon Banner”, paste your script, set it to scroll upward slowly, and tap Fullscreen to turn an iPhone or iPad into a simple teleprompter. For talking-head videos, place the script device beside your lens and record with another phone or camera. For speech practice, one screen is all you need."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Break your script into short spoken lines first",
+          "paragraphs": [
+            "In Mode, select Scroll, set the style to Vertical (Up & Down), and choose Up for the direction so the screen keeps every line break you type. Avoid pasting one giant block of text all at once. Wherever a sentence runs long, add a line break where you would naturally pause. If you only need a cue for what comes next, a single keyword per line is enough.",
+            "For example, if you are introducing a new product, start with four lines:"
+          ],
+          "bullets": [
+            "Opening: What does it do?",
+            "Demo: Let me show you one quick result first",
+            "Detail: Here is my favorite part about it",
+            "Closing: Where you can find it"
+          ]
+        },
+        {
+          "heading": "Make the text easy to read and match the speed to your pauses",
+          "paragraphs": [
+            "Put your device in its filming spot first, then adjust the font size until every word is clear without leaning in. Start with a slower scrolling speed and read through it once in front of the camera to see if you can still catch the next line when you add a spontaneous remark.",
+            "To pause while in fullscreen, tap the screen to bring up the controls, then tap Pause. When you are ready to continue, tap Play. If you need to change the speed, go back to the editor and adjust it there."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Keep the teleprompter screen as close to the lens as possible",
+          "paragraphs": [
+            "You can set it right above the lens or right next to it. Record a quick test clip to check your eyeline: the closer the screen sits to the lens, the less your eyes wander while searching for the next line. If you want to use an iPhone upright as a teleprompter, turn off Auto-Landscape in Fullscreen in the app settings first, position it vertically, and then enter fullscreen.",
+            "For a one-minute product intro or a few short pre-class clips, free scrolling text is enough to start practicing with no sign-up required."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Short English script lines scrolling in fullscreen with the play and pause control bar visible."
+      ]
+    },
+    "zh-Hans": {
+      "title": "iPhone 或 iPad 怎么当提词器？用滚动字幕看台词",
+      "deck": "把台词贴进「定格手持弹幕」，设成慢速向上滚动并进入全屏，就能把 iPhone 或 iPad 当成一块简易提词屏，配合另一台设备拍口播或单独练演讲。",
+      "download": "下载定格手持弹幕",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "打开「定格手持弹幕」，贴上台词，设成慢速向上滚动，再点「全屏展示」，iPhone 或 iPad 就能当一块简易提词屏。拍口播时，把显示台词的设备摆在镜头旁，另一台手机或相机负责拍摄。练演讲时，一块屏幕就够了。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "先把台词拆成你说得出口的短句",
+          "paragraphs": [
+            "在「模式」里选「滚动」，将「方式」设为「上下」，方向选「向上」。这样屏幕会保留你手动打的换行。别急着把一整篇稿子贴进去：一句话太长，就在你平时会停一下的地方换行。只需要提醒自己下一句讲什么，每行放一个关键词也够了。",
+            "比如介绍一件新品，可以先写四行："
+          ],
+          "bullets": [
+            "开场：它是用来做什么的？",
+            "演示：先给大家看一个效果",
+            "细节：说说我最喜欢的一点",
+            "收尾：在哪里能找到它"
+          ]
+        },
+        {
+          "heading": "字要一眼看清，速度要跟得上你的停顿",
+          "paragraphs": [
+            "先把设备放到拍摄时的位置，再把字号调到不用凑近也看得清。速度可以从慢一点开始，站在镜头前读一遍，看看临时多说半句时，还能不能接上下一行。",
+            "全屏时想停一下，轻点屏幕叫出控制栏，再点「暂停」。准备好了，点「播放」继续。要重新调速，回到创作页再改。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "尽量把提词屏放近镜头",
+          "paragraphs": [
+            "可以放在镜头正上方，也可以紧靠镜头侧边。多录一小段看看，屏幕和镜头离得越近，找下一句时视线越不容易跑开。用 iPhone 竖着当提词屏，可以先在 App 设置里关闭「全屏自动横屏」，竖着摆好再进入全屏。",
+            "像一分钟产品介绍或几段课前口播，用免费滚动字幕就能练起来，无需注册。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "全屏提词画面示例：屏幕显示简短的英文台词，底部带有播放与暂停控制栏。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "iPhone 或 iPad 怎麼當提詞器？用滾動字幕看講稿",
+      "deck": "把講稿貼進「定格手持彈幕」，設成慢速向上捲動並進入全螢幕，就能讓 iPhone 或 iPad 變成簡易提詞螢幕，搭配另一台設備拍口播或單獨練演講。",
+      "download": "下載定格手持彈幕",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "打開「定格手持彈幕」，貼上台詞，設成慢速向上捲動，再點「全螢幕顯示」，iPhone 或 iPad 就能當作一塊簡易提詞螢幕。錄製口播影片時，把顯示台詞的裝置擺在鏡頭旁，用另一支手機或相機拍攝；練習演講時，一塊螢幕就夠了。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "先把台詞拆成自然好唸的短句",
+          "paragraphs": [
+            "在「模式」裡選「滾動」，將「方式」設為「上下」，方向選「向上」。這樣畫面就會保留你手動輸入的換行。別急著把整篇稿子一口氣貼進去：一句話太長，就在平時會停頓的地方換行。如果只是想提醒自己下一句要說什麼，每行放一個關鍵字也夠了。",
+            "例如介紹一款新品，可以先寫四行："
+          ],
+          "bullets": [
+            "開場：它是用來做什麼的？",
+            "示範：先給大家看一個效果",
+            "細節：說說我最喜歡的一點",
+            "結尾：在哪裡可以找到它"
+          ]
+        },
+        {
+          "heading": "字要一眼看清，速度要跟上你的停頓",
+          "paragraphs": [
+            "先把裝置放到拍攝時的位置，再把字級調到不用湊近也能看清楚。捲動速度可以先從慢一點開始，站在鏡頭前唸一遍，試試看臨時多補充半句時，還能不能順利接上下一行。",
+            "全螢幕播放時如果想停一下，輕點螢幕叫出控制列，再點「暫停」。準備好了，點「播放」繼續。需要重新調速，回到編輯頁再修改即可。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "盡量把提詞螢幕擺在靠近鏡頭的位置",
+          "paragraphs": [
+            "可以放在鏡頭正上方，也可以緊貼鏡頭側邊。先試錄一小段看看，螢幕和鏡頭靠得越近，找下一句時視線越不容易飄開。如果用 iPhone 直立當提詞螢幕，可以先在 App 設定中關閉「全螢幕自動橫屏」，直著擺好再進入全螢幕。",
+            "像是一分鐘產品介紹或幾段課前口播，用免費滾動字幕就能開始練習，無需註冊。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "全螢幕提詞畫面示例：畫面顯示簡短的英文台詞，並帶有播放與暫停控制列。"
+      ]
+    },
+    "ja": {
+      "title": "iPhoneやiPadをプロンプターにする方法：流れる文字でカンペを表示",
+      "deck": "「Freezon Banner」に台本を貼り付け、ゆっくり上向きにスクロールさせて全画面表示にすれば、iPhoneやiPadが手軽なカンペ画面になります。カメラ撮影の補助やスピーチ練習にすぐ使えます。",
+      "download": "Freezon Bannerをダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "「Freezon Banner」を開いて台本を貼り付け、ゆっくり上へ流れる設定にして「全画面表示」をタップすると、iPhoneやiPadを手軽なプロンプターとして使えます。トーク動画を撮るときは台本を表示した端末をレンズの横に置き、別のスマホやカメラで撮影します。スピーチ練習なら端末1台で十分です。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "まずは声に出しやすい短いフレーズに区切る",
+          "paragraphs": [
+            "「モード」で「スクロール」を選び、「方向の種類」を「上下」、向きを「上へ」に設定すると、自分で入れた改行がそのまま反映されます。長い原稿をそのまま貼り付けるのではなく、普段ひと息つく位置で改行してみてください。次に話す内容の合図だけで十分なら、1行にキーワードを1つ置くだけでも構いません。",
+            "たとえば新商品を紹介するなら、まず次の4行を作ってみましょう。"
+          ],
+          "bullets": [
+            "導入：これは何に使うものか",
+            "実演：まず実際の動きを見せる",
+            "詳細：いちばん気に入っているポイント",
+            "まとめ：どこで手に入るか"
+          ]
+        },
+        {
+          "heading": "ひと目で読める文字サイズと、間（ま）に合う速さに調整する",
+          "paragraphs": [
+            "まず撮影時の位置に端末を置いてから、顔を近づけなくても楽に読める文字サイズに調整します。流れる文字の速さは遅めから始め、カメラの前で実際に声に出して読み、アドリブでひと言足しても次の行に追いつけるか確かめましょう。",
+            "全画面中に止めたいときは、画面を軽くタップして操作バーを出し、「一時停止」をタップします。再開するときは「再生」をタップしてください。速さを変えたい場合は作成画面に戻って調整します。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "画面はできるだけレンズの近くに置く",
+          "paragraphs": [
+            "レンズのすぐ上、またはすぐ横に並べて設置します。少しだけテスト撮影して見返すとわかりますが、画面とレンズが近いほど、次の行を目で追うときに視線がずれにくくなります。iPhoneを縦向きのままプロンプターにする場合は、あらかじめアプリ設定で「全画面時の自動横向き」をオフにし、縦に置いてから全画面表示にしてください。",
+            "1分ほどの商品紹介や授業前の短いトーク練習なら、無料の流れる文字機能だけでアカウント登録なしにすぐ始められます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "実際の全画面表示のプレビュー例：短い英語の台本が流れ、再生・一時停止バーが表示されています。"
+      ]
+    },
+    "ko": {
+      "title": "아이폰이나 아이패드를 프롬프터로 쓰는 법: 스크롤 대본 띄우기",
+      "deck": "‘Freezon Banner’에 대본을 붙여 넣고 천천히 위로 흐르게 설정한 뒤 전체 화면을 켜면 아이폰이나 아이패드를 간편한 프롬프터로 쓸 수 있습니다. 촬영 보조나 발표 연습에 바로 활용해 보세요.",
+      "download": "Freezon Banner 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "‘Freezon Banner’를 열어 대본을 붙여 넣고, 천천히 위로 스크롤되도록 설정한 뒤 ‘전체 화면 보기’를 누르면 아이폰이나 아이패드가 간편한 프롬프터 화면이 됩니다. 토크 영상을 찍을 때는 대본을 띄운 기기를 렌즈 옆에 두고 다른 휴대폰이나 카메라로 촬영하세요. 혼자 발표를 연습할 때는 화면 하나면 충분합니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "먼저 말하기 편한 짧은 문장으로 줄을 나누세요",
+          "paragraphs": [
+            "‘모드’에서 ‘스크롤’을 고르고 ‘방식’을 ‘상하’, 방향을 ‘위로’로 설정하면 직접 입력한 줄바꿈이 그대로 유지됩니다. 긴 원고 전체를 한 번에 붙여 넣기보다, 평소 숨을 고르거나 잠깐 멈추는 곳에서 줄을 바꿔 주세요. 다음 문장 흐름만 기억하면 될 때는 한 줄에 핵심 단어 하나만 넣어도 충분합니다.",
+            "예를 들어 신제품을 소개한다면 먼저 네 줄로 적어 볼 수 있습니다."
+          ],
+          "bullets": [
+            "도입: 무엇을 하는 제품인가요?",
+            "시연: 먼저 작동하는 모습 보여주기",
+            "세부 설명: 가장 마음에 드는 점 한 가지",
+            "마무리: 어디서 찾을 수 있는지 안내"
+          ]
+        },
+        {
+          "heading": "한눈에 읽히는 글자 크기와 내 호흡에 맞는 속도를 찾으세요",
+          "paragraphs": [
+            "먼저 기기를 실제 촬영 위치에 둔 다음, 가까이 다가가지 않아도 또렷이 보일 만큼 글자 크기를 키우세요. 스크롤 속도는 조금 느리게 시작해 카메라 앞에서 직접 읽어 보면서, 중간에 반 마디쯤 말을 덧붙여도 다음 줄을 놓치지 않는지 확인하는 것이 좋습니다.",
+            "전체 화면에서 잠깐 멈추고 싶을 때는 화면을 가볍게 눌러 제어 막대를 띄운 뒤 ‘일시정지’를 누르세요. 준비가 되면 ‘재생’을 눌러 이어가면 됩니다. 속도를 다시 조절하려면 작성 화면으로 돌아가 변경하세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "프롬프터 화면은 렌즈 가까이에 두세요",
+          "paragraphs": [
+            "렌즈 바로 위나 바로 옆에 바짝 붙여서 둘 수 있습니다. 짧게 시험 촬영을 해 보면 화면이 렌즈에 가까울수록 다음 줄을 찾을 때 시선이 크게 벗어나지 않는 것을 알 수 있습니다. 아이폰을 세로로 세워 프롬프터로 쓰려면 먼저 앱 설정에서 ‘전체 화면 자동 가로 전환’을 끄고, 세로로 거치한 뒤 전체 화면으로 들어가세요.",
+            "1분짜리 제품 소개나 짧은 강의 오프닝 연습은 회원가입 없이 무료 스크롤 자막만으로 바로 시작할 수 있습니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "실제 전체 화면 대본 예시: 짧은 영어 문장이 표시되며 재생 및 일시정지 막대가 함께 나타납니다."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo usar un iPhone o iPad como teleprompter con texto en movimiento",
+      "deck": "Pega tu guion en «Freezon Banner», configúralo para desplazarse lento hacia arriba y entra en pantalla completa para convertir tu iPhone o iPad en un teleprompter sencillo para grabar o ensayar.",
+      "download": "Descargar Freezon Banner",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Abre «Freezon Banner», pega tu guion, configúralo para que suba despacio y toca en pantalla completa: así de fácil tu iPhone o iPad funciona como un teleprompter sencillo. Al grabar a cámara, coloca el dispositivo con el texto junto al lente y graba con otro teléfono o cámara. Si solo vas a ensayar una presentación, una sola pantalla es suficiente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Divide el guion en frases cortas fáciles de decir",
+          "paragraphs": [
+            "En Modo elige Desplazamiento, ajusta el estilo en Vertical (arriba y abajo) y selecciona Hacia arriba como dirección para que la pantalla conserve los saltos de línea que escribas. No pegues un texto largo de corrido: cuando una oración sea extensa, agrega un salto de línea donde sueles hacer una pausa. Si solo necesitas recordar qué idea sigue, basta con una palabra clave por línea.",
+            "Por ejemplo, si vas a presentar un producto nuevo, puedes empezar con cuatro líneas:"
+          ],
+          "bullets": [
+            "Inicio: ¿Para qué sirve?",
+            "Demostración: Primero muestro un resultado rápido",
+            "Detalle: Lo que más me gusta de este producto",
+            "Cierre: Dónde se puede conseguir"
+          ]
+        },
+        {
+          "heading": "Elige un tamaño legible y una velocidad que siga tus pausas",
+          "paragraphs": [
+            "Coloca primero el dispositivo en la posición desde la que vas a grabar y sube el tamaño de letra hasta leerlo con claridad sin acercarte. Empieza con una velocidad lenta, léelo en voz alta frente a la cámara y comprueba si aún alcanzas la siguiente línea cuando improvisas media frase.",
+            "Si necesitas detenerte en pantalla completa, toca la pantalla para mostrar la barra de controles y luego toca Pausa. Cuando estés listo, toca Reproducir para seguir. Para cambiar la velocidad, vuelve al editor y ajústala ahí."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Acerca la pantalla lo más posible al lente",
+          "paragraphs": [
+            "Puedes ubicarla justo encima del lente o pegada a un costado. Graba unos segundos de prueba para revisarlo: cuanto más cerca esté la pantalla del lente, menos se desviará tu mirada al buscar la línea siguiente. Si quieres usar un iPhone en vertical como teleprompter, desactiva primero la rotación automática horizontal en pantalla completa desde los ajustes de la app, colócalo en vertical y luego entra a pantalla completa.",
+            "Para una presentación de producto de un minuto o unas breves palabras antes de clase, puedes practicar desde ya con texto en movimiento gratuito y sin registro."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Vista previa en pantalla completa con líneas cortas de guion en inglés y la barra de reproducción y pausa."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como usar o iPhone ou iPad como teleprompter com texto rolante",
+      "deck": "Cole seu roteiro no “Freezon Banner”, ajuste para rolar devagar para cima e ative a tela cheia para transformar o iPhone ou iPad em um teleprompter simples para gravar vídeos ou treinar falas.",
+      "download": "Baixar Freezon Banner",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Abra o “Freezon Banner”, cole seu roteiro, ajuste para rolar devagar para cima e toque em tela cheia para usar o iPhone ou iPad como um teleprompter simples. Para gravar vídeos falando para a câmera, deixe o aparelho com o texto ao lado da lente e filme com outro celular ou câmera. Para treinar uma apresentação, uma tela só já basta."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Primeiro, quebre o roteiro em frases curtas fáceis de falar",
+          "paragraphs": [
+            "Em Modo, escolha Rolagem, defina o estilo como Vertical (cima e baixo) e selecione Para cima na direção para que a tela mantenha todas as quebras de linha que você digitou. Evite colar um bloco enorme de texto de uma vez: se uma frase ficar longa, quebre a linha onde você faria uma pausa natural. Se precisar apenas de um lembrete do próximo tópico, uma palavra-chave por linha já resolve.",
+            "Por exemplo, para apresentar um produto novo, você pode começar com quatro linhas:"
+          ],
+          "bullets": [
+            "Abertura: Para que ele serve?",
+            "Demonstração: Primeiro, vou mostrar um resultado na prática",
+            "Detalhe: O ponto de que eu mais gostei",
+            "Encerramento: Onde você pode encontrar"
+          ]
+        },
+        {
+          "heading": "Deixe a letra nítida e acerte a velocidade para suas pausas",
+          "paragraphs": [
+            "Posicione primeiro o aparelho no local da gravação e ajuste o tamanho da fonte até conseguir ler sem precisar se aproximar. Comece com uma velocidade mais baixa, faça uma leitura em voz alta diante da câmera e veja se ainda dá tempo de pegar a linha seguinte quando você improvisa meia frase.",
+            "Para pausar na tela cheia, toque na tela para abrir a barra de controles e depois toque em Pausar. Quando estiver pronto, toque em Reproduzir para continuar. Se precisar mudar a velocidade, volte à tela de edição para ajustar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Deixe a tela o mais perto possível da lente",
+          "paragraphs": [
+            "Você pode apoiar o aparelho logo acima da lente ou encostado na lateral dela. Grave um trecho curto de teste para conferir: quanto mais próxima a tela estiver da lente, menos o seu olhar desvia ao procurar a próxima linha. Se quiser usar o iPhone em pé como teleprompter, desative primeiro a rotação automática para paisagem em tela cheia nas configurações do app, posicione o aparelho na vertical e só então entre em tela cheia.",
+            "Para uma apresentação de produto de um minuto ou alguns recados antes da aula, já dá para praticar com texto rolante gratuito e sem precisar de cadastro."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Prévia real em tela cheia mostrando linhas curtas de roteiro em inglês com a barra de reproduzir e pausar."
+      ]
+    }
+  },
+  "screenKind": "render"
+}

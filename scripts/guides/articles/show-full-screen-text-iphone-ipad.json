@@ -1,7 +1,10 @@
 {
   "slug": "show-full-screen-text-iphone-ipad",
   "product": "banner",
-  "screens": [],
+  "screens": ["static-pagination"],
+  "screenLocale": "en",
+  "screenKind": "render",
+  "screenSections": [4],
   "content": {
     "en": {
       "title": "How to Show Big Text Full Screen on iPhone or iPad",
@@ -51,14 +54,17 @@
           ]
         },
         {
-          "heading": "Extended Uses Beyond Static Text",
+          "heading": "Make full-screen text switch pages automatically",
           "paragraphs": [
-            "Freezon Banner's Static mode is built to do one job well: display a single, still message cleanly on your screen. For everyday moments like showing a friend's name or setting out a table sign, that straightforward format is all you need. When an occasion calls for more than a basic static sign, dedicated concert and iPad reception guides cover those extended uses."
+            "In the editor, choose Static, turn on Split into pages, and set each page to stay on screen for 1 to 10 seconds. The default is 5 seconds. Tap Go Full Screen: the text stays still on each page, then the next page takes over. After the last page, it goes back to the first.",
+            "At a check-in desk, try “Show your registration code,” “Pick up your wristband,” and “Turn right to enter.” The app splits the text into pages based on the font size and available screen space. Use the preview to see where each page breaks."
           ],
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "The preview shows page 1 of 3. Split into pages is on, with 5 seconds per page."
+      ]
     },
     "zh-Hans": {
       "title": "如何在 iPhone 或 iPad 上显示全屏大字",
@@ -108,14 +114,17 @@
           ]
         },
         {
-          "heading": "静态文字之外的更多用法",
+          "heading": "让全屏大字每隔几秒自动换页",
           "paragraphs": [
-            "「定格手持弹幕」的静态模式专注做好一件事：在屏幕上清楚地展示一条静止的消息。日常显示朋友的名字或摆放桌牌时，这种简单直接的形式就已足够。如果使用场景需要比基础静态标牌更多的功能，可以查看专门的演唱会指南和 iPad 接待指南，了解这些延伸用法。"
+            "在创作页选择「静态」，打开「分页显示」，再设置每页停留多久：可选 1 到 10 秒，默认 5 秒。点「全屏展示」后，每页的字不动，时间到了就切到下一页，播完最后一页再回到第一页。",
+            "比如在签到台的 iPad 上轮播「出示报名码」「领取手环」「右转入场」。App 会按字号和可用空间自动拆页，先看一眼预览，就知道每页会显示哪些字。"
           ],
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "预览当前显示第 1 页，共 3 页；「分页显示」已开启，每页停留 5 秒。"
+      ]
     },
     "zh-Hant": {
       "title": "如何在 iPhone 或 iPad 上顯示全螢幕大字",
@@ -165,14 +174,17 @@
           ]
         },
         {
-          "heading": "靜態文字以外的更多用法",
+          "heading": "讓全螢幕大字每隔幾秒自動換頁",
           "paragraphs": [
-            "「定格手持彈幕」的靜態模式專注做好一件事：在螢幕上清楚地顯示一則靜止的訊息。日常顯示朋友的名字或擺放桌牌時，這種簡單直接的形式就已足夠。如果使用情境需要比基本靜態標示牌更多的功能，可以查看專門的演唱會指南與 iPad 接待指南，了解這些延伸用法。"
+            "在創作頁選擇「靜態」，開啟「分頁顯示」，接著設定每頁停留多久：可選 1 到 10 秒，預設 5 秒。進入全螢幕後，每頁的字會停在畫面上，時間一到就切換，播完最後一頁再回到第一頁。",
+            "例如用報到台的 iPad 輪播「出示報名 QR Code」「領取手環」「右轉入場」。App 會依字體大小和畫面空間自動分頁，先看預覽就知道每頁會顯示哪些文字。"
           ],
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "預覽目前顯示第 1 頁，共 3 頁；「分頁顯示」已開啟，每頁停留 5 秒。"
+      ]
     },
     "ja": {
       "title": "iPhoneやiPadの全画面で大きな文字を表示する方法",
@@ -222,14 +234,17 @@
           ]
         },
         {
-          "heading": "静止した文字以外の活用方法",
+          "heading": "全画面の大きな文字を数秒ごとに切り替える",
           "paragraphs": [
-            "Freezon Bannerの静止モードは、1つのメッセージを動かさず、画面にすっきり表示するための機能です。友達の名前を見せたり、卓上に案内を置いたりする日常の場面では、このシンプルな形式で十分です。基本的な静止表示よりも幅広い使い方が必要な場面については、コンサート向けガイドやiPadを使った受付のガイドで紹介しています。"
+            "作成画面で「固定」を選び、「ページ分割」をオンにします。各ページの表示時間は1〜10秒で、初期設定は5秒です。全画面表示にすると文字は動かず、設定した時間が経つと次のページへ進みます。最後のページを表示したあとは、最初に戻ります。",
+            "受付のiPadなら「受付コードを提示」「リストバンドを受け取る」「右へ進む」などの案内に使えます。文字の大きさと画面の広さに合わせて自動でページが分かれるので、プレビューで区切りを確認しておきましょう。"
           ],
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "全3ページのうち最初のページをプレビューしています。「ページ分割」はオンで、表示時間は1ページ5秒です。"
+      ]
     },
     "ko": {
       "title": "아이폰(iPhone)이나 아이패드(iPad) 전체 화면에 큰 글씨 띄우기",
@@ -279,14 +294,17 @@
           ]
         },
         {
-          "heading": "고정된 글씨를 넘어선 활용법",
+          "heading": "전체 화면 큰 글씨를 몇 초마다 바꾸는 방법",
           "paragraphs": [
-            "Freezon Banner의 고정 모드는 메시지 하나를 화면에 움직이지 않게 깔끔하게 표시하는 데 초점을 맞췄습니다. 친구의 이름을 보여 주거나 테이블에 안내 문구를 놓아두는 일상적인 상황에서는 이 간단한 방식만으로 충분합니다. 기본적인 고정 표시보다 더 다양한 활용이 필요한 경우에는 콘서트 가이드와 아이패드 접수 안내 가이드에서 확장된 사용법을 확인할 수 있습니다."
+            "만들기 화면에서 ‘고정’을 선택하고 ‘페이지 나누기’를 켜세요. 한 페이지를 1~10초 동안 표시할 수 있고 기본값은 5초입니다. 전체 화면에서는 글자가 움직이지 않고, 시간이 지나면 다음 페이지로 넘어갑니다. 마지막 페이지가 끝나면 첫 페이지부터 다시 시작해요.",
+            "접수대에 둔 아이패드에 ‘등록 코드 보여 주세요’, ‘손목띠를 받아 가세요’, ‘오른쪽으로 입장하세요’ 같은 안내를 띄워 보세요. 글자 크기와 화면에 맞춰 자동으로 나뉘므로 미리보기에서 각 페이지에 어떤 문구가 들어가는지 확인할 수 있어요."
           ],
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "미리보기에 총 3페이지 중 첫 페이지가 표시됩니다. 페이지 나누기가 켜져 있고 페이지당 5초로 설정되어 있어요."
+      ]
     },
     "es-419": {
       "title": "Cómo mostrar texto grande en toda la pantalla del iPhone o iPad",
@@ -336,14 +354,17 @@
           ]
         },
         {
-          "heading": "Más usos además del texto estático",
+          "heading": "Haz que el texto en pantalla completa cambie de página automáticamente",
           "paragraphs": [
-            "El modo Estático de Freezon Banner está diseñado para hacer bien una tarea: mostrar un solo mensaje quieto y con claridad en tu pantalla. Para situaciones cotidianas, como mostrar el nombre de un amigo o colocar un letrero de mesa, ese formato sencillo es todo lo que necesitas. Cuando la ocasión requiere algo más que un letrero estático básico, las guías específicas para conciertos y para usar el iPad en una recepción explican esos otros usos."
+            "En el editor, elige el modo estático y activa «Split into pages». Cada página puede durar entre 1 y 10 segundos; el valor inicial es de 5 segundos. En pantalla completa, el texto se queda quieto hasta que pasa a la página siguiente. Después de la última, vuelve a la primera.",
+            "En una mesa de registro, puedes mostrar indicaciones como «Muestra tu código», «Recoge tu pulsera» o «Gira a la derecha para entrar». La app divide el texto según el tamaño de letra y el espacio disponible. Revisa la vista previa para ver dónde se corta cada página."
           ],
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "La vista previa muestra la primera de tres páginas. «Split into pages» está activado, con 5 segundos por página."
+      ]
     },
     "pt-BR": {
       "title": "Como mostrar letras grandes na tela inteira do iPhone ou iPad",
@@ -393,15 +414,17 @@
           ]
         },
         {
-          "heading": "Outros usos além do texto estático",
+          "heading": "Faça o texto em tela cheia mudar de página a cada poucos segundos",
           "paragraphs": [
-            "O modo Estático do Freezon Banner foi feito para cumprir bem uma tarefa: exibir uma única mensagem parada e de forma clara na tela. Em situações do dia a dia, como mostrar o nome de um amigo ou colocar uma placa sobre a mesa, esse formato simples é tudo de que você precisa. Quando a ocasião pede mais do que uma placa estática básica, os guias específicos para shows e para usar o iPad na recepção explicam essas outras possibilidades."
+            "No editor, escolha o modo estático e ative “Split into pages”. Dá para deixar cada página na tela de 1 a 10 segundos; o padrão é 5 segundos. Em tela cheia, o texto fica parado até a próxima página entrar. Ao chegar ao fim, a exibição volta para a primeira página.",
+            "Em um balcão de credenciamento, experimente avisos como “Mostre seu código”, “Retire sua pulseira” e “Vire à direita para entrar”. O app divide o texto conforme o tamanho da fonte e o espaço na tela. Confira na prévia onde fica a quebra de cada página."
           ],
           "bullets": []
         }
       ],
-      "captions": []
+      "captions": [
+        "A prévia mostra a primeira de três páginas. “Split into pages” está ativado, com 5 segundos por página."
+      ]
     }
-  },
-  "screenSections": []
+  }
 }
