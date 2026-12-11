@@ -1,0 +1,659 @@
+{
+  "slug": "icloud-automatic-encrypted-photo-backup",
+  "product": "vault",
+  "screens": [
+    "automatic-backup-location",
+    "choose-a-backup",
+    "restore-downloading"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    1,
+    4,
+    4
+  ],
+  "content": {
+    "en": {
+      "title": "Automatic Encrypted iCloud Backup for Your Private Photos",
+      "download": "Download Freezon on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Moving personal photos and videos out of the standard Photos library into a private photo vault brings real peace of mind—until you want an encrypted copy off your device, upgrade to a new iPhone, or bring an album to an iPad. Folder-based backups work, yet they still leave you managing the logistics: choosing a folder upfront, keeping track of where it lives, remembering to export if you back up manually, and hunting down a .pvb archive months later on a new phone.",
+            "“Freezon” brings automatic encrypted iCloud backup to iPhone and iPad, giving your private albums an off-device safety net without folder setup or file management."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Set It Once, Leave File Upkeep Behind",
+          "paragraphs": [
+            "Open the backup settings inside any album and choose iCloud as your automatic backup location—no folder setup in the Files app required. It is an opt-in Pro feature, so nothing leaves your device unless you turn it on.",
+            "Once enabled, Freezon requests a backup right away. After that, it automatically checks for saved changes whenever you import photos or videos, and again when you unlock or return to the app. Because follow-up backups reuse verified, unchanged data, Freezon reduces repeat uploads instead of sending your entire album from scratch every time you add a few new pictures.",
+            "You stay in charge of how backups run. Choose Wi-Fi only—waiting for a wireless connection before continuing—or allow both Wi-Fi and cellular data. Check progress and the last completed timestamp anytime, run a manual backup on demand, or pause and resume whenever you like. If a connection drops mid-upload, confirmed progress is preserved and resumes once conditions allow."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Encrypted on Your Device, Stored in Your Own iCloud",
+          "paragraphs": [
+            "Most people choose a private photo vault specifically to avoid handing sensitive memories to third-party cloud servers. Freezon keeps that boundary intact.",
+            "Your photos, videos, and the album data needed for recovery are encrypted directly on your iPhone or iPad before upload. That encrypted backup lives in your own iCloud storage under the Apple Account signed in on your device—no Freezon account to create, and no developer-run media servers touching your files.",
+            "Opening a backup takes two separate pieces: your Apple Account finds the encrypted backup in iCloud, and that backup's Recovery Code unlocks its contents. Freezon's developers never have your Recovery Code or decryption keys. Keep your Recovery Code in a safe place, and your private backup stays yours alone."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Independent Control for Every Album and Device",
+          "paragraphs": [
+            "Privacy rarely fits a single switch. In Freezon, your Everyday Album and Private Album are configured and backed up independently—enabling iCloud backup for one does not automatically upload the other.",
+            "Your iPhone and iPad also keep separate backup entries, each labeled with its source device and latest backup time so you always know which library is which. And if you prefer keeping encrypted backups in a folder you manage yourself—whether through automatic folder updates or manual exports—file backup and file restore remain right where they are."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "A Clear Restore Path When You Upgrade or Switch Devices",
+          "paragraphs": [
+            "The biggest relief arrives when you unbox a new iPhone, reinstall the app, or move an album from your iPhone to an iPad. Sign in with the same Apple Account, open Freezon, and select Restore from iCloud.",
+            "Freezon locates your completed backups automatically and lists them by device and timestamp—no digging through the Files app for an old .pvb archive or trying to remember where you saved it. Pick the backup you need, enter its Recovery Code, and let Freezon download, verify, and restore your album, following the in-app guidance to set your album passcode and Recovery Code on the new device. Restore works between iPhone and iPad in either direction, and finding or restoring an existing iCloud backup never requires buying Pro again."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "New to Freezon? A Dual-Layer Private Photo Vault",
+          "paragraphs": [
+            "If you are meeting Freezon for the first time, automatic encrypted iCloud backup builds on a vault made for everyday privacy on iPhone and iPad. Behind one unlock screen sit two completely isolated spaces: enter one passcode to open your Everyday Album, or another to open your Private Album, each with its own encryption keys and Recovery Code.",
+            "Photos and videos are encrypted on your device on import. There is no account required, no ads, and everything on your device stays available offline—only cloud backup and restore need a connection.",
+            "Keep an encrypted copy of your private photos off-device without babysitting backup files. Visit the Freezon website to learn more, or download Freezon on the App Store for iPhone and iPad."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Freezon backup settings with iCloud selected, showing an encrypted upload in progress.",
+        "Restore from iCloud lists completed backups by device name and date.",
+        "Freezon downloads and verifies the selected backup before saving it on your device."
+      ],
+      "deck": "Keep encrypted backups in your own iCloud and restore your private photos and videos when you switch devices.",
+      "releaseNotice": "Automatic encrypted iCloud backup is currently in testing, with a planned release in late December. Availability is subject to the version published on the App Store."
+    },
+    "zh-Hans": {
+      "title": "私密照片自动加密备份到 iCloud，换 iPhone 直接恢复",
+      "download": "Download Freezon on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "把重要又私密的照片和视频从系统相册移进私密相册后，日常浏览确实踏实了许多。但所有回忆只留在一台设备里，总让人少了点后手——不管是准备换一台新 iPhone、想把相册顺手带到 iPad，还是单纯想在手机之外多留一份加密副本，备份这件事迟早都得安排上。",
+            "把加密备份存进本地或网盘文件夹当然能兜底，但围绕“文件”打转依然免不了操心：先得自己在“文件”里挑好存放目录、留心文件夹别被误删或挪动；真到换新手机时，还得回忆上次存在哪里，再去翻找对应的 .pvb 备份文件。如果平时习惯手动导出，更得记着定期更新。",
+            "「定格私密相册」的 iCloud 自动加密备份，就是为了让你卸下这份操心。照片和视频先在你的设备上完成加密，再自动备份到你自己的 iCloud 空间里；不用先挑备份文件夹，也不用反复手动导出，换机或传到 iPad 时，在应用里就能直接找到清晰可靠的恢复路径。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "选好 iCloud，少为备份文件操心",
+          "paragraphs": [
+            "在当前相册的备份页面里，把“自动备份位置”设为 iCloud 即可启用，不必先在“文件”里建立或指定备份目录。这是一项 Pro 功能，且完全由你主动开启——在你选择之前，定格不会自动向云端上传任何内容。",
+            "开启后，定格会随即请求备份。之后每当你导入新照片、新视频，或者重新解锁回到应用时，它都会自动检查有哪些已保存的变化需要跟进。后续备份会复用可验证的未变化内容，减少重复上传，不必每次把整个相册从头传一遍，省时间也省流量。",
+            "备份节奏依然掌握在你手里。你可以按习惯选择“仅使用 Wi-Fi”，或允许“Wi-Fi 与蜂窝数据”；在仅 Wi-Fi 模式下，它会等待无线网络就绪后再按条件继续。页面里会清楚展示当前进度和上次完成时间，你也可以随时手动点一次立即备份，或者按需暂停与继续。即便中途遇到网络中断，已经确认的上传进度也会保留下来，条件恢复后接着续传。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "先在本机加密，再放进你自己的 iCloud",
+          "paragraphs": [
+            "很多人使用私密相册，本来就是不想把私人影像交给陌生厂商的云端服务器。定格延续了同样的隐私原则。",
+            "相册里的照片、视频，以及恢复所需的相册数据，都会先在你的 iPhone 或 iPad 上完成加密，再存入你设备所登录 Apple 账户对应的 iCloud 储存空间。整个过程不需要额外注册定格账号，照片数据也不会上传到开发者自建的媒体服务器。",
+            "打开一份云端备份需要两把彼此独立的“钥匙”：登录你的 Apple 账户用于找到备份，而对应那份备份的安全恢复码用于解开加密内容。定格的开发者既没有你的恢复码，也没有解密密钥。只要妥善保管好自己的安全恢复码，这份加密备份就始终只属于你。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "日常与私密分开管理，iPhone 与 iPad 各自留档",
+          "paragraphs": [
+            "每个相册的隐私边界不尽相同，备份也应当由你分别决定。在定格里，日常相册和私密相册各自拥有独立的备份设置，互不干扰——为一个相册打开 iCloud 自动备份，并不会顺手把另一套相册也一起传上去。",
+            "如果你同时在用 iPhone 和 iPad，每台设备的备份也会各自独立保留。备份列表里会清楚标出来源设备和最近备份时间，一眼就能分辨哪一份来自哪台设备。与此同时，原有的文件备份与从文件恢复入口都会继续保留；习惯通过选定文件夹自动更新或自行管理本地备份文件的用户，依然可以按原有方式选择使用。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "换新 iPhone 或传到 iPad，不用再翻找 .pvb 文件",
+          "paragraphs": [
+            "这项功能最让人松一口气的时刻，往往出现在拆开新 iPhone、重新安装应用，或者想把旧 iPhone 里的相册恢复到 iPad 的时候。",
+            "在新设备上登录原来的 Apple 账户，打开定格并选择“从 iCloud 恢复”，应用就会自动查找名下已完成的备份，并按来源设备和备份时间列出来。你不必再去“文件”里翻找旧的 .pvb 备份包，也不用回忆上次到底存在哪个文件夹里。",
+            "选中需要的那一份，输入该备份对应的安全恢复码，定格会完成下载、校验并将相册恢复到设备上，过程中按照应用内引导为新设备设置相册密码与安全恢复码即可。无论是 iPhone 恢复到 iPad，还是 iPad 恢复到 iPhone，流程都同样顺畅。更省心的是，查找和恢复已有的 iCloud 备份不需要重新购买 Pro，换机取回照片时随时都能直接开始。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "第一次认识定格私密相册？",
+          "paragraphs": [
+            "如果你是第一次了解定格私密相册，这项自动加密备份功能建立在一套为 iPhone 和 iPad 打造的双层私密空间之上。在同一个解锁界面里，输哪个密码，就打开哪套相册：日常相册与私密相册彼此完全隔离，各自拥有独立的加密密钥和安全恢复码。",
+            "导入的照片和视频即在本机加密保存，无需注册产品账号，也没有广告打扰。已经保存在设备里的内容平时完全可以离线查看，只有在进行云端备份和恢复时才需要联网。",
+            "把私密回忆交回自己掌控，多一份踏实的加密副本，少一份打理备份文件的琐碎。你可以前往 定格官网 了解更多介绍，或直接到 App Store 下载体验定格私密相册。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Freezon backup settings with iCloud selected, showing an encrypted upload in progress.",
+        "Restore from iCloud lists completed backups by device name and date.",
+        "Freezon downloads and verifies the selected backup before saving it on your device."
+      ],
+      "deck": "把加密备份放进自己的 iCloud，换机时从应用内恢复私密照片和视频。",
+      "releaseNotice": "iCloud 自动加密备份目前正在测试，计划于 12 月下旬推出，具体以 App Store 上架版本为准。"
+    },
+    "zh-Hant": {
+      "title": "私密照片自動加密備份至 iCloud",
+      "download": "在 App Store 下載「定格私密相簿」",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "把私人照片和影片從系統「照片」圖庫移進私密相簿，確實讓人安心許多——直到你想在裝置之外多留一份加密備份、準備換新 iPhone，或想把相簿同步到 iPad 時，問題才浮現出來。資料夾備份雖然可行，卻免不了讓你親自打理各種細節：一開始得先挑選資料夾、記住檔案存放在哪裡、手動備份時別忘了定期匯出，幾個月後換新手機，還得到處翻找舊的 .pvb 備份檔。",
+            "「定格私密相簿」為 iPhone 與 iPad 帶來 iCloud 自動加密備份功能，不必設定資料夾，也不用費心管理檔案，就能為你的私密相簿多上一道裝置外的安全防護網。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "設定一次，從此告別繁瑣的檔案管理",
+          "paragraphs": [
+            "在任一相簿中開啟備份設定，將自動備份位置設為 iCloud 即可完成——完全不需要在「檔案」App 中建立或指定資料夾。這是一項由你主動選擇啟用的 Pro 功能，只要你沒有開啟，任何資料都不會離開你的裝置。",
+            "啟用後，「定格私密相簿」會立即請求一次備份。之後每當你匯入新照片或影片，或在解鎖、重新回到 App 時，都會自動檢查有哪些已儲存的變更需要同步。後續備份會重複利用已驗證且未變動的資料，減少重複上傳，不必每次多加幾張照片就把整個相簿從頭傳一遍。",
+            "備份方式依然完全由你掌控。你可以選擇僅使用 Wi-Fi，等待連上無線網路後再繼續，或同時允許 Wi-Fi 與行動數據。隨時都能查看備份進度與上次完成時間，也可以按需求手動立即備份，或隨時暫停與繼續。即使上傳中途網路中斷，已確認的進度也會保留下來，待網路條件恢復後自動接續完成。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "在裝置上加密，存放於你自己的 iCloud",
+          "paragraphs": [
+            "多數人選擇私密相簿，原本就是為了避免把敏感回憶交給第三方雲端伺服器。「定格私密相簿」始終守住這道界線。",
+            "你的照片、影片，以及回復所需的相簿資料，都會在上傳前直接於 iPhone 或 iPad 上完成加密。加密後的備份會存放在你裝置目前登入的 Apple 帳號所屬的 iCloud 儲存空間裡——無須另外註冊「定格私密相簿」帳號，也不會有開發者營運的媒體伺服器接觸你的檔案。",
+            "開啟一份備份需要兩項彼此獨立的要素：由你的 Apple 帳號在 iCloud 中找到該份加密備份，再以該份備份專屬的復原碼解鎖內容。「定格私密相簿」的開發者從未持有你的復原碼或解密金鑰。只要妥善保管好復原碼，這份私密備份便永遠只屬於你一個人。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "每個相簿與每台裝置，各自獨立掌控",
+          "paragraphs": [
+            "隱私需求很少只靠單一開關就能涵蓋。在「定格私密相簿」中，你的日常相簿與私密相簿各自獨立設定與備份——為其中一個開啟 iCloud 備份，並不會自動將另一個也一併上傳。",
+            "你的 iPhone 與 iPad 也會各自保留獨立的備份項目，並清楚標示來源裝置與最近一次備份時間，讓你隨時一眼分辨哪一份對應哪個相簿。如果你仍然習慣在自己管理的資料夾裡保存加密備份——無論是透過自動更新資料夾或手動匯出——原本的檔案備份與從檔案回復功能都完整保留在原位。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "換機或跨裝置移轉，回復路徑一目了然",
+          "paragraphs": [
+            "最讓人鬆一口氣的時刻，就是拆封新 iPhone、重新安裝 App，或想把相簿從 iPhone 移到 iPad 的時候。只要登入同一個 Apple 帳號、開啟「定格私密相簿」，並選擇「從 iCloud 回復」即可。",
+            "「定格私密相簿」會自動找出已完成的備份，並依來源裝置與備份時間清楚列出，不必再到「檔案」App 裡苦尋舊的 .pvb 壓縮檔，也不用回想當初究竟存在哪裡。選取需要的備份、輸入對應的復原碼，讓「定格私密相簿」自動下載、驗證並回復相簿，接著依照 App 內的引導在新裝置上設定相簿密碼與復原碼即可。iPhone 與 iPad 之間雙向都能順暢回復，而且查找或回復既有的 iCloud 備份完全不需要再次購買 Pro。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "初次認識「定格私密相簿」？雙層防護的私密照片空間",
+          "paragraphs": [
+            "如果你是第一次接觸「定格私密相簿」，這項 iCloud 自動加密備份功能，正是建立在專為 iPhone 與 iPad 日常隱私打造的相簿空間之上。在同一個解鎖畫面背後，藏著兩套完全隔離的獨立空間：輸入一組密碼開啟日常相簿，輸入另一組密碼開啟私密相簿，兩者各自擁有獨立的加密金鑰與復原碼。",
+            "照片與影片一經匯入便直接在你的裝置上加密保存。無須註冊帳號、沒有廣告干擾，儲存在裝置上的所有內容皆可離線檢視，僅在進行雲端備份與回復時才需要連線。",
+            "不用再時時盯著備份檔案，也能在裝置之外安心留存私密照片的加密副本。歡迎造訪「定格私密相簿」官方網站了解更多資訊，或在 App Store 下載適用於 iPhone 與 iPad 的「定格私密相簿」。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "「定格私密相簿」的備份設定畫面，已選擇 iCloud 並顯示正在進行加密上傳。",
+        "「從 iCloud 回復」會依裝置名稱與日期列出已完成的備份。",
+        "「定格私密相簿」會在將選取的備份儲存至你的裝置前先進行下載與驗證。"
+      ],
+      "deck": "把加密備份放進自己的 iCloud，換機時直接從 App 內回復私密照片和影片。",
+      "releaseNotice": "iCloud 自動加密備份目前正在測試，預計於 12 月下旬推出，實際情況以 App Store 上架版本為準。"
+    },
+    "ja": {
+      "title": "プライベート写真をiCloudへ自動で暗号化バックアップ",
+      "download": "App StoreでFreezonをダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "大切な写真や動画を標準の「写真」ライブラリからプライベートアルバムへ移しておくと、毎日の安心感がぐっと高まります。けれど、端末の外にも暗号化した控えを残したいとき、新しいiPhoneへ機種変更するとき、あるいはアルバムをiPadへ持ち出したいときには、別の悩みが出てきます。フォルダを使ったバックアップも実用的ではありますが、最初に保存先フォルダを選び、置き場所を把握し続け、手動なら書き出しを忘れずに行い、数か月後の機種変更時に古い.pvbファイルを探し出すといった手間がつきまといます。",
+            "Freezonは、iPhoneとiPad向けにiCloudへの自動暗号化バックアップを提供します。フォルダの準備やファイル管理の手間をかけずに、プライベートアルバムを端末の外でもしっかり守れます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "一度設定すれば、面倒なファイル管理は不要",
+          "paragraphs": [
+            "いずれかのアルバムのバックアップ設定を開き、自動バックアップ先としてiCloudを選ぶだけです。「ファイル」アプリでフォルダを用意する必要はありません。自分でオンにして使うPro機能のため、有効にしない限りデータが端末の外へ送信されることはありません。",
+            "有効にすると、Freezonはすぐにバックアップをリクエストします。その後も写真や動画を取り込んだときや、アプリのロックを解除して戻ったときに、保存された変更を自動でチェックします。2回目以降は検証済みで変更のないデータを再利用するため、写真を数枚追加するたびにアルバム全体を最初から送り直すことなく、重複アップロードを抑えられます。",
+            "バックアップの動き方も自分のペースで選べます。Wi-Fi接続時のみ実行して接続を待つ設定にも、Wi-Fiとモバイルデータ通信の両方を許可する設定にも対応しています。進行状況や前回の完了日時をいつでも確認でき、必要なときに手動でバックアップしたり、一時停止・再開したりするのも自在です。アップロード中に通信が途切れても確認済みの進行状況は保持され、環境が整い次第そのまま再開されます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "端末内で暗号化し、あなた自身のiCloudに保存",
+          "paragraphs": [
+            "プライベート写真アルバムを選ぶ人の多くは、大切な思い出を外部のクラウドサーバーに預けたくないからこそ利用しています。Freezonはその境界をしっかり守ります。",
+            "写真や動画、復元に使うアルバムデータは、アップロード前にiPhoneやiPad上で直接暗号化されます。暗号化されたバックアップは、端末にサインインしているApple Accountのあなた自身のiCloudストレージに保存されるため、Freezonのアカウント登録は不要で、開発者が運営するメディアサーバーにファイルが触れることもありません。",
+            "バックアップを開くには、2つの独立した要素が必要です。iCloud上の暗号化バックアップを見つけるためのApple Accountと、その中身を復号するためのバックアップごとのリカバリーコードです。Freezonの開発者があなたのリカバリーコードや復号鍵を持つことは一切ありません。リカバリーコードを安全な場所に保管しておけば、プライベートバックアップはあなただけのものとして守られます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "アルバムごと・端末ごとに独立して管理",
+          "paragraphs": [
+            "プライバシーの考え方は、たった1つのスイッチで割り切れるものではありません。Freezonでは日常アルバムとプライベートアルバムがそれぞれ独立して設定・バックアップされるため、片方でiCloudバックアップをオンにしても、もう片方が自動でアップロードされることはありません。",
+            "また、iPhoneとiPadのバックアップも別々に記録され、元の端末名と最新のバックアップ日時が表示されるため、どのライブラリか一目で分かります。自動フォルダ更新や手動書き出しなど、自分で管理するフォルダに暗号化バックアップを残したい場合も、ファイルバックアップとファイルからの復元機能はそのまま利用できます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "機種変更や端末の切り替えも迷わず復元",
+          "paragraphs": [
+            "本当に心強く感じられるのは、新しいiPhoneを使い始めるとき、アプリを再インストールしたとき、あるいはiPhoneからiPadへアルバムを移すときです。同じApple AccountでサインインしてFreezonを開き、「iCloudから復元」を選ぶだけです。",
+            "Freezonが完了済みのバックアップを自動で検出し、端末名と日時ごとに一覧表示します。「ファイル」アプリの中から古い.pvbアーカイブを探し出したり、どこに保存したか思い出したりする必要はありません。必要なバックアップを選んでリカバリーコードを入力すれば、Freezonがダウンロード・検証・復元まで進め、アプリ内の案内に沿って新しい端末のアルバムパスコードとリカバリーコードを設定できます。iPhoneとiPad間のどちらの方向でも復元でき、既存のiCloudバックアップの検索や復元にProを再購入する必要はありません。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Freezonが初めての方へ：二層構造のプライベート写真アルバム",
+          "paragraphs": [
+            "Freezonを初めて知る方にとって、このiCloud自動暗号化バックアップは、iPhoneとiPadでの日常的なプライバシー保護のために設計されたアルバム機能の上に成り立っています。1つのロック解除画面の奥に、完全に分離された2つの空間を用意。入力するパスコードに応じて日常アルバムまたはプライベートアルバムが開き、それぞれ独自の暗号化鍵とリカバリーコードを備えています。",
+            "写真や動画は取り込み時に端末上で暗号化されます。アカウント登録は不要で広告もなく、端末内のコンテンツはオフラインのままいつでも閲覧可能。通信が必要になるのはクラウドバックアップと復元のときだけです。",
+            "バックアップファイルの管理に追われることなく、プライベート写真の暗号化コピーを端末の外にも安心保管。詳しくはFreezonの公式サイトをご覧いただくか、App StoreからiPhone・iPad向けFreezonをダウンロードしてください。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "自動バックアップ先にiCloudを選択し、暗号化アップロードが進行しているFreezonのバックアップ設定画面。",
+        "「iCloudから復元」では、完了済みのバックアップが端末名と日時ごとに一覧表示されます。",
+        "Freezonは選択したバックアップをダウンロードして検証してから、端末に保存します。"
+      ],
+      "deck": "暗号化したバックアップを自分のiCloudに保存し、機種変更時も写真や動画をアプリから復元できます。",
+      "releaseNotice": "iCloudの自動暗号化バックアップは現在テスト中で、12月下旬の提供を予定しています。実際の提供時期はApp Storeで公開されるバージョンによって異なります。"
+    },
+    "ko": {
+      "title": "프라이빗 사진을 위한 iCloud 자동 암호화 백업",
+      "download": "App Store에서 Freezon 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "개인적인 사진과 동영상을 기본 '사진' 보관함에서 프라이빗 사진 금고로 옮겨 두면 한결 마음이 놓입니다. 하지만 기기 바깥에 암호화된 사본을 보관하고 싶거나, 새 iPhone으로 바꾸거나, 앨범을 iPad로 옮기려 할 때 고민이 시작됩니다. 폴더 기반 백업도 유용하지만 여전히 신경 쓸 일이 남습니다. 처음에 폴더를 직접 지정하고 위치를 계속 기억해야 하며, 수동 백업이라면 내보내기를 챙겨야 하고, 몇 달 뒤 새 휴대폰에서 예전 .pvb 백업 파일을 찾아 헤매야 합니다.",
+            "Freezon은 iPhone과 iPad에 iCloud 자동 암호화 백업을 제공해, 폴더 설정이나 번거로운 파일 관리 없이도 프라이빗 앨범을 기기 바깥에 안전하게 지켜 줍니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "한 번만 설정하면, 파일 관리는 끝",
+          "paragraphs": [
+            "원하는 앨범의 백업 설정을 열고 자동 백업 위치로 iCloud를 선택하기만 하면 됩니다. '파일' 앱에서 따로 폴더를 설정할 필요가 없습니다. 직접 켜서 사용하는 Pro 기능이므로 사용자가 활성화하기 전에는 어떤 데이터도 기기 밖으로 나가지 않습니다.",
+            "설정을 켜면 Freezon이 즉시 백업을 요청합니다. 이후 사진이나 동영상을 가져올 때마다, 그리고 앱 잠금을 해제하거나 다시 돌아올 때마다 저장된 변경 사항을 자동으로 확인합니다. 후속 백업에서는 검증된 변경 없는 데이터를 재사용하므로, 사진 몇 장을 추가할 때마다 앨범 전체를 처음부터 다시 올리지 않고 중복 업로드를 줄여 줍니다.",
+            "백업 방식도 원하는 대로 제어할 수 있습니다. Wi-Fi 연결을 기다렸다가 진행하는 Wi-Fi 전용 모드와 Wi-Fi 및 셀룰러 데이터 모두 허용하는 모드 중 선택하세요. 진행 상황과 마지막 완료 시각을 언제든 확인할 수 있고, 필요할 때 수동으로 바로 백업하거나 원할 때 일시 정지하고 다시 이어갈 수 있습니다. 업로드 도중 연결이 끊겨도 확인된 진행 상태가 보존되어 조건이 맞으면 이어서 진행됩니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "기기에서 직접 암호화, 내 iCloud에 안전 보관",
+          "paragraphs": [
+            "프라이빗 사진 금고를 쓰는 가장 큰 이유는 민감한 추억을 외부 클라우드 서버에 맡기지 않기 위해서입니다. Freezon은 그 원칙을 그대로 지킵니다.",
+            "사진과 동영상, 복구에 필요한 앨범 데이터는 업로드되기 전에 사용자의 iPhone이나 iPad에서 직접 암호화됩니다. 암호화된 백업은 기기에 로그인된 Apple 계정의 본인 iCloud 저장 공간에 저장되므로 Freezon 계정을 따로 만들 필요가 없고, 개발자가 운영하는 미디어 서버가 파일에 접근하는 일도 없습니다.",
+            "백업을 열려면 서로 분리된 두 가지가 필요합니다. Apple 계정으로 iCloud에서 암호화된 백업을 찾고, 해당 백업의 복구 코드로 내용을 잠금 해제합니다. Freezon 개발자는 사용자의 복구 코드나 복호화 키를 절대 보유하지 않습니다. 복구 코드만 안전한 곳에 보관하면 프라이빗 백업은 오직 나만의 것으로 유지됩니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "앨범마다, 기기마다 따로 제어",
+          "paragraphs": [
+            "프라이버시는 스위치 하나로 일괄 처리하기 어렵습니다. Freezon에서는 일상 앨범과 프라이빗 앨범이 각각 독립적으로 설정되고 백업되므로, 한쪽의 iCloud 백업을 켠다고 해서 다른 앨범이 자동으로 업로드되지 않습니다.",
+            "iPhone과 iPad 역시 별도의 백업 항목으로 보관되며, 원본 기기 이름과 최근 백업 시각이 함께 표시되어 어느 보관함인지 한눈에 구분할 수 있습니다. 자동 폴더 업데이트나 수동 내보내기처럼 직접 관리하는 폴더에 암호화 백업을 두고 싶다면, 기존 파일 백업과 파일에서 복원 기능도 그대로 이용할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "기기 교체나 전환 시에도 명확한 복원 경로",
+          "paragraphs": [
+            "이 기능이 가장 든든하게 느껴지는 순간은 새 iPhone을 개봉하거나, 앱을 다시 설치하거나, iPhone의 앨범을 iPad로 옮길 때입니다. 같은 Apple 계정으로 로그인한 뒤 Freezon을 열고 'iCloud에서 복원'을 선택하세요.",
+            "Freezon이 완료된 백업을 자동으로 찾아 기기 이름과 시간순으로 정리해 보여 주므로, '파일' 앱을 뒤져 예전 .pvb 파일을 찾거나 어디에 저장했는지 떠올릴 필요가 없습니다. 원하는 백업을 고르고 복구 코드를 입력하면 Freezon이 다운로드와 검증, 복원을 진행하며, 앱 안내에 따라 새 기기에서 사용할 앨범 암호와 복구 코드를 설정하면 됩니다. iPhone과 iPad 간 양방향 복원을 지원하며, 기존 iCloud 백업을 찾거나 복원할 때 Pro를 다시 구매할 필요가 없습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Freezon이 처음이라면? 이중 구조 프라이빗 사진 금고",
+          "paragraphs": [
+            "Freezon을 처음 만나셨다면, iCloud 자동 암호화 백업은 iPhone과 iPad의 일상적인 프라이버시를 위해 만들어진 사진 금고를 토대로 합니다. 하나의 잠금 해제 화면 뒤에 완전히 분리된 두 공간이 자리합니다. 한 암호를 입력하면 일상 앨범이, 다른 암호를 입력하면 프라이빗 앨범이 열리며, 두 공간은 각각 별도의 암호화 키와 복구 코드를 사용합니다.",
+            "사진과 동영상은 가져오는 즉시 기기에서 암호화됩니다. 계정 가입도 광고도 없으며, 기기에 저장된 모든 항목은 오프라인에서도 그대로 볼 수 있고 클라우드 백업과 복원 시에만 연결이 필요합니다.",
+            "백업 파일을 일일이 챙기지 않고도 기기 바깥에 프라이빗 사진의 암호화 사본을 안전하게 보관해 보세요. Freezon 공식 웹사이트에서 자세한 내용을 확인하거나, App Store에서 iPhone 및 iPad용 Freezon을 다운로드할 수 있습니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "iCloud가 선택되어 암호화 업로드가 진행 중인 Freezon 백업 설정 화면.",
+        "'iCloud에서 복원' 화면에 기기 이름과 날짜별로 정리된 완료된 백업 목록.",
+        "Freezon이 선택한 백업을 다운로드하고 검증한 뒤 기기에 저장하는 모습."
+      ],
+      "deck": "암호화된 백업을 내 iCloud에 보관하고, 기기를 바꿔도 앱에서 비공개 사진과 동영상을 복원하세요.",
+      "releaseNotice": "iCloud 자동 암호화 백업 기능은 현재 테스트 중이며 12월 하순 출시를 예정하고 있습니다. 실제 제공 여부는 App Store에 게시된 버전을 기준으로 합니다."
+    },
+    "es-419": {
+      "title": "Respaldo automático y cifrado en iCloud para tus fotos privadas",
+      "download": "Descargar Freezon en el App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Sacar tus fotos y videos personales de la fototeca estándar de Fotos para guardarlos en una bóveda privada te da mucha tranquilidad, hasta que necesitas una copia cifrada fuera de tu dispositivo, cambias a un iPhone nuevo o quieres llevar un álbum a un iPad. Los respaldos en carpetas funcionan, pero te dejan a cargo de toda la logística: elegir una carpeta desde el principio, recordar dónde está guardada, acordarte de exportar si respaldas de forma manual y salir a buscar un archivo .pvb meses después en un teléfono nuevo.",
+            "Freezon incorpora respaldo automático y cifrado en iCloud para iPhone y iPad, ofreciéndoles a tus álbumes privados una red de seguridad fuera del dispositivo sin configurar carpetas ni administrar archivos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Configúralo una vez y olvídate de administrar archivos",
+          "paragraphs": [
+            "Abre los ajustes de respaldo dentro de cualquier álbum y elige iCloud como ubicación de respaldo automático, sin necesidad de crear ni elegir carpetas en la app Archivos. Es una función Pro opcional, así que nada sale de tu dispositivo a menos que tú la actives.",
+            "Una vez activada, Freezon solicita un respaldo de inmediato. Después, revisa automáticamente si hay cambios guardados cada vez que importas fotos o videos, y también cuando desbloqueas o vuelves a la app. Como los respaldos posteriores reutilizan datos verificados que no cambiaron, Freezon reduce las cargas repetidas en lugar de volver a subir todo el álbum desde cero cada vez que agregas unas cuantas fotos nuevas.",
+            "Tú decides cómo funcionan los respaldos. Elige solo Wi-Fi —esperando una conexión inalámbrica antes de continuar— o permite tanto Wi-Fi como datos celulares. Consulta el progreso y la hora del último respaldo completado en cualquier momento, inicia un respaldo manual cuando quieras o pausa y reanuda a tu ritmo. Si la conexión se corta a mitad de la carga, el progreso confirmado se conserva y continúa en cuanto las condiciones lo permiten."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cifrado en tu dispositivo, guardado en tu propio iCloud",
+          "paragraphs": [
+            "La mayoría de las personas elige una bóveda de fotos privada justamente para no entregar recuerdos sensibles a servidores en la nube de terceros. Freezon mantiene ese límite intacto.",
+            "Tus fotos, videos y los datos del álbum necesarios para la recuperación se cifran directamente en tu iPhone o iPad antes de subirse. Ese respaldo cifrado se guarda en tu propio almacenamiento de iCloud bajo la Cuenta de Apple con sesión iniciada en tu dispositivo: sin crear una cuenta de Freezon y sin servidores de medios del desarrollador que toquen tus archivos.",
+            "Abrir un respaldo requiere dos elementos independientes: tu Cuenta de Apple localiza el respaldo cifrado en iCloud, y el Código de recuperación de ese respaldo desbloquea su contenido. Los desarrolladores de Freezon nunca tienen acceso a tu Código de recuperación ni a tus claves de descifrado. Guarda tu Código de recuperación en un lugar seguro y tu respaldo privado seguirá siendo exclusivamente tuyo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Control independiente para cada álbum y dispositivo",
+          "paragraphs": [
+            "La privacidad rara vez cabe en un solo interruptor. En Freezon, tu Álbum Cotidiano y tu Álbum Privado se configuran y respaldan por separado: activar el respaldo en iCloud para uno no sube el otro automáticamente.",
+            "Tu iPhone y tu iPad también mantienen respaldos independientes, cada uno identificado con su dispositivo de origen y la fecha del último respaldo para que siempre sepas a qué biblioteca corresponde cada uno. Y si prefieres guardar respaldos cifrados en una carpeta que administres por tu cuenta —ya sea con actualizaciones automáticas de carpeta o exportaciones manuales—, el respaldo en archivo y la restauración desde archivo siguen justo donde siempre."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Un camino claro para restaurar al cambiar de dispositivo",
+          "paragraphs": [
+            "El mayor alivio llega cuando estrenas un iPhone nuevo, reinstalas la app o pasas un álbum de tu iPhone a un iPad. Inicia sesión con la misma Cuenta de Apple, abre Freezon y selecciona Restaurar desde iCloud.",
+            "Freezon encuentra tus respaldos completados automáticamente y los muestra por dispositivo y fecha, sin tener que buscar un viejo archivo .pvb en la app Archivos ni intentar recordar dónde lo guardaste. Elige el respaldo que necesitas, ingresa su Código de recuperación y deja que Freezon descargue, verifique y restaure tu álbum siguiendo la guía dentro de la app para configurar el código de acceso y el Código de recuperación en el nuevo dispositivo. La restauración funciona entre iPhone y iPad en cualquier dirección, y buscar o restaurar un respaldo existente de iCloud nunca requiere volver a comprar Pro."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "¿Nuevo en Freezon? Una bóveda privada de doble capa",
+          "paragraphs": [
+            "Si estás conociendo Freezon por primera vez, el respaldo automático y cifrado en iCloud se apoya en una bóveda pensada para la privacidad diaria en iPhone y iPad. Detrás de una sola pantalla de desbloqueo existen dos espacios completamente aislados: ingresa un código para abrir tu Álbum Cotidiano, u otro distinto para abrir tu Álbum Privado, cada uno con sus propias claves de cifrado y su propio Código de recuperación.",
+            "Las fotos y videos se cifran en tu dispositivo en cuanto los importas. No requiere cuenta ni tiene anuncios, y todo lo que está en tu dispositivo permanece disponible sin conexión; solo el respaldo y la restauración en la nube necesitan internet.",
+            "Conserva una copia cifrada de tus fotos privadas fuera de tu dispositivo sin tener que vigilar archivos de respaldo. Visita el sitio web de Freezon para conocer más detalles o descarga Freezon en el App Store para iPhone y iPad."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Ajustes de respaldo de Freezon con iCloud seleccionado, mostrando una carga cifrada en curso.",
+        "Restaurar desde iCloud muestra los respaldos completados por nombre de dispositivo y fecha.",
+        "Freezon descarga y verifica el respaldo seleccionado antes de guardarlo en tu dispositivo."
+      ],
+      "deck": "Guarda una copia cifrada en tu propio iCloud y recupera tus fotos y videos privados al cambiar de dispositivo.",
+      "releaseNotice": "El respaldo automático y cifrado en iCloud está en fase de pruebas y tiene previsto llegar a finales de diciembre. La disponibilidad dependerá de la versión publicada en el App Store."
+    },
+    "pt-BR": {
+      "title": "Backup automático e criptografado no iCloud para suas fotos privadas",
+      "download": "Baixar Freezon na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Tirar fotos e vídeos pessoais da biblioteca padrão do app Fotos e colocá-los em um cofre privado traz muita tranquilidade — até o momento em que você quer manter uma cópia criptografada fora do aparelho, trocar para um iPhone novo ou levar um álbum para o iPad. Backups em pastas funcionam, mas ainda deixam toda a logística com você: escolher uma pasta logo de início, lembrar onde ela está, não esquecer de exportar no backup manual e sair procurando um arquivo .pvb meses depois em um celular novo.",
+            "O Freezon traz o backup automático e criptografado no iCloud para iPhone e iPad, oferecendo aos seus álbuns privados uma proteção extra fora do dispositivo, sem configuração de pastas nem gerenciamento de arquivos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Configure uma vez e deixe a manutenção de arquivos para trás",
+          "paragraphs": [
+            "Abra os ajustes de backup dentro de qualquer álbum e escolha o iCloud como destino de backup automático — sem precisar configurar nenhuma pasta no app Arquivos. É um recurso Pro opcional, então nada sai do seu dispositivo a menos que você ative.",
+            "Assim que ativado, o Freezon solicita um backup na hora. Depois disso, ele verifica automaticamente se há alterações salvas sempre que você importa fotos ou vídeos, e novamente quando você desbloqueia ou volta para o app. Como os backups seguintes reaproveitam dados verificados que não mudaram, o Freezon reduz envios repetidos em vez de mandar o álbum inteiro do zero toda vez que você adiciona algumas fotos novas.",
+            "Você continua no controle de como os backups acontecem. Escolha apenas Wi-Fi — aguardando uma conexão sem fio para continuar — ou permita tanto Wi-Fi quanto dados celulares. Acompanhe o progresso e o horário do último backup concluído quando quiser, faça um backup manual sob demanda ou pause e retome na hora que preferir. Se a conexão cair no meio do envio, o progresso confirmado é mantido e continua assim que a conexão permitir."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Criptografado no seu aparelho, guardado no seu próprio iCloud",
+          "paragraphs": [
+            "A maioria das pessoas escolhe um cofre de fotos privado justamente para evitar entregar lembranças sensíveis a servidores na nuvem de terceiros. O Freezon mantém esse limite intacto.",
+            "Suas fotos, seus vídeos e os dados do álbum necessários para recuperação são criptografados diretamente no seu iPhone ou iPad antes do envio. Esse backup criptografado fica salvo no seu próprio armazenamento do iCloud, vinculado à Conta Apple conectada no aparelho — sem precisar criar conta no Freezon e sem servidores de mídia mantidos por desenvolvedores tocando nos seus arquivos.",
+            "Para abrir um backup, são necessárias duas peças separadas: sua Conta Apple encontra o backup criptografado no iCloud, e o Código de Recuperação daquele backup desbloqueia o conteúdo. Os desenvolvedores do Freezon nunca têm acesso ao seu Código de Recuperação nem às chaves de descriptografia. Guarde seu Código de Recuperação em um lugar seguro e seu backup privado continuará sendo só seu."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Controle independente para cada álbum e dispositivo",
+          "paragraphs": [
+            "Privacidade raramente cabe em um único botão. No Freezon, seu Álbum do Dia a Dia e seu Álbum Privado são configurados e salvos em backup de forma independente — ativar o backup no iCloud para um deles não envia o outro automaticamente.",
+            "Seu iPhone e seu iPad também mantêm backups separados, cada um identificado com o dispositivo de origem e a data do último backup para que você saiba sempre qual biblioteca é qual. E se você preferir manter backups criptografados em uma pasta que gerencia por conta própria — seja com atualizações automáticas de pasta ou exportações manuais —, o backup em arquivo e a restauração por arquivo continuam exatamente onde estão."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Um caminho claro para restaurar ao trocar de aparelho",
+          "paragraphs": [
+            "O maior alívio chega quando você tira um iPhone novo da caixa, reinstala o app ou transfere um álbum do iPhone para o iPad. Basta iniciar sessão com a mesma Conta Apple, abrir o Freezon e escolher Restaurar do iCloud.",
+            "O Freezon localiza seus backups concluídos automaticamente e os lista por dispositivo e data — sem precisar vasculhar o app Arquivos atrás de um antigo arquivo .pvb nem tentar lembrar onde salvou. Escolha o backup desejado, digite o Código de Recuperação e deixe o Freezon baixar, verificar e restaurar seu álbum, seguindo as orientações no app para definir a senha do álbum e o Código de Recuperação no novo aparelho. A restauração funciona entre iPhone e iPad em qualquer direção, e localizar ou restaurar um backup existente do iCloud nunca exige comprar o Pro novamente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Novo no Freezon? Um cofre privado em camada dupla",
+          "paragraphs": [
+            "Se você está conhecendo o Freezon agora, o backup automático e criptografado no iCloud complementa um cofre pensado para a privacidade no dia a dia no iPhone e no iPad. Por trás de uma única tela de desbloqueio existem dois espaços totalmente isolados: digite uma senha para abrir o Álbum do Dia a Dia ou outra para abrir o Álbum Privado, cada um com suas próprias chaves de criptografia e seu Código de Recuperação.",
+            "Fotos e vídeos são criptografados no aparelho assim que são importados. Não precisa criar conta, não há anúncios e tudo o que está salvo no dispositivo continua disponível offline — só o backup e a restauração na nuvem precisam de conexão.",
+            "Mantenha uma cópia criptografada das suas fotos privadas fora do aparelho sem precisar ficar cuidando de arquivos de backup. Visite o site do Freezon para saber mais ou baixe o Freezon na App Store para iPhone e iPad."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Ajustes de backup do Freezon com o iCloud selecionado, mostrando um envio criptografado em andamento.",
+        "Restaurar do iCloud lista os backups concluídos por nome do dispositivo e data.",
+        "O Freezon baixa e verifica o backup selecionado antes de salvá-lo no seu dispositivo."
+      ],
+      "deck": "Mantenha um backup criptografado no seu próprio iCloud e restaure fotos e vídeos privados ao trocar de aparelho.",
+      "releaseNotice": "O backup automático e criptografado no iCloud está em fase de testes, com lançamento previsto para o final de dezembro. A disponibilidade depende da versão publicada na App Store."
+    },
+    "de": {
+      "title": "Automatisches verschlüsseltes iCloud-Backup für deine privaten Fotos",
+      "download": "Freezon im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Persönliche Fotos und Videos aus der normalen Fotos-Mediathek in einen privaten Fototresor zu verschieben, sorgt für ein beruhigendes Gefühl – zumindest bis du eine verschlüsselte Kopie außerhalb deines Geräts möchtest, auf ein neues iPhone wechselst oder ein Album auf dein iPad übertragen willst. Ordnerbasierte Backups funktionieren zwar, überlassen dir aber die gesamte Verwaltung: vorab einen Ordner auswählen, den Speicherort im Blick behalten, bei manuellen Backups ans Exportieren denken und Monate später auf dem neuen Gerät nach einer .pvb-Datei suchen.",
+            "Freezon bringt automatische, verschlüsselte iCloud-Backups auf iPhone und iPad und gibt deinen privaten Alben ein zuverlässiges Sicherheitsnetz außerhalb deines Geräts – ganz ohne Ordner-Einrichtung oder Dateipflege."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Einmal einrichten, nie wieder Backup-Dateien pflegen",
+          "paragraphs": [
+            "Öffne die Backup-Einstellungen in einem beliebigen Album und wähle iCloud als automatischen Backup-Speicherort – ganz ohne Ordner in der Dateien-App einzurichten. Es handelt sich um eine optionale Pro-Funktion, sodass nichts dein Gerät verlässt, solange du sie nicht aktiv einschaltest.",
+            "Sobald das Backup aktiviert ist, stößt Freezon sofort eine Sicherung an. Danach prüft die App automatisch auf gespeicherte Änderungen, sobald du Fotos oder Videos importierst sowie beim Entsperren oder Zurückkehren in die App. Da Folge-Backups bereits geprüfte, unveränderte Daten wiederverwenden, vermeidet Freezon unnötige Uploads, statt bei ein paar neuen Bildern jedes Mal das gesamte Album neu zu übertragen.",
+            "Du behältst jederzeit die Kontrolle darüber, wie gesichert wird. Wähle „Nur WLAN“, damit die Sicherung auf eine WLAN-Verbindung wartet, oder erlaube sowohl WLAN als auch mobile Daten. Fortschritt und Zeitpunkt des letzten abgeschlossenen Backups siehst du jederzeit ein; zudem kannst du Backups manuell starten, pausieren oder fortsetzen. Bricht die Verbindung mitten im Upload ab, bleibt der bereits bestätigte Fortschritt erhalten und läuft weiter, sobald die Verbindung wieder steht."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Auf deinem Gerät verschlüsselt, in deiner eigenen iCloud gespeichert",
+          "paragraphs": [
+            "Die meisten entscheiden sich gerade deshalb für einen privaten Fototresor, weil sensible Erinnerungen nicht auf fremden Cloud-Servern landen sollen. Freezon wahrt diese Grenze konsequent.",
+            "Deine Fotos, Videos und die zur Wiederherstellung nötigen Albumdaten werden noch vor dem Hochladen direkt auf deinem iPhone oder iPad verschlüsselt. Das verschlüsselte Backup liegt ausschließlich in deinem eigenen iCloud-Speicher unter dem auf dem Gerät angemeldeten Apple Account – ohne Freezon-Konto und ohne von Entwicklern betriebene Medienserver, die deine Dateien berühren.",
+            "Zum Öffnen eines Backups sind zwei getrennte Teile nötig: Dein Apple Account findet das verschlüsselte Backup in iCloud, und der zugehörige Wiederherstellungscode entsperrt den Inhalt. Die Entwickler von Freezon haben weder deinen Wiederherstellungscode noch deine Entschlüsselungsschlüssel. Bewahre deinen Wiederherstellungscode sicher auf, dann bleibt dein privates Backup allein in deiner Hand."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Unabhängige Kontrolle für jedes Album und jedes Gerät",
+          "paragraphs": [
+            "Privatsphäre passt selten hinter einen einzigen Schalter. In Freezon werden dein Alltags-Album und dein Privates Album unabhängig voneinander konfiguriert und gesichert – aktivierst du das iCloud-Backup für eines der beiden, wird das andere nicht automatisch mit hochgeladen.",
+            "Auch dein iPhone und dein iPad führen getrennte Backup-Einträge, jeweils mit Quellgerät und letztem Sicherungszeitpunkt gekennzeichnet, damit du immer genau weißt, welche Mediathek welche ist. Und wenn du verschlüsselte Backups lieber in einem selbst verwalteten Ordner aufbewahrst – ob per automatischer Ordneraktualisierung oder manuellem Export –, bleiben Datei-Backup und Datei-Wiederherstellung unverändert an Ort und Stelle."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ein klarer Weg zur Wiederherstellung beim Gerätewechsel",
+          "paragraphs": [
+            "Die größte Erleichterung spürst du, wenn du ein neues iPhone auspackst, die App neu installierst oder ein Album vom iPhone aufs iPad überträgst. Melde dich mit demselben Apple Account an, öffne Freezon und wähle „Aus iCloud wiederherstellen“.",
+            "Freezon findet deine abgeschlossenen Backups automatisch und listet sie nach Gerät und Zeitstempel auf – ohne in der Dateien-App nach einem alten .pvb-Archiv suchen oder überlegen zu müssen, wo es abgelegt war. Wähle das gewünschte Backup, gib den zugehörigen Wiederherstellungscode ein und lass Freezon dein Album herunterladen, prüfen und wiederherstellen. Folge anschließend den Hinweisen in der App, um auf dem neuen Gerät deinen Album-Code und deinen Wiederherstellungscode festzulegen. Die Wiederherstellung funktioniert in beide Richtungen zwischen iPhone und iPad, und das Finden oder Wiederherstellen eines bestehenden iCloud-Backups erfordert niemals einen erneuten Kauf von Pro."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Neu bei Freezon? Ein zweistufiger privater Fototresor",
+          "paragraphs": [
+            "Wenn du Freezon zum ersten Mal kennenlernst: Das automatische verschlüsselte iCloud-Backup baut auf einem Tresor auf, der für Privatsphäre im Alltag auf iPhone und iPad gemacht ist. Hinter einem einzigen Entsperrbildschirm liegen zwei vollständig getrennte Bereiche: Mit einem Code öffnest du dein Alltags-Album, mit einem anderen dein Privates Album – jedes mit eigenen Verschlüsselungsschlüsseln und eigenem Wiederherstellungscode.",
+            "Fotos und Videos werden direkt beim Import auf deinem Gerät verschlüsselt. Es ist kein Konto nötig, es gibt keine Werbung, und alles auf deinem Gerät bleibt offline verfügbar – nur für Cloud-Backup und Wiederherstellung wird eine Verbindung benötigt.",
+            "Bewahre eine verschlüsselte Kopie deiner privaten Fotos außerhalb deines Geräts auf, ohne dich ständig um Backup-Dateien kümmern zu müssen. Besuche die Freezon-Website, um mehr zu erfahren, oder lade Freezon im App Store für iPhone und iPad."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Backup-Einstellungen von Freezon mit ausgewählter iCloud und laufendem verschlüsseltem Upload.",
+        "„Aus iCloud wiederherstellen“ listet abgeschlossene Backups nach Gerätename und Datum auf.",
+        "Freezon lädt das ausgewählte Backup herunter und prüft es, bevor es auf deinem Gerät gespeichert wird."
+      ],
+      "deck": "Sichere deine privaten Fotos verschlüsselt im eigenen iCloud-Speicher und stelle sie beim Gerätewechsel direkt in der App wieder her.",
+      "releaseNotice": "Das automatische verschlüsselte iCloud-Backup wird derzeit getestet und soll Ende Dezember erscheinen. Entscheidend ist die im App Store veröffentlichte Version."
+    },
+    "fr": {
+      "title": "Sauvegarde iCloud automatique et chiffrée pour vos photos privées",
+      "download": "Télécharger Freezon sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Déplacer vos photos et vidéos personnelles hors de la photothèque Photos standard vers un coffre-fort privé apporte une vraie tranquillité d’esprit — jusqu’au moment où vous souhaitez garder une copie chiffrée hors de votre appareil, changer d’iPhone ou transférer un album sur un iPad. Les sauvegardes par dossier fonctionnent bien, mais elles vous laissent toute la gestion sur les bras : choisir un dossier dès le départ, garder en tête son emplacement, penser à exporter si vous sauvegardez manuellement et partir à la recherche d’une archive .pvb des mois plus tard sur un nouveau téléphone.",
+            "Freezon apporte la sauvegarde iCloud automatique et chiffrée sur iPhone et iPad, offrant à vos albums privés un filet de sécurité hors de l’appareil sans configuration de dossier ni gestion de fichiers."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Configurez-la une fois, oubliez la gestion des fichiers",
+          "paragraphs": [
+            "Ouvrez les réglages de sauvegarde dans n’importe quel album et choisissez iCloud comme emplacement de sauvegarde automatique, sans aucun dossier à préparer dans l’app Fichiers. Il s’agit d’une fonctionnalité Pro activée uniquement à votre demande : rien ne quitte votre appareil tant que vous ne l’activez pas.",
+            "Une fois activée, Freezon demande immédiatement une sauvegarde. Par la suite, l’app vérifie automatiquement les modifications enregistrées chaque fois que vous importez des photos ou des vidéos, ainsi qu’au déverrouillage ou au retour dans l’app. Comme les sauvegardes suivantes réutilisent les données vérifiées et inchangées, Freezon limite les envois répétés au lieu de renvoyer tout votre album depuis le début dès que vous ajoutez quelques nouvelles photos.",
+            "Vous gardez le contrôle sur la manière dont les sauvegardes s’exécutent. Choisissez Wi-Fi uniquement — en attendant une connexion sans fil avant de poursuivre — ou autorisez le Wi-Fi et les données cellulaires. Consultez la progression et l’heure de la dernière sauvegarde réussie à tout moment, lancez une sauvegarde manuelle à la demande, ou mettez-la en pause et reprenez-la quand vous le souhaitez. Si la connexion est interrompue en cours d’envoi, la progression confirmée est conservée et reprend dès que les conditions le permettent."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Chiffré sur votre appareil, stocké dans votre propre iCloud",
+          "paragraphs": [
+            "La plupart des utilisateurs choisissent un coffre-fort photo privé précisément pour éviter de confier des souvenirs sensibles à des serveurs cloud tiers. Freezon préserve intacte cette frontière.",
+            "Vos photos, vos vidéos et les données d’album nécessaires à la récupération sont chiffrées directement sur votre iPhone ou votre iPad avant tout envoi. Cette sauvegarde chiffrée réside dans votre propre espace de stockage iCloud, sous le Compte Apple connecté sur votre appareil : aucun compte Freezon à créer et aucun serveur média exploité par le développeur n’accède à vos fichiers.",
+            "L’ouverture d’une sauvegarde exige deux éléments distincts : votre Compte Apple retrouve la sauvegarde chiffrée dans iCloud, et le Code de récupération propre à cette sauvegarde en déverrouille le contenu. Les développeurs de Freezon ne disposent jamais de votre Code de récupération ni de vos clés de déchiffrement. Conservez votre Code de récupération en lieu sûr, et votre sauvegarde privée n’appartiendra qu’à vous."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Un contrôle indépendant pour chaque album et chaque appareil",
+          "paragraphs": [
+            "La confidentialité se résume rarement à un seul interrupteur. Dans Freezon, votre Album quotidien et votre Album privé sont configurés et sauvegardés séparément : activer la sauvegarde iCloud pour l’un ne transfère pas automatiquement l’autre.",
+            "Votre iPhone et votre iPad conservent également des sauvegardes distinctes, chacune indiquant l’appareil d’origine et la date de la dernière sauvegarde afin que vous sachiez toujours à quelle bibliothèque elle correspond. Et si vous préférez conserver vos sauvegardes chiffrées dans un dossier que vous gérez vous-même — par mises à jour automatiques de dossier ou exports manuels —, la sauvegarde et la restauration par fichier restent exactement où elles sont."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Une restauration limpide lors d’un changement d’appareil",
+          "paragraphs": [
+            "Le vrai soulagement arrive lorsque vous déballez un nouvel iPhone, réinstallez l’app ou transférez un album de votre iPhone vers un iPad. Connectez-vous avec le même Compte Apple, ouvrez Freezon et choisissez Restaurer depuis iCloud.",
+            "Freezon retrouve automatiquement vos sauvegardes terminées et les classe par appareil et par date — plus besoin de fouiller l’app Fichiers à la recherche d’une ancienne archive .pvb ni de vous demander où vous l’avez rangée. Sélectionnez la sauvegarde voulue, saisissez son Code de récupération et laissez Freezon télécharger, vérifier et restaurer votre album en suivant les indications à l’écran pour définir le code d’accès et le Code de récupération sur le nouvel appareil. La restauration fonctionne dans les deux sens entre iPhone et iPad, et retrouver ou restaurer une sauvegarde iCloud existante ne nécessite jamais de racheter Pro."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Vous découvrez Freezon ? Un coffre-fort photo privé à double espace",
+          "paragraphs": [
+            "Si vous rencontrez Freezon pour la première fois, la sauvegarde iCloud automatique et chiffrée s’appuie sur un coffre-fort conçu pour protéger votre vie privée au quotidien sur iPhone et iPad. Derrière un seul écran de déverrouillage se cachent deux espaces totalement isolés : saisissez un code pour ouvrir votre Album quotidien, ou un autre pour ouvrir votre Album privé, chacun doté de ses propres clés de chiffrement et de son propre Code de récupération.",
+            "Les photos et vidéos sont chiffrées sur votre appareil dès leur importation. Aucun compte n’est requis, il n’y a aucune publicité et tout ce qui se trouve sur votre appareil reste accessible hors ligne : seule la sauvegarde ou la restauration dans le cloud demande une connexion.",
+            "Conservez une copie chiffrée de vos photos privées hors de votre appareil sans surveiller vos fichiers de sauvegarde. Rendez-vous sur le site officiel de Freezon pour en savoir plus, ou téléchargez Freezon sur l’App Store pour iPhone et iPad."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Réglages de sauvegarde de Freezon avec iCloud sélectionné, affichant un envoi chiffré en cours.",
+        "Restaurer depuis iCloud liste les sauvegardes terminées par nom d’appareil et par date.",
+        "Freezon télécharge et vérifie la sauvegarde sélectionnée avant de l’enregistrer sur votre appareil."
+      ],
+      "deck": "Conservez une sauvegarde chiffrée dans votre iCloud et restaurez vos photos privées lors d’un changement d’appareil.",
+      "releaseNotice": "La sauvegarde iCloud automatique et chiffrée est en cours de test. Sa sortie est prévue pour la fin du mois de décembre, selon la version publiée sur l’App Store."
+    },
+    "it": {
+      "title": "Backup automatico e crittografato su iCloud per le tue foto private",
+      "download": "Scarica Freezon sull’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Spostare foto e video personali dalla libreria standard di Foto a una cassaforte privata regala grande tranquillità, finché non desideri una copia crittografata fuori dal dispositivo, passi a un nuovo iPhone o vuoi portare un album su iPad. I backup basati su cartelle funzionano, ma lasciano comunque tutta la gestione sulle tue spalle: scegliere una cartella all’inizio, ricordare dove si trova, non dimenticare di esportare se esegui backup manuali e andare a cercare un archivio .pvb mesi dopo su un nuovo telefono.",
+            "Freezon porta il backup automatico e crittografato su iCloud per iPhone e iPad, offrendo ai tuoi album privati una rete di sicurezza esterna al dispositivo senza cartelle da configurare né file da gestire."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Impostalo una volta, dimentica la gestione dei file",
+          "paragraphs": [
+            "Apri le impostazioni di backup di qualsiasi album e scegli iCloud come posizione di backup automatico, senza dover configurare nessuna cartella nell’app File. È una funzione Pro facoltativa, quindi nulla lascia il tuo dispositivo a meno che non sia tu ad attivarla.",
+            "Una volta attivata, Freezon richiede subito un backup. In seguito controlla automaticamente le modifiche salvate ogni volta che importi foto o video, e di nuovo quando sblocchi l’app o ci ritorni. Poiché i backup successivi riutilizzano i dati già verificati e invariati, Freezon riduce i caricamenti ripetuti invece di inviare l’intero album da capo ogni volta che aggiungi qualche nuova immagine.",
+            "Il controllo su come vengono eseguiti i backup resta sempre tuo. Scegli solo Wi-Fi — attendendo una connessione wireless prima di continuare — oppure consenti sia Wi-Fi sia dati cellulare. Controlla in qualsiasi momento lo stato di avanzamento e l’orario dell’ultimo backup completato, avvia un backup manuale quando preferisci oppure metti in pausa e riprendi a piacere. Se la connessione cade a metà caricamento, i progressi già confermati vengono conservati e riprendono appena le condizioni lo permettono."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Crittografato sul tuo dispositivo, salvato nel tuo iCloud",
+          "paragraphs": [
+            "La maggior parte delle persone sceglie una cassaforte fotografica privata proprio per evitare di affidare ricordi sensibili a server cloud di terze parti. Freezon mantiene intatto questo confine.",
+            "Le tue foto, i video e i dati dell’album necessari per il recupero vengono crittografati direttamente sul tuo iPhone o iPad prima del caricamento. Quel backup crittografato risiede nel tuo spazio di archiviazione iCloud collegato all’Apple Account con cui hai effettuato l’accesso sul dispositivo: nessun account Freezon da creare e nessun server multimediale gestito dagli sviluppatori che tocchi i tuoi file.",
+            "Per aprire un backup servono due elementi distinti: il tuo Apple Account individua il backup crittografato su iCloud, mentre il Codice di recupero di quel backup ne sblocca il contenuto. Gli sviluppatori di Freezon non possiedono mai il tuo Codice di recupero né le chiavi di decrittazione. Conserva il tuo Codice di recupero al sicuro e il tuo backup privato resterà esclusivamente tuo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Controllo indipendente per ogni album e dispositivo",
+          "paragraphs": [
+            "La privacy raramente si riduce a un solo interruttore. In Freezon, il tuo Album quotidiano e il tuo Album privato vengono configurati e salvati in backup in modo indipendente: attivare il backup su iCloud per uno non carica automaticamente l’altro.",
+            "Anche il tuo iPhone e il tuo iPad mantengono backup separati, ciascuno etichettato con il dispositivo di origine e l’orario dell’ultimo salvataggio, così sai sempre a quale libreria corrisponde. E se preferisci tenere backup crittografati in una cartella gestita da te — tramite aggiornamenti automatici della cartella o esportazioni manuali — il backup su file e il ripristino da file restano esattamente dove sono."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Un percorso di ripristino chiaro quando cambi dispositivo",
+          "paragraphs": [
+            "Il sollievo più grande arriva quando apri un nuovo iPhone, reinstalli l’app o sposti un album da iPhone a iPad. Accedi con lo stesso Apple Account, apri Freezon e seleziona Ripristina da iCloud.",
+            "Freezon individua automaticamente i tuoi backup completati e li elenca per dispositivo e data, senza dover cercare un vecchio archivio .pvb nell’app File o ricordare dove l’avevi salvato. Scegli il backup che ti serve, inserisci il suo Codice di recupero e lascia che Freezon scarichi, verifichi e ripristini l’album, seguendo la guida nell’app per impostare codice di accesso e Codice di recupero sul nuovo dispositivo. Il ripristino funziona tra iPhone e iPad in entrambe le direzioni, e trovare o ripristinare un backup iCloud esistente non richiede mai di acquistare di nuovo Pro."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Nuovo su Freezon? Una cassaforte privata a doppio livello",
+          "paragraphs": [
+            "Se conosci Freezon per la prima volta, il backup automatico e crittografato su iCloud si aggiunge a una cassaforte pensata per la privacy di tutti i giorni su iPhone e iPad. Dietro un’unica schermata di sblocco si trovano due spazi completamente isolati: inserisci un codice per aprire il tuo Album quotidiano, oppure un altro per aprire il tuo Album privato, ciascuno con le proprie chiavi di crittografia e il proprio Codice di recupero.",
+            "Foto e video vengono crittografati sul dispositivo al momento dell’importazione. Non serve alcun account, non c’è pubblicità e tutto ciò che è sul dispositivo resta disponibile offline: la connessione è necessaria solo per il backup e il ripristino su cloud.",
+            "Conserva una copia crittografata delle tue foto private fuori dal dispositivo senza dover badare ai file di backup. Visita il sito web di Freezon per saperne di più oppure scarica Freezon sull’App Store per iPhone e iPad."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Impostazioni di backup di Freezon con iCloud selezionato, che mostrano un caricamento crittografato in corso.",
+        "Ripristina da iCloud elenca i backup completati per nome del dispositivo e data.",
+        "Freezon scarica e verifica il backup selezionato prima di salvarlo sul tuo dispositivo."
+      ],
+      "deck": "Conserva un backup crittografato nel tuo iCloud e ripristina le foto private quando cambi dispositivo.",
+      "releaseNotice": "Il backup automatico e crittografato su iCloud è in fase di test. L’uscita è prevista per la fine di dicembre; fa fede la versione pubblicata su App Store."
+    }
+  }
+}

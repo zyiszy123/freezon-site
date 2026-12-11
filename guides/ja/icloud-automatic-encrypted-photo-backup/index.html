@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライベート写真をiCloudへ自動で暗号化バックアップ | Freezon</title>
+  <meta name="description" content="暗号化したバックアップを自分のiCloudに保存し、機種変更時も写真や動画をアプリから復元できます。">
+  <link rel="canonical" href="https://freezonapp.com/guides/ja/icloud-automatic-encrypted-photo-backup/">
+  <link rel="alternate" hreflang="en" href="https://freezonapp.com/guides/icloud-automatic-encrypted-photo-backup/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://freezonapp.com/guides/zh-Hans/icloud-automatic-encrypted-photo-backup/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://freezonapp.com/guides/zh-Hant/icloud-automatic-encrypted-photo-backup/">
+  <link rel="alternate" hreflang="ja" href="https://freezonapp.com/guides/ja/icloud-automatic-encrypted-photo-backup/">
+  <link rel="alternate" hreflang="ko" href="https://freezonapp.com/guides/ko/icloud-automatic-encrypted-photo-backup/">
+  <link rel="alternate" hreflang="es-419" href="https://freezonapp.com/guides/es-419/icloud-automatic-encrypted-photo-backup/">
+  <link rel="alternate" hreflang="pt-BR" href="https://freezonapp.com/guides/pt-BR/icloud-automatic-encrypted-photo-backup/">
+  <link rel="alternate" hreflang="de" href="https://freezonapp.com/guides/de/icloud-automatic-encrypted-photo-backup/">
+  <link rel="alternate" hreflang="fr" href="https://freezonapp.com/guides/fr/icloud-automatic-encrypted-photo-backup/">
+  <link rel="alternate" hreflang="it" href="https://freezonapp.com/guides/it/icloud-automatic-encrypted-photo-backup/">
+  <link rel="alternate" hreflang="x-default" href="https://freezonapp.com/guides/icloud-automatic-encrypted-photo-backup/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Freezon">
+  <meta property="og:title" content="プライベート写真をiCloudへ自動で暗号化バックアップ">
+  <meta property="og:description" content="暗号化したバックアップを自分のiCloudに保存し、機種変更時も写真や動画をアプリから復元できます。">
+  <meta property="og:url" content="https://freezonapp.com/guides/ja/icloud-automatic-encrypted-photo-backup/">
+
+  <link rel="icon" href="/assets/freezon-icon.png">
+  <link rel="stylesheet" href="/assets/site.css?v=20261027-1">
+  <link rel="stylesheet" href="/assets/app-store-qr.css?v=20261120-3">
+  <link rel="stylesheet" href="/assets/guides.css?v=20261126-1">
+</head>
+<body class="guide-page">
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+  <header class="site-nav"><div class="nav-inner">
+    <a class="brand-lockup" href="/?lang=ja"><img src="/assets/freezon-icon.png" width="32" height="32" alt="">Freezon</a>
+    <nav class="guide-nav" aria-label="Freezon">
+      <a class="site-nav-link" href="/guides/ja/">ガイド</a>
+      <a class="site-nav-link" href="/?lang=ja#app-ui">機能を見る</a>
+      <a class="site-nav-link" href="/support/freezon/?lang=ja">サポート</a>
+    </nav>
+  </div></header>
+  <main id="main-content" class="guide-shell">
+    <article class="guide-article">
+    <header class="guide-header"><h1>プライベート写真をiCloudへ自動で暗号化バックアップ</h1><p class="guide-deck">暗号化したバックアップを自分のiCloudに保存し、機種変更時も写真や動画をアプリから復元できます。</p>
+    <nav class="guide-languages" aria-label="言語を選択">
+  <a href="/guides/icloud-automatic-encrypted-photo-backup/" lang="en" hreflang="en">English</a>
+  <a href="/guides/zh-Hans/icloud-automatic-encrypted-photo-backup/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+  <a href="/guides/zh-Hant/icloud-automatic-encrypted-photo-backup/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+  <a href="/guides/ja/icloud-automatic-encrypted-photo-backup/" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+  <a href="/guides/ko/icloud-automatic-encrypted-photo-backup/" lang="ko" hreflang="ko">한국어</a>
+  <a href="/guides/es-419/icloud-automatic-encrypted-photo-backup/" lang="es-419" hreflang="es-419">Español (Latinoamérica)</a>
+  <a href="/guides/pt-BR/icloud-automatic-encrypted-photo-backup/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+  <a href="/guides/de/icloud-automatic-encrypted-photo-backup/" lang="de" hreflang="de">Deutsch</a>
+  <a href="/guides/fr/icloud-automatic-encrypted-photo-backup/" lang="fr" hreflang="fr">Français</a>
+  <a href="/guides/it/icloud-automatic-encrypted-photo-backup/" lang="it" hreflang="it">Italiano</a>
+</nav></header>
+
+    <section>
+
+      <p class="guide-release-note">iCloudの自動暗号化バックアップは現在テスト中で、12月下旬の提供を予定しています。実際の提供時期はApp Storeで公開されるバージョンによって異なります。</p>
+      <p>大切な写真や動画を標準の「写真」ライブラリからプライベートアルバムへ移しておくと、毎日の安心感がぐっと高まります。けれど、端末の外にも暗号化した控えを残したいとき、新しいiPhoneへ機種変更するとき、あるいはアルバムをiPadへ持ち出したいときには、別の悩みが出てきます。フォルダを使ったバックアップも実用的ではありますが、最初に保存先フォルダを選び、置き場所を把握し続け、手動なら書き出しを忘れずに行い、数か月後の機種変更時に古い.pvbファイルを探し出すといった手間がつきまといます。</p>
+      <p>Freezonは、iPhoneとiPad向けにiCloudへの自動暗号化バックアップを提供します。フォルダの準備やファイル管理の手間をかけずに、プライベートアルバムを端末の外でもしっかり守れます。</p>
+
+
+    </section>
+    <section>
+      <h2>一度設定すれば、面倒なファイル管理は不要</h2>
+      <p>いずれかのアルバムのバックアップ設定を開き、自動バックアップ先としてiCloudを選ぶだけです。「ファイル」アプリでフォルダを用意する必要はありません。自分でオンにして使うPro機能のため、有効にしない限りデータが端末の外へ送信されることはありません。</p>
+      <p>有効にすると、Freezonはすぐにバックアップをリクエストします。その後も写真や動画を取り込んだときや、アプリのロックを解除して戻ったときに、保存された変更を自動でチェックします。2回目以降は検証済みで変更のないデータを再利用するため、写真を数枚追加するたびにアルバム全体を最初から送り直すことなく、重複アップロードを抑えられます。</p>
+      <p>バックアップの動き方も自分のペースで選べます。Wi-Fi接続時のみ実行して接続を待つ設定にも、Wi-Fiとモバイルデータ通信の両方を許可する設定にも対応しています。進行状況や前回の完了日時をいつでも確認でき、必要なときに手動でバックアップしたり、一時停止・再開したりするのも自在です。アップロード中に通信が途切れても確認済みの進行状況は保持され、環境が整い次第そのまま再開されます。</p>
+
+      <p class="guide-screenshot-note">スクリーンショットは英語表示です。アプリは複数の言語に対応しています。</p>
+      <figure class="guide-figure"><a href="/guides/media/icloud-automatic-encrypted-photo-backup/en/automatic-backup-location.webp"><img src="/guides/media/icloud-automatic-encrypted-photo-backup/en/automatic-backup-location.webp" loading="lazy" decoding="async" alt="自動バックアップ先にiCloudを選択し、暗号化アップロードが進行しているFreezonのバックアップ設定画面。"></a><figcaption>自動バックアップ先にiCloudを選択し、暗号化アップロードが進行しているFreezonのバックアップ設定画面。</figcaption></figure>
+    </section>
+    <section>
+      <h2>端末内で暗号化し、あなた自身のiCloudに保存</h2>
+      <p>プライベート写真アルバムを選ぶ人の多くは、大切な思い出を外部のクラウドサーバーに預けたくないからこそ利用しています。Freezonはその境界をしっかり守ります。</p>
+      <p>写真や動画、復元に使うアルバムデータは、アップロード前にiPhoneやiPad上で直接暗号化されます。暗号化されたバックアップは、端末にサインインしているApple Accountのあなた自身のiCloudストレージに保存されるため、Freezonのアカウント登録は不要で、開発者が運営するメディアサーバーにファイルが触れることもありません。</p>
+      <p>バックアップを開くには、2つの独立した要素が必要です。iCloud上の暗号化バックアップを見つけるためのApple Accountと、その中身を復号するためのバックアップごとのリカバリーコードです。Freezonの開発者があなたのリカバリーコードや復号鍵を持つことは一切ありません。リカバリーコードを安全な場所に保管しておけば、プライベートバックアップはあなただけのものとして守られます。</p>
+
+
+    </section>
+    <section>
+      <h2>アルバムごと・端末ごとに独立して管理</h2>
+      <p>プライバシーの考え方は、たった1つのスイッチで割り切れるものではありません。Freezonでは日常アルバムとプライベートアルバムがそれぞれ独立して設定・バックアップされるため、片方でiCloudバックアップをオンにしても、もう片方が自動でアップロードされることはありません。</p>
+      <p>また、iPhoneとiPadのバックアップも別々に記録され、元の端末名と最新のバックアップ日時が表示されるため、どのライブラリか一目で分かります。自動フォルダ更新や手動書き出しなど、自分で管理するフォルダに暗号化バックアップを残したい場合も、ファイルバックアップとファイルからの復元機能はそのまま利用できます。</p>
+
+
+    </section>
+    <section>
+      <h2>機種変更や端末の切り替えも迷わず復元</h2>
+      <p>本当に心強く感じられるのは、新しいiPhoneを使い始めるとき、アプリを再インストールしたとき、あるいはiPhoneからiPadへアルバムを移すときです。同じApple AccountでサインインしてFreezonを開き、「iCloudから復元」を選ぶだけです。</p>
+      <p>Freezonが完了済みのバックアップを自動で検出し、端末名と日時ごとに一覧表示します。「ファイル」アプリの中から古い.pvbアーカイブを探し出したり、どこに保存したか思い出したりする必要はありません。必要なバックアップを選んでリカバリーコードを入力すれば、Freezonがダウンロード・検証・復元まで進め、アプリ内の案内に沿って新しい端末のアルバムパスコードとリカバリーコードを設定できます。iPhoneとiPad間のどちらの方向でも復元でき、既存のiCloudバックアップの検索や復元にProを再購入する必要はありません。</p>
+
+      <figure class="guide-figure"><a href="/guides/media/icloud-automatic-encrypted-photo-backup/en/choose-a-backup.webp"><img src="/guides/media/icloud-automatic-encrypted-photo-backup/en/choose-a-backup.webp" loading="lazy" decoding="async" alt="「iCloudから復元」では、完了済みのバックアップが端末名と日時ごとに一覧表示されます。"></a><figcaption>「iCloudから復元」では、完了済みのバックアップが端末名と日時ごとに一覧表示されます。</figcaption></figure>
+      <figure class="guide-figure"><a href="/guides/media/icloud-automatic-encrypted-photo-backup/en/restore-downloading.webp"><img src="/guides/media/icloud-automatic-encrypted-photo-backup/en/restore-downloading.webp" loading="lazy" decoding="async" alt="Freezonは選択したバックアップをダウンロードして検証してから、端末に保存します。"></a><figcaption>Freezonは選択したバックアップをダウンロードして検証してから、端末に保存します。</figcaption></figure>
+    </section>
+    <section>
+      <h2>Freezonが初めての方へ：二層構造のプライベート写真アルバム</h2>
+      <p>Freezonを初めて知る方にとって、このiCloud自動暗号化バックアップは、iPhoneとiPadでの日常的なプライバシー保護のために設計されたアルバム機能の上に成り立っています。1つのロック解除画面の奥に、完全に分離された2つの空間を用意。入力するパスコードに応じて日常アルバムまたはプライベートアルバムが開き、それぞれ独自の暗号化鍵とリカバリーコードを備えています。</p>
+      <p>写真や動画は取り込み時に端末上で暗号化されます。アカウント登録は不要で広告もなく、端末内のコンテンツはオフラインのままいつでも閲覧可能。通信が必要になるのはクラウドバックアップと復元のときだけです。</p>
+      <p>バックアップファイルの管理に追われることなく、プライベート写真の暗号化コピーを端末の外にも安心保管。詳しくはFreezonの公式サイトをご覧いただくか、App StoreからiPhone・iPad向けFreezonをダウンロードしてください。</p>
+
+
+    </section>
+    <div class="guide-download">          <div class="store-download-group">
+            <div class="guide-download-actions">
+              <a class="button button-primary" href="https://apps.apple.com/jp/app/id6810494416?pt=129433115&amp;ct=web_icloud-automatic-_1fcc1fc1&amp;mt=8">App StoreでFreezonをダウンロード</a>
+              <a class="text-link" href="/?lang=ja#app-ui">機能を見る</a>
+            </div>
+            <figure class="store-qr-download">
+              <div class="store-qr-code"><img src="/assets/appstore/freezon-qr.svg" width="112" height="112" loading="lazy" decoding="async" alt=""></div>
+              <figcaption>QRコードでダウンロード</figcaption>
+            </figure>
+          </div></div>
+    <nav class="guide-pager" aria-label="続けて読む">
+      <a class="guide-pager-link" rel="prev" href="/guides/ja/hide-videos-iphone-ipad/">
+        <span class="guide-pager-label"><span aria-hidden="true">←</span> 前の記事</span>
+        <span class="guide-pager-title">iPhoneやiPadで動画を端末とは別のパスワードでロックする方法</span>
+      </a>
+      <a class="guide-pager-link" rel="next" href="/guides/ja/iphone-hidden-album-not-showing/">
+        <span class="guide-pager-label">次の記事 <span aria-hidden="true">→</span></span>
+        <span class="guide-pager-title">iPhoneの「非表示」アルバムが見つからない？表示方法とプライベートアルバムの作り方</span>
+      </a>
+    </nav>
+  </article>
+  </main>
+  <footer class="site-footer"><div class="footer-inner guide-footer">
+    <p>Freezon</p>
+    <nav class="footer-links" aria-label="Freezon">
+      <a href="/guides/ja/">ガイド</a>
+      <a href="/support/freezon/?lang=ja">サポート</a>
+      <a href="/privacy/freezon/?lang=ja">プライバシーポリシー</a>
+    </nav>
+  </div></footer>
+</body>
+</html>

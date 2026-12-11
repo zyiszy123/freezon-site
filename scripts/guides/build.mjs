@@ -267,9 +267,14 @@ function guidePager(lang, topic, product) {
 }
 
 const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLocale, screenKind, screenSections, content }) => guideLanguages(product).map(lang => {
-  const { title, deck, sections, download, captions } = content[lang];
+  const { title, deck, releaseNotice, sections, download, captions } = content[lang];
   const hasComparison = sections.some(section => section.comparison);
-  const images = new Map(screenSections.map((section, i) => [section, figure(lang, screens[i], captions[i], product, topic, screenLocale)]));
+  const images = new Map();
+  screenSections.forEach((section, i) => {
+    const figures = images.get(section) ?? [];
+    figures.push(figure(lang, screens[i], captions[i], product, topic, screenLocale));
+    images.set(section, figures);
+  });
   const firstScreenshot = screenLocale === 'en' || vaultOnlyLanguages.includes(lang) ? Math.min(...screenSections) : -1;
   const pager = guidePager(lang, topic, product);
   const cover = coverImage(guideCover(topic));
@@ -278,9 +283,9 @@ const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLoca
     ${sections.map(({ heading: title, paragraphs, bullets, comparison, pricing }, i) => `${pricing ? `${guidePricing(pricing, comparison.columns.slice(1), `pricing-${i}`, paragraphs)}
     ` : ''}<section>
       ${title ? `<h2${comparison ? ` id="comparison-${i}"` : ''}>${html(title)}</h2>` : ''}${comparison ? `\n      ${guideComparison(comparison, `comparison-${i}`)}` : ''}
-      ${pricing ? '' : paragraphs.map(guideParagraph).join('\n      ')}
+      ${i === 0 && releaseNotice ? `<p class="guide-release-note">${html(releaseNotice)}</p>\n      ` : ''}${pricing ? '' : paragraphs.map(guideParagraph).join('\n      ')}
       ${bullets.length ? `<ul>${bullets.map(item => `<li>${html(item)}</li>`).join('')}</ul>` : ''}
-      ${i === firstScreenshot ? `${screenshotNote(lang, screenKind)}\n      ` : ''}${images.get(i) ?? ''}
+      ${i === firstScreenshot ? `${screenshotNote(lang, screenKind)}\n      ` : ''}${(images.get(i) ?? []).join('\n      ')}
     </section>${hasComparison && i === 0 && cover ? `\n    ${cover}` : ''}`).join('\n    ')}
     <div class="guide-download">${downloadActions(lang, download, appStoreURL(topic, product, lang), product)}</div>${pager ? `\n    ${pager}` : ''}
   </article>${sections.some(section => section.pricing) ? '\n    <script defer src="/assets/guide-price-picker.js?v=20261127-1"></script>' : ''}`;

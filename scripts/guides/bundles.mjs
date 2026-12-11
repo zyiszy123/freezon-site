@@ -32,12 +32,14 @@ export function guideBundles(dir, reservedSlug) {
     check(screenLocale === undefined || (screenLocale === 'en' && screens.length > 0), 'invalid shared screenshot language');
     check(screenKind === undefined || (screenKind === 'render' && screenLocale === 'en'), 'invalid guide figure kind');
     const screenSections = plannedSections === undefined ? screens.map((_, i) => i + 1) : plannedSections;
-    check(Array.isArray(screenSections) && screenSections.length === screens.length && new Set(screenSections).size === screenSections.length && screenSections.every(i => Number.isInteger(i) && i >= 0), 'invalid screenshot sections');
+    check(Array.isArray(screenSections) && screenSections.length === screens.length && screenSections.every(i => Number.isInteger(i) && i >= 0), 'invalid screenshot sections');
     const languages = guideLanguages(product);
     check(content && Object.keys(content).length === languages.length, `required languages for ${product}: ${languages.join(', ')}`);
     for (const lang of languages) {
       const entry = content[lang];
-      check(entry && plain(entry.title, 150) && plain(entry.deck, 240) && plain(entry.download, 80) && Array.isArray(entry.sections) && entry.sections.length > 1 && entry.sections.length <= 12, `invalid article header or sections for ${lang}`);
+      check(entry && plain(entry.title, 150) && plain(entry.deck, 240) && plain(entry.download, 80) &&
+        (entry.releaseNotice === undefined || plain(entry.releaseNotice, 320)) &&
+        Array.isArray(entry.sections) && entry.sections.length > 1 && entry.sections.length <= 12, `invalid article header or sections for ${lang}`);
       check(Array.isArray(entry.captions) && entry.captions.length === screens.length && entry.captions.every(caption => plain(caption, 240)), `missing screenshot captions for ${lang}`);
       for (const section of entry.sections) {
         check(section && (section.heading === '' || plain(section.heading, 150)) && Array.isArray(section.paragraphs) && section.paragraphs.length > 0 && section.paragraphs.length <= 12 && section.paragraphs.every(paragraph => plain(paragraph)), `invalid section for ${lang}`);
