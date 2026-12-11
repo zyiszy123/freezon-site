@@ -1,7 +1,7 @@
 import { accessSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
-import { englishRenderNotes, englishScreenshotNotes, guideActionLabels, guideLanguages, guidePagerLabels, locales, vaultOnlyLanguages } from './locales.mjs';
+import { englishRenderNotes, englishScreenshotNotes, guideActionLabels, guideHubCopy, guideLanguages, guidePagerLabels, guideProductLabels, locales, vaultOnlyLanguages } from './locales.mjs';
 import { article } from './photo-vault.mjs';
 import { appStoreURL, guideBundles, productLanguage, products, productURL } from './bundles.mjs';
 
@@ -14,6 +14,10 @@ const flagship = {
 };
 const languages = guideLanguages('vault');
 const guidePath = (lang, topic = '') => `/guides/${lang === 'en' ? '' : `${lang}/`}${topic ? `${topic}/` : ''}`;
+const productGuides = {
+  vault: { topic: 'photo-vault', product: 'vault' },
+  banner: { topic: 'banner', product: 'banner' },
+};
 const html = (value) => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[c]);
 const alternates = (topic, product = 'vault') => [...guideLanguages(product), 'x-default'].map(lang =>
   `<link rel="alternate" hreflang="${lang}" href="${origin}${guidePath(lang === 'x-default' ? 'en' : lang, topic)}">`).join('\n  ');
@@ -102,12 +106,15 @@ function replaceRegion(path, key, content) {
   write(path, `${source.slice(0, first + start.length)}\n${content}\n${source.slice(last)}`);
 }
 
-function layout(lang, topic, title, description, body, product = 'vault', hasComparison = false) {
+function layout(lang, topic, title, description, body, product = 'vault', hasComparison = false, guideStyleVersion = '20261126-1') {
   const [ , , guides, , , , support, privacy, skip ] = locales[lang];
   const canonical = origin + guidePath(lang, topic);
   const { icon, key } = products[product];
   const productLang = vaultOnlyLanguages.includes(lang) ? 'en' : productLanguage(lang, product);
   const cover = guideCover(topic);
+  const guideLandingPath = topic && topic !== productGuides[product].topic
+    ? guidePath(lang, productGuides[product].topic)
+    : guidePath(lang);
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -126,16 +133,16 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   <link rel="icon" href="/assets/${icon}">
   <link rel="stylesheet" href="/assets/site.css?v=20261027-1">
   ${topic ? '<link rel="stylesheet" href="/assets/app-store-qr.css?v=20261120-3">' : ''}
-  <link rel="stylesheet" href="/assets/guides.css?v=20261126-1">${hasComparison ? '\n  <link rel="stylesheet" href="/assets/guide-comparison.css?v=20261127-4">' : ''}
+  <link rel="stylesheet" href="/assets/guides.css?v=${guideStyleVersion}">${hasComparison ? '\n  <link rel="stylesheet" href="/assets/guide-comparison.css?v=20261127-4">' : ''}
 </head>
 <body class="guide-page">
   <a class="skip-link" href="#main-content">${html(skip)}</a>
   <header class="site-nav"><div class="nav-inner">
     <a class="brand-lockup" href="${productURL(lang, product)}"><img src="/assets/${icon}" width="32" height="32" alt="">Freezon</a>
     <nav class="guide-nav" aria-label="Freezon">
-      ${topic ? `<a class="site-nav-link" href="${guidePath(lang)}">${html(guides)}</a>` : ''}
+      ${topic ? `<a class="site-nav-link" href="${guideLandingPath}">${html(guides)}</a>` : ''}
       ${featuresLink(lang, 'site-nav-link', product)}
-      <a class="site-nav-link" href="${topic ? `/support/${key}/?lang=${productLang}` : guidePath(lang)}"${topic ? '' : ' aria-current="page"'}>${html(topic ? support : guides)}</a>
+      <a class="site-nav-link" href="${topic ? `/support/${key}/?lang=${productLang}` : guideLandingPath}"${topic ? '' : ' aria-current="page"'}>${html(topic ? support : guides)}</a>
     </nav>
   </div></header>
   <main id="main-content" class="guide-shell">
@@ -144,7 +151,7 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   <footer class="site-footer"><div class="footer-inner guide-footer">
     <p>Freezon</p>
     <nav class="footer-links" aria-label="Freezon">
-      ${topic ? `<a href="${guidePath(lang)}">${html(guides)}</a>` : ''}
+      ${topic ? `<a href="${guideLandingPath}">${html(guides)}</a>` : ''}
       <a href="/support/${key}/?lang=${productLang}">${html(support)}</a>
       <a href="/privacy/${key}/?lang=${productLang}">${html(privacy)}</a>
     </nav>
@@ -305,37 +312,94 @@ function bundleCards(lang, product) {
     .map(({ slug: topic, content }) => guideCard(lang, topic, content[lang])).join('\n');
 }
 
-function bannerGuides(lang) {
-  const cards = bundleCards(lang, 'banner');
-  if (!cards) return '';
-  const label = { 'zh-Hans': '手持弹幕', 'zh-Hant': '手持彈幕', ja: '手持ち灯牌' }[lang] || 'Freezon Banner';
-  return `<section aria-labelledby="banner-guides"><h2 id="banner-guides">${html(label)}</h2><ul class="guide-list" role="list">${cards}</ul></section>`;
+function productGuideCount(product) {
+  return (product === 'vault' ? 1 : 0) + bundlesByProduct[product].length;
+}
+
+function productCover(lang, product) {
+  const coverLocale = lang.startsWith('zh') ? 'zh-Hans' : 'en';
+  return `/assets/guides/product-covers/${product}-${coverLocale}.webp`;
+}
+
+function productGuideCard(lang, product) {
+  const copy = guideHubCopy[lang];
+  const { topic } = productGuides[product];
+  const [productTitle, deck, fullTitle] = guideProductLabels[lang][product];
+  const cover = productCover(lang, product);
+  const targetLang = guideLanguages(product).includes(lang) ? lang : 'en';
+  const anchor = product === 'vault' ? 'photo-vault-guides' : 'banner-guides';
+  return `<article class="guide-product-card" id="${anchor}">
+    <a class="guide-product-card-link" href="${guidePath(targetLang, topic)}">
+      <div class="guide-product-visual">
+        <img src="${cover}" width="720" height="480" decoding="async" alt="${html(fullTitle)}">
+      </div>
+      <div class="guide-product-copy">
+        <span class="guide-product-count">${html(copy.guideCount(productGuideCount(product)))}</span>
+        <h2>${html(productTitle)}</h2>
+        <p>${html(deck)}</p>
+        <span class="guide-product-action" aria-hidden="true">→</span>
+      </div>
+    </a>
+  </article>`;
+}
+
+function guideHubBody(lang) {
+  const copy = guideHubCopy[lang];
+  const available = ['vault', 'banner'];
+  return `<div class="guide-article guide-hub-article">
+    ${heading(locales[lang][3], copy.deck, lang, '')}
+    <div class="guide-product-grid">
+      ${available.map(product => productGuideCard(lang, product)).join('\n')}
+    </div>
+  </div>`;
+}
+
+function guideIndexBody(lang, product) {
+  const copy = guideHubCopy[lang];
+  const { topic } = productGuides[product];
+  const [, deck, title] = guideProductLabels[lang][product];
+  const translatedFlagship = lang === 'en' ? null : split(article[lang]);
+  const flagshipContent = translatedFlagship
+    ? { title: translatedFlagship[0], deck: translatedFlagship[1] }
+    : flagship;
+  const cards = product === 'vault'
+    ? guideCard(lang, slug, flagshipContent) + bundleCards(lang, product)
+    : bundleCards(lang, product);
+  return `<article class="guide-article guide-index-article">
+    <header class="guide-header">
+      <a class="guide-back-link" href="${guidePath(lang)}"><span aria-hidden="true">←</span> ${html(copy.allGuides)}</a>
+      <h1>${html(title)}</h1>
+      <p class="guide-deck">${html(deck)}</p>
+      ${languageNav(lang, topic, product)}
+    </header>
+    <div class="guide-list-section">
+      <p class="guide-list-count">${html(copy.guideCount(productGuideCount(product)))}</p>
+      <ul class="guide-list" role="list">${cards}</ul>
+    </div>
+  </article>`;
 }
 
 for (const [path, page] of bundlePages) write(path, page);
+for (const lang of languages) {
+  const copy = guideHubCopy[lang];
+  write(`${guidePath(lang)}index.html`, layout(lang, '', locales[lang][3], copy.deck, guideHubBody(lang), 'vault', false, '20261211-2'));
+  for (const product of ['vault', 'banner'].filter(product => guideLanguages(product).includes(lang))) {
+    const [, deck, title] = guideProductLabels[lang][product];
+    write(`${guidePath(lang, productGuides[product].topic)}index.html`,
+      layout(lang, productGuides[product].topic, title, deck, guideIndexBody(lang, product), product, false, '20261211-2'));
+  }
+}
 for (const lang of languages.filter(lang => lang !== 'en')) {
   const data = article[lang];
   if (!data || split(data).length !== 29 || split(data).slice(5, 9).some(row => row.split('|').length !== 3)) {
     throw new Error(`Incomplete article translation: ${lang}`);
   }
-  const [, , , title, deck, vault] = locales[lang];
   const translated = localizedArticle(lang, data);
-  const list = `<div class="guide-article">
-    ${heading(title, deck, lang, '')}
-    <section aria-labelledby="photo-vault-guides"><h2 id="photo-vault-guides">${html(vault)}</h2>
-      <ul class="guide-list" role="list">${guideCard(lang, slug, translated)}${bundleCards(lang, 'vault')}</ul>
-    </section>${bannerGuides(lang)}</div>`;
-  write(`${guidePath(lang)}index.html`, layout(lang, '', title, deck, list));
   write(`${guidePath(lang, slug)}index.html`, layout(lang, slug, translated.title, translated.deck, translated.body));
 }
-replaceRegion('guides/index.html', 'photo-vault-guides', [guideCard('en', slug, flagship),
-  bundleCards('en', 'vault')].filter(Boolean).join('\n'));
-replaceRegion('guides/index.html', 'banner-guides', bannerGuides('en'));
 
-for (const [file, topic] of [['guides/index.html', ''], [`guides/${slug}/index.html`, slug]]) {
-  replaceRegion(file, 'guide-alternates', alternates(topic));
-  replaceRegion(file, 'guide-languages', languageNav('en', topic));
-}
+replaceRegion(`guides/${slug}/index.html`, 'guide-alternates', alternates(slug));
+replaceRegion(`guides/${slug}/index.html`, 'guide-languages', languageNav('en', slug));
 replaceRegion(`guides/${slug}/index.html`, 'guide-cover-meta', coverMeta(guideCover(slug)));
 replaceRegion(`guides/${slug}/index.html`, 'guide-cover', coverImage(guideCover(slug)));
 replaceRegion(`guides/${slug}/index.html`, 'guide-download-actions', downloadActions('en', 'View Freezon on the App Store',
@@ -343,5 +407,8 @@ replaceRegion(`guides/${slug}/index.html`, 'guide-download-actions', downloadAct
 replaceRegion(`guides/${slug}/index.html`, 'guide-related-links', guidePager('en', slug, 'vault'));
 replaceRegion('sitemap.xml', 'localized-guides', languages.filter(lang => lang !== 'en').flatMap(lang =>
   ['', slug].map(topic => `  <url><loc>${origin}${guidePath(lang, topic)}</loc></url>`)).join('\n'));
+replaceRegion('sitemap.xml', 'guide-product-pages', languages.flatMap(lang =>
+  ['vault', 'banner'].filter(product => guideLanguages(product).includes(lang)).map(product =>
+    `  <url><loc>${origin}${guidePath(lang, productGuides[product].topic)}</loc></url>`)).join('\n'));
 replaceRegion('sitemap.xml', 'article-bundles', bundles.flatMap(({ slug: topic, product }) => guideLanguages(product).map(lang =>
   `  <url><loc>${origin}${guidePath(lang, topic)}</loc></url>`)).join('\n'));

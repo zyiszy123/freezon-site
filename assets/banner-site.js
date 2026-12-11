@@ -86,9 +86,9 @@
   };
 
   const updateGuideLinks = (lang) => {
-    const path = lang === "en" ? "/guides/" : `/guides/${lang}/`;
+    const path = lang === "en" ? "/guides/banner/" : `/guides/${lang}/banner/`;
     document.querySelectorAll("[data-banner-guides-link]").forEach((link) => {
-      link.href = `${path}#banner-guides`;
+      link.href = path;
     });
   };
 

@@ -41,6 +41,25 @@
   <url><loc>https://freezonapp.com/privacy/freezon/?lang=pt-BR</loc><lastmod>2026-10-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://freezonapp.com/guides/</loc></url>
   <url><loc>https://freezonapp.com/guides/iphone-hidden-album-vs-photo-vault/</loc></url>
+  <!-- guide-product-pages:start -->
+  <url><loc>https://freezonapp.com/guides/photo-vault/</loc></url>
+  <url><loc>https://freezonapp.com/guides/banner/</loc></url>
+  <url><loc>https://freezonapp.com/guides/zh-Hans/photo-vault/</loc></url>
+  <url><loc>https://freezonapp.com/guides/zh-Hans/banner/</loc></url>
+  <url><loc>https://freezonapp.com/guides/zh-Hant/photo-vault/</loc></url>
+  <url><loc>https://freezonapp.com/guides/zh-Hant/banner/</loc></url>
+  <url><loc>https://freezonapp.com/guides/ja/photo-vault/</loc></url>
+  <url><loc>https://freezonapp.com/guides/ja/banner/</loc></url>
+  <url><loc>https://freezonapp.com/guides/ko/photo-vault/</loc></url>
+  <url><loc>https://freezonapp.com/guides/ko/banner/</loc></url>
+  <url><loc>https://freezonapp.com/guides/es-419/photo-vault/</loc></url>
+  <url><loc>https://freezonapp.com/guides/es-419/banner/</loc></url>
+  <url><loc>https://freezonapp.com/guides/pt-BR/photo-vault/</loc></url>
+  <url><loc>https://freezonapp.com/guides/pt-BR/banner/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/photo-vault/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/photo-vault/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/photo-vault/</loc></url>
+<!-- guide-product-pages:end -->
   <!-- localized-guides:start -->
   <url><loc>https://freezonapp.com/guides/zh-Hans/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hans/iphone-hidden-album-vs-photo-vault/</loc></url>

@@ -21,7 +21,7 @@ export const appStoreURL = (slug, product, lang) => {
 };
 
 export function guideBundles(dir, reservedSlug) {
-  const reserved = new Set([reservedSlug, ...Object.keys(locales).map(lang => lang.toLowerCase())]);
+  const reserved = new Set([reservedSlug, 'photo-vault', 'banner', ...Object.keys(locales).map(lang => lang.toLowerCase())]);
   return readdirSync(dir).filter(name => name.endsWith('.json')).sort().map(name => {
     const { slug, product, screens, content, screenLocale, screenKind, screenSections: plannedSections } = JSON.parse(readFileSync(join(dir, name), 'utf8'));
     const check = (ok, message) => { if (!ok) throw new Error(`${name}: ${message}`); };

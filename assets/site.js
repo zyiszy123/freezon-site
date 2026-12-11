@@ -235,7 +235,7 @@
       const guideLabels = { de: "Anleitungen", fr: "Guides", it: "Guide", en: "Guides", "zh-Hans": "使用指南", "zh-Hant": "使用指南", ja: "ガイド", ko: "가이드", "es-419": "Guías", "pt-BR": "Guias" };
       document.querySelectorAll('a[href="./guides/"], [data-guide-link]').forEach(link => {
         link.dataset.guideLink = "";
-        link.href = lang === "en" ? "/guides/" : `/guides/${lang}/`;
+        link.href = lang === "en" ? "/guides/photo-vault/" : `/guides/${lang}/photo-vault/`;
         link.lang = lang;
         link.hreflang = lang;
         link.textContent = guideLabels[lang];

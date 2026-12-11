@@ -96,7 +96,7 @@ function bannerMarkup(page) {
         .replace(/(<source[^>]*?)>/, '$1 srcset="' + asset('iphone') + '">')
         .replace(/(<img[^>]*?) alt="[^"]+"/, '$1 src="' + asset('ipad') + '" alt="' + bannerPictures[image] + '"');
     })
-    .replaceAll('/guides/zh-Hans/#banner-guides', '/guides/#banner-guides')
+    .replaceAll('/guides/zh-Hans/banner/', '/guides/banner/')
     .replaceAll('为爱发电 POWERED BY LOVE', 'POWERED BY LOVE')
     .replace('https://apps.apple.com/cn/app/id6810290208', 'https://apps.apple.com/us/app/id6810290208')
     .replace('/black/zh-cn?size=250x83" width="109"', '/black/en-us?size=250x83" width="120"')
@@ -136,7 +136,7 @@ for (const product of products) {
     .replace(/\b(aria-label|alt)="([^"]+)"/g, (attr, key, value) =>
       Object.hasOwn(labels, value) ? key + '="' + labels[value] + '"' : attr)
     .replaceAll('/assets/vault-campaign/zh-Hans/', '/assets/vault-campaign/en/')
-    .replaceAll('href="./guides/"', 'href="/guides/" data-guide-link');
+    .replaceAll('href="./guides/photo-vault/"', 'href="/guides/photo-vault/" data-guide-link');
   // Keep regular local links and resources usable at either URL depth.
   page = englishLinks(page, product.route);
   page = (product.route === '/' ? vaultMarkup : bannerMarkup)(page, product);
@@ -189,8 +189,8 @@ for (const [lang, copy] of Object.entries(vaultLocales)) {
     .replace('https://apps.apple.com/us/app/id6810494416', `https://apps.apple.com/${copy.country}/app/id6810494416`)
     .replace(/(<option value="en") selected>/g, '$1>')
     .replace(new RegExp(`(<option value="${lang}")>`, 'g'), '$1 selected>')
-    .replace(/(<a href="\/guides\/" data-guide-link[^>]*>)[^<]*(<\/a>)/g,
-      (_, opening, closing) => opening.replace('href="/guides/"', `href="/guides/${lang}/"`).replace('lang="en"', `lang="${lang}"`).replace('hreflang="en"', `hreflang="${lang}"`) + copy.guide + closing)
+    .replace(/(<a href="\/guides\/photo-vault\/" data-guide-link[^>]*>)[^<]*(<\/a>)/g,
+      (_, opening, closing) => opening.replace('href="/guides/photo-vault/"', `href="/guides/${lang}/photo-vault/"`).replace('lang="en"', `lang="${lang}"`).replace('hreflang="en"', `hreflang="${lang}"`) + copy.guide + closing)
     .replace(/(<nav id="mobile-menu"[^]*?<\/nav>)/, nav => nav.replace(/>(Two albums|Core features|Banner|Privacy|Support)</g, (_, text) =>
       '>' + ({ 'Two albums': copy.text[2], 'Core features': copy.text[3], Banner: copy.text[4], Privacy: copy.text[5], Support: copy.text[6] })[text] + '<'))
     .replace(/(<div class="footer-links">)([\s\S]*?)(<\/div>)/, (_, opening, body, closing) => opening + body.replace(/>(支持|隐私政策)</g, (tag, label) => '>' + (label === '支持' ? copy.ui.docs[0] : copy.text[30]) + '<') + closing)

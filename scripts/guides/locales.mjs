@@ -41,6 +41,32 @@ export const guidePagerLabels = {
   it: ['Continua a leggere', 'Articolo precedente', 'Articolo successivo'],
 };
 
+export const guideHubCopy = {
+  en: { deck: 'Choose the app you need help with.', allGuides: 'All product guides', guideCount: count => `${count} guides` },
+  'zh-Hans': { deck: '选择要查看的产品指南。', allGuides: '所有产品指南', guideCount: count => `${count} 篇指南` },
+  'zh-Hant': { deck: '選擇要查看的產品指南。', allGuides: '所有產品指南', guideCount: count => `${count} 篇指南` },
+  ja: { deck: '使いたいアプリのガイドを選んでください。', allGuides: 'すべての製品ガイド', guideCount: count => `${count} 件のガイド` },
+  ko: { deck: '도움이 필요한 앱의 가이드를 선택하세요.', allGuides: '전체 제품 가이드', guideCount: count => `가이드 ${count}개` },
+  'es-419': { deck: 'Elige la guía de la app que quieres usar.', allGuides: 'Todas las guías de productos', guideCount: count => `${count} guías` },
+  'pt-BR': { deck: 'Escolha o guia do app que você quer usar.', allGuides: 'Todos os guias de produtos', guideCount: count => `${count} guias` },
+  de: { deck: 'Wähle die Anleitung für die App, die du verwenden möchtest.', allGuides: 'Alle Produktanleitungen', guideCount: count => `${count} Anleitungen` },
+  fr: { deck: 'Choisissez les guides de l’app que vous utilisez.', allGuides: 'Tous les guides produits', guideCount: count => `${count} guides` },
+  it: { deck: 'Scegli il guide per l’app che vuoi usare.', allGuides: 'Tutte le guide ai prodotti', guideCount: count => `${count} guide` },
+};
+
+export const guideProductLabels = {
+  en: { vault: ['Photo Vault', 'Hide, lock, back up, and transfer private photos on iPhone and iPad.', 'Photo Vault guides'], banner: ['Banner', 'Make hand-drawn signs, concert signs, scrolling text, and full-screen LED displays.', 'Banner guides'] },
+  'zh-Hans': { vault: ['私密相册', '在 iPhone 和 iPad 上隐藏、加锁、备份与转移私密照片。', '私密相册指南'], banner: ['手持弹幕', '制作手绘灯牌、应援牌、滚动字幕和全屏 LED 灯牌。', '手持弹幕指南'] },
+  'zh-Hant': { vault: ['私密相簿', '在 iPhone 和 iPad 上隱藏、上鎖、備份與移轉私密照片。', '私密相簿指南'], banner: ['手持彈幕', '製作手繪燈牌、應援牌、捲動字幕和全螢幕 LED 燈牌。', '手持彈幕指南'] },
+  ja: { vault: ['プライベートアルバム', 'iPhone と iPad でプライベート写真を隠し、ロックし、バックアップして移行する方法。', 'プライベートアルバム ガイド'], banner: ['手持ち灯牌', '手描きサイン、応援ボード、スクロール文字、全画面 LED 表示を作る方法。', '手持ち灯牌ガイド'] },
+  ko: { vault: ['비공개 앨범', 'iPhone과 iPad에서 비공개 사진을 숨기고 잠그고 백업하고 옮기는 방법.', '비공개 앨범 가이드'], banner: ['배너', '손으로 그린 사인, 응원 보드, 스크롤 텍스트, 전체 화면 LED 표시를 만드는 방법.', '배너 가이드'] },
+  'es-419': { vault: ['Bóveda de fotos', 'Oculta, bloquea, respalda y transfiere fotos privadas en iPhone y iPad.', 'Guías de la bóveda de fotos'], banner: ['Banner', 'Crea letreros dibujados a mano, carteles para conciertos, texto desplazable y letreros LED a pantalla completa.', 'Guías de Banner'] },
+  'pt-BR': { vault: ['Cofre de fotos', 'Oculte, bloqueie, faça backup e transfira fotos privadas no iPhone e iPad.', 'Guias do cofre de fotos'], banner: ['Banner', 'Crie letreiros desenhados à mão, cartazes para shows, texto rolante e displays LED em tela cheia.', 'Guias do Banner'] },
+  de: { vault: ['Privater Fototresor', 'Private Fotos auf iPhone und iPad ausblenden, sperren, sichern und übertragen.', 'Anleitungen für den privaten Fototresor'], banner: ['Banner', 'Erstelle handgezeichnete Schilder, Konzertschilder, Lauftext und LED-Anzeigen im Vollbild.', 'Banner-Anleitungen'] },
+  fr: { vault: ['Coffre-fort photo', 'Masquer, verrouiller, sauvegarder et transférer vos photos privées sur iPhone et iPad.', 'Guides du coffre-fort photo'], banner: ['Banner', 'Créez des pancartes dessinées à la main, des pancartes de concert, du texte défilant et des affichages LED plein écran.', 'Guides Banner'] },
+  it: { vault: ['Cassaforte per foto', 'Nascondi, blocca, esegui il backup e trasferisci le foto private su iPhone e iPad.', 'Guide della cassaforte per foto'], banner: ['Banner', 'Crea cartelli disegnati a mano, cartelli per concerti, testo scorrevole e display LED a schermo intero.', 'Guide Banner'] },
+};
+
 export const englishScreenshotNotes = {
   en: 'Screenshots show the English interface. The app supports multiple languages.',
   'zh-Hans': '本文截图使用英文界面。App 支持多种语言。',
