@@ -15,7 +15,7 @@
   "content": {
     "en": {
       "title": "Automatic Encrypted iCloud Backup for Your Private Photos",
-      "download": "Download Freezon on the App Store",
+      "download": "Download on the App Store",
       "sections": [
         {
           "heading": "",
@@ -79,7 +79,7 @@
     },
     "zh-Hans": {
       "title": "私密照片自动加密备份到 iCloud，换 iPhone 直接恢复",
-      "download": "在 App Store 下载「定格私密相册」",
+      "download": "在 App Store 下载",
       "sections": [
         {
           "heading": "",
@@ -145,7 +145,7 @@
     },
     "zh-Hant": {
       "title": "私密照片自動加密備份至 iCloud",
-      "download": "在 App Store 下載「定格私密相簿」",
+      "download": "在 App Store 下載",
       "sections": [
         {
           "heading": "",
@@ -209,7 +209,7 @@
     },
     "ja": {
       "title": "プライベート写真をiCloudへ自動で暗号化バックアップ",
-      "download": "App StoreでFreezonをダウンロード",
+      "download": "App Storeでダウンロード",
       "sections": [
         {
           "heading": "",
@@ -273,7 +273,7 @@
     },
     "ko": {
       "title": "프라이빗 사진을 위한 iCloud 자동 암호화 백업",
-      "download": "App Store에서 Freezon 다운로드",
+      "download": "App Store에서 다운로드",
       "sections": [
         {
           "heading": "",
@@ -337,7 +337,7 @@
     },
     "es-419": {
       "title": "Respaldo automático y cifrado en iCloud para tus fotos privadas",
-      "download": "Descargar Freezon en el App Store",
+      "download": "Descargar en el App Store",
       "sections": [
         {
           "heading": "",
@@ -401,7 +401,7 @@
     },
     "pt-BR": {
       "title": "Backup automático e criptografado no iCloud para suas fotos privadas",
-      "download": "Baixar Freezon na App Store",
+      "download": "Baixar na App Store",
       "sections": [
         {
           "heading": "",
@@ -465,7 +465,7 @@
     },
     "de": {
       "title": "Automatisches verschlüsseltes iCloud-Backup für deine privaten Fotos",
-      "download": "Freezon im App Store laden",
+      "download": "Im App Store laden",
       "sections": [
         {
           "heading": "",
@@ -529,7 +529,7 @@
     },
     "fr": {
       "title": "Sauvegarde iCloud automatique et chiffrée pour vos photos privées",
-      "download": "Télécharger Freezon sur l’App Store",
+      "download": "Télécharger sur l’App Store",
       "sections": [
         {
           "heading": "",
@@ -593,7 +593,7 @@
     },
     "it": {
       "title": "Backup automatico e crittografato su iCloud per le tue foto private",
-      "download": "Scarica Freezon sull’App Store",
+      "download": "Scarica sull’App Store",
       "sections": [
         {
           "heading": "",
