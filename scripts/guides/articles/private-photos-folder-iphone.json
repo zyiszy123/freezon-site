@@ -1,0 +1,694 @@
+{
+  "slug": "private-photos-folder-iphone",
+  "product": "vault",
+  "screens": [
+    "create-new-album",
+    "pin-and-rename-album",
+    "folder-list-example"
+  ],
+  "screenKinds": [
+    "capture",
+    "capture",
+    "render"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    2,
+    2,
+    3
+  ],
+  "content": {
+    "en": {
+      "title": "How to Create a Private Photo Folder on iPhone: Apple Photos vs. an Encrypted Vault",
+      "deck": "Creating a private photo folder on an iPhone starts with choosing the right kind of separation. Albums and the Hidden album in Apple Photos offer visual organization inside your main library, while a private vault creates an encrypted folder space behind its own passcode.",
+      "download": "Download on the App Store",
+      "figureNote": "The first two images are real app screenshots in English. The third is an English interface illustration. The app supports multiple languages.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "When IDs, medical records, receipts, and personal photos all sit in one Hidden list, they quickly turn messy. Here is where Apple Photos stops—and how to build organized private folders that stay genuinely protected."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Apple Photos: Visual Organization, Not Encrypted Folders",
+          "paragraphs": [
+            "In Apple Photos, regular albums group photos visually inside the same library, and Hidden moves selected items out of the main view. Both are handy if nobody else knows your passcode and you only want a tidier camera roll.",
+            "However, regular albums have no independent encryption, and Hidden still relies on device authentication. We cover viewing Hidden photos and setting a separate passcode in dedicated guides; if you want topic-based folders behind an independent lock, use a private vault instead."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Creating and Managing Folders Inside Freezon's Private Album",
+          "paragraphs": [
+            "To sort sensitive photos and videos into dedicated folders on iPhone or iPad, you can use a third-party private album app such as Freezon. Inside your selected Everyday or Private Album, Freezon lets you create multiple App albums so different categories never pile into one flat list.",
+            "Inside the Private Album, tap **Create New Album** and name each App album by purpose—such as **IDs**, **Medical**, **Receipts**, or **Personal**. You can create as many App albums as you need inside the same Private Album. Next, use multi-select to pick the relevant photos or videos and tap **Add to Album** to batch-file them in one go. As your needs change, you can rename any App album, pin a frequently used folder to the top of the list for faster access, and unpin it later when you no longer need it front and center."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Practical Workflows for Organizing Private Folders",
+          "paragraphs": [
+            "Good folders mirror how you actually look for files. Keeping **IDs** and **Medical** in separate App albums lets you pull up an ID card or clinic report in seconds without scrolling past unrelated private photos. Putting **Receipts** in its own folder keeps reimbursement records and purchase proof together—pin it to the top before expense deadlines, then unpin it once you finish filing. Reserve **Personal** for private screenshots or everyday items you simply want kept out of sight.",
+            "Reorganizing stays stress-free as your library grows. Using multi-select to batch-remove items from an App album—or deleting an App album altogether—only changes how your folders are organized. It never deletes the underlying photos or videos, which remain safely inside the top-level album."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why These Private Folders Differ From System Albums",
+          "paragraphs": [
+            "App albums inside Freezon sit behind a stronger boundary than Apple Photos. The top-level Everyday Album and Private Album are completely independent, with separate passcodes and encryption keys. Everyday can use Face ID or Touch ID for convenience, while Private always requires its own passcode—keeping your folders locked even if someone knows your device passcode.",
+            "Imported copies are encrypted locally on your device, with no account and no ads. Successfully imported photos and videos can be viewed offline (though not all app features work offline), and albums do not automatically sync across devices, so private folders stay strictly on that device."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Two Quick Reminders: Originals and Backups",
+          "paragraphs": [
+            "**Check originals and Recently Deleted:** Importing creates encrypted copies inside the app without automatically removing originals from Apple Photos. Once you confirm your files are safely organized in your private folders, decide whether to delete the system originals—iOS will ask you to confirm—and clear Recently Deleted in Apple Photos if you want them removed from the system library.",
+            "**Keep an encrypted backup ready:** Backups are handled separately, and because albums do not auto-sync across devices, create a `.pvb` encrypted backup before switching or resetting your device. Store its matching Recovery Code safely in a separate spot so you can restore your vault when needed."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "How to Choose",
+          "paragraphs": [
+            "Stick with Apple Photos albums and Hidden if you only want light visual tidiness and nobody else knows your passcode. Choose Freezon if you want encrypted folders for IDs, medical records, receipts, and personal media behind an independent passcode.",
+            "To complete your setup, check out our related guides on setting an independent passcode, moving private photos out of Apple Photos into a private album, and backing up your vault before switching to a new iPhone."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Real app screen: enter a name for the new folder.",
+        "Real app screen: pin or rename an album from its menu.",
+        "English interface illustration: four private folders, with IDs pinned first."
+      ]
+    },
+    "zh-Hans": {
+      "title": "iPhone 怎么建私密照片文件夹：系统相册和独立加密相册怎么选",
+      "deck": "在 iPhone 上建一个“私密照片文件夹”，第一步是分清自己需要哪一种隔离：系统自带的 Apple「照片」里的相册和隐藏功能，本质上是图库里的视觉归类；而独立私密相册提供的，才是带独立密码保护、本机加密的专属文件夹空间。",
+      "download": "在 App Store 下载",
+      "figureNote": "前两张为英文真实 App 截图；第三张为英文界面示意。App 支持多种语言。",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "如果证件照、病历检查单、报销票据和私人照片全都混在同一个列表里，藏得再深也很快会乱成一团。下面先简要看清系统相册的边界，再重点讲怎么在加密相册里建出清晰好用的私密文件夹。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Apple「照片」：轻量视觉归类，而非独立加密文件夹",
+          "paragraphs": [
+            "在 Apple「照片」里，新建普通相册只是把图片在同一个图库里归类，把照片设为隐藏则是将它们移出主图库视图。如果设备只由你自己使用，平时只是想让主相册更清爽、少划到敏感画面，系统自带的功能就很顺手。",
+            "但普通相册本身没有独立加密，“已隐藏”也依然依赖设备自身的身份验证。关于系统隐藏照片怎么查看、怎么给隐私内容单独设密码，我们已有专门指南展开说明；如果你想要的是能按主题建文件夹、且有一道独立密码把关的加密空间，就需要借助第三方私密相册。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "在「定格私密相册」的私密相册里新建并管理文件夹",
+          "paragraphs": [
+            "想在 iPhone 或 iPad 上把不同用途的私密照片和视频分门别类放好，可以使用第三方私密相册类 App，例如「定格私密相册」。在已选中的顶层「日常相册」或「私密相册」里，你都可以继续创建多个「App 相册」，把原本堆在一起的内容拆成结构清晰的文件夹。",
+            "进入「私密相册」后，点一下「新建相册」，就能按用途直接建出不同的 App 相册，比如「证件」「医疗」「票据」「个人私密」；同一个私密相册里可以按需建多个 App 相册，不必把所有敏感资料挤在同一个列表里。接着用多选功能勾选相关照片和视频，点击「加入相册」，就能一次性批量归入对应文件夹。随着分类需求变化，你随时可以给 App 相册重命名，也可以把最近常翻的相册置顶到最前面，用完后再取消置顶，让列表始终顺手好找。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "按使用场景分类：让私密文件夹真正好用",
+          "paragraphs": [
+            "私密文件夹好不好用，关键在于分类是否贴合平时找图的习惯。最省心的做法，是把办事资料和私人内容分开存放：把「证件」和「医疗」各自建一个 App 相册，去办业务、挂号或复诊核对报告时，点开就能直接调出，不用在一堆无关的私人图片里翻来翻去。「票据」也适合单独放一处，快到报销或对账节点时把「票据」相册置顶，处理完再取消置顶，既清晰又不占视线；其余不想留在主图库的聊天截图或日常隐私，则可以统一归进「个人私密」。",
+            "后续想调整分类也不用有心理负担。在「定格私密相册」里，无论是用多选把照片或视频批量移出某个 App 相册，还是直接删掉不再需要的 App 相册，都只是整理分组，不会删除底层的照片和视频本身——原内容仍然安全留在顶层相册里，随时可以放心重排。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "为什么这类私密文件夹和系统相册不一样",
+          "paragraphs": [
+            "相比 Apple「照片」里的相册，「定格私密相册」的 App 相册建立在更彻底的隔离之上。顶层的「日常相册」和「私密相册」彼此独立，各自拥有独立的密码和加密密钥：日常相册可以按需开启 Face ID 或 Touch ID 兼顾便捷，而私密相册始终使用自己的独立密码，哪怕别人知道你的锁屏密码，也打不开私密相册里的任何文件夹。",
+            "导入后的照片和视频副本会在设备本机加密保存，无需注册账号，也没有广告。已经成功导入的内容在离线状态下也能随时查看（并非所有 App 功能都支持离线运行），相册也不会自动同步到其他设备上，让私密文件夹稳稳留在当前设备里。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "整理完之后的两点提醒：原片与备份",
+          "paragraphs": [
+            "**确认后再处理系统原片和“最近删除”**：导入只会在 App 内生成加密副本，不会自动删掉 Apple「照片」里的原片。建议先确认照片和视频已经完整放进对应的私密文件夹、能正常打开，再决定是否删除系统原片——删除原片需要经过 iOS 系统确认，想彻底清出系统图库，删完后也记得顺手处理「照片」里的“最近删除”。",
+            "**重要资料提前做好加密备份**：备份与日常整理相互独立，由于相册不会自动跨设备同步，在换新 iPhone、换 iPad 或重置设备前，记得提前创建 `.pvb` 加密备份，并将对应的安全恢复码单独妥善保存，以便日后需要时顺利还原。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "怎么选更合适",
+          "paragraphs": [
+            "如果平时没人知道你的锁屏密码，只是想把主图库整理得更清爽，Apple「照片」的普通相册和隐藏功能就够用了。如果你需要按证件、医疗、票据和个人私密分夹管理，同时希望由独立密码把关、本机加密保存，选择「定格私密相册」会更安心。",
+            "如果你想进一步配齐整套隐私管理流程，欢迎继续查看我们的相关指南，了解如何设置独立密码、如何把隐私照片移出系统相册，以及换 iPhone 前如何做好加密备份。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "真实 App 界面：输入新文件夹名称。",
+        "真实 App 界面：从相册菜单置顶或重命名。",
+        "英文界面示意：四个私密文件夹，其中「证件」位于置顶位置。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "iPhone 如何建立私密照片資料夾：Apple「照片」與獨立加密相簿怎麼選",
+      "deck": "要在 iPhone 上建立私密照片資料夾，第一步是選對隔離方式。系統內建的 Apple「照片」相簿與「已隱藏」功能，本質上是在主圖庫裡做視覺歸類；而獨立私密相簿提供的，則是受專屬密碼保護、在本機加密的資料夾空間。",
+      "download": "在 App Store 下載",
+      "figureNote": "前兩張為英文真實 App 截圖，第三張為英文介面示意。App 支援多種語言。",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "如果證件照、病歷報告、報帳收據和私人照片全都混在同一個隱藏清單裡，很快就會亂成一團。接下來先看清 Apple「照片」的界線，再示範如何建立結構清楚、真正受保護的私密資料夾。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Apple「照片」：視覺分類，而非獨立加密資料夾",
+          "paragraphs": [
+            "在 Apple「照片」裡，一般相簿只是在同一個圖庫中將照片視覺分組，「已隱藏」則是把選取的項目移出主瀏覽畫面。如果沒有其他人知道你的裝置密碼，而且你只是想讓相機膠卷更清爽，這兩個內建功能就很順手。",
+            "但一般相簿並沒有獨立加密，「已隱藏」也依然仰賴裝置本身的身分驗證。關於如何查看已隱藏照片，以及如何為私密內容設定獨立密碼，我們有專門指南說明；如果你想在獨立密碼的保護下按主題分夾整理，建議改用獨立私密相簿。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "在「定格私密相簿」的私密相簿中建立與管理資料夾",
+          "paragraphs": [
+            "想在 iPhone 或 iPad 上把敏感照片與影片依用途收進專屬資料夾，可以使用第三方私密相簿 App，例如「定格私密相簿」。在所選的頂層「日常相簿」或「私密相簿」裡，都能建立多個「App 相簿」，讓不同類別的檔案不再全數堆在同一份扁平清單中。",
+            "進入「私密相簿」後，點一下**新增相簿**，就能依用途為每個 App 相簿命名，例如**證件**、**醫療**、**收據**或**個人私密**；同一個私密相簿內可以視需求建立任意數量的 App 相簿。接著使用多選功能勾選相關照片或影片，再點選**加入到相簿**，即可一次批次歸檔。隨著整理需求變化，你隨時可以重新命名任何 App 相簿，將常用的資料夾釘選到清單最上方以加快開啟，用完後也能隨時取消釘選。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "私密資料夾的實用分類方式",
+          "paragraphs": [
+            "好用的資料夾結構，應該貼近你平常找檔案的習慣。把**證件**和**醫療**各自收進不同的 App 相簿，辦理手續或回診核對檢查報告時，幾秒內就能直接找到，不必滑過一堆不相關的私人照片。將**收據**獨立成夾，則能集中保管報帳憑證與購買證明——在請款截止前將它釘選到最上方，報帳完成後再取消釘選即可。至於單純不想留在主圖庫裡的私人截圖或日常影像，就可以統一歸入**個人私密**。",
+            "即使收藏越來越多，重新整理依然毫無負擔。透過多選從某個 App 相簿批次移出項目，或是直接刪除整個 App 相簿，都只會改變資料夾的歸類方式，絕不會刪除底層的照片或影片，原本的媒體檔案仍會安全留在頂層相簿中。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "為什麼這類私密資料夾與系統相簿不同",
+          "paragraphs": [
+            "相較於 Apple「照片」，「定格私密相簿」裡的 App 相簿建立在更嚴謹的隔離基礎之上。頂層的「日常相簿」與「私密相簿」彼此完全獨立，各自擁有專屬密碼與加密金鑰。日常相簿可選擇搭配 Face ID 或 Touch ID 提升便利性，而私密相簿始終需要輸入自己的獨立密碼——就算別人知道你的裝置鎖屏密碼，也無法打開裡面的任何資料夾。",
+            "匯入後的照片與影片複本會在你的裝置本機進行加密，免註冊帳號，也沒有廣告。已經成功匯入的照片與影片可在離線狀態下隨時瀏覽（不過並非所有 App 功能都支援離線使用），而且相簿不會自動跨裝置同步，確保私密資料夾只會留在這台裝置上。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "整理後的兩項提醒：原始檔案與備份",
+          "paragraphs": [
+            "**檢查原始檔案與「最近刪除」：**匯入只會在 App 內建立加密複本，不會自動移除 Apple「照片」中的原始檔案。確認檔案都已安全整理進私密資料夾後，再決定是否刪除系統裡的原檔——刪除時 iOS 會跳出確認提示——若希望從系統圖庫中徹底移除，也別忘了清空 Apple「照片」裡的「最近刪除」。**提前準備好加密備份：**備份與日常整理分開運作，加上相簿不會自動跨裝置同步，在更換或重置裝置前，記得先建立 .pvb 加密備份，並將對應的安全復原碼單獨妥善保存，以便日後需要時順利還原相簿。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "該怎麼選擇",
+          "paragraphs": [
+            "如果沒有其他人知道你的裝置密碼，而且你只需要基本的視覺整理，繼續使用 Apple「照片」的一般相簿與「已隱藏」功能即可。如果你想將證件、病歷、收據與私人影像分夾收進受獨立密碼保護的加密空間，選擇「定格私密相簿」會更安心。",
+            "想把整套隱私保護流程配置齊全，歡迎接著閱讀我們的相關指南，了解如何設定獨立密碼、如何將私密照片從 Apple「照片」移入私密相簿，以及在換新 iPhone 前如何備份你的私密相簿。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "真實 App 畫面：為新資料夾輸入名稱。",
+        "真實 App 畫面：從相簿選單進行釘選或重新命名。",
+        "英文介面示意：四個私密資料夾（證件、醫療、收據、個人私密），其中「證件」（IDs）釘選在最前面。"
+      ]
+    },
+    "ja": {
+      "title": "iPhoneでプライベート写真フォルダを作る方法：Apple「写真」と暗号化アルバムの違い",
+      "deck": "iPhoneでプライベートな写真フォルダを作るときは、まずどのレベルの分離が必要かを見極めることが大切です。Apple「写真」アプリの通常アルバムや「非表示」アルバムはメインライブラリ内での視覚的な整理に向いており、一方でプライベート保管アプリは独立したパスコードで守られた暗号化フォルダ空間を作れます。",
+      "download": "App Storeでダウンロード",
+      "figureNote": "最初の2枚は実際の英語アプリ画面のスクリーンショット、3枚目は英語インターフェースのイメージ図です。アプリは複数の言語に対応しています。",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "身分証、医療記録、領収書、プライベート写真をすべて1つの「非表示」リストに押し込んでしまうと、すぐに探しにくくなります。ここではApple「写真」でできる範囲を確認しつつ、しっかり保護しながら整理しやすいプライベートフォルダを作る方法を紹介します。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Apple「写真」：暗号化フォルダではなく視覚的な整理ツール",
+          "paragraphs": [
+            "Apple「写真」では、通常のアルバムで同じライブラリ内の写真を見た目上まとめられ、「非表示」を使うと選んだ項目をメインの一覧から外せます。端末のパスコードを他の人に知られておらず、カメラロールをすっきり保ちたいだけなら、どちらも手軽に使える機能です。",
+            "ただし、通常アルバムには独立した暗号化がなく、「非表示」アルバムも端末本体の認証に依存します。非表示写真の見方や別パスコードの設定については専用ガイドで詳しく解説しています。独立したロックの内側でテーマ別フォルダを作りたい場合は、プライベートアルバムアプリを使いましょう。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Freezonのプライベートアルバムでフォルダを作成・管理する",
+          "paragraphs": [
+            "iPhoneやiPadで機密性の高い写真や動画を用途別のフォルダに分けて保管したい場合は、Freezonのようなサードパーティ製プライベートアルバムアプリが使えます。選択中の「日常アルバム」または「プライベートアルバム」の中に複数の「アプリ内アルバム」を作成できるため、種類の違うファイルが1つの一覧に混ざりません。",
+            "プライベートアルバムを開いたら**新しいアルバムを作成**をタップし、**身分証**、**医療**、**領収書**、**プライベート**のように用途ごとの名前を付けてアプリ内アルバムを作ります。同じプライベートアルバムの中に必要なだけいくつでも作成できます。次に対象の写真や動画を複数選択し、**アルバムに追加**をタップすればまとめて一括分類できます。使い方に合わせてアプリ内アルバムの名前はいつでも変更でき、よく開くフォルダを上部にピン留めして素早くアクセスし、不要になったらピン留めを解除することもできます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "使いやすいプライベートフォルダ整理のコツ",
+          "paragraphs": [
+            "探しやすいフォルダ構成は、普段の取り出し方に合わせるのがポイントです。**身分証**と**医療**を別々のアプリ内アルバムに分けておけば、手続きや通院時に本人確認書類や検査結果を数秒で開け、関係のないプライベート写真をスクロールせずに済みます。**領収書**を専用フォルダにまとめれば経費精算の記録や購入証明が一か所にそろい、締め切り前だけ上部にピン留めして処理後に解除すれば見通しもすっきりします。人目に触れさせたくないスクリーンショットや日常の個人的な画像は**プライベート**にまとめましょう。",
+            "写真が増えても後から気軽に整理し直せます。複数選択でアプリ内アルバムから項目をまとめて外したり、アプリ内アルバム自体を削除したりしても、変わるのはフォルダ分けだけです。元の写真や動画そのものが消えることはなく、上位のアルバム内に安全に残ります。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "システム標準のアルバムと何が違うのか",
+          "paragraphs": [
+            "Freezonのアプリ内アルバムは、Apple「写真」よりも強い境界で保護されています。上位の「日常アルバム」と「プライベートアルバム」は完全に独立しており、それぞれ別々のパスコードと暗号化キーを持ちます。日常アルバムは利便性のためにFace IDやTouch IDを使えますが、プライベートアルバムは常に専用のパスコード入力が必要なため、端末のパスコードを誰かに知られていてもフォルダの中身は守られます。",
+            "取り込んだコピーは端末のローカルで暗号化され、アカウント登録も広告もありません。正常に取り込みが終わった写真や動画はオフラインでも閲覧でき（アプリのすべての機能がオフラインで動作するわけではありません）、アルバムが他の端末へ自動同期されることもないため、プライベートフォルダはその端末内だけにとどまります。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "整理後の2つの注意点：元の写真とバックアップ",
+          "paragraphs": [
+            "**元の写真と「最近削除した項目」を確認する：**Freezonへ取り込むとアプリ内に暗号化コピーが作成されますが、Apple「写真」側の元データは自動的には削除されません。プライベートフォルダにきちんと整理できたことを確認したうえで、標準アルバムの元ファイルを削除するかどうか決めましょう（削除時にはiOSの確認が表示されます）。システムライブラリから完全に外したい場合は、Apple「写真」の「最近削除した項目」も忘れずに整理してください。**暗号化バックアップを用意しておく：**バックアップは日常の整理とは別に行われ、アルバムは端末間で自動同期されません。機種変更や初期化の前には必ず.pvb形式の暗号化バックアップを作成し、対応するリカバリーコードを別の安全な場所に保管して、必要なときに復元できるようにしておきましょう。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "どちらを選ぶべきか",
+          "paragraphs": [
+            "端末のパスコードを他の人に知られておらず、写真一覧を軽く見やすく整理したいだけなら、Apple「写真」のアルバムと「非表示」機能で十分です。身分証、医療記録、領収書、プライベートな写真や動画を独立したパスコードの下で暗号化フォルダに分けて管理したいなら、Freezonを選びましょう。",
+            "プライバシー対策を万全にしたい方は、独立パスコードの設定方法、Apple「写真」からプライベートアルバムへ写真を移行する手順、新しいiPhoneへ買い替える前のバックアップ方法を紹介した関連ガイドもあわせてご覧ください。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "実際のアプリ画面：新しいフォルダの名前を入力します。",
+        "実際のアプリ画面：アルバムメニューからピン留めや名前変更を行います。",
+        "英語画面のイメージ図：身分証（IDs）、医療（Medical）、領収書（Receipts）、プライベート（Personal）の4つのフォルダがあり、IDsが先頭にピン留めされています。"
+      ]
+    },
+    "ko": {
+      "title": "iPhone에서 비공개 사진 폴더 만드는 법: Apple 사진 앱 vs 암호화 앨범",
+      "deck": "iPhone에서 비공개 사진 폴더를 만들려면 먼저 어떤 수준의 분리가 필요한지 정해야 합니다. Apple 사진 앱의 일반 앨범과 ‘가려진 항목’ 앨범은 기본 보관함 안에서 시각적으로 구분해 주는 기능이고, 별도의 비공개 앨범 앱은 독립된 암호로 보호되는 암호화 폴더 공간을 제공합니다.",
+      "download": "App Store에서 다운로드",
+      "figureNote": "앞의 두 이미지는 실제 영어 앱 화면 스크린샷이며, 세 번째 이미지는 영어 인터페이스 예시입니다. 앱은 여러 언어를 지원합니다.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "신분증 사진, 병원 기록, 영수증, 개인 사진이 모두 하나의 ‘가려진 항목’ 목록에 섞여 있으면 금방 찾기가 어려워집니다. Apple 사진 앱의 한계는 어디까지인지, 그리고 실제로 안전하게 보호되면서 정리하기 쉬운 비공개 폴더를 어떻게 만들 수 있는지 살펴보겠습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Apple 사진 앱: 암호화 폴더가 아닌 시각적 정리 기능",
+          "paragraphs": [
+            "Apple 사진 앱에서 일반 앨범은 같은 보관함 안의 사진을 보기 좋게 묶어 주고, 가리기 기능은 선택한 항목을 기본 화면에서 보이지 않게 옮겨 줍니다. 기기 암호를 아는 다른 사람이 없고 단순히 카메라 롤만 깔끔하게 정리하고 싶다면 두 기능 모두 편리합니다.",
+            "하지만 일반 앨범에는 별도 암호화가 적용되지 않으며, ‘가려진 항목’ 역시 기기 자체 인증에 의존합니다. 가려진 사진을 확인하는 방법과 별도 암호를 설정하는 방법은 전용 가이드에서 다루고 있습니다. 독립된 잠금 안에서 주제별 폴더를 만들고 싶다면 전용 비공개 앨범 앱을 사용하는 편이 좋습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Freezon 프라이빗 앨범에서 폴더 만들고 관리하기",
+          "paragraphs": [
+            "iPhone이나 iPad에서 민감한 사진과 동영상을 용도별 폴더로 나누어 보관하려면 Freezon 같은 서드파티 비공개 앨범 앱을 활용할 수 있습니다. 선택한 상위 ‘일상 앨범’이나 ‘프라이빗 앨범’ 안에 여러 개의 ‘앱 앨범’을 만들 수 있어, 서로 다른 성격의 파일이 한 목록에 뒤섞이지 않습니다.",
+            "프라이빗 앨범에 들어간 뒤 **새 앨범 만들기**를 탭하고 **신분증**, **의료**, **영수증**, **개인 보관**처럼 목적에 맞게 앱 앨범 이름을 정해 보세요. 하나의 프라이빗 앨범 안에 필요한 만큼 앱 앨범을 여러 개 만들 수 있습니다. 그다음 다중 선택으로 관련 사진이나 동영상을 골라 **앨범에 추가**를 탭하면 한 번에 일괄 분류됩니다. 사용 패턴이 바뀌면 언제든 앱 앨범 이름을 바꿀 수 있고, 자주 찾는 폴더는 목록 맨 위에 고정해 빠르게 열다가 필요 없을 때 고정을 해제할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "비공개 폴더를 실용적으로 분류하는 방법",
+          "paragraphs": [
+            "좋은 폴더 구성은 실제로 파일을 찾는 습관을 그대로 반영합니다. **신분증**과 **의료**를 별도의 앱 앨범으로 나누어 두면, 서류 제출이나 진료 시 관련 없는 개인 사진을 넘겨 보지 않고도 신분증이나 검사 결과지를 몇 초 만에 꺼낼 수 있습니다. **영수증**을 따로 모아 두면 정산 자료와 구매 증빙을 한곳에서 관리할 수 있으며, 경비 마감 전에는 상단에 고정해 두었다가 제출이 끝나면 고정을 풀면 됩니다. 기본 보관함에 남기고 싶지 않은 개인 스크린샷이나 일상 기록은 **개인 보관**에 모아 두세요.",
+            "사진이 늘어나도 다시 정리하는 데 부담이 없습니다. 다중 선택으로 특정 앱 앨범에서 항목을 한꺼번에 빼거나 앱 앨범 자체를 삭제하더라도 폴더 분류만 바뀔 뿐입니다. 실제 사진이나 동영상 원본이 지워지지는 않으며, 상위 앨범 안에 안전하게 그대로 남습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "이 비공개 폴더가 시스템 앨범과 다른 이유",
+          "paragraphs": [
+            "Freezon 안의 앱 앨범은 Apple 사진 앱보다 훨씬 단단한 경계 안에 놓여 있습니다. 상위의 일상 앨범과 프라이빗 앨범은 완전히 분리되어 있으며, 각각 독립된 암호와 암호화 키를 사용합니다. 일상 앨범은 편의를 위해 Face ID나 Touch ID를 사용할 수 있지만, 프라이빗 앨범은 항상 전용 암호를 입력해야 열리므로 누군가 기기 잠금 암호를 알고 있어도 폴더가 안전하게 잠겨 있습니다.",
+            "가져온 사본은 계정 가입이나 광고 없이 기기 로컬에 암호화되어 저장됩니다. 성공적으로 가져온 사진과 동영상은 오프라인에서도 볼 수 있으며(앱의 모든 기능이 오프라인에서 동작하는 것은 아닙니다), 앨범이 다른 기기로 자동 동기화되지 않아 비공개 폴더가 해당 기기에만 머뭅니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "정리 후 꼭 확인할 두 가지: 원본과 백업",
+          "paragraphs": [
+            "**원본 사진과 ‘최근 삭제된 항목’ 확인하기:** 사진을 가져오면 앱 안에 암호화된 사본이 생성되며, Apple 사진 앱의 원본이 자동으로 삭제되지는 않습니다. 파일이 비공개 폴더에 안전하게 정리되었는지 확인한 뒤 시스템 원본을 삭제할지 결정하세요. 삭제 시 iOS가 확인을 요청하며, 기본 보관함에서 완전히 비우려면 Apple 사진 앱의 ‘최근 삭제된 항목’도 함께 정리해야 합니다. **암호화 백업 미리 준비하기:** 백업은 별도로 관리되며 앨범이 기기 간에 자동 동기화되지 않으므로, 기기를 교체하거나 초기화하기 전에 .pvb 암호화 백업을 만들어 두세요. 필요한 순간에 복원할 수 있도록 짝을 이루는 복구 코드도 따로 안전한 곳에 보관해야 합니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "어떻게 선택하면 좋을까요",
+          "paragraphs": [
+            "기기 암호를 아는 사람이 없고 가볍게 화면만 깔끔하게 정리하고 싶다면 Apple 사진 앱의 일반 앨범과 ‘가려진 항목’으로 충분합니다. 신분증, 의료 기록, 영수증, 개인 미디어를 독립된 암호 뒤에 암호화된 폴더별로 나누어 보관하고 싶다면 Freezon을 선택하세요.",
+            "개인정보 보호 설정을 완벽하게 마무리하려면 독립 암호 설정하기, Apple 사진 앱에서 비공개 앨범으로 사진 옮기기, 새 iPhone으로 바꾸기 전 백업하기에 관한 관련 가이드도 함께 확인해 보세요."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "실제 앱 화면: 새 폴더 이름을 입력하는 모습.",
+        "실제 앱 화면: 앨범 메뉴에서 고정 또는 이름 변경을 선택하는 모습.",
+        "영어 화면 예시: 신분증(IDs), 의료(Medical), 영수증(Receipts), 개인 보관(Personal) 등 4개 폴더 중 IDs가 상단에 고정된 모습."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo crear una carpeta privada de fotos en iPhone: Fotos de Apple vs. bóveda cifrada",
+      "deck": "Crear una carpeta privada de fotos en un iPhone empieza por elegir el tipo de separación adecuado. Los álbumes normales y el álbum Oculto de Fotos de Apple ofrecen organización visual dentro de tu fototeca principal, mientras que una bóveda privada crea un espacio de carpetas cifradas detrás de su propio código de acceso.",
+      "download": "Descargar en el App Store",
+      "figureNote": "Las dos primeras imágenes son capturas reales de la app en inglés y la tercera es una ilustración de la interfaz en inglés. La app está disponible en varios idiomas.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Cuando identificaciones, historiales médicos, recibos y fotos personales quedan mezclados en una sola lista de Oculto, todo se desordena rápido. Aquí verás hasta dónde llega Fotos de Apple y cómo armar carpetas privadas ordenadas y realmente protegidas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fotos de Apple: organización visual, no carpetas cifradas",
+          "paragraphs": [
+            "En Fotos de Apple, los álbumes normales agrupan imágenes visualmente dentro de la misma fototeca, y Oculto aparta los elementos seleccionados de la vista principal. Ambas opciones resultan prácticas si nadie más conoce el código de tu dispositivo y solo buscas un carrete más ordenado.",
+            "Sin embargo, los álbumes normales no tienen cifrado independiente y Oculto sigue dependiendo de la autenticación del dispositivo. En guías dedicadas explicamos cómo ver fotos ocultas y cómo usar un código aparte; si quieres carpetas por tema detrás de un bloqueo independiente, conviene usar una bóveda privada."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cómo crear y organizar carpetas dentro del Álbum Privado de Freezon",
+          "paragraphs": [
+            "Para separar fotos y videos sensibles en carpetas dedicadas en iPhone o iPad, puedes usar una app de álbum privado de terceros como Freezon. Dentro del Álbum Cotidiano o del Álbum Privado que elijas, Freezon te permite crear múltiples álbumes de la app para que las distintas categorías nunca se amontonen en una sola lista plana.",
+            "Dentro del Álbum Privado, toca **Crear nuevo álbum** y nombra cada álbum de la app según su uso, por ejemplo **Documentos**, **Médico**, **Recibos** o **Personal**. Puedes crear tantos álbumes de la app como necesites dentro del mismo Álbum Privado. Luego usa la selección múltiple para elegir las fotos o videos correspondientes y toca **Agregar al álbum** para archivarlos en lote de una sola vez. Cuando cambien tus necesidades, puedes renombrar cualquier álbum de la app, fijar una carpeta que uses con frecuencia en la parte superior para abrirla más rápido y desfijarla cuando ya no la necesites a la mano."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Flujos prácticos para organizar tus carpetas privadas",
+          "paragraphs": [
+            "Las mejores carpetas reflejan cómo buscas tus archivos en el día a día. Guardar **Documentos** y **Médico** en álbumes de la app separados te permite encontrar una identificación o un resultado clínico en segundos, sin desplazarte entre fotos personales que no tienen nada que ver. Tener **Recibos** en su propia carpeta mantiene juntos los comprobantes de reembolso y compra: fíjala arriba antes de las fechas límite de gastos y desfíjala en cuanto termines. Reserva **Personal** para capturas privadas o archivos cotidianos que simplemente prefieres mantener fuera de la vista.",
+            "Reorganizar sigue siendo sencillo a medida que crece tu colección. Usar la selección múltiple para quitar elementos de un álbum de la app en lote, o eliminar un álbum de la app por completo, solo cambia la forma en que organizas tus carpetas. Nunca borra las fotos ni los videos originales importados, que permanecen seguros dentro del álbum principal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "En qué se diferencian estas carpetas privadas de los álbumes del sistema",
+          "paragraphs": [
+            "Los álbumes de la app dentro de Freezon están protegidos por una barrera más sólida que Fotos de Apple. Los espacios principales Álbum Cotidiano y Álbum Privado son completamente independientes, con códigos de acceso y claves de cifrado propios. El Álbum Cotidiano puede usar Face ID o Touch ID por comodidad, mientras que el Álbum Privado siempre exige su propio código, manteniendo tus carpetas bloqueadas aunque alguien conozca el código de tu dispositivo.",
+            "Las copias importadas se cifran localmente en tu dispositivo, sin cuentas y sin anuncios. Las fotos y videos que se hayan importado correctamente pueden verse sin conexión (aunque no todas las funciones de la app trabajan sin internet), y los álbumes no se sincronizan automáticamente entre dispositivos, de modo que tus carpetas privadas se quedan exclusivamente en ese equipo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Dos recordatorios rápidos: originales y respaldos",
+          "paragraphs": [
+            "**Revisa los originales y Eliminados:** Al importar se crean copias cifradas dentro de la app sin borrar automáticamente los archivos originales de Fotos de Apple. Cuando confirmes que todo está bien organizado en tus carpetas privadas, decide si quieres eliminar los originales del sistema —iOS te pedirá confirmación— y vacía Eliminados en Fotos de Apple si deseas quitarlos de la fototeca del sistema. **Ten listo un respaldo cifrado:** Los respaldos se gestionan por separado y, como los álbumes no se sincronizan automáticamente entre dispositivos, crea un respaldo cifrado .pvb antes de cambiar o restablecer tu equipo y guarda su Código de recuperación en un lugar seguro aparte para poder restaurar tu bóveda cuando lo necesites."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cómo elegir",
+          "paragraphs": [
+            "Quédate con los álbumes y Oculto de Fotos de Apple si solo necesitas un orden visual ligero y nadie más conoce tu código de bloqueo. Elige Freezon si buscas carpetas cifradas para documentos, historiales médicos, recibos y contenido personal detrás de un código independiente.",
+            "Para completar tu configuración, consulta nuestras guías relacionadas sobre cómo establecer un código independiente, cómo mover fotos privadas de Fotos de Apple a un álbum privado y cómo respaldar tu bóveda antes de cambiar a un iPhone nuevo."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Pantalla real de la app: escribe un nombre para la nueva carpeta.",
+        "Pantalla real de la app: fija o renombra un álbum desde su menú.",
+        "Ilustración de la interfaz en inglés: cuatro carpetas privadas (IDs, Medical, Receipts y Personal), con IDs fijada al principio."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como criar uma pasta privada de fotos no iPhone: Fotos da Apple ou cofre criptografado",
+      "deck": "Criar uma pasta privada de fotos no iPhone começa pela escolha do nível certo de separação. Os álbuns comuns e o álbum Ocultos do Fotos da Apple oferecem organização visual dentro da sua fototeca principal, enquanto um cofre privado cria um espaço de pastas criptografadas protegido por uma senha própria.",
+      "download": "Baixar na App Store",
+      "figureNote": "As duas primeiras imagens são capturas reais do app em inglês, e a terceira é uma ilustração da interface em inglês. O app está disponível em vários idiomas.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Quando documentos, exames médicos, recibos e fotos pessoais ficam juntos em uma única lista de Ocultos, tudo vira bagunça rapidamente. Veja abaixo onde o Fotos da Apple para e como montar pastas privadas organizadas e realmente protegidas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fotos da Apple: organização visual, não pastas criptografadas",
+          "paragraphs": [
+            "No Fotos da Apple, os álbuns comuns agrupam fotos visualmente dentro da mesma fototeca, e o recurso Ocultos tira os itens selecionados da visualização principal. Ambos quebram um galho se ninguém mais sabe a senha do aparelho e você só quer deixar o rolo da câmera mais limpo.",
+            "Porém, álbuns comuns não têm criptografia independente, e Ocultos continua dependendo da autenticação do dispositivo. Já explicamos em guias dedicados como ver fotos ocultas e definir uma senha separada; se você quer pastas por assunto protegidas por um bloqueio independente, prefira um cofre privado."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Como criar e gerenciar pastas no Álbum Privado do Freezon",
+          "paragraphs": [
+            "Para separar fotos e vídeos sensíveis em pastas dedicadas no iPhone ou iPad, você pode usar um app de álbum privado de terceiros, como o Freezon. Dentro do Álbum do Dia a Dia ou do Álbum Privado selecionado, o Freezon permite criar vários álbuns do app para que categorias diferentes nunca se misturem em uma única lista.",
+            "No Álbum Privado, toque em **Criar novo álbum** e dê a cada álbum do app um nome ligado à sua finalidade, como **Documentos**, **Saúde**, **Recibos** ou **Pessoal**. Você pode criar quantos álbuns do app precisar dentro do mesmo Álbum Privado. Em seguida, use a seleção múltipla para marcar as fotos ou vídeos desejados e toque em **Adicionar ao álbum** para organizar tudo em lote de uma vez. Conforme sua rotina muda, dá para renomear qualquer álbum do app, fixar uma pasta muito usada no topo da lista para abrir mais rápido e desafixá-la quando não precisar mais dela em destaque."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Rotinas práticas para organizar pastas privadas",
+          "paragraphs": [
+            "Boas pastas acompanham a forma como você realmente procura seus arquivos. Manter **Documentos** e **Saúde** em álbuns do app separados ajuda a encontrar um RG ou laudo médico em segundos, sem passar por fotos pessoais que não têm relação com o momento. Deixar **Recibos** em uma pasta própria reúne comprovantes de reembolso e compras: fixe-a no topo antes do prazo de prestação de contas e desafixe assim que terminar. Reserve **Pessoal** para capturas de tela privadas ou registros do dia a dia que você simplesmente prefere manter fora de vista.",
+            "Reorganizar continua tranquilo mesmo quando a coleção cresce. Usar a seleção múltipla para remover itens de um álbum do app em lote — ou apagar um álbum do app inteiro — altera apenas a organização das pastas. Isso nunca exclui as fotos ou vídeos em si, que continuam guardados com segurança no álbum principal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por que essas pastas privadas são diferentes dos álbuns do sistema",
+          "paragraphs": [
+            "Os álbuns do app no Freezon ficam atrás de uma barreira mais forte do que a do Fotos da Apple. Os espaços principais Álbum do Dia a Dia e Álbum Privado são totalmente independentes, com senhas e chaves de criptografia separadas. O Álbum do Dia a Dia pode usar Face ID ou Touch ID pela praticidade, mas o Álbum Privado sempre exige sua própria senha — mantendo suas pastas trancadas mesmo que alguém saiba o código do aparelho.",
+            "As cópias importadas são criptografadas localmente no dispositivo, sem precisar criar conta e sem anúncios. Fotos e vídeos já importados podem ser visualizados offline (embora nem todos os recursos do app funcionem sem conexão), e os álbuns não sincronizam automaticamente entre aparelhos, mantendo as pastas privadas apenas naquele dispositivo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Dois lembretes rápidos: originais e backups",
+          "paragraphs": [
+            "**Confira os originais e a pasta Apagados:** A importação cria cópias criptografadas dentro do app sem apagar automaticamente os originais do Fotos da Apple. Depois de confirmar que seus arquivos estão organizados com segurança nas pastas privadas, decida se quer excluir os originais do sistema — o iOS pedirá confirmação — e limpe a pasta Apagados no Fotos da Apple se desejar removê-los da fototeca do sistema. **Mantenha um backup criptografado pronto:** Os backups funcionam separadamente e, como os álbuns não sincronizam entre aparelhos, crie um backup criptografado .pvb antes de trocar ou redefinir o dispositivo, guardando o Código de Recuperação correspondente em um local seguro à parte para restaurar seu cofre quando precisar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Como escolher",
+          "paragraphs": [
+            "Fique com os álbuns e a pasta Ocultos do Fotos da Apple se você só precisa de uma arrumação visual leve e ninguém mais conhece a senha do seu aparelho. Escolha o Freezon se quiser pastas criptografadas para documentos, exames médicos, recibos e mídias pessoais protegidas por uma senha independente.",
+            "Para concluir sua configuração, confira também nossos guias sobre como definir uma senha independente, mover fotos privadas do Fotos da Apple para um álbum privado e fazer backup do seu cofre antes de trocar de iPhone."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Tela real do app: digite um nome para a nova pasta.",
+        "Tela real do app: fixe ou renomeie um álbum pelo menu.",
+        "Ilustração da interface em inglês: quatro pastas privadas (IDs, Medical, Receipts e Personal), com IDs fixada no topo."
+      ]
+    },
+    "de": {
+      "title": "Privaten Foto-Ordner auf dem iPhone erstellen: Apple Fotos vs. verschlüsselter Tresor",
+      "deck": "Wer auf dem iPhone einen privaten Foto-Ordner anlegen möchte, sollte zuerst die richtige Art der Trennung wählen. Normale Alben und das Album „Ausgeblendet“ in Apple Fotos sorgen für visuelle Ordnung innerhalb deiner Hauptmediathek, während ein privater Fototresor verschlüsselte Ordner hinter einem eigenen Code bereitstellt.",
+      "download": "Im App Store laden",
+      "figureNote": "Die ersten beiden Bilder sind echte Screenshots der englischen App-Oberfläche, das dritte ist eine englische Oberflächendarstellung. Die App unterstützt mehrere Sprachen.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Landen Ausweise, Arztdokumente, Belege und persönliche Bilder alle in einer einzigen „Ausgeblendet“-Liste, geht der Überblick schnell verloren. Hier siehst du, wo Apple Fotos endet – und wie du übersichtliche private Ordner aufbaust, die wirklich geschützt bleiben."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Apple Fotos: Visuelle Ordnung statt verschlüsselter Ordner",
+          "paragraphs": [
+            "In Apple Fotos gruppieren normale Alben Bilder visuell in derselben Mediathek, und „Ausgeblendet“ verschiebt ausgewählte Einträge aus der Hauptansicht. Beides ist praktisch, wenn niemand sonst deinen Gerätecode kennt und du nur eine aufgeräumtere Fotomediathek möchtest.",
+            "Normale Alben bieten jedoch keine eigenständige Verschlüsselung, und auch „Ausgeblendet“ hängt weiterhin von der Geräteauthentifizierung ab. Wie du ausgeblendete Fotos anzeigst und einen separaten Code einrichtest, erklären wir in eigenen Ratgebern; für thematische Ordner hinter einer unabhängigen Sperre empfiehlt sich stattdessen ein privater Fototresor."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ordner im Privaten Album von Freezon erstellen und verwalten",
+          "paragraphs": [
+            "Um sensible Fotos und Videos auf iPhone oder iPad in eigene Ordner einzusortieren, kannst du eine private Foto-App eines Drittanbieters wie Freezon verwenden. In deinem gewählten Alltags-Album oder Privaten Album lässt dich Freezon mehrere App-Alben anlegen, sodass sich verschiedene Kategorien nicht in einer einzigen langen Liste stapeln.",
+            "Tippe im Privaten Album auf **Neues Album erstellen** und benenne jedes App-Album nach seinem Zweck – etwa **Ausweise**, **Medizinisch**, **Belege** oder **Persönlich**. Du kannst im selben Privaten Album beliebig viele App-Alben anlegen. Markiere anschließend per Mehrfachauswahl die passenden Fotos oder Videos und tippe auf **Zu Album hinzufügen**, um sie in einem Schritt abzulegen. Ändert sich dein Bedarf, kannst du jedes App-Album umbenennen, häufig genutzte Ordner für schnelleren Zugriff oben anpinnen und sie später wieder lösen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Praxisnahe Struktur für private Ordner",
+          "paragraphs": [
+            "Gute Ordner spiegeln wider, wie du im Alltag tatsächlich suchst. Wenn **Ausweise** und **Medizinisch** in getrennten App-Alben liegen, findest du einen Ausweis oder Befund in Sekunden, ohne an unbeteiligten privaten Fotos vorbeizuscrollen. Mit einem eigenen Ordner für **Belege** bleiben Erstattungsnachweise und Kaufbelege beisammen – pinne ihn vor Abrechnungsfristen oben an und löse ihn wieder, sobald alles erledigt ist. **Persönlich** eignet sich für private Screenshots oder Alltagsmomente, die einfach nicht offen in der Mediathek liegen sollen.",
+            "Auch wenn deine Sammlung wächst, bleibt das Umsortieren entspannt. Wenn du Einträge per Mehrfachauswahl aus einem App-Album entfernst oder ein ganzes App-Album löschst, ändert das nur deine Ordnerstruktur. Die eigentlichen Fotos und Videos werden dabei nie gelöscht, sondern bleiben sicher im übergeordneten Album erhalten."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum sich diese privaten Ordner von Systemalben unterscheiden",
+          "paragraphs": [
+            "App-Alben in Freezon stehen hinter einer deutlich klareren Trennlinie als Apple Fotos. Das übergeordnete Alltags-Album und das Private Album sind vollständig voneinander unabhängig und besitzen eigene Codes und Verschlüsselungsschlüssel. Das Alltags-Album lässt sich bequem per Face ID oder Touch ID öffnen, während das Private Album immer seinen eigenen Code verlangt – so bleiben deine Ordner selbst dann gesperrt, wenn jemand deinen Gerätecode kennt.",
+            "Importierte Kopien werden lokal auf deinem Gerät verschlüsselt, ohne Konto und ohne Werbung. Erfolgreich importierte Fotos und Videos lassen sich auch offline ansehen (wobei nicht alle App-Funktionen offline arbeiten), und Alben werden nicht automatisch zwischen Geräten synchronisiert – private Ordner bleiben strikt auf diesem Gerät."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Zwei kurze Hinweise: Originale und Backups",
+          "paragraphs": [
+            "**Originale und „Zuletzt gelöscht“ prüfen:** Beim Import entstehen verschlüsselte Kopien in der App, ohne dass die Originale automatisch aus Apple Fotos entfernt werden. Prüfe zuerst, ob alle Dateien sicher in deinen privaten Ordnern liegen, entscheide dann über das Löschen der Systemoriginale – iOS fragt zur Bestätigung nach – und leere „Zuletzt gelöscht“ in Apple Fotos, wenn sie vollständig aus der Systemmediathek verschwinden sollen. **Verschlüsseltes Backup bereithalten:** Backups werden getrennt verwaltet, und da Alben nicht automatisch geräteübergreifend synchronisieren, solltest du vor einem Gerätewechsel oder Zurücksetzen ein verschlüsseltes .pvb-Backup erstellen und den zugehörigen Wiederherstellungscode sicher getrennt aufbewahren, damit du deinen Tresor bei Bedarf wiederherstellen kannst."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Die richtige Wahl treffen",
+          "paragraphs": [
+            "Bleibe bei Alben und „Ausgeblendet“ in Apple Fotos, wenn du nur leichte visuelle Ordnung brauchst und niemand sonst deinen Gerätecode kennt. Wähle Freezon, wenn du verschlüsselte Ordner für Ausweise, Arztdokumente, Belege und persönliche Medien hinter einem unabhängigen Code möchtest.",
+            "Für eine vollständige Einrichtung lies auch unsere weiterführenden Ratgeber zum Einrichten eines separaten Codes, zum Übertragen privater Fotos aus Apple Fotos in ein privates Album sowie zum Sichern deines Tresors vor dem Wechsel auf ein neues iPhone."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Echter App-Screen: Namen für den neuen Ordner eingeben.",
+        "Echter App-Screen: Album über das Menü anpinnen oder umbenennen.",
+        "Englische Oberflächendarstellung: vier private Ordner (IDs, Medical, Receipts und Personal), wobei IDs ganz oben angepinnt ist."
+      ]
+    },
+    "fr": {
+      "title": "Créer un dossier photo privé sur iPhone : Photos d’Apple ou coffre-fort chiffré",
+      "deck": "Créer un dossier photo privé sur iPhone commence par choisir le bon niveau de séparation. Les albums classiques et l’album Masqués de Photos d’Apple offrent un rangement visuel au sein de votre photothèque principale, tandis qu’un coffre-fort privé crée un espace de dossiers chiffrés protégé par son propre code d’accès.",
+      "download": "Télécharger sur l’App Store",
+      "figureNote": "Les deux premières images sont de véritables captures d’écran de l’app en anglais ; la troisième est une illustration de l’interface en anglais. L’app prend en charge plusieurs langues.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Lorsque pièces d’identité, documents médicaux, reçus et photos personnelles s’entassent dans une seule liste Masqués, on s’y perd très vite. Voyons où s’arrête Photos d’Apple et comment organiser des dossiers privés vraiment protégés."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Photos d’Apple : un classement visuel, pas des dossiers chiffrés",
+          "paragraphs": [
+            "Dans Photos d’Apple, les albums classiques regroupent visuellement des images dans la même photothèque, et Masqués retire les éléments choisis de la vue principale. Ces deux options suffisent si personne d’autre ne connaît le code de votre appareil et que vous voulez simplement une pellicule plus ordonnée.",
+            "Cependant, les albums classiques ne disposent d’aucun chiffrement indépendant, et Masqués repose toujours sur l’authentification de l’appareil. Nous détaillons dans des guides dédiés comment afficher les photos masquées et définir un code séparé ; si vous voulez des dossiers par thème derrière un verrou indépendant, utilisez plutôt un coffre-fort privé."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Créer et gérer des dossiers dans l’Album privé de Freezon",
+          "paragraphs": [
+            "Pour classer des photos et vidéos sensibles dans des dossiers dédiés sur iPhone ou iPad, vous pouvez utiliser une app d’album privé tierce comme Freezon. Dans votre Album quotidien ou votre Album privé sélectionné, Freezon permet de créer plusieurs albums de l’app afin que des catégories différentes ne s’empilent jamais dans une seule liste.",
+            "Dans l’Album privé, touchez **Créer un nouvel album** et nommez chaque album de l’app selon son usage, par exemple **Pièces d’identité**, **Médical**, **Reçus** ou **Personnel**. Vous pouvez créer autant d’albums de l’app que nécessaire au sein du même Album privé. Utilisez ensuite la sélection multiple pour cocher les photos ou vidéos concernées et touchez **Ajouter à l’album** pour tout ranger en une seule fois. Selon vos besoins, vous pouvez renommer n’importe quel album de l’app, épingler un dossier souvent consulté en haut de la liste pour y accéder plus vite, puis le désépingler quand il n’est plus prioritaire."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Des méthodes simples pour organiser vos dossiers privés",
+          "paragraphs": [
+            "De bons dossiers reflètent votre façon réelle de chercher vos fichiers. Séparer **Pièces d’identité** et **Médical** dans deux albums de l’app distincts vous permet de retrouver une carte d’identité ou un compte rendu médical en quelques secondes, sans faire défiler des photos personnelles sans rapport. Regrouper vos **Reçus** dans un dossier dédié rassemble justificatifs de remboursement et preuves d’achat : épinglez-le en haut avant une note de frais, puis désépinglez-le une fois le dossier réglé. Réservez **Personnel** aux captures privées ou aux souvenirs du quotidien que vous préférez garder à l’écart.",
+            "Réorganiser reste sans stress à mesure que votre bibliothèque grandit. Retirer plusieurs éléments d’un album de l’app par sélection multiple, ou supprimer un album de l’app entier, modifie uniquement le rangement en dossiers. Cela ne supprime jamais les photos ni les vidéos d’origine, qui restent en sécurité dans l’album principal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ce qui distingue ces dossiers privés des albums du système",
+          "paragraphs": [
+            "Les albums de l’app dans Freezon reposent sur une séparation plus stricte que Photos d’Apple. Les espaces principaux Album quotidien et Album privé sont totalement indépendants, avec chacun leur code d’accès et leurs propres clés de chiffrement. L’Album quotidien peut utiliser Face ID ou Touch ID par confort, tandis que l’Album privé exige toujours son propre code — vos dossiers restent donc verrouillés même si quelqu’un connaît le code de votre appareil.",
+            "Les copies importées sont chiffrées localement sur votre appareil, sans compte et sans publicité. Les photos et vidéos importées avec succès restent consultables hors ligne (même si toutes les fonctions de l’app ne fonctionnent pas sans connexion), et les albums ne se synchronisent pas automatiquement entre appareils afin que vos dossiers privés restent strictement sur cet appareil."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Deux rappels utiles : originaux et sauvegardes",
+          "paragraphs": [
+            "**Vérifiez les originaux et Supprimés récemment :** L’importation crée des copies chiffrées dans l’app sans effacer automatiquement les originaux dans Photos d’Apple. Une fois vos fichiers bien rangés dans vos dossiers privés, décidez si vous souhaitez supprimer les originaux du système — iOS vous demandera confirmation — et videz Supprimés récemment dans Photos d’Apple pour les retirer de la photothèque système. **Préparez une sauvegarde chiffrée :** Les sauvegardes sont gérées séparément et, comme les albums ne se synchronisent pas entre appareils, créez une sauvegarde chiffrée .pvb avant de changer ou de réinitialiser votre appareil, puis conservez son Code de récupération séparément en lieu sûr afin de pouvoir restaurer votre coffre-fort le moment venu."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comment choisir",
+          "paragraphs": [
+            "Gardez les albums et Masqués de Photos d’Apple si vous cherchez simplement un peu d’ordre visuel et que personne d’autre ne connaît votre code de verrouillage. Choisissez Freezon si vous souhaitez des dossiers chiffrés pour vos pièces d’identité, documents médicaux, reçus et médias personnels derrière un code indépendant.",
+            "Pour finaliser votre organisation, consultez nos guides dédiés sur la mise en place d’un code indépendant, le transfert de photos privées depuis Photos d’Apple vers un album privé et la sauvegarde de votre coffre-fort avant de passer à un nouvel iPhone."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Écran réel de l’app : saisissez un nom pour le nouveau dossier.",
+        "Écran réel de l’app : épinglez ou renommez un album depuis son menu.",
+        "Illustration de l’interface en anglais : quatre dossiers privés (IDs, Medical, Receipts et Personal), avec IDs épinglé en premier."
+      ]
+    },
+    "it": {
+      "title": "Come creare una cartella foto privata su iPhone: Foto di Apple o cassaforte crittografata",
+      "deck": "Creare una cartella foto privata su iPhone parte dalla scelta del giusto livello di separazione. Gli album normali e l’album Nascosti di Foto di Apple offrono ordine visivo all’interno della libreria principale, mentre una cassaforte privata crea uno spazio di cartelle crittografate protetto da un codice dedicato.",
+      "download": "Scarica sull’App Store",
+      "figureNote": "Le prime due immagini sono schermate reali dell’app in inglese; la terza è un’illustrazione dell’interfaccia in inglese. L’app supporta più lingue.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Quando documenti, referti medici, ricevute e foto personali finiscono tutti nello stesso elenco Nascosti, diventa subito difficile orientarsi. Ecco dove si ferma Foto di Apple e come creare cartelle private ordinate e davvero protette."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Foto di Apple: ordine visivo, non cartelle crittografate",
+          "paragraphs": [
+            "In Foto di Apple gli album normali raggruppano visivamente le immagini nella stessa libreria, mentre Nascosti sposta gli elementi selezionati fuori dalla vista principale. Entrambe le opzioni sono comode se nessun altro conosce il codice del tuo dispositivo e desideri solo un rullino più pulito.",
+            "Tuttavia, gli album normali non hanno una crittografia indipendente e Nascosti continua a basarsi sull’autenticazione del dispositivo. Spieghiamo in guide dedicate come visualizzare le foto nascoste e impostare un codice separato; se vuoi cartelle per argomento dietro un blocco autonomo, usa invece una cassaforte privata."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Creare e gestire cartelle nell’Album privato di Freezon",
+          "paragraphs": [
+            "Per suddividere foto e video sensibili in cartelle dedicate su iPhone o iPad, puoi usare un’app di album privato di terze parti come Freezon. All’interno dell’Album quotidiano o dell’Album privato selezionato, Freezon consente di creare più album dell’app, evitando che categorie diverse si accumulino in un unico elenco piatto.",
+            "Nell’Album privato, tocca **Crea nuovo album** e assegna a ogni album dell’app un nome legato all’uso, come **Documenti**, **Salute**, **Ricevute** o **Personale**. Puoi creare tutti gli album dell’app che ti servono nello stesso Album privato. Poi usa la selezione multipla per scegliere le foto o i video desiderati e tocca **Aggiungi all’album** per archiviarli in blocco in un solo passaggio. Quando le esigenze cambiano, puoi rinominare qualsiasi album dell’app, fissare in cima alla lista una cartella usata spesso per aprirla più velocemente e rimuoverla dalla cima quando non serve più in primo piano."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Metodi pratici per organizzare le cartelle private",
+          "paragraphs": [
+            "Le cartelle migliori rispecchiano il modo in cui cerchi davvero i file. Tenere **Documenti** e **Salute** in album dell’app separati ti permette di aprire una carta d’identità o un referto in pochi secondi, senza scorrere foto personali che non c’entrano. Mettere **Ricevute** in una cartella dedicata raccoglie giustificativi di rimborso e prove d’acquisto: fissala in alto prima delle scadenze delle note spese e sbloccala dalla cima una volta concluso. Dedica **Personale** agli screenshot privati o ai contenuti quotidiani che preferisci semplicemente tenere fuori vista.",
+            "Riorganizzare resta semplice anche man mano che la raccolta cresce. Usare la selezione multipla per rimuovere elementi in blocco da un album dell’app, oppure eliminare un intero album dell’app, cambia solo l’organizzazione delle cartelle. Non elimina mai le foto o i video sottostanti, che restano al sicuro nell’album principale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché queste cartelle private sono diverse dagli album di sistema",
+          "paragraphs": [
+            "Gli album dell’app dentro Freezon sono protetti da un confine più solido rispetto a Foto di Apple. Gli spazi principali Album quotidiano e Album privato sono completamente indipendenti, ciascuno con codice di accesso e chiavi di crittografia propri. L’Album quotidiano può usare Face ID o Touch ID per comodità, mentre l’Album privato richiede sempre il proprio codice, mantenendo bloccate le tue cartelle anche se qualcuno conosce il codice del dispositivo.",
+            "Le copie importate vengono crittografate localmente sul dispositivo, senza account e senza pubblicità. Le foto e i video importati correttamente si possono consultare offline (anche se non tutte le funzioni dell’app operano senza connessione) e gli album non si sincronizzano automaticamente tra dispositivi, così le cartelle private restano solo su quel dispositivo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Due promemoria veloci: originali e backup",
+          "paragraphs": [
+            "**Controlla gli originali ed Eliminati di recente:** L’importazione crea copie crittografate nell’app senza rimuovere automaticamente i file originali da Foto di Apple. Dopo aver verificato che i file siano ordinati al sicuro nelle cartelle private, decidi se eliminare gli originali di sistema — iOS chiederà conferma — e svuota Eliminati di recente in Foto di Apple se vuoi toglierli dalla libreria di sistema. **Tieni pronto un backup crittografato:** I backup vengono gestiti a parte e, poiché gli album non si sincronizzano automaticamente tra dispositivi, crea un backup crittografato .pvb prima di cambiare o ripristinare il dispositivo e conserva il relativo Codice di recupero in un posto sicuro separato per ripristinare la cassaforte quando serve."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Come scegliere",
+          "paragraphs": [
+            "Resta sugli album e su Nascosti di Foto di Apple se cerchi solo un po’ di ordine visivo e nessun altro conosce il tuo codice di sblocco. Scegli Freezon se vuoi cartelle crittografate per documenti, referti medici, ricevute e contenuti personali dietro un codice indipendente.",
+            "Per completare la configurazione, consulta le nostre guide correlate su come impostare un codice indipendente, spostare foto private da Foto di Apple a un album privato ed eseguire il backup della cassaforte prima di passare a un nuovo iPhone."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Schermata reale dell’app: inserisci il nome della nuova cartella.",
+        "Schermata reale dell’app: fissa in alto o rinomina un album dal menu.",
+        "Illustrazione dell’interfaccia in inglese: quattro cartelle private (IDs, Medical, Receipts e Personal), con IDs fissata in cima."
+      ]
+    }
+  }
+}

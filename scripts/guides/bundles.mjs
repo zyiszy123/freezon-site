@@ -23,7 +23,7 @@ export const appStoreURL = (slug, product, lang) => {
 export function guideBundles(dir, reservedSlug) {
   const reserved = new Set([reservedSlug, 'photo-vault', 'banner', ...Object.keys(locales).map(lang => lang.toLowerCase())]);
   return readdirSync(dir).filter(name => name.endsWith('.json')).sort().map(name => {
-    const { slug, product, screens, content, screenLocale, screenKind, screenSections: plannedSections } = JSON.parse(readFileSync(join(dir, name), 'utf8'));
+    const { slug, product, screens, content, screenLocale, screenKind, screenKinds: plannedKinds, screenSections: plannedSections } = JSON.parse(readFileSync(join(dir, name), 'utf8'));
     const check = (ok, message) => { if (!ok) throw new Error(`${name}: ${message}`); };
     const plain = (value, max = 2500) => typeof value === 'string' && value.trim() === value && value.length > 0 && value.length <= max && !/[\n\r<>]/.test(value);
     check(typeof slug === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) && slug.length <= 90 && name === `${slug}.json` && !reserved.has(slug), 'invalid or reserved slug');
@@ -31,14 +31,18 @@ export function guideBundles(dir, reservedSlug) {
     check(Array.isArray(screens) && screens.length <= 3 && new Set(screens).size === screens.length && screens.every(screen => typeof screen === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(screen)), 'invalid screenshot keys');
     check(screenLocale === undefined || (screenLocale === 'en' && screens.length > 0), 'invalid shared screenshot language');
     check(screenKind === undefined || (screenKind === 'render' && screenLocale === 'en'), 'invalid guide figure kind');
+    const screenKinds = plannedKinds === undefined ? undefined : plannedKinds;
+    check(screenKinds === undefined || (Array.isArray(screenKinds) && screenKinds.length === screens.length &&
+      screenKinds.every(kind => kind === 'capture' || kind === 'render') && screenKind === undefined), 'invalid per-screen figure kinds');
     const screenSections = plannedSections === undefined ? screens.map((_, i) => i + 1) : plannedSections;
     check(Array.isArray(screenSections) && screenSections.length === screens.length && screenSections.every(i => Number.isInteger(i) && i >= 0), 'invalid screenshot sections');
     const languages = guideLanguages(product);
     check(content && Object.keys(content).length === languages.length, `required languages for ${product}: ${languages.join(', ')}`);
     for (const lang of languages) {
       const entry = content[lang];
-      check(entry && plain(entry.title, 150) && plain(entry.deck, 240) && plain(entry.download, 80) &&
+      check(entry && plain(entry.title, 150) && plain(entry.deck, 360) && plain(entry.download, 80) &&
         (entry.releaseNotice === undefined || plain(entry.releaseNotice, 320)) &&
+        (entry.figureNote === undefined || plain(entry.figureNote, 320)) &&
         Array.isArray(entry.sections) && entry.sections.length > 1 && entry.sections.length <= 12, `invalid article header or sections for ${lang}`);
       check(Array.isArray(entry.captions) && entry.captions.length === screens.length && entry.captions.every(caption => plain(caption, 240)), `missing screenshot captions for ${lang}`);
       for (const section of entry.sections) {
@@ -67,6 +71,6 @@ export function guideBundles(dir, reservedSlug) {
       }
       check(screenSections.every(i => i < entry.sections.length), `screenshot section missing in ${lang}`);
     }
-    return { slug, product, screens, screenLocale, screenKind, screenSections, content };
+    return { slug, product, screens, screenLocale, screenKind, screenKinds, screenSections, content };
   });
 }

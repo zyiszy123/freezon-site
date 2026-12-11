@@ -273,8 +273,8 @@ function guidePager(lang, topic, product) {
     </nav>` : '';
 }
 
-const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLocale, screenKind, screenSections, content }) => guideLanguages(product).map(lang => {
-  const { title, deck, releaseNotice, sections, download, captions } = content[lang];
+const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLocale, screenKind, screenKinds, screenSections, content }) => guideLanguages(product).map(lang => {
+  const { title, deck, releaseNotice, figureNote, sections, download, captions } = content[lang];
   const hasComparison = sections.some(section => section.comparison);
   const images = new Map();
   screenSections.forEach((section, i) => {
@@ -292,7 +292,7 @@ const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLoca
       ${title ? `<h2${comparison ? ` id="comparison-${i}"` : ''}>${html(title)}</h2>` : ''}${comparison ? `\n      ${guideComparison(comparison, `comparison-${i}`)}` : ''}
       ${i === 0 && releaseNotice ? `<p class="guide-release-note">${html(releaseNotice)}</p>\n      ` : ''}${pricing ? '' : paragraphs.map(guideParagraph).join('\n      ')}
       ${bullets.length ? `<ul>${bullets.map(item => `<li>${html(item)}</li>`).join('')}</ul>` : ''}
-      ${i === firstScreenshot ? `${screenshotNote(lang, screenKind)}\n      ` : ''}${(images.get(i) ?? []).join('\n      ')}
+      ${i === firstScreenshot ? `${figureNote ? `<p class="guide-screenshot-note">${html(figureNote)}</p>` : screenshotNote(lang, screenKind ?? (screenKinds?.every(kind => kind === 'render') ? 'render' : undefined))}\n      ` : ''}${(images.get(i) ?? []).join('\n      ')}
     </section>${hasComparison && i === 0 && cover ? `\n    ${cover}` : ''}`).join('\n    ')}
     <div class="guide-download">${downloadActions(lang, download, appStoreURL(topic, product, lang), product)}</div>${pager ? `\n    ${pager}` : ''}
   </article>${sections.some(section => section.pricing) ? '\n    <script defer src="/assets/guide-price-picker.js?v=20261127-1"></script>' : ''}`;
