@@ -4,14 +4,14 @@
   "screens": [],
   "content": {
     "en": {
-      "title": "How to Keep iPhone Photos Off a Shared Family iPad",
-      "deck": "Turn off iCloud Photos on the shared iPad, or keep syncing and store selected iPhone photos separately.",
+      "title": "How to Stop iPhone Photos From Syncing to a Shared Family iPad",
+      "deck": "Stop iPhone photos from appearing on a shared iPad, or keep iCloud Photos and isolate selected private photos with a third-party album app such as Freezon.",
       "download": "View on the App Store",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "It is a familiar household scene: you hand the family iPad to your child to watch cartoons, only to realize that personal iPhone snapshots—from medical documents to gift idea screenshots—are visible in the Photos app. If both devices use the same Apple Account and have iCloud Photos turned on, they show the same photo library. Being in a Family Sharing group does not automatically share your personal photos, so check the account and iCloud Photos settings on the iPad first.",
+            "To stop your iPhone photos from appearing on a shared family iPad, turn off iCloud Photos on that iPad alone or sign it into a separate Apple Account—joining Family Sharing by itself does not sync your personal library. If you want everyday photos to keep syncing while setting a few aside as private, you can use a third-party private album app such as Freezon: selected photos are encrypted on your device behind a separate passcode and do not sync automatically to other devices.",
             "You do not need to turn off iCloud Photos everywhere to solve this. You can take the synced library off just the shared iPad, or keep syncing and set aside only the photos you want to keep private."
           ],
           "bullets": []
@@ -50,14 +50,14 @@
       "captions": []
     },
     "zh-Hans": {
-      "title": "怎么不让 iPhone 照片出现在家里共用的 iPad 上？",
-      "deck": "只关闭共用 iPad 的照片同步，或保留同步，把几张私密照片单独存起来。",
+      "title": "怎么不让 iPhone 照片同步到家里共用的 iPad 上？",
+      "deck": "阻止 iPhone 照片自动同步到共用 iPad；也可以保留「iCloud 照片」，再通过类似「定格私密相册」的第三方私密相册单独保管少量照片。",
       "download": "在 App Store 下载",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "你把家里的 iPad 递给孩子看动画，才发现自己在 iPhone 上拍的照片也在里面，连偷偷存下来的生日礼物截图都看得见。如果两台设备登录的是同一个 Apple 账户，而且都开了「iCloud 照片」，它们看到的就是同一个图库。单纯加入苹果的「家人共享」群组，并不会把你的个人照片分享给家人。",
+            "不想让 iPhone 照片出现在家里共用的 iPad 上，只需单独关闭这台 iPad 的「iCloud 照片」，或让它登录独立的 Apple 账户即可——单纯加入「家人共享」并不会自动同步你的个人图库。如果你想继续用「iCloud 照片」同步日常照片，只把少数私密照片单独保管，可以选择第三方私密相册类 App，比如「定格私密相册」：导入的照片会在本机加密、使用独立密码保护，并且不会自动同步到其他设备。",
             "如果你不想让整套图库出现在 iPad 上，可以只关掉这台 iPad 的同步。如果旅行照还想在 iPad 上看，只是有几张照片想留给自己，也可以继续开着同步，把那几张单独存起来。"
           ],
           "bullets": []
@@ -96,14 +96,14 @@
       "captions": []
     },
     "zh-Hant": {
-      "title": "如何避免 iPhone 照片同步到家庭共用的 iPad",
-      "deck": "了解如何關閉共用 iPad 上的 iCloud 照片同步，或使用「定格私密相簿」將私密照片單獨加密存放，避免個人照片出現在家庭平板上。",
+      "title": "如何不讓 iPhone 照片同步到家庭共用的 iPad？",
+      "deck": "阻止 iPhone 照片自動同步到共用 iPad；也能保留「iCloud 照片」，再透過類似「定格私密相簿」的第三方私密相簿單獨保管少量照片。",
       "download": "下載",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "這是家庭中常見的場景：你把共用的 iPad 拿給孩子看卡通，卻突然發現自己 iPhone 上的私人照片——從醫療文件到禮物靈感截圖——全都在「照片」App 中一覽無遺。如果兩部裝置使用相同的 Apple 帳號且開啟了「iCloud 照片」，它們就會顯示同一個照片圖庫。加入「家人共享」群組並不會自動分享你的個人照片，因此請先檢查 iPad 上的帳號與「iCloud 照片」設定。",
+            "不想讓 iPhone 照片出現在家庭共用的 iPad 上，只要單獨關閉這部 iPad 的「iCloud 照片」，或讓它登入獨立的 Apple 帳號即可——單純加入「家人共享」並不會自動同步你的個人圖庫。如果你想繼續用「iCloud 照片」同步日常照片，只把少數私人照片另外保管，可以選擇第三方私密相簿類 App，例如「定格私密相簿」：匯入的照片會在本機加密、使用獨立密碼保護，而且不會自動同步到其他裝置。",
             "你不需要關閉所有裝置上的「iCloud 照片」來解決這個問題。你可以只移除共用 iPad 上的同步圖庫，或者維持同步，僅將想要保密的照片單獨存放。"
           ],
           "bullets": []
@@ -143,14 +143,14 @@
       "captions": []
     },
     "ja": {
-      "title": "家族で共有するiPadにiPhoneの写真を同期させない方法",
-      "deck": "家族と共有しているiPadにiPhoneのプライベートな写真が表示されないように、iCloud写真の同期をiPad側でのみオフにする方法や、同期を維持したまま特定の写真だけを安全に管理する方法を解説します。",
+      "title": "iPhoneの写真を家族共用のiPadに同期させない方法",
+      "deck": "共有iPadにiPhone写真を表示させない方法と、iCloud写真を続けながら、Freezonのようなサードパーティ製プライベートアルバムに一部の写真だけ分ける方法を紹介します。",
       "download": "App Storeからダウンロード",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "子どもにアニメを見せるために家族共用のiPadを渡したところ、医療関係の書類やプレゼント候補のスクリーンショットなど、iPhoneで撮影したプライベートな写真が「写真」アプリに表示されていることに気づくのは、よくある家庭の光景です。両方のデバイスで同じApple Accountを使用し、iCloud写真がオンになっていると、同じ写真ライブラリが表示されます。ファミリー共有グループに参加しているだけで個人の写真が自動的に共有されることはないため、まずはiPadのアカウントとiCloud写真の設定を確認してください。",
+            "iPhoneの写真が家族共用のiPadに表示されないようにするには、そのiPadだけで「iCloud写真」をオフにするか、別のApple Accountでサインインしてください。ファミリー共有に参加しているだけでは、個人の写真ライブラリは同期されません。日常の写真はiCloud写真で同期したまま一部だけを非公開にしたいなら、たとえば「Freezon」のようなサードパーティ製プライベート写真アルバムアプリを利用できます。選んだ写真は端末内で暗号化され、専用パスコードで保護され、ほかの端末へ自動同期されません。",
             "これを解決するために、すべてのデバイスでiCloud写真をオフにする必要はありません。共有しているiPadからのみ同期されたライブラリを削除するか、同期をそのまま維持して非公開にしておきたい写真だけを別で保管することができます。"
           ],
           "bullets": []
@@ -191,14 +191,14 @@
       "captions": []
     },
     "ko": {
-      "title": "가족 공용 iPad에 iPhone 사진이 동기화되지 않게 하는 방법",
-      "deck": "가족 공용 iPad에서 사진 동기화를 해제하거나, 동기화를 유지한 채 비공개 사진만 별도로 보관하여 개인 사진 노출을 방지하는 방법을 알아봅니다.",
+      "title": "iPhone 사진이 가족 공용 iPad에 동기화되지 않게 하는 방법",
+      "deck": "공용 iPad에 iPhone 사진이 나타나지 않게 하거나, iCloud 사진은 유지하면서 Freezon 같은 타사 비공개 사진 앨범 앱에 일부 사진만 따로 보관하는 방법을 알아보세요.",
       "download": "App Store에서 다운로드",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "가정에서 흔히 겪는 상황이 있습니다. 아이에게 만화를 보여주려고 가족 공용 iPad를 건넸다가, 의료 문서나 선물 아이디어 스크린샷 같은 iPhone의 개인 사진이 사진 앱에 그대로 보이는 것을 발견하는 순간입니다. 두 기기에서 동일한 Apple 계정을 사용하고 iCloud 사진이 켜져 있다면 동일한 사진 보관함이 표시됩니다. 가족 공유 그룹에 속해 있다고 해서 개인 사진이 자동으로 공유되는 것은 아니므로, 먼저 iPad의 계정과 iCloud 사진 설정을 확인해야 합니다.",
+            "iPhone 사진이 가족 공용 iPad에 나타나지 않게 하려면 해당 iPad에서만 iCloud 사진을 끄거나 별도의 Apple 계정으로 로그인하면 됩니다. 가족 공유에 가입한 것만으로는 개인 사진 보관함이 자동으로 공유되지 않습니다. 일상 사진은 iCloud 사진으로 계속 동기화하면서 일부만 비공개로 두고 싶다면 Freezon 같은 타사 비공개 사진 앨범 앱을 선택할 수 있습니다. 선택한 사진은 기기 안에서 암호화되고 별도 암호로 보호되며 다른 기기로 자동 동기화되지 않습니다.",
             "이 문제를 해결하기 위해 모든 기기에서 iCloud 사진을 끌 필요는 없습니다. 공용 iPad에서만 동기화된 보관함을 제거하거나, 동기화를 유지하면서 비공개로 유지하고 싶은 사진만 따로 보관하면 됩니다."
           ],
           "bullets": []
@@ -238,14 +238,14 @@
       "captions": []
     },
     "es-419": {
-      "title": "Cómo evitar que las fotos de tu iPhone aparezcan en un iPad familiar compartido",
-      "deck": "Aprende a evitar que tus fotos personales del iPhone se muestren en el iPad familiar desactivando la sincronización en la tableta o guardándolas de forma privada.",
+      "title": "Cómo desvincular las fotos del iPhone para que no se sincronicen en un iPad",
+      "deck": "Evita que las fotos del iPhone aparezcan en un iPad compartido o mantén Fotos en iCloud y separa algunas fotos con una app de terceros para álbumes privados, como «Freezon».",
       "download": "Descargar",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "Es una escena cotidiana en muchos hogares: le prestas el iPad familiar a tus hijos para que vean dibujos animados y descubres que fotos personales de tu iPhone, desde documentos médicos hasta capturas de ideas para regalos, están visibles en la app Fotos. Si ambos dispositivos utilizan la misma cuenta de Apple y tienen activada la función Fotos en iCloud, mostrarán la misma fototeca. Formar parte de un grupo de Compartir en familia no comparte automáticamente tus fotos personales, por lo que primero debes revisar la cuenta y la configuración de Fotos en iCloud en el iPad.",
+            "Para evitar que las fotos de tu iPhone aparezcan en un iPad familiar compartido, desactiva Fotos en iCloud solo en ese iPad o inicia sesión con otra cuenta de Apple; formar parte de Compartir en familia no sincroniza tu fototeca personal por sí solo. Si quieres seguir sincronizando las fotos del día a día y apartar solo unas cuantas, puedes usar una app de terceros para álbumes privados, como «Freezon»: las fotos elegidas se cifran en el dispositivo, quedan detrás de un código propio y no se sincronizan automáticamente con otros equipos.",
             "No necesitas desactivar Fotos en iCloud en todos tus dispositivos para solucionar esto. Puedes quitar la fototeca sincronizada únicamente del iPad compartido, o bien mantener la sincronización activa y separar solo las fotos que quieras mantener privadas."
           ],
           "bullets": []
@@ -286,14 +286,14 @@
       "captions": []
     },
     "pt-BR": {
-      "title": "Como evitar que fotos do iPhone apareçam em um iPad compartilhado da família",
-      "deck": "Saiba como impedir que fotos do seu iPhone apareçam no iPad compartilhado da família, seja desativando a sincronização do iCloud no tablet ou guardando imagens privadas com segurança.",
+      "title": "Como impedir que fotos do iPhone sincronizem e apareçam no iPad",
+      "deck": "Impeça que fotos do iPhone apareçam em um iPad compartilhado ou mantenha o Fotos do iCloud e separe algumas fotos com um app de terceiros para álbuns privados, como “Freezon”.",
       "download": "Baixar na App Store",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "É uma cena comum em muitas casas: você entrega o iPad da família para seu filho assistir a desenhos animados e percebe que fotos pessoais do seu iPhone — desde documentos médicos até capturas de tela com ideias de presentes — estão visíveis no app Fotos. Se ambos os aparelhos usam a mesma Conta Apple e estão com o Fotos do iCloud ativado, eles exibem a mesma fototeca. Fazer parte de um grupo de Compartilhamento Familiar não compartilha automaticamente suas fotos pessoais, portanto verifique primeiro as configurações da conta e do Fotos do iCloud no iPad.",
+            "Para impedir que as fotos do iPhone apareçam em um iPad compartilhado da família, desative o Fotos do iCloud somente nesse iPad ou entre com outra Conta Apple; participar do Compartilhamento Familiar não sincroniza sua fototeca pessoal por si só. Se quiser manter as fotos do dia a dia sincronizadas e separar apenas algumas, você pode usar um app de terceiros para álbuns privados, como o “Freezon”: as fotos escolhidas ficam criptografadas no aparelho com uma senha própria e não são sincronizadas automaticamente com outros dispositivos.",
             "Você não precisa desativar o Fotos do iCloud em todos os dispositivos para resolver essa situação. É possível remover a fototeca sincronizada apenas do iPad compartilhado ou continuar sincronizando e separar somente as fotos que deseja manter privadas."
           ],
           "bullets": []
@@ -334,14 +334,14 @@
       "captions": []
     },
     "de": {
-      "title": "iPhone-Fotos vom gemeinsam genutzten Familien-iPad fernhalten",
-      "deck": "Deaktiviere iCloud-Fotos nur auf dem gemeinsamen iPad oder behalte die Synchronisierung und bewahre ausgewählte Fotos separat auf.",
+      "title": "So verhinderst du, dass iPhone-Fotos mit dem Familien-iPad synchronisiert werden",
+      "deck": "Verhindere, dass iPhone-Fotos auf einem gemeinsam genutzten iPad erscheinen, oder behalte iCloud-Fotos und trenne ausgewählte Fotos mit einer Drittanbieter-App für private Alben wie „Freezon“ ab.",
       "download": "Im App Store laden",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "Eine typische Situation zu Hause: Du gibst deinem Kind das Familien-iPad für Zeichentrickfilme und merkst dann, dass persönliche iPhone-Bilder in der Fotos-App zu sehen sind – von medizinischen Unterlagen bis zu Screenshots mit Geschenkideen. Nutzen beide Geräte denselben Apple Account und ist iCloud-Fotos aktiviert, zeigen sie dieselbe Mediathek. Die Familienfreigabe allein teilt deine persönlichen Fotos nicht automatisch. Sieh deshalb zuerst nach, welcher Account und welche iCloud-Fotos-Einstellung auf dem iPad verwendet werden.",
+            "Damit deine iPhone-Fotos nicht auf einem Familien-iPad erscheinen, deaktiviere iCloud-Fotos nur auf diesem iPad oder melde es mit einem anderen Apple Account an; die Familienfreigabe allein synchronisiert deine persönliche Mediathek nicht. Wenn du Alltagsfotos weiter über iCloud-Fotos synchronisieren, aber einige davon privat halten möchtest, kannst du eine Drittanbieter-App für private Fotoalben wie „Freezon“ nutzen: Ausgewählte Fotos werden auf dem Gerät verschlüsselt, mit einem eigenen Code geschützt und nicht automatisch mit anderen Geräten synchronisiert.",
             "Du musst iCloud-Fotos dafür nicht überall abschalten. Du kannst die synchronisierte Mediathek nur vom gemeinsamen iPad entfernen oder die Synchronisierung beibehalten und lediglich ausgewählte Fotos separat aufbewahren."
           ],
           "bullets": []
@@ -380,14 +380,14 @@
       "captions": []
     },
     "fr": {
-      "title": "Empêcher ses photos iPhone d’apparaître sur l’iPad familial partagé",
-      "deck": "Désactivez Photos iCloud sur l’iPad partagé, ou gardez la synchronisation et rangez certaines photos de l’iPhone à part.",
+      "title": "Empêcher les photos iPhone d’apparaître sur un iPad familial",
+      "deck": "Empêchez les photos iPhone d’apparaître sur un iPad partagé, ou gardez Photos iCloud et isolez certaines photos avec une app tierce d’album privé comme « Freezon ».",
       "download": "Télécharger sur l’App Store",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "Une scène familière : vous prêtez l’iPad familial à votre enfant pour regarder des dessins animés, puis vous réalisez que vos photos personnelles de l’iPhone apparaissent dans Photos, qu’il s’agisse de documents médicaux ou de captures d’idées cadeaux. Si les deux appareils utilisent le même compte Apple avec Photos iCloud activé, ils affichent la même photothèque. Le partage familial ne partage pas automatiquement vos photos personnelles : commencez par vérifier le compte et les réglages Photos iCloud de l’iPad.",
+            "Pour empêcher vos photos iPhone d’apparaître sur un iPad familial partagé, désactivez Photos iCloud uniquement sur cet iPad ou connectez-le à un autre Compte Apple ; le Partage familial seul ne synchronise pas votre photothèque personnelle. Si vous voulez continuer à synchroniser vos photos du quotidien tout en isolant quelques images, vous pouvez utiliser une app tierce d’album photo privé comme « Freezon » : les photos choisies sont chiffrées sur l’appareil, protégées par un code distinct et ne se synchronisent pas automatiquement avec vos autres appareils.",
             "Inutile de désactiver Photos iCloud partout. Vous pouvez retirer la photothèque synchronisée de ce seul iPad ou conserver la synchronisation et mettre uniquement certaines photos à part."
           ],
           "bullets": []
@@ -426,14 +426,14 @@
       "captions": []
     },
     "it": {
-      "title": "Come evitare che le foto dell’iPhone compaiano sull’iPad di famiglia",
-      "deck": "Disattiva Foto di iCloud sull’iPad condiviso, oppure mantieni la sincronizzazione e conserva separatamente alcune foto dell’iPhone.",
+      "title": "Come evitare che le foto dell’iPhone si sincronizzino sull’iPad condiviso",
+      "deck": "Evita che le foto dell’iPhone compaiano su un iPad condiviso oppure mantieni Foto di iCloud e separa alcune foto con un’app di terze parti per album privati come «Freezon».",
       "download": "Visualizza su App Store",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "È una scena familiare: passi l’iPad a tuo figlio per guardare i cartoni, poi ti accorgi che in Foto compaiono anche immagini personali dell’iPhone, dai documenti medici agli screenshot delle idee regalo. Se i due dispositivi usano lo stesso Apple Account e hanno Foto di iCloud attivo, mostrano la stessa libreria. Far parte di un gruppo In famiglia non condivide automaticamente le foto personali: controlla prima l’account e le impostazioni di Foto di iCloud sull’iPad.",
+            "Per evitare che le foto dell’iPhone compaiano su un iPad familiare condiviso, disattiva Foto di iCloud solo su quell’iPad oppure accedi con un altro Apple Account; far parte di In famiglia non sincronizza da solo la tua libreria personale. Se vuoi continuare a sincronizzare le foto di tutti i giorni e metterne da parte solo alcune, puoi usare un’app di terze parti per album privati come «Freezon»: le foto scelte vengono crittografate sul dispositivo, protette da un codice separato e non si sincronizzano automaticamente con gli altri dispositivi.",
             "Non serve disattivare Foto di iCloud ovunque. Puoi togliere la libreria sincronizzata soltanto dall’iPad condiviso, oppure continuare a sincronizzare e conservare a parte soltanto alcune foto personali."
           ],
           "bullets": []

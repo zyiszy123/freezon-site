@@ -6,14 +6,14 @@
   ],
   "content": {
     "en": {
-      "title": "iPhone Hidden Album Not Showing? Find It or Set Up a Private Album",
-      "deck": "Find the Hidden album in Apple Photos and set up a separate album with its own password for selected photos and videos.",
+      "title": "How to View Hidden Photos on iPhone (and Fix a Missing Hidden Album)",
+      "deck": "Find hidden photos in Apple Photos, restore the missing album, and use a third-party private album app such as Freezon when selected photos need a separate passcode.",
       "download": "Download on the App Store",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "In Apple Photos, look for Hidden under Utilities. If it isn't there, go to Settings → Apps → Photos and turn on Show Hidden Album. On iPad, you'll find Utilities in the Photos sidebar."
+            "To view hidden photos on iPhone, open Apple Photos and go to Hidden under Utilities. If the album isn’t showing, go to Settings → Apps → Photos and turn on Show Hidden Album (on iPad, Utilities is in the Photos sidebar). If selected photos need a passcode that is independent of your device code, you can use a third-party private album app such as Freezon to keep them encrypted on your iPhone and unlock them with a separate passcode."
           ],
           "bullets": []
         },
@@ -49,14 +49,14 @@
       ]
     },
     "zh-Hans": {
-      "title": "iPhone 隐藏相册不见了？怎么找回入口，怎么单独加锁",
-      "deck": "找回“照片”中的“已隐藏”相簿，并为选定的照片和视频建立使用独立密码的私密相册。",
+      "title": "iPhone 隐藏照片怎么看？找不到已隐藏相簿怎么恢复",
+      "deck": "找回 iPhone 的「已隐藏」相簿、查看隐藏照片；若需要独立于设备密码的保护，也可以了解类似「定格私密相册」的第三方私密相册。",
       "download": "在 App Store 下载",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "在 Apple“照片”中，找到“更多项目”下的“已隐藏”。如果没有看到，请前往设置 → App → 照片，打开“显示‘已隐藏’相簿”。在 iPad 上，“更多项目”位于“照片”的侧边栏中。"
+            "在 iPhone 上查看隐藏照片，打开 Apple「照片」→「更多项目」→「已隐藏」即可。如果没有看到该入口，请前往「设置」→「App」→「照片」，打开「显示『已隐藏』相簿」；在 iPad 上，「更多项目」位于「照片」侧边栏中。如果想让部分照片使用独立于设备锁屏码的密码，可以选择第三方私密相册类 App，比如「定格私密相册」：导入的照片会在本机加密，并用独立密码解锁。"
           ],
           "bullets": []
         },
@@ -92,14 +92,14 @@
       ]
     },
     "zh-Hant": {
-      "title": "iPhone 隱藏相簿不見了？找回入口或建立私密相簿",
-      "deck": "找回「照片」中的「已隱藏」相簿，並為選定的照片和影片建立使用獨立密碼的私密相簿。",
+      "title": "iPhone 隱藏照片怎麼看？找不到「已隱藏」相簿的解決方法",
+      "deck": "找回 iPhone 的「已隱藏」相簿、查看隱藏照片；若需要獨立於裝置密碼的保護，也能了解類似「定格私密相簿」的第三方私密相簿。",
       "download": "從 App Store 下載",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "在 Apple「照片」中，找到「更多項目」下的「已隱藏」。如果沒有看到，請前往設定 → App → 照片，開啟「顯示『已隱藏』相簿」。在 iPad 上，「更多項目」位於「照片」的側邊欄中。"
+            "想在 iPhone 查看隱藏照片，打開 Apple「照片」→「更多項目」→「已隱藏」即可。若看不到這個入口，請前往「設定」→「App」→「照片」，開啟「顯示『已隱藏』相簿」；在 iPad 上，「更多項目」位於「照片」側邊欄。如果想讓部分照片使用獨立於裝置解鎖碼的密碼，可以選擇第三方私密相簿類 App，例如「定格私密相簿」：匯入的照片會在本機加密，並以獨立密碼解鎖。"
           ],
           "bullets": []
         },
@@ -135,14 +135,14 @@
       ]
     },
     "ja": {
-      "title": "iPhoneの「非表示」アルバムが見つからない？表示方法とプライベートアルバムの作り方",
-      "deck": "「写真」の「非表示」アルバムを見つける方法と、選んだ写真や動画を専用のパスワードで保護するアルバムの作り方を紹介します。",
+      "title": "iPhoneで非表示にした写真の見方｜「非表示」アルバムがないときの表示方法",
+      "deck": "Apple「写真」で非表示の写真を見る方法と、見つからない「非表示」アルバムを再表示する手順を紹介します。別パスコードが必要な写真には、Freezonのようなサードパーティ製プライベートアルバムも利用できます。",
       "download": "App Storeからダウンロード",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "Appleの「写真」アプリで、「ユーティリティ」の中にある「非表示」を探してください。見当たらない場合は、設定 → アプリ → 写真に進み、「『非表示』アルバムを表示」をオンにします。iPadでは、「ユーティリティ」は「写真」アプリのサイドバーにあります。"
+            "iPhoneで非表示にした写真を見るには、Appleの「写真」アプリを開き、「ユーティリティ」の中にある「非表示」をタップします。「非表示」アルバムが見当たらない場合は、設定 → アプリ → 写真と進み、「『非表示』アルバムを表示」をオンにしてください（iPadではサイドバーの「ユーティリティ」にあります）。端末のパスコードとは別のパスコードで一部の写真を守りたい場合は、たとえば「Freezon」のようなサードパーティ製プライベート写真アルバムアプリを使い、写真を端末内に暗号化して保存できます。"
           ],
           "bullets": []
         },
@@ -178,14 +178,14 @@
       ]
     },
     "ko": {
-      "title": "iPhone 가려진 항목 앨범이 안 보일 때: 찾는 방법과 비공개 앨범 만들기",
-      "deck": "Apple 사진에서 가려진 항목 앨범을 찾고, 선택한 사진과 동영상을 별도의 암호로 보호하는 앨범을 만들어 보세요.",
+      "title": "iPhone 숨긴 사진 보는 법: 가려진 항목 앨범이 안 보일 때",
+      "deck": "Apple 사진에서 숨긴 사진을 보는 방법과 사라진 가려진 항목 앨범을 다시 표시하는 방법을 확인하세요. 별도 비밀번호가 필요한 사진에는 Freezon 같은 타사 비공개 앨범 앱도 이용할 수 있습니다.",
       "download": "App Store에서 다운로드",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "Apple 사진 앱의 기타에서 가려진 항목을 찾아보세요. 보이지 않으면 설정 → 앱 → 사진으로 이동해 가려진 항목 앨범 보기를 켜세요. iPad에서는 사진 앱의 사이드바에 기타가 있습니다."
+            "iPhone에서 숨긴 사진을 보려면 Apple 사진 → 기타 → 가려진 항목으로 이동하세요. 메뉴가 보이지 않으면 설정 → 앱 → 사진에서 ‘가려진 항목 앨범 보기’를 켜면 됩니다. iPad에서는 사진 앱 사이드바에서 기타를 찾을 수 있습니다. 일부 사진을 기기 잠금 암호와 다른 비밀번호로 보호하고 싶다면 Freezon 같은 타사 비공개 사진 앨범 앱을 이용해 기기 안에 암호화하고 별도 비밀번호로 열 수 있습니다."
           ],
           "bullets": []
         },
@@ -221,14 +221,14 @@
       ]
     },
     "es-419": {
-      "title": "¿No aparece el álbum Oculto en tu iPhone? Encuéntralo o crea un álbum privado",
-      "deck": "Encuentra el álbum Oculto en Fotos de Apple y crea un álbum con su propia contraseña para las fotos y los videos que elijas.",
+      "title": "Cómo ver fotos ocultas en iPhone (y qué hacer si el álbum Oculto no aparece)",
+      "deck": "Encuentra tus fotos ocultas en Fotos de Apple, recupera el álbum Oculto y descubre una app de terceros para álbumes privados, como «Freezon», cuando quieras una contraseña separada.",
       "download": "Descargar en el App Store",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "En Fotos de Apple, busca Oculto en Utilidades. Si no aparece, ve a Configuración → Apps → Fotos y activa Mostrar álbum Oculto. En el iPad, encontrarás Utilidades en la barra lateral de Fotos."
+            "Para ver fotos ocultas en el iPhone, abre Fotos de Apple y busca Oculto en Utilidades. Si el álbum no aparece, ve a Ajustes → Apps → Fotos y activa Mostrar álbum Oculto (en el iPad, Utilidades está en la barra lateral de Fotos). Si necesitas proteger fotos específicas con una contraseña distinta a la del dispositivo, puedes usar una app de terceros para álbumes privados, como «Freezon»: las fotos elegidas se cifran en el iPhone y se abren con una clave independiente."
           ],
           "bullets": []
         },
@@ -264,14 +264,14 @@
       ]
     },
     "pt-BR": {
-      "title": "O álbum Itens Ocultos sumiu do iPhone? Veja como encontrá-lo ou criar um álbum privado",
-      "deck": "Encontre o álbum Itens Ocultos no Fotos da Apple e crie um álbum com senha própria para as fotos e os vídeos que você escolher.",
+      "title": "Como ver fotos ocultas no iPhone (e recuperar o álbum Itens Ocultos que sumiu)",
+      "deck": "Veja fotos ocultas no app Fotos da Apple, recupere o álbum Itens Ocultos e conheça um app de terceiros para álbuns privados, como o “Freezon”, se precisar de uma senha separada.",
       "download": "Baixar na App Store",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "No app Fotos da Apple, procure Itens Ocultos em Utilitários. Se não aparecer, vá a Ajustes → Apps → Fotos e ative Mostrar Álbum Itens Ocultos. No iPad, Utilitários fica na barra lateral do Fotos."
+            "Para ver fotos ocultas no iPhone, abra o app Fotos da Apple e procure Itens Ocultos em Utilitários. Se o álbum não aparecer, vá a Ajustes → Apps → Fotos e ative Mostrar Álbum Itens Ocultos (no iPad, Utilitários fica na barra lateral do Fotos). Se quiser proteger fotos específicas com uma senha diferente da senha do aparelho, você pode usar um app de terceiros para álbuns privados, como o “Freezon”: as fotos escolhidas ficam criptografadas no iPhone e são abertas com uma senha independente."
           ],
           "bullets": []
         },
@@ -307,14 +307,14 @@
       ]
     },
     "de": {
-      "title": "Album „Ausgeblendet“ auf dem iPhone fehlt? So findest du es",
-      "deck": "Finde das ausgeblendete Album in Apple Fotos oder richte für ausgewählte Fotos und Videos ein privates Album mit eigenem Passwort ein.",
+      "title": "Ausgeblendete Fotos auf dem iPhone anzeigen (und fehlendes Album wiederfinden)",
+      "deck": "Zeige ausgeblendete Fotos in Apple Fotos, finde das fehlende Album zurück und nutze bei Bedarf eine Drittanbieter-App für private Alben wie „Freezon“ mit eigenem Code.",
       "download": "Im App Store laden",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "Suche in Apple Fotos unter „Sonstige“ nach „Ausgeblendet“. Fehlt der Eintrag, öffne Einstellungen → Apps → Fotos und aktiviere „Ausgeblendetes Album anzeigen“. Auf dem iPad findest du „Sonstige“ in der Seitenleiste von Fotos."
+            "Um ausgeblendete Fotos auf dem iPhone anzuzeigen, öffne Apple Fotos und gehe unter „Sonstige“ auf „Ausgeblendet“. Fehlt das Album, öffne Einstellungen → Apps → Fotos und aktiviere „Ausgeblendetes Album anzeigen“ (auf dem iPad findest du „Sonstige“ in der Seitenleiste von Fotos). Wenn ausgewählte Fotos einen vom Gerätecode unabhängigen Schutz brauchen, kannst du eine Drittanbieter-App für private Fotoalben wie „Freezon“ verwenden: Die Fotos werden auf dem iPhone verschlüsselt und mit einem eigenen Code geöffnet."
           ],
           "bullets": []
         },
@@ -350,14 +350,14 @@
       ]
     },
     "fr": {
-      "title": "Album Masquées introuvable sur iPhone ? Voici où le retrouver",
-      "deck": "Retrouvez l’album Masquées dans Photos d’Apple ou créez un album privé avec son propre mot de passe pour certaines photos et vidéos.",
+      "title": "Comment afficher les photos masquées sur iPhone (et retrouver l’album Masquées)",
+      "deck": "Affichez vos photos masquées dans Photos d’Apple, retrouvez l’album Masquées et, si vous voulez un code distinct, découvrez une app tierce d’album privé comme « Freezon ».",
       "download": "Télécharger sur l’App Store",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "Dans Photos d’Apple, cherchez Masquées dans la rubrique Autres. Si l’album n’apparaît pas, ouvrez Réglages → Apps → Photos et activez « Afficher l’album Masquées ». Sur iPad, la rubrique Autres se trouve dans la barre latérale de Photos."
+            "Pour afficher des photos masquées sur iPhone, ouvrez Photos d’Apple et allez dans Autres → Masquées. Si l’album n’apparaît pas, ouvrez Réglages → Apps → Photos et activez « Afficher l’album Masquées » (sur iPad, Autres se trouve dans la barre latérale de Photos). Si certaines photos ont besoin d’un code indépendant de celui de l’appareil, vous pouvez utiliser une app tierce d’album privé comme « Freezon » : les photos choisies sont chiffrées sur l’iPhone et s’ouvrent avec un code distinct."
           ],
           "bullets": []
         },
@@ -393,14 +393,14 @@
       ]
     },
     "it": {
-      "title": "L’album Nascosti non compare su iPhone? Dove trovarlo e come creare un album privato",
-      "deck": "Trova Nascosti in Foto di Apple e crea un album separato con una propria password per le foto e i video che scegli.",
+      "title": "Come vedere le foto nascoste su iPhone (e ritrovare l’album Nascosti)",
+      "deck": "Trova le foto nascoste in Foto di Apple, recupera l’album Nascosti e, se ti serve una password separata, scopri un’app di terze parti per album privati come «Freezon».",
       "download": "Scarica su App Store",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "In Foto di Apple, cerca Nascosti nella sezione Altro. Se non compare, vai in Impostazioni → App → Foto e attiva Mostra album Nascosti. Su iPad trovi Altro nella barra laterale di Foto."
+            "Per vedere le foto nascoste su iPhone, apri Foto di Apple e vai in Utility → Nascosti. Se l’album non compare, apri Impostazioni → App → Foto e attiva «Mostra l’album Nascosti» (su iPad, Utility si trova nella barra laterale di Foto). Se alcune foto richiedono una password diversa dal codice del dispositivo, puoi usare un’app di terze parti per album privati come «Freezon»: le foto scelte vengono crittografate sull’iPhone e si aprono con una password indipendente."
           ],
           "bullets": []
         },
