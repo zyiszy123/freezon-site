@@ -28,7 +28,7 @@ export function guideBundles(dir, reservedSlug) {
     const plain = (value, max = 2500) => typeof value === 'string' && value.trim() === value && value.length > 0 && value.length <= max && !/[\n\r<>]/.test(value);
     check(typeof slug === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) && slug.length <= 90 && name === `${slug}.json` && !reserved.has(slug), 'invalid or reserved slug');
     check(Object.hasOwn(products, product), 'unknown product');
-    check(Array.isArray(screens) && screens.length <= 3 && new Set(screens).size === screens.length && screens.every(screen => typeof screen === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(screen)), 'invalid screenshot keys');
+    check(Array.isArray(screens) && screens.length <= 6 && new Set(screens).size === screens.length && screens.every(screen => typeof screen === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(screen)), 'invalid screenshot keys');
     check(screenLocale === undefined || (screenLocale === 'en' && screens.length > 0), 'invalid shared screenshot language');
     check(screenKind === undefined || (screenKind === 'render' && screenLocale === 'en'), 'invalid guide figure kind');
     const screenKinds = plannedKinds === undefined ? undefined : plannedKinds;
