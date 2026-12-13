@@ -1,0 +1,637 @@
+{
+  "slug": "add-notes-to-photos-iphone",
+  "product": "vault",
+  "screens": [
+    "viewer",
+    "add-note",
+    "search-note"
+  ],
+  "content": {
+    "en": {
+      "title": "How to Add Searchable Notes to Photos on iPhone",
+      "deck": "Add searchable notes of up to 500 characters to locally encrypted photos and videos on iPhone and iPad, ready to find offline in seconds.",
+      "download": "Download on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Apple Photos lets you add short captions to everyday snapshots, but sensitive files—like receipts, medical records, IDs, and private screenshots—belong somewhere more private than your main camera roll. With “Freezon”, a private photo vault for iPhone and iPad, every imported photo and video is encrypted right on your device, and you can attach a searchable note of up to 500 characters to each item. There is no account to register, no ads to sit through, and everything stays ready to find offline in seconds."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Lock away private photos without losing track of them",
+          "paragraphs": [
+            "People often look for a way to \"tag photos\" on iPhone for a simple reason: generic filenames and tiny thumbnails tell you almost nothing a few weeks later. Whether it is a scanned form, a warranty receipt, or a confirmation screenshot, files start blurring together fast.",
+            "Simply hiding sensitive images away solves only half the problem if you still have to swipe through dozens of look-alike thumbnails every time you need one document. Freezon encrypts your imported photos and videos locally on your device and lets you browse your encrypted files offline, so you can keep private files out of your main library while turning your vault into a fast, searchable archive."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Add, edit, or clear notes without touching the image",
+          "paragraphs": [
+            "In Freezon, adding context feels effortless and keeps your originals pristine. Open any photo or video, go to its information page, and write up to 500 characters—whether that means a quick phrase or detailed context. Whenever details change, return to the same information page to edit, save, or clear your note anytime.",
+            "Because notes are saved on the item's information page, they stay completely separate from picture edits such as text overlays, mosaic, blur, or stickers. Your image pixels remain untouched, so scanned IDs, lab reports, and personal photos stay crisp and original while carrying searchable details alongside them."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Search with multiple keywords, dates, and media types",
+          "paragraphs": [
+            "Once your notes are in place, searching within the current album checks filenames, notes, media-type keywords, and dates all at once. Note search supports flexible partial matching and multiple space-separated keywords, making it feel just like tagging photos with natural words you will actually remember.",
+            "A few seconds of context pays off across all kinds of everyday files:"
+          ],
+          "bullets": [
+            "Receipts and invoices: Jot down the merchant, purpose, and month—such as \"dental receipt March\"—then type \"dental March\" to pull it right up at reimbursement time.",
+            "Medical records: Note the hospital, department, or test name so lab results and prescriptions appear immediately at your next appointment, even offline with zero cell service.",
+            "IDs and personal documents: Add the document type, holder's name, and expiration year so you can grab the right file the moment a form asks for it.",
+            "Screenshots and personal photos: Record a confirmation code, address, or story behind the shot so two or three words surface the exact image out of a crowded album."
+          ]
+        },
+        {
+          "heading": "Notes stay with your files through moves and encrypted backups",
+          "paragraphs": [
+            "Taking a moment to organize only feels worthwhile when your work lasts. In Freezon, notes remain linked to their photos and videos as you move items between your Everyday and Private albums, and they stay intact through encrypted backup and restore. Reorganize your albums anytime without ever having to retype a single note."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mark photos with your own words, ready whenever you are",
+          "paragraphs": [
+            "You do not need a complicated filing routine to stay organized. Writing consistent keywords inside each item's 500-character note field lets you mark photos the way you naturally think about them, then narrow down the current album in a couple of words. Paired with local encryption on iPhone and iPad, offline access, zero sign-up, and no ads, Freezon keeps your most sensitive files both private and effortless to find."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "A mountain lake photo open in the Freezon viewer, showing the top action bar and date details.",
+        "The photo information page in Freezon showing the mountain lake photo preview, the note input field with saved sample text, and the saved state.",
+        "Current album search in Freezon with two space-separated keywords in the search bar and the matching mountain lake photo thumbnail in the results."
+      ]
+    },
+    "zh-Hans": {
+      "title": "如何在 iPhone 上为照片添加可搜索备注",
+      "deck": "使用「定格私密相册」在本地加密保存私密照片和视频，并为每项文件添加最多 500 个字符的可搜索备注，离线也能用多关键词快速找到。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "苹果系统“照片”虽然能为日常随手拍添加简短说明，但收据、病历、证件和私密截图等敏感文件，更适合放在比主相册更私密的空间里。使用适用于 iPhone 和 iPad 的私密相册应用「定格私密相册」，每张导入的照片和视频都会直接在设备本地加密，你还可以为每一项内容添加最多 500 个字符的可搜索备注。无需注册账号，也没有广告打扰，所有内容都能在离线状态下几秒内快速找到。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "锁好私密照片，也不必担心找不到",
+          "paragraphs": [
+            "很多人想在 iPhone 上给照片“打标签”，原因其实很简单：过上几周后，千篇一律的文件名和小小的缩略图几乎看不出什么信息。无论是扫描的表格、保修单据，还是确认页截图，时间一长都很容易混在一起。",
+            "如果每次找一份文件还得在几十张长得差不多的缩略图里来回翻找，单纯把敏感图片藏起来只解决了一半问题。「定格私密相册」会在你的设备本地加密导入的照片和视频，并支持离线浏览这些加密文件，让你既能把私密文件移出主图库，又能把私密空间变成一个检索迅速的资料库。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "随时添加、修改或清空备注，不改动原图",
+          "paragraphs": [
+            "在「定格私密相册」中补充说明非常轻松，同时能完整保留原始文件。打开任意一张照片或一段视频，进入信息页，就能写下最多 500 个字符的内容——无论是一句简短提示，还是详细的背景说明都可以。信息有变动时，随时回到同一信息页就能编辑、保存或清空备注。",
+            "由于备注保存在项目的信息页中，它与文字叠加、马赛克、模糊或贴纸等图片编辑操作完全分离。图片像素丝毫不受改动，因此证件扫描件、化验单和个人照片都能保持清晰原貌，同时附带可供搜索的详细信息。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "支持多关键词、日期和媒体类型组合搜索",
+          "paragraphs": [
+            "写好备注后，在当前相册内搜索会同时检索文件名、备注、媒体类型关键词和日期。备注搜索支持灵活的部分匹配，以及用空格分隔的多个关键词，用起来就像用自己真正记得住的日常词汇给照片打标签一样自然。",
+            "花几秒钟记下关键信息，各类日常文件都能轻松管起来："
+          ],
+          "bullets": [
+            "收据和发票：记下商家、用途和月份，例如“牙科收据 三月”，报销时只需输入“牙科 三月”就能立刻调出来。",
+            "医疗记录：备注医院、科室或检查项目名称，下次复诊时即使没有手机信号、处于离线状态，也能立刻找到化验单和处方。",
+            "证件和个人资料：加上证件类型、持有人姓名和到期年份，填表需要核对信息时马上就能拿出对应文件。",
+            "截图和个人照片：记下确认码、地址或照片背后的故事，只需输入两三个词，就能从装满照片的相册里精准找出那一张。"
+          ]
+        },
+        {
+          "heading": "移动相册或加密备份，备注始终随文件同行",
+          "paragraphs": [
+            "花心思整理的记录，只有能长久保留才真正值得。在「定格私密相册」里，当你在日常相册和私密相册之间移动项目时，备注会始终与对应的照片和视频保持关联，在加密备份和恢复过程中也会完整保留。随时重新整理相册，都无需重新输入任何一条备注。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "用自己的话标记照片，需要时随时找到",
+          "paragraphs": [
+            "把照片整理得井井有条，并不需要复杂的归档流程。在每项文件 500 个字符的备注栏里写下自己常用的关键词，就能按你最自然的记忆方式标记内容，随后只需几个词就能缩小当前相册的查找范围。结合 iPhone 和 iPad 本地加密、离线访问、无需注册和无广告体验，「定格私密相册」让你最敏感的文件既私密安全，又触手可及。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "在「定格私密相册」查看器中完整显示一张山湖照片，顶部保留原生操作栏与日期信息。",
+        "在照片信息页中显示山湖照片预览、备注输入框、已填写的示例备注文字以及保存完成状态。",
+        "在当前相册搜索页中输入两个用空格分隔的关键词，结果列表显示匹配的山湖照片缩略图。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "如何在 iPhone 上為照片加上可搜尋的備註",
+      "deck": "使用「定格私密相簿」在本機加密敏感照片與影片，並為每個項目加上最多 500 字的可搜尋備註，離線也能快速找到所需檔案。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Apple「照片」能為日常隨手拍的照片加上簡短說明，但收據、醫療紀錄、證件與私密截圖等敏感檔案，更適合存放在比主相簿更私密的空間。透過專為 iPhone 與 iPad 打造的私密相簿「定格私密相簿」，每張匯入的照片與影片都會直接在本機裝置上加密，你還能為每個項目加上最多 500 字的可搜尋備註。不必註冊帳號、沒有廣告干擾，離線狀態下也能在幾秒內找到需要的檔案。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "妥善鎖住私密照片，同時不怕找不到",
+          "paragraphs": [
+            "大家常想在 iPhone 上「為照片加上標籤」，原因很單純：過了幾週後，單靠預設檔名與小小的縮圖，幾乎看不出裡面的內容。無論是掃描表單、保固收據，還是確認畫面的截圖，各種檔案很快就會混在一起、難以分辨。",
+            "如果每次找一份文件都得在數十張長得差不多的縮圖間來回滑動，單純把敏感影像藏起來只解決了一半的問題。「定格私密相簿」會在本機加密你匯入的照片與影片，並支援離線瀏覽加密檔案，讓你既能將私密資料移出主相簿，又能把私密相簿變成快速可搜尋的個人檔案庫。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "新增、編輯或清除備註，完全不動到原始影像",
+          "paragraphs": [
+            "在「定格私密相簿」中補充說明相當輕鬆，也不會影響原圖品質。開啟任一張照片或影片，進入該項目的資訊頁面，即可輸入最多 500 字，不論是簡短關鍵字或詳細脈絡都放得下。當資訊有變動時，隨時回到同一個資訊頁面就能編輯、儲存或清除備註。",
+            "由於備註儲存在項目的資訊頁面中，它與疊加文字、馬賽克、模糊或貼圖等圖片編輯完全分開。影像像素完全不會被改動，因此證件掃描檔、檢驗報告與個人照片都能維持原始清晰度，同時保有可供搜尋的詳細資訊。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "用多組關鍵字、日期與媒體類型快速搜尋",
+          "paragraphs": [
+            "寫好備註後，在目前相簿內搜尋時，系統會同時比對檔名、備註、媒體類型關鍵字與日期。備註搜尋支援彈性的部分比對，也支援以空格分隔多組關鍵字，就像用自己真正記得住的自然字詞替照片做標記一樣順手。",
+            "花幾秒鐘記下重點，對各種日常檔案都很有幫助："
+          ],
+          "bullets": [
+            "收據與發票：記下商家、用途與月份，例如「牙科 收據 三月」，報帳時輸入「牙科 三月」就能立刻調出。",
+            "醫療紀錄：寫下醫院、科別或檢查項目名稱，下次回診時就算沒有行動網路也能離線馬上找到檢驗報告與處方箋。",
+            "證件與個人文件：加上文件類型、持有人姓名與到期年份，填寫表單需要時立刻就能找到正確檔案。",
+            "截圖與個人照片：記下確認碼、地址或照片背後的故事，只要輸入兩三個詞，就能從滿滿的相簿中找出目標影像。"
+          ]
+        },
+        {
+          "heading": "移動相簿與加密備份時，備註都會跟著保留",
+          "paragraphs": [
+            "花心思整理的資料能夠長久保留，才真正值得。在「定格私密相簿」裡，當你在日常相簿與私密相簿之間移動項目時，備註會持續跟著對應的照片與影片，在加密備份與還原過程中也會完整保留。你隨時可以重新整理相簿，完全不必重打任何一則備註。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "用自己的話標記照片，需要時隨時找得到",
+          "paragraphs": [
+            "想把照片整理得井井有條，其實不需要複雜的歸檔流程。只要在每個項目的 500 字備註欄寫下習慣使用的關鍵字，就能照自己平常的思路標記照片，日後輸入幾個詞就能縮小目前相簿的範圍。搭配 iPhone 與 iPad 本機加密、離線存取、免註冊與無廣告設計，「定格私密相簿」讓最敏感的檔案兼顧隱私與好找。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "「定格私密相簿」檢視畫面完整顯示一張山湖照片，上方保留原生操作列與日期資訊。",
+        "「定格私密相簿」照片資訊頁面完整顯示該張山湖照片預覽、備註輸入欄、範例備註文字與已儲存狀態。",
+        "「定格私密相簿」目前相簿搜尋頁面，在搜尋欄輸入兩個以空格分隔的英文關鍵字後，結果列表顯示相符的山湖照片縮圖。"
+      ]
+    },
+    "ja": {
+      "title": "iPhoneの写真に検索できるメモを追加する方法",
+      "deck": "プライベートな写真を端末上で暗号化して守りながら、最大500文字の検索できるメモを付けてオフラインですぐに見つける方法を紹介します。",
+      "download": "App Storeでダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Appleの写真アプリでも日常のスナップに短いキャプションを付けられますが、レシートや医療記録、身分証明書、プライベートなスクリーンショットといった機密性の高いファイルは、メインのカメラロールよりもプライバシー性の高い場所に保管したいものです。iPhone・iPad向けのプライベート写真保管アプリ「Freezon」を使えば、取り込んだ写真や動画はすべて端末上で暗号化され、1件ごとに最大500文字の検索できるメモを付けられます。アカウント登録や広告はなく、オフライン環境でも数秒で目的のファイルを見つけられます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "プライベートな写真を隠しつつ、見失わずに管理する",
+          "paragraphs": [
+            "iPhoneで写真にタグを付ける方法を探す人が多いのには、はっきりとした理由があります。ありふれたファイル名と小さなサムネイルだけでは、数週間も経つと中身がほとんど分からなくなってしまうからです。スキャンした書類や保証書のレシート、確認用のスクリーンショットなどは、すぐに見分けがつかなくなります。",
+            "機密性の高い画像をただ隠すだけでは、必要な書類を探すたびに似たようなサムネイルを何十枚もスクロールする手間が残り、問題の半分しか解決できません。Freezonは取り込んだ写真や動画を端末上でローカル暗号化し、暗号化されたファイルをオフラインで閲覧できるため、プライベートなファイルをメインのライブラリから分けつつ、素早く検索できるアーカイブとして活用できます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "画像本体を変えずにメモを追加・編集・消去する",
+          "paragraphs": [
+            "Freezonなら、元の画質や内容を損なうことなく手軽に補足情報を残せます。写真や動画を開いて情報ページに進み、短いフレーズから詳しい経緯まで最大500文字のメモを入力するだけです。内容が変わったときも、同じ情報ページからいつでも編集、保存、消去ができます。",
+            "メモは各アイテムの情報ページに保存されるため、文字入れ、モザイク、ぼかし、スタンプといった画像編集とは完全に切り離されています。画像のピクセルには一切手を加えないので、スキャンした身分証明書や検査結果、個人的な写真も鮮明な元の状態のまま保ちながら、検索に使える詳細情報をあわせて記録しておけます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "複数キーワード・日付・メディア種別で検索する",
+          "paragraphs": [
+            "メモを付けておけば、現在のアルバム内を検索するだけでファイル名、メモ、メディア種別のキーワード、日付をまとめて検索対象にできます。メモ検索は柔軟な部分一致とスペース区切りの複数キーワードに対応しており、自分が実際に思い出しやすい自然な言葉で写真にタグを付けるような感覚で使えます。",
+            "数秒かけて一言メモを残すだけで、さまざまな日常ファイルがぐっと探しやすくなります。"
+          ],
+          "bullets": [
+            "レシートや請求書：店名・用途・月を「歯科 レシート 3月」のようにメモしておけば、精算時に「歯科 3月」と入力するだけですぐに呼び出せます。",
+            "医療記録：病院名や診療科、検査名を記録しておけば、電波が届かないオフライン環境でも、次回の診察時に検査結果や処方箋をすぐ表示できます。",
+            "身分証明書や個人書類：書類の種類、名義人、有効期限の年を書き添えておけば、手続きで必要になった瞬間に該当ファイルを取り出せます。",
+            "スクリーンショットや個人的な写真：確認コードや住所、撮影時のエピソードをメモしておけば、写真の多いアルバムからでも2〜3語で目的の1枚を見つけ出せます。"
+          ]
+        },
+        {
+          "heading": "アルバム移動や暗号化バックアップでもメモがそのまま残る",
+          "paragraphs": [
+            "せっかく整理しても、後で消えてしまっては意味がありません。Freezonでは、写真や動画を日常アルバムとプライベートアルバムの間で移動してもメモは紐づいたまま残り、暗号化バックアップと復元を行ってもそのまま維持されます。メモを一度も打ち直すことなく、いつでもアルバムを整理し直せます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "自分の言葉で写真に目印を付け、必要なときにすぐ見つける",
+          "paragraphs": [
+            "整理整頓のために複雑なルールを作る必要はありません。各アイテムの最大500文字のメモ欄に一貫したキーワードを書いておくだけで、自分の感覚に合った言葉で写真に目印を付け、現在のアルバム内を数語で絞り込めます。iPhone・iPadでのローカル暗号化、オフライン利用、登録不要、広告なしといった特長とあわせて、Freezonは機密性の高いファイルをしっかり守りながら、必要なときにすぐ見つけられる状態を保ちます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "山と湖の写真を表示したFreezonのビューア画面。上部の操作バーと日付情報も表示されています。",
+        "Freezonの写真情報ページ。山と湖の写真プレビュー、メモ入力欄、サンプルメモ、保存完了の状態が表示されています。",
+        "Freezonのアルバム内検索画面。検索欄にスペース区切りの2つのキーワードを入力し、一致した山と湖の写真のサムネイルが結果一覧に表示されています。"
+      ]
+    },
+    "ko": {
+      "title": "아이폰 사진에 검색 가능한 메모 추가하는 방법",
+      "deck": "아이폰과 아이패드에서 민감한 사진을 기기에 암호화해 보관하고, 항목마다 최대 500자의 검색 가능한 메모를 남겨 오프라인에서도 빠르게 찾아보세요.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Apple 사진 앱에서도 일상 스냅사진에 짧은 캡션을 추가할 수 있지만, 영수증, 진료 기록, 신분증, 개인 스크린샷 같은 민감한 파일은 기본 사진 보관함보다 더 사적인 공간에 보관하는 편이 안전합니다. 아이폰과 아이패드용 비공개 사진 보관함인 ‘Freezon’을 사용하면 가져온 모든 사진과 동영상이 기기 내에서 바로 암호화되며, 항목마다 최대 500자의 검색 가능한 메모를 남길 수 있습니다. 회원가입이나 광고 없이 오프라인에서도 몇 초 만에 원하는 파일을 바로 찾을 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "비공개 사진을 안전하게 잠그고 원하는 파일은 빠르게 찾기",
+          "paragraphs": [
+            "아이폰에서 사진에 태그를 붙이는 방법을 찾는 이유는 단순합니다. 몇 주만 지나도 자동 생성된 파일 이름과 작은 썸네일만으로는 어떤 파일인지 거의 알아보기 어렵기 때문입니다. 스캔한 서류든 보증 영수증이든 확인용 스크린샷이든, 비슷한 파일이 쌓이면 금세 구분하기 힘들어집니다.",
+            "민감한 이미지를 숨겨 두기만 하고 필요한 문서 하나를 찾기 위해 비슷한 썸네일을 수십 장씩 넘겨야 한다면 문제가 절반만 해결된 셈입니다. Freezon은 가져온 사진과 동영상을 기기에 로컬로 암호화하고 오프라인에서도 암호화된 파일을 둘러볼 수 있게 해 주므로, 비공개 파일을 기본 보관함에서 분리하면서도 빠르게 검색할 수 있는 아카이브로 활용할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "원본 이미지를 건드리지 않고 메모 추가, 수정, 삭제하기",
+          "paragraphs": [
+            "Freezon에서는 원본을 그대로 유지하면서 손쉽게 설명을 덧붙일 수 있습니다. 아무 사진이나 동영상을 열어 정보 페이지로 이동한 뒤, 짧은 문구부터 자세한 맥락까지 최대 500자 이내로 메모를 작성하면 됩니다. 내용이 바뀌면 언제든 같은 정보 페이지로 돌아와 메모를 수정하거나 저장하고 지울 수 있습니다.",
+            "메모는 항목의 정보 페이지에 별도로 저장되므로 텍스트 덧씌우기, 모자이크, 흐림 효과, 스티커 같은 사진 편집 기능과 완전히 분리됩니다. 이미지 픽셀을 전혀 건드리지 않기 때문에 스캔한 신분증, 검사 결과지, 개인 사진 모두 선명한 원본 상태를 유지하면서 검색 가능한 정보를 함께 보관할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "여러 키워드, 날짜, 미디어 유형으로 한 번에 검색하기",
+          "paragraphs": [
+            "메모를 남겨 두면 현재 앨범에서 검색할 때 파일 이름, 메모, 미디어 유형 키워드, 날짜를 한꺼번에 확인합니다. 메모 검색은 유연한 부분 일치와 공백으로 구분된 여러 키워드 검색을 지원해, 실제로 기억하기 쉬운 자연스러운 단어로 사진에 태그를 붙인 것처럼 찾을 수 있습니다.",
+            "몇 초만 투자해 간단한 맥락을 적어 두면 다양한 일상 파일을 찾을 때 큰 도움이 됩니다."
+          ],
+          "bullets": [
+            "영수증 및 청구서: 가맹점, 용도, 월을 함께 적어 두면(예: “치과 영수증 3월”) 정산이나 청구가 필요할 때 “치과 3월”만 입력해 바로 찾을 수 있습니다.",
+            "진료 기록: 병원명, 진료과, 검사명을 메모해 두면 다음 진료 시 통신이 되지 않는 오프라인 환경에서도 검사 결과와 처방전을 즉시 띄울 수 있습니다.",
+            "신분증 및 개인 서류: 서류 종류, 명의자 이름, 만료 연도를 적어 두면 신청서 작성 중 필요한 파일을 바로 꺼낼 수 있습니다.",
+            "스크린샷 및 개인 사진: 확인 번호, 주소, 촬영 당시의 이야기를 기록해 두면 사진이 많은 앨범에서도 단어 두세 개만으로 정확한 이미지를 찾을 수 있습니다."
+          ]
+        },
+        {
+          "heading": "앨범 이동과 암호화 백업 후에도 그대로 유지되는 메모",
+          "paragraphs": [
+            "시간을 들여 정리한 내용이 그대로 남아 있어야 정리할 보람이 있습니다. Freezon에서는 항목을 일상 앨범과 비공개 앨범 사이에서 이동해도 메모가 사진 및 동영상과 함께 유지되며, 암호화 백업과 복원 과정에서도 손실되지 않습니다. 메모를 다시 입력할 필요 없이 언제든 앨범을 자유롭게 재정리할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "나만의 단어로 사진을 표시하고 필요할 때 바로 꺼내 보기",
+          "paragraphs": [
+            "사진을 체계적으로 관리하기 위해 복잡한 정리 규칙까지 필요하지는 않습니다. 항목마다 제공되는 500자 메모란에 일관된 키워드를 적어 두면 평소 떠올리는 방식 그대로 사진을 표시하고, 현재 앨범에서 단어 몇 개만으로 원하는 항목을 추려낼 수 있습니다. 아이폰과 아이패드에서의 로컬 암호화, 오프라인 접근, 회원가입 없음, 광고 없음까지 갖춘 Freezon으로 가장 민감한 파일을 안전하게 지키면서도 간편하게 찾아보세요."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Freezon 뷰어 화면에 상단 작업 막대와 날짜 정보와 함께 전체 표시된 산과 호수 사진",
+        "Freezon 사진 정보 화면에 표시된 동일한 산과 호수 사진 미리보기, 메모 입력란, 예시 메모 문구 및 저장 완료 상태",
+        "Freezon 현재 앨범 검색 화면의 검색창에 공백으로 구분된 두 개의 영문 키워드를 입력해 일치하는 산과 호수 사진 썸네일이 결과 목록에 표시된 모습"
+      ]
+    },
+    "es-419": {
+      "title": "Cómo agregar notas a tus fotos en iPhone para buscarlas",
+      "deck": "Guarda tus fotos y videos privados cifrados en tu dispositivo y agrégales notas de hasta 500 caracteres para encontrarlos sin conexión en segundos.",
+      "download": "Descargar en el App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Fotos de Apple te permite agregar pies de foto breves a tus fotos cotidianas, pero los archivos confidenciales —como recibos, expedientes médicos, identificaciones y capturas de pantalla privadas— merecen un lugar más reservado que tu carrete principal. Con «Freezon», una bóveda privada de fotos para iPhone y iPad, cada foto y video que importas se cifra directamente en tu dispositivo, y puedes adjuntar a cada elemento una nota de hasta 500 caracteres que luego puedes buscar. No necesitas registrar una cuenta ni ver anuncios, y todo queda listo para encontrarlo sin conexión en segundos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Resguarda tus fotos privadas sin perderles el rastro",
+          "paragraphs": [
+            "Mucha gente busca cómo “etiquetar fotos” en iPhone por una razón sencilla: los nombres de archivo genéricos y las miniaturas diminutas casi no te dicen nada unas semanas después. Ya sea un formulario escaneado, un recibo de garantía o una captura de confirmación, los archivos empiezan a confundirse muy rápido.",
+            "Ocultar imágenes confidenciales resuelve solo la mitad del problema si igual tienes que deslizar entre decenas de miniaturas parecidas cada vez que necesitas un documento. Freezon cifra localmente en tu dispositivo las fotos y los videos que importas y te permite explorar tus archivos cifrados sin conexión, para que mantengas tus archivos privados fuera de tu biblioteca principal mientras conviertes tu bóveda en un archivo rápido y fácil de buscar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Agrega, edita o borra notas sin tocar la imagen",
+          "paragraphs": [
+            "En Freezon, agregar contexto resulta sencillo y mantiene tus archivos originales intactos. Abre cualquier foto o video, ve a su página de información y escribe hasta 500 caracteres, ya sea una frase breve o una descripción detallada. Si los datos cambian, vuelve a la misma página de información para editar, guardar o borrar tu nota en cualquier momento.",
+            "Como las notas se guardan en la página de información del elemento, permanecen completamente separadas de las ediciones sobre la imagen, como texto superpuesto, mosaico, desenfoque o stickers. Los píxeles de la imagen no se alteran, de modo que tus identificaciones escaneadas, resultados de laboratorio y fotos personales se conservan nítidos y originales, mientras llevan junto a ellos detalles listos para buscar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Busca con varias palabras clave, fechas y tipos de contenido",
+          "paragraphs": [
+            "Una vez que agregas tus notas, la búsqueda dentro del álbum actual revisa al mismo tiempo nombres de archivo, notas, palabras clave de tipo de contenido multimedia y fechas. La búsqueda en notas admite coincidencias parciales flexibles y varias palabras clave separadas por espacios, por lo que se siente como etiquetar fotos con palabras naturales que realmente vas a recordar.",
+            "Dedicar unos segundos a escribir contexto rinde frutos en todo tipo de archivos cotidianos:"
+          ],
+          "bullets": [
+            "Recibos y facturas: anota el comercio, el concepto y el mes —por ejemplo, “recibo dental marzo”— y luego escribe “dental marzo” para encontrarlo de inmediato cuando tramites un reembolso.",
+            "Expedientes médicos: apunta el hospital, la especialidad o el nombre del estudio para que los resultados de laboratorio y las recetas aparezcan al instante en tu próxima consulta, incluso sin conexión ni señal celular.",
+            "Identificaciones y documentos personales: incluye el tipo de documento, el nombre del titular y el año de vencimiento para abrir el archivo correcto justo cuando un formulario te lo pida.",
+            "Capturas de pantalla y fotos personales: guarda un código de confirmación, una dirección o la historia detrás de la foto para que dos o tres palabras muestren la imagen exacta dentro de un álbum lleno."
+          ]
+        },
+        {
+          "heading": "Tus notas acompañan a tus archivos al moverlos y en respaldos cifrados",
+          "paragraphs": [
+            "Tomarse un momento para organizar solo vale la pena cuando ese trabajo perdura. En Freezon, las notas siguen vinculadas a sus fotos y videos cuando mueves elementos entre tus álbumes Cotidiano y Privado, y se mantienen intactas al hacer respaldos cifrados y restaurarlos. Puedes reorganizar tus álbumes cuando quieras sin tener que volver a escribir ni una sola nota."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Identifica tus fotos con tus propias palabras, listas cuando las necesites",
+          "paragraphs": [
+            "No necesitas una rutina complicada de archivo para mantener todo en orden. Escribir palabras clave consistentes en el campo de notas de 500 caracteres de cada elemento te permite identificar tus fotos tal como las recuerdas de forma natural y reducir los resultados del álbum actual con un par de palabras. Sumado al cifrado local en iPhone y iPad, el acceso sin conexión y una experiencia sin registro ni anuncios, Freezon mantiene tus archivos más confidenciales privados y muy fáciles de encontrar."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Vista completa de una foto de un lago de montaña en el visor de Freezon, con la barra superior de acciones y la fecha visibles.",
+        "Página de información de la foto en Freezon, con la vista previa de la misma foto del lago de montaña, el campo de nota con texto de ejemplo y el estado de guardado.",
+        "Pantalla de búsqueda del álbum actual en Freezon, con dos palabras clave separadas por espacio en el campo de búsqueda y la miniatura coincidente de la misma foto del lago de montaña en la lista de resultados."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como adicionar notas pesquisáveis às fotos no iPhone",
+      "deck": "Adicione notas pesquisáveis de até 500 caracteres a fotos e vídeos privados no iPhone com criptografia local, acesso offline e busca por várias palavras-chave.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "O app Fotos da Apple permite adicionar legendas curtas às fotos do dia a dia, mas arquivos sensíveis — como recibos, registros médicos, documentos de identidade e capturas de tela privadas — merecem um lugar mais privado do que o rolo da câmera principal. Com “Freezon”, um cofre privado de fotos para iPhone e iPad, cada foto e vídeo importado é criptografado diretamente no seu aparelho, e você pode adicionar uma nota pesquisável de até 500 caracteres a cada item. Não é preciso criar conta, não há anúncios e tudo continua pronto para ser encontrado offline em segundos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Guarde fotos privadas com segurança sem perdê-las de vista",
+          "paragraphs": [
+            "Muita gente procura uma forma de colocar tags em fotos no iPhone por um motivo simples: nomes genéricos de arquivo e miniaturas pequenas não dizem quase nada depois de algumas semanas. Seja um formulário digitalizado, um recibo de garantia ou uma captura de tela de confirmação, os arquivos logo começam a parecer todos iguais.",
+            "Apenas esconder imagens sensíveis resolve só metade do problema se você ainda precisa passar por dezenas de miniaturas parecidas sempre que precisa de um documento. O Freezon criptografa suas fotos e vídeos importados localmente no dispositivo e permite navegar pelos arquivos criptografados offline, mantendo os arquivos privados fora da biblioteca principal enquanto transforma seu cofre em um arquivo rápido e pesquisável."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Adicione, edite ou limpe notas sem alterar a imagem",
+          "paragraphs": [
+            "No Freezon, adicionar contexto é simples e mantém seus arquivos originais intactos. Abra qualquer foto ou vídeo, acesse a página de informações do item e escreva até 500 caracteres — seja uma frase rápida ou detalhes mais completos. Sempre que alguma informação mudar, volte à mesma página de informações para editar, salvar ou limpar a nota a qualquer momento.",
+            "Como as notas ficam salvas na página de informações do item, elas permanecem totalmente separadas de edições na imagem, como textos sobrepostos, mosaico, desfoque ou figurinhas. Os pixels da imagem continuam intactos, então documentos digitalizados, laudos de exames e fotos pessoais permanecem nítidos e originais, acompanhados de detalhes pesquisáveis."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Busque por várias palavras-chave, datas e tipos de mídia",
+          "paragraphs": [
+            "Com as notas preenchidas, a busca dentro do álbum atual verifica nomes de arquivo, notas, palavras-chave de tipo de mídia e datas de uma só vez. A busca em notas aceita correspondência parcial flexível e várias palavras-chave separadas por espaço, funcionando como marcar fotos com palavras naturais das quais você realmente vai se lembrar.",
+            "Alguns segundos de contexto fazem diferença em todo tipo de arquivo do dia a dia:"
+          ],
+          "bullets": [
+            "Recibos e notas fiscais: anote o estabelecimento, o motivo e o mês — como “recibo dentista março” — e depois digite “dentista março” para encontrá-lo na hora do reembolso.",
+            "Registros médicos: anote o hospital, a especialidade ou o nome do exame para que resultados e receitas apareçam imediatamente na próxima consulta, mesmo offline e sem sinal de celular.",
+            "Documentos pessoais e de identidade: adicione o tipo de documento, o nome do titular e o ano de validade para localizar o arquivo certo assim que um formulário pedir.",
+            "Capturas de tela e fotos pessoais: registre um código de confirmação, um endereço ou a história por trás da foto para que duas ou três palavras encontrem exatamente a imagem certa em um álbum cheio."
+          ]
+        },
+        {
+          "heading": "As notas acompanham seus arquivos ao mover itens e em backups criptografados",
+          "paragraphs": [
+            "Reservar um momento para organizar só vale a pena quando esse trabalho se mantém. No Freezon, as notas continuam vinculadas às fotos e aos vídeos quando você move itens entre os álbuns Dia a Dia e Privado, e permanecem preservadas durante o backup criptografado e a restauração. Reorganize seus álbuns quando quiser sem precisar digitar nenhuma nota novamente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Marque fotos com suas próprias palavras, prontas quando você precisar",
+          "paragraphs": [
+            "Você não precisa de uma rotina complicada de arquivamento para manter tudo organizado. Escrever palavras-chave consistentes no campo de nota de 500 caracteres de cada item permite marcar fotos do jeito que você naturalmente pensa nelas e filtrar o álbum atual com poucas palavras. Combinado à criptografia local no iPhone e iPad, ao acesso offline, sem cadastro e sem anúncios, o Freezon mantém seus arquivos mais sensíveis privados e fáceis de encontrar."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Foto de um lago cercado por montanhas aberta no visualizador do Freezon, exibindo a barra superior de ações e a data do item.",
+        "Página de informações da foto no Freezon mostrando a prévia da mesma imagem do lago nas montanhas, o campo de nota preenchido com um texto de exemplo e a confirmação de salvamento.",
+        "Tela de busca no álbum atual do Freezon com duas palavras-chave separadas por espaço no campo de pesquisa e a miniatura correspondente da foto do lago nas montanhas nos resultados."
+      ]
+    },
+    "de": {
+      "title": "Durchsuchbare Notizen zu Fotos auf dem iPhone hinzufügen",
+      "deck": "Verschlüssle sensible Fotos lokal auf deinem iPhone und finde sie dank durchsuchbarer Notizen mit bis zu 500 Zeichen jederzeit offline in Sekunden wieder.",
+      "download": "Im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Mit Apple Fotos lassen sich zwar kurze Bildunterschriften für alltägliche Schnappschüsse anlegen, doch sensible Dateien wie Belege, medizinische Unterlagen, Ausweise und private Screenshots gehören an einen geschützteren Ort als die normale Mediathek. Mit „Freezon“, einem privaten Fototresor für iPhone und iPad, wird jedes importierte Foto und Video direkt auf deinem Gerät verschlüsselt, und du kannst jedem Element eine durchsuchbare Notiz mit bis zu 500 Zeichen hinzufügen. Es ist keine Kontoerstellung nötig, es gibt keine Werbung, und alles bleibt offline in Sekunden auffindbar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Private Fotos sicher wegschließen, ohne den Überblick zu verlieren",
+          "paragraphs": [
+            "Viele Menschen suchen nach einer Möglichkeit, Fotos auf dem iPhone mit Stichwörtern zu versehen – aus einem einfachen Grund: Nichtssagende Dateinamen und winzige Vorschaubilder verraten schon nach wenigen Wochen kaum noch etwas über den Inhalt. Ob gescanntes Formular, Garantiebeleg oder Bestätigungs-Screenshot – solche Dateien verschwimmen schnell miteinander.",
+            "Sensible Bilder einfach nur zu verbergen, löst das Problem erst zur Hälfte, wenn du jedes Mal durch Dutzende ähnlich aussehende Vorschaubilder wischen musst, um ein bestimmtes Dokument zu finden. Freezon verschlüsselt deine importierten Fotos und Videos lokal auf deinem Gerät und lässt dich deine verschlüsselten Dateien offline durchsuchen. So hältst du private Inhalte aus deiner Hauptmediathek heraus und machst deinen Tresor gleichzeitig zu einem schnellen, durchsuchbaren Archiv."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Notizen hinzufügen, bearbeiten oder löschen, ohne das Bild zu verändern",
+          "paragraphs": [
+            "In Freezon geht das Ergänzen von Kontext mühelos von der Hand und lässt deine Originale unberührt. Öffne ein beliebiges Foto oder Video, rufe die Informationsseite auf und schreibe bis zu 500 Zeichen – egal ob ein kurzes Stichwort oder ausführliche Angaben. Wenn sich Details ändern, kehrst du einfach auf dieselbe Informationsseite zurück, um die Notiz jederzeit zu bearbeiten, zu speichern oder zu löschen.",
+            "Da Notizen auf der Informationsseite des jeweiligen Elements gespeichert werden, bleiben sie vollständig von Bildbearbeitungen wie Texteinblendungen, Mosaik, Weichzeichner oder Stickern getrennt. Die Bildpixel bleiben unangetastet, sodass gescannte Ausweise, Laborberichte und persönliche Fotos gestochen scharf im Originalzustand bleiben und dennoch durchsuchbare Angaben mit sich führen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mit mehreren Suchbegriffen, Daten und Medientypen suchen",
+          "paragraphs": [
+            "Sobald deine Notizen angelegt sind, prüft die Suche im aktuellen Album gleichzeitig Dateinamen, Notizen, Medientyp-Begriffe und Daten. Die Notizsuche unterstützt flexible Teilworttreffer sowie mehrere durch Leerzeichen getrennte Suchbegriffe und fühlt sich dadurch ganz ähnlich an wie das Verschlagworten von Fotos mit eigenen Wörtern, an die du dich wirklich erinnerst.",
+            "Ein paar Sekunden für eine kurze Notiz zahlen sich bei allerlei Alltagsdateien aus:"
+          ],
+          "bullets": [
+            "Belege und Rechnungen: Notiere Händler, Zweck und Monat – etwa „Zahnarzt Beleg März“ – und tippe später einfach „Zahnarzt März“ ein, um den Nachweis für die Erstattung sofort parat zu haben.",
+            "Medizinische Unterlagen: Halte Klinik, Fachabteilung oder den Namen der Untersuchung fest, damit Laborwerte und Rezepte beim nächsten Termin sofort erscheinen – auch offline ohne Mobilfunkempfang.",
+            "Ausweise und persönliche Dokumente: Ergänze Dokumenttyp, Namen der Inhaberin oder des Inhabers und das Ablaufjahr, damit du die passende Datei sofort findest, sobald ein Formular danach verlangt.",
+            "Screenshots und persönliche Fotos: Speichere einen Bestätigungscode, eine Adresse oder die Geschichte hinter der Aufnahme, sodass zwei oder drei Wörter genau das richtige Bild aus einem vollen Album hervorholen."
+          ]
+        },
+        {
+          "heading": "Notizen bleiben beim Verschieben und in verschlüsselten Backups erhalten",
+          "paragraphs": [
+            "Sich einen Moment zum Sortieren zu nehmen, lohnt sich erst dann, wenn diese Arbeit Bestand hat. In Freezon bleiben Notizen fest mit ihren Fotos und Videos verknüpft, wenn du Elemente zwischen deinem Alltags- und deinem Privatalbum verschiebst, und sie bleiben auch bei verschlüsselter Sicherung und Wiederherstellung vollständig erhalten. So kannst du deine Alben jederzeit neu ordnen, ohne je eine einzige Notiz erneut eintippen zu müssen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fotos in eigenen Worten kennzeichnen – jederzeit griffbereit",
+          "paragraphs": [
+            "Für Ordnung brauchst du kein kompliziertes Ablagesystem. Wenn du im 500-Zeichen-Notizfeld jedes Elements einheitliche Stichwörter notierst, kannst du Fotos genau so kennzeichnen, wie du ganz natürlich über sie nachdenkst, und das aktuelle Album anschließend mit wenigen Wörtern eingrenzen. In Verbindung mit lokaler Verschlüsselung auf iPhone und iPad, Offline-Zugriff, ganz ohne Anmeldung und ohne Werbung hält Freezon deine sensibelsten Dateien sowohl privat als auch mühelos auffindbar."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Ein Bergsee-Foto in der Vollbildansicht von Freezon mit der oberen Aktionsleiste und der Datumsangabe.",
+        "Die Informationsseite in Freezon mit der Vorschau desselben Bergsee-Fotos, dem Notizfeld, einer Beispielnotiz und dem gespeicherten Zustand.",
+        "Die Suche im aktuellen Album von Freezon mit zwei durch Leerzeichen getrennten Suchbegriffen im Suchfeld und dem passenden Vorschaubild des Bergsee-Fotos in der Ergebnisliste."
+      ]
+    },
+    "fr": {
+      "title": "Comment ajouter des notes à vos photos sur iPhone pour les retrouver facilement",
+      "deck": "Ajoutez jusqu’à 500 caractères de notes privées à vos photos et vidéos chiffrées sur iPhone, puis retrouvez-les hors ligne par mots-clés, date ou type de média.",
+      "download": "Télécharger dans l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Photos d’Apple permet d’ajouter de courtes légendes aux clichés du quotidien, mais les fichiers sensibles — reçus, documents médicaux, pièces d’identité et captures d’écran privées — ont davantage leur place dans un espace plus confidentiel que votre photothèque principale. Avec « Freezon », un coffre-fort photo privé pour iPhone et iPad, chaque photo et vidéo importée est chiffrée directement sur votre appareil, et vous pouvez associer à chaque élément une note consultable par recherche allant jusqu’à 500 caractères. Aucun compte n’est à créer, aucune publicité ne s’affiche, et tout reste prêt à être retrouvé hors ligne en quelques secondes."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mettre vos photos privées à l’abri sans en perdre la trace",
+          "paragraphs": [
+            "On cherche souvent un moyen d’étiqueter ses photos sur iPhone pour une raison simple : quelques semaines plus tard, des noms de fichiers génériques et de minuscules vignettes ne disent presque plus rien. Qu’il s’agisse d’un formulaire numérisé, d’un reçu de garantie ou d’une capture d’écran de confirmation, tous ces fichiers finissent vite par se ressembler.",
+            "Se contenter de masquer des images sensibles ne résout que la moitié du problème s’il faut encore faire défiler des dizaines de vignettes semblables chaque fois que vous cherchez un document précis. Freezon chiffre localement vos photos et vidéos importées sur votre appareil et vous permet de parcourir vos fichiers chiffrés hors ligne : vous gardez ainsi vos éléments privés à l’écart de votre photothèque principale tout en transformant votre coffre-fort en archive rapide et facile à explorer."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ajouter, modifier ou effacer des notes sans toucher à l’image",
+          "paragraphs": [
+            "Dans Freezon, ajouter du contexte se fait sans effort tout en préservant l’intégrité de vos originaux. Ouvrez n’importe quelle photo ou vidéo, accédez à sa page d’informations et rédigez jusqu’à 500 caractères, qu’il s’agisse d’une courte mention ou d’explications détaillées. Lorsque les informations changent, revenez à tout moment sur cette même page d’informations pour modifier, enregistrer ou effacer votre note.",
+            "Comme les notes sont enregistrées sur la page d’informations de l’élément, elles restent totalement distinctes des retouches d’image telles que le texte superposé, la mosaïque, le flou ou les autocollants. Les pixels de votre photo restent intacts : vos pièces d’identité numérisées, résultats d’analyses et photos personnelles conservent toute leur netteté d’origine tout en embarquant des détails utiles pour la recherche."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Rechercher par mots-clés multiples, dates et types de médias",
+          "paragraphs": [
+            "Une fois vos notes en place, la recherche dans l’album actif parcourt simultanément les noms de fichiers, les notes, les mots-clés liés au type de média et les dates. La recherche dans les notes prend en charge la correspondance partielle flexible ainsi que plusieurs mots-clés séparés par des espaces, ce qui offre la même souplesse que des étiquettes composées de mots naturels dont vous vous souviendrez vraiment.",
+            "Quelques secondes consacrées à noter le contexte font gagner un temps précieux pour toutes sortes de fichiers du quotidien :"
+          ],
+          "bullets": [
+            "Reçus et factures : notez le commerçant, l’objet et le mois — par exemple « reçu dentiste mars » — puis saisissez « dentiste mars » pour retrouver immédiatement le justificatif au moment du remboursement.",
+            "Documents médicaux : indiquez l’hôpital, le service ou le nom de l’examen afin que vos résultats d’analyses et ordonnances apparaissent aussitôt lors de votre prochain rendez-vous, même hors ligne sans réseau mobile.",
+            "Pièces d’identité et documents personnels : précisez le type de document, le nom du titulaire et l’année d’expiration pour récupérer le bon fichier dès qu’un formulaire vous le demande.",
+            "Captures d’écran et photos personnelles : enregistrez un code de confirmation, une adresse ou le contexte du cliché afin que deux ou trois mots suffisent à faire ressortir la bonne image dans un album bien rempli."
+          ]
+        },
+        {
+          "heading": "Vos notes suivent vos fichiers lors des déplacements et sauvegardes chiffrées",
+          "paragraphs": [
+            "Prendre le temps de s’organiser n’a vraiment de sens que si ce travail dure. Dans Freezon, les notes restent liées à leurs photos et vidéos lorsque vous déplacez des éléments entre vos albums Quotidien et Privé, et elles demeurent intactes lors des sauvegardes chiffrées et des restaurations. Vous pouvez réorganiser vos albums à tout moment sans jamais devoir ressaisir une seule note."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Annoter vos photos avec vos propres mots, disponibles à tout moment",
+          "paragraphs": [
+            "Nul besoin d’une méthode de classement complexe pour rester organisé. En saisissant des mots-clés cohérents dans le champ de note de 500 caractères de chaque élément, vous marquez vos photos selon votre propre logique, puis vous filtrez l’album actif en deux ou trois mots. Associé au chiffrement local sur iPhone et iPad, à l’accès hors ligne, à l’absence d’inscription et à l’absence de publicité, Freezon garde vos fichiers les plus sensibles à la fois confidentiels et simples à retrouver."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Une photo de lac de montagne affichée dans la visionneuse de Freezon, avec la barre d’actions supérieure et la date.",
+        "La page d’informations d’une photo dans Freezon montrant l’aperçu du même lac de montagne, le champ de note rempli d’un exemple et l’état enregistré.",
+        "La page de recherche de l’album actif dans Freezon, avec deux mots-clés séparés par un espace dans la barre de recherche et la vignette correspondante de la photo de lac de montagne dans les résultats."
+      ]
+    },
+    "it": {
+      "title": "Come aggiungere note ricercabili alle foto su iPhone",
+      "deck": "Crittografa foto e video privati direttamente sul dispositivo e aggiungi note ricercabili fino a 500 caratteri per ritrovare subito qualsiasi file, anche offline.",
+      "download": "Scarica su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Foto di Apple consente di aggiungere brevi didascalie agli scatti di tutti i giorni, ma i file sensibili come ricevute, referti medici, documenti d'identità e screenshot privati meritano uno spazio più riservato rispetto al rullino principale. Con «Freezon», un archivio fotografico privato per iPhone e iPad, ogni foto e video importato viene crittografato direttamente sul dispositivo ed è possibile associare a ciascun elemento una nota ricercabile fino a 500 caratteri. Non serve registrare alcun account, non ci sono annunci pubblicitari e tutto resta pronto da ritrovare offline in pochi secondi."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Metti al sicuro le foto private senza perderne traccia",
+          "paragraphs": [
+            "Molte persone cercano un modo per aggiungere tag alle foto su iPhone per un motivo semplice: dopo qualche settimana, nomi di file generici e miniature minuscole non dicono quasi nulla. Che si tratti di un modulo scansionato, di uno scontrino per la garanzia o di uno screenshot di conferma, i file finiscono presto per sembrare tutti uguali.",
+            "Limitarsi a nascondere le immagini sensibili risolve il problema solo a metà, se poi devi comunque scorrere decine di miniature identiche ogni volta che ti serve un documento. Freezon crittografa localmente sul dispositivo foto e video importati e ti permette di consultare i file crittografati offline, così puoi tenere i file privati fuori dalla libreria principale trasformando il tuo archivio in uno spazio rapido e facile da cercare."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Aggiungi, modifica o cancella le note senza toccare l'immagine",
+          "paragraphs": [
+            "In Freezon aggiungere contesto è immediato e lascia intatti gli originali. Apri qualsiasi foto o video, vai alla pagina delle informazioni e scrivi fino a 500 caratteri, che sia una breve frase o una descrizione dettagliata. Quando i dettagli cambiano, torna nella stessa pagina delle informazioni per modificare, salvare o cancellare la nota in qualsiasi momento.",
+            "Poiché le note vengono salvate nella pagina delle informazioni dell'elemento, restano completamente separate dalle modifiche all'immagine come sovrapposizioni di testo, mosaico, sfocatura o adesivi. I pixel dell'immagine non vengono mai alterati, così documenti scansionati, referti di laboratorio e foto personali rimangono nitidi e originali, accompagnati da dettagli ricercabili."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cerca con più parole chiave, date e tipi di media",
+          "paragraphs": [
+            "Una volta aggiunte le note, la ricerca nell'album corrente controlla contemporaneamente nomi di file, note, parole chiave relative al tipo di media e date. La ricerca nelle note supporta corrispondenze parziali flessibili e più parole chiave separate da spazi, offrendo la stessa comodità di etichettare le foto con parole naturali che ricorderai davvero.",
+            "Bastano pochi secondi per aggiungere contesto e semplificare la gestione dei file di ogni giorno:"
+          ],
+          "bullets": [
+            "Ricevute e fatture: annota il fornitore, lo scopo e il mese, ad esempio «ricevuta dentista marzo», poi digita «dentista marzo» per ritrovarla subito al momento del rimborso.",
+            "Referti medici: indica l'ospedale, il reparto o il nome dell'esame, così risultati di laboratorio e ricette compaiono subito alla visita successiva, anche offline senza copertura cellulare.",
+            "Documenti d'identità e personali: aggiungi tipo di documento, nome dell'intestatario e anno di scadenza per recuperare il file giusto appena un modulo lo richiede.",
+            "Screenshot e foto personali: salva un codice di conferma, un indirizzo o la storia legata allo scatto, in modo che due o tre parole facciano emergere l'immagine esatta anche in un album affollato."
+          ]
+        },
+        {
+          "heading": "Le note seguono i tuoi file negli spostamenti e nei backup crittografati",
+          "paragraphs": [
+            "Dedicare un momento all'organizzazione ha senso solo se il lavoro dura nel tempo. In Freezon le note restano collegate alle rispettive foto e ai video quando sposti gli elementi tra gli album Quotidiano e Privato, e rimangono intatte durante backup e ripristino crittografati. Puoi riorganizzare gli album quando vuoi senza dover mai riscrivere una sola nota."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Contrassegna le foto con parole tue, pronte quando ti servono",
+          "paragraphs": [
+            "Non serve una routine di archiviazione complicata per restare organizzati. Scrivere parole chiave coerenti nel campo note da 500 caratteri di ogni elemento ti permette di contrassegnare le foto nel modo in cui le pensi naturalmente, per poi filtrare l'album corrente con un paio di parole. Grazie alla crittografia locale su iPhone e iPad, all'accesso offline, all'assenza di registrazione e di pubblicità, Freezon mantiene i tuoi file più sensibili sia privati sia semplicissimi da trovare."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Foto di un lago di montagna aperta nel visualizzatore di Freezon su iPhone, con la barra delle azioni superiore e la data visibili.",
+        "Pagina delle informazioni della foto in Freezon con l'anteprima della stessa foto del lago di montagna, il campo per le note con un testo di esempio e lo stato di salvataggio completato.",
+        "Schermata di ricerca dell'album corrente in Freezon con due parole chiave separate da uno spazio nel campo di ricerca e la miniatura corrispondente della foto del lago di montagna nei risultati."
+      ]
+    }
+  },
+  "screenLocale": "en",
+  "screenSections": [
+    1,
+    2,
+    3
+  ]
+}
