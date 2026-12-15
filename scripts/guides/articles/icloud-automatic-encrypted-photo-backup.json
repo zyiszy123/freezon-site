@@ -74,8 +74,7 @@
         "Restore from iCloud lists completed backups by device name and date.",
         "Freezon downloads and verifies the selected backup before saving it on your device."
       ],
-      "deck": "Keep encrypted backups in your own iCloud and restore your private photos and videos when you switch devices.",
-      "releaseNotice": "Automatic encrypted iCloud backup is currently in testing, with a planned release in late December. Availability is subject to the version published on the App Store."
+      "deck": "Keep encrypted backups in your own iCloud and restore your private photos and videos when you switch devices."
     },
     "zh-Hans": {
       "title": "私密照片自动加密备份到 iCloud，换 iPhone 直接恢复",
@@ -140,8 +139,7 @@
         "Restore from iCloud lists completed backups by device name and date.",
         "Freezon downloads and verifies the selected backup before saving it on your device."
       ],
-      "deck": "把加密备份放进自己的 iCloud，换机时从应用内恢复私密照片和视频。",
-      "releaseNotice": "iCloud 自动加密备份目前正在测试，计划于 12 月下旬推出，具体以 App Store 上架版本为准。"
+      "deck": "把加密备份放进自己的 iCloud，换机时从应用内恢复私密照片和视频。"
     },
     "zh-Hant": {
       "title": "私密照片自動加密備份至 iCloud",
@@ -204,8 +202,7 @@
         "「從 iCloud 回復」會依裝置名稱與日期列出已完成的備份。",
         "「定格私密相簿」會在將選取的備份儲存至你的裝置前先進行下載與驗證。"
       ],
-      "deck": "把加密備份放進自己的 iCloud，換機時直接從 App 內回復私密照片和影片。",
-      "releaseNotice": "iCloud 自動加密備份目前正在測試，預計於 12 月下旬推出，實際情況以 App Store 上架版本為準。"
+      "deck": "把加密備份放進自己的 iCloud，換機時直接從 App 內回復私密照片和影片。"
     },
     "ja": {
       "title": "プライベート写真をiCloudへ自動で暗号化バックアップ",
@@ -268,8 +265,7 @@
         "「iCloudから復元」では、完了済みのバックアップが端末名と日時ごとに一覧表示されます。",
         "Freezonは選択したバックアップをダウンロードして検証してから、端末に保存します。"
       ],
-      "deck": "暗号化したバックアップを自分のiCloudに保存し、機種変更時も写真や動画をアプリから復元できます。",
-      "releaseNotice": "iCloudの自動暗号化バックアップは現在テスト中で、12月下旬の提供を予定しています。実際の提供時期はApp Storeで公開されるバージョンによって異なります。"
+      "deck": "暗号化したバックアップを自分のiCloudに保存し、機種変更時も写真や動画をアプリから復元できます。"
     },
     "ko": {
       "title": "프라이빗 사진을 위한 iCloud 자동 암호화 백업",
@@ -332,8 +328,7 @@
         "'iCloud에서 복원' 화면에 기기 이름과 날짜별로 정리된 완료된 백업 목록.",
         "Freezon이 선택한 백업을 다운로드하고 검증한 뒤 기기에 저장하는 모습."
       ],
-      "deck": "암호화된 백업을 내 iCloud에 보관하고, 기기를 바꿔도 앱에서 비공개 사진과 동영상을 복원하세요.",
-      "releaseNotice": "iCloud 자동 암호화 백업 기능은 현재 테스트 중이며 12월 하순 출시를 예정하고 있습니다. 실제 제공 여부는 App Store에 게시된 버전을 기준으로 합니다."
+      "deck": "암호화된 백업을 내 iCloud에 보관하고, 기기를 바꿔도 앱에서 비공개 사진과 동영상을 복원하세요."
     },
     "es-419": {
       "title": "Respaldo automático y cifrado en iCloud para tus fotos privadas",
@@ -396,8 +391,7 @@
         "Restaurar desde iCloud muestra los respaldos completados por nombre de dispositivo y fecha.",
         "Freezon descarga y verifica el respaldo seleccionado antes de guardarlo en tu dispositivo."
       ],
-      "deck": "Guarda una copia cifrada en tu propio iCloud y recupera tus fotos y videos privados al cambiar de dispositivo.",
-      "releaseNotice": "El respaldo automático y cifrado en iCloud está en fase de pruebas y tiene previsto llegar a finales de diciembre. La disponibilidad dependerá de la versión publicada en el App Store."
+      "deck": "Guarda una copia cifrada en tu propio iCloud y recupera tus fotos y videos privados al cambiar de dispositivo."
     },
     "pt-BR": {
       "title": "Backup automático e criptografado no iCloud para suas fotos privadas",
@@ -460,8 +454,7 @@
         "Restaurar do iCloud lista os backups concluídos por nome do dispositivo e data.",
         "O Freezon baixa e verifica o backup selecionado antes de salvá-lo no seu dispositivo."
       ],
-      "deck": "Mantenha um backup criptografado no seu próprio iCloud e restaure fotos e vídeos privados ao trocar de aparelho.",
-      "releaseNotice": "O backup automático e criptografado no iCloud está em fase de testes, com lançamento previsto para o final de dezembro. A disponibilidade depende da versão publicada na App Store."
+      "deck": "Mantenha um backup criptografado no seu próprio iCloud e restaure fotos e vídeos privados ao trocar de aparelho."
     },
     "de": {
       "title": "Automatisches verschlüsseltes iCloud-Backup für deine privaten Fotos",
@@ -524,8 +517,7 @@
         "„Aus iCloud wiederherstellen“ listet abgeschlossene Backups nach Gerätename und Datum auf.",
         "Freezon lädt das ausgewählte Backup herunter und prüft es, bevor es auf deinem Gerät gespeichert wird."
       ],
-      "deck": "Sichere deine privaten Fotos verschlüsselt im eigenen iCloud-Speicher und stelle sie beim Gerätewechsel direkt in der App wieder her.",
-      "releaseNotice": "Das automatische verschlüsselte iCloud-Backup wird derzeit getestet und soll Ende Dezember erscheinen. Entscheidend ist die im App Store veröffentlichte Version."
+      "deck": "Sichere deine privaten Fotos verschlüsselt im eigenen iCloud-Speicher und stelle sie beim Gerätewechsel direkt in der App wieder her."
     },
     "fr": {
       "title": "Sauvegarde iCloud automatique et chiffrée pour vos photos privées",
@@ -588,8 +580,7 @@
         "Restaurer depuis iCloud liste les sauvegardes terminées par nom d’appareil et par date.",
         "Freezon télécharge et vérifie la sauvegarde sélectionnée avant de l’enregistrer sur votre appareil."
       ],
-      "deck": "Conservez une sauvegarde chiffrée dans votre iCloud et restaurez vos photos privées lors d’un changement d’appareil.",
-      "releaseNotice": "La sauvegarde iCloud automatique et chiffrée est en cours de test. Sa sortie est prévue pour la fin du mois de décembre, selon la version publiée sur l’App Store."
+      "deck": "Conservez une sauvegarde chiffrée dans votre iCloud et restaurez vos photos privées lors d’un changement d’appareil."
     },
     "it": {
       "title": "Backup automatico e crittografato su iCloud per le tue foto private",
@@ -652,8 +643,7 @@
         "Ripristina da iCloud elenca i backup completati per nome del dispositivo e data.",
         "Freezon scarica e verifica il backup selezionato prima di salvarlo sul tuo dispositivo."
       ],
-      "deck": "Conserva un backup crittografato nel tuo iCloud e ripristina le foto private quando cambi dispositivo.",
-      "releaseNotice": "Il backup automatico e crittografato su iCloud è in fase di test. L’uscita è prevista per la fine di dicembre; fa fede la versione pubblicata su App Store."
+      "deck": "Conserva un backup crittografato nel tuo iCloud e ripristina le foto private quando cambi dispositivo."
     }
   }
 }
