@@ -223,7 +223,7 @@ function localizedArticle(lang, data) {
     <section><h2>${html(situation1)}</h2>${p(sharing1)}${p(sharing2)}
       <p><a href="https://support.apple.com/${appleSupport[lang]}/104987">${html(appleSource)}</a></p>
     </section>
-    <section><h2>${html(situation2)}</h2>${p(vault)}<ul><li>${html(daily)}</li><li>${html(privateAlbum)}</li></ul>
+    <section><h2>${html(situation2)}</h2>${guideParagraph(vault)}<ul><li>${html(daily)}</li><li>${html(privateAlbum)}</li></ul>
       ${vaultOnlyLanguages.includes(lang) ? `${screenshotNote(lang)}\n      ` : ''}${figure(lang, 'unlock', unlockCaption)}
     </section>
     <section><h2>${html(originals)}</h2><p><strong>${html(originalLead)}</strong></p>${p(originalCopy)}</section>
