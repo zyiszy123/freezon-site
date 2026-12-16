@@ -1,7 +1,7 @@
 (() => {
   const gallery = document.querySelector('[data-vault-gallery]');
   if (!gallery) return;
-  const names = ["01_dual_vault", "02_pure_experience", "03_lossless_media", "04_photo_editing", "05_cross_vault_migration", "06_safe_cleanup", "07_encrypted_backup"];
+  const names = ["01_dual_vault", "02_pure_experience", "03_lossless_media", "04_icloud_backup", "05_photo_editing", "06_cross_vault_migration", "07_safe_cleanup", "08_encrypted_backup"];
   const copy = {
   "de": {
     "device": "Gerät",
@@ -15,6 +15,7 @@
       "Zwei getrennte Alben",
       "Keine Werbeunterbrechungen",
       "Fotos und Videos in Originalqualität",
+      "Verschlüsseltes iCloud-Backup",
       "Fotobearbeitung nach deinem Geschmack",
       "Fotos zwischen Alben verschieben",
       "Originale in Fotos verwalten",
@@ -24,6 +25,7 @@
       "Zwei Alben",
       "Ohne Werbung",
       "Originalqualität",
+      "iCloud-Backup",
       "Fotos bearbeiten",
       "Fotos verschieben",
       "Originale verwalten",
@@ -33,6 +35,7 @@
       "Alltagsalbum und privates Album haben eigene Passwörter, Schlüssel und Wiederherstellungscodes. Fotos und Videos werden auf deinem Gerät verschlüsselt.",
       "Ohne Konto, Werbung oder Tracking. Sieh dir deine Fotos an und organisiere sie, ohne dass Werbung dazwischenkommt.",
       "Für Fotos, Videos, Live Photos und GIFs. Freezon bewahrt die Originaldateien aus Fotos auf, ohne sie erneut zu komprimieren.",
+      "Mit Freezon Pro speicherst du ein verschlüsseltes Backup in deinem persönlichen iCloud-Speicher. Stelle dein Album auf einem neuen Gerät mit dem zugehörigen Wiederherstellungscode wieder her.",
       "Schneide Fotos zu, drehe sie, probiere Filter aus oder füge Text und Sticker hinzu. Verpixele Bildbereiche oder decke sie mit einer einfarbigen Fläche ab. Änderungen kannst du rückgängig machen und wiederholen. Speichere danach eine Kopie, ersetze das Foto oder teile es.",
       "Verschiebe ausgewählte Fotos und Videos ins Alltagsalbum oder ins private Album. Bestätige die Auswahl und das Ziel mit beiden Album-Passwörtern. Deine Inhalte bleiben verschlüsselt.",
       "Behalte die Originale in Fotos oder entferne sie später. Freezon prüft die gespeicherten Kopien, bevor du das Löschen bestätigst. Entfernte Originale findest du zunächst unter Zuletzt gelöscht.",
@@ -55,6 +58,7 @@
       "Deux albums séparés",
       "Sans interruption publicitaire",
       "Gardez vos photos en qualité d’origine",
+      "Sauvegarde chiffrée sur iCloud",
       "Retouchez vos photos à votre goût",
       "Déplacez vos photos entre les albums",
       "Gérez les originaux dans Photos",
@@ -64,6 +68,7 @@
       "Deux albums",
       "Sans publicité",
       "Qualité d’origine",
+      "Sauvegarde iCloud",
       "Retouche photo",
       "Déplacer",
       "Gérer les originaux",
@@ -73,6 +78,7 @@
       "L’album quotidien et l’album privé possèdent chacun leur mot de passe, leurs clés et leur code de récupération. Les photos et vidéos sont chiffrées sur votre appareil.",
       "Sans compte, sans publicité et sans suivi de votre utilisation. Regardez et organisez vos photos sans être interrompu par une publicité.",
       "Photos, vidéos, Live Photos et GIF sont pris en charge. Freezon conserve les fichiers d’origine de Photos sans les compresser à nouveau.",
+      "Avec Freezon Pro, gardez une sauvegarde chiffrée dans votre espace iCloud personnel. Sur un nouvel appareil, restaurez votre album avec le code de récupération correspondant.",
       "Recadrez, faites pivoter, essayez un filtre ou ajoutez du texte et des autocollants. Masquez une partie de l’image avec un effet mosaïque ou un aplat de couleur. Annulez et rétablissez vos modifications au fil de la retouche. Puis enregistrez une copie, remplacez la photo ou partagez-la.",
       "Déplacez les photos et vidéos choisies vers l’album quotidien ou privé. Confirmez votre sélection et la destination avec les deux mots de passe. Vos fichiers restent chiffrés.",
       "Gardez les originaux dans Photos ou supprimez-les plus tard. Freezon vérifie les copies enregistrées avant de vous demander confirmation. Les originaux supprimés se retrouvent d’abord dans Suppressions récentes.",
@@ -95,6 +101,7 @@
       "Due album separati",
       "Nessuna interruzione pubblicitaria",
       "Conserva i contenuti originali",
+      "Backup crittografato su iCloud",
       "Modifica le foto come piacciono a te",
       "Sposta le foto tra gli album",
       "Gestisci gli originali in Foto",
@@ -104,6 +111,7 @@
       "Due album",
       "Senza pubblicità",
       "Qualità originale",
+      "Backup iCloud",
       "Modifica foto",
       "Sposta foto",
       "Gestisci originali",
@@ -113,6 +121,7 @@
       "L’album quotidiano e l’album privato hanno password, chiavi e codici di recupero indipendenti. Foto e video sono crittografati sul dispositivo.",
       "Nessun account, nessuna pubblicità e nessun tracciamento del tuo utilizzo. Guarda e organizza le tue foto senza interruzioni pubblicitarie.",
       "Supporta foto, video, Live Photos e GIF. Freezon conserva i file originali di Foto senza comprimerli di nuovo.",
+      "Con Freezon Pro, conserva un backup crittografato nel tuo spazio iCloud personale. Ripristina l’album su un nuovo dispositivo con il relativo codice di recupero.",
       "Ritaglia, ruota, prova un filtro o aggiungi testo e adesivi. Usa il mosaico o una copertura a tinta unita per nascondere una parte dell’immagine. Puoi annullare e ripetere le modifiche. Al termine, salva una copia, sostituisci la foto o condividila.",
       "Sposta le foto e i video selezionati nell’album quotidiano o privato. Conferma la selezione e la destinazione con le password dei due album. I tuoi file restano crittografati.",
       "Conserva gli originali in Foto o rimuovili in seguito. Freezon controlla le copie salvate prima di chiederti conferma. Gli originali eliminati passano prima in Eliminati di recente.",
@@ -135,6 +144,7 @@
       "서로 독립된 두 앨범",
       "광고 없이 사진에 집중",
       "원본 미디어 그대로",
+      "iCloud 암호화 백업",
       "사진 편집, 원하는 모습으로",
       "앨범 사이에서 이동",
       "삭제 전에 원본 확인",
@@ -144,6 +154,7 @@
       "두 앨범",
       "광고 없음",
       "원본 화질",
+      "iCloud 백업",
       "사진 편집",
       "앨범 간 이동",
       "원본 정리",
@@ -153,6 +164,7 @@
       "일상 앨범과 비공개 앨범은 각각 별도의 비밀번호, 암호화 키, 복구 코드를 사용합니다. 사진과 비디오는 기기 안에서 암호화해 보관합니다.",
       "계정을 만들지 않아도 됩니다. 시작 화면 광고, 팝업 광고, 분석 및 추적 SDK 없이 사진을 보고 정리하세요.",
       "사진, 비디오, Live Photo, GIF를 지원합니다. 사진 앱이 제공하는 원본 리소스를 의도적으로 압축하거나 바꾸지 않고 저장합니다.",
+      "Freezon Pro로 개인 iCloud 저장 공간에 암호화된 백업을 보관하세요. 기기를 바꾼 뒤 해당 복구 코드로 앨범을 복원할 수 있습니다.",
       "사진을 자르고 회전하거나 필터, 텍스트, 스티커를 더해 보세요. 가리고 싶은 부분에는 모자이크나 단색 덮개를 사용할 수 있습니다. 실행 취소와 다시 실행을 지원합니다. 편집을 마치면 사본 저장, 사진 대체 또는 공유를 선택하세요.",
       "선택한 항목을 일상 앨범이나 비공개 앨범으로 옮길 수 있습니다. 이동할 항목과 앨범을 확인하고 두 비밀번호를 검증한 뒤, 이동한 앨범의 키로 보호합니다.",
       "사진 앱의 원본을 그대로 두거나 나중에 정리할 수 있습니다. 삭제를 요청하기 전에 앱 내 사본, 백업 상태, 선택 항목을 다시 확인하고 동의를 받습니다. 삭제한 원본은 보통 최근 삭제된 항목으로 이동합니다.",
@@ -175,6 +187,7 @@
       "Dos álbumes independientes",
       "Tus fotos, sin anuncios",
       "Conserva los archivos originales",
+      "Respaldo cifrado en iCloud",
       "Edita tus fotos a tu gusto",
       "Mueve entre álbumes",
       "Revisa antes de borrar",
@@ -184,6 +197,7 @@
       "Dos álbumes",
       "Sin anuncios",
       "Calidad original",
+      "Respaldo en iCloud",
       "Editar fotos",
       "Mover fotos",
       "Revisar originales",
@@ -193,6 +207,7 @@
       "El Álbum diario y el Álbum privado tienen contraseñas, claves y códigos de recuperación separados. Tus fotos y videos se guardan cifrados en el dispositivo.",
       "No necesitas una cuenta. Sin anuncios al abrir la app, ventanas publicitarias ni SDK de análisis o seguimiento. Mira y organiza tus fotos sin interrupciones.",
       "Admite fotos, videos, Live Photos y GIFs. Guarda los recursos originales de Fotos sin comprimirlos ni sustituirlos de forma intencional.",
+      "Con Freezon Pro, guarda un respaldo cifrado en tu espacio personal de iCloud. Restaura el álbum en un dispositivo nuevo con su código de recuperación.",
       "Recorta, gira, prueba un filtro o agrega texto y stickers. Usa un efecto de mosaico o una cobertura de color sólido para ocultar parte de la imagen. Deshaz y rehace mientras editas. Al terminar, guarda una copia, reemplaza la foto o compártela.",
       "Mueve los elementos seleccionados al Álbum diario o al Álbum privado. Freezon confirma el destino y los elementos, verifica ambas contraseñas y protege los archivos con las claves del álbum de destino.",
       "Puedes conservar los originales en Fotos o revisarlos más adelante. Antes de pedir que se borren, Freezon comprueba la copia de la app, el estado del respaldo y los elementos seleccionados, y te pide confirmación. Los originales borrados normalmente pasan a Eliminado recientemente.",
@@ -215,6 +230,7 @@
       "Dois álbuns independentes",
       "Suas fotos, sem anúncios",
       "Mídia original preservada",
+      "Backup criptografado no iCloud",
       "Edite suas fotos do seu jeito",
       "Mova entre álbuns",
       "Confira antes de apagar",
@@ -224,6 +240,7 @@
       "Dois álbuns",
       "Sem anúncios",
       "Qualidade original",
+      "Backup no iCloud",
       "Editar fotos",
       "Mover fotos",
       "Revisar originais",
@@ -233,6 +250,7 @@
       "O Álbum do dia a dia e o Álbum privado usam senhas, chaves e códigos de recuperação separados. As fotos e os vídeos ficam criptografados no dispositivo.",
       "Não é preciso criar uma conta. Sem anúncios na abertura, pop-ups de publicidade ou SDKs de análise e rastreamento. Veja e organize suas fotos sem interrupções.",
       "Compatível com fotos, vídeos, Live Photos e GIFs. Salva os recursos originais do app Fotos sem comprimir ou substituir intencionalmente.",
+      "Com o Freezon Pro, guarde um backup criptografado no seu espaço pessoal do iCloud. Restaure o álbum em um novo dispositivo com o código de recuperação correspondente.",
       "Recorte, gire, experimente um filtro ou adicione texto e adesivos. Use mosaico ou uma cobertura de cor sólida para ocultar parte da imagem. Desfaça e refaça enquanto edita. Ao terminar, salve uma cópia, substitua a foto ou compartilhe.",
       "Mova os itens selecionados para o Álbum do dia a dia ou para o Álbum privado. O Freezon confirma o destino e os itens, verifica as duas senhas e protege os arquivos com as chaves do álbum de destino.",
       "Você pode manter os originais no app Fotos ou revisá-los depois. Antes de solicitar a exclusão, o Freezon confere a cópia no app, o estado do backup e os itens selecionados, e pede sua confirmação. Os originais apagados normalmente vão para Apagados.",
@@ -255,6 +273,7 @@
       "两个独立相册",
       "没有广告打扰",
       "保留原始媒体",
+      "iCloud 加密备份",
       "照片编辑，让画面更合心意",
       "在相册之间移动",
       "逐项确认原片清理",
@@ -264,6 +283,7 @@
       "独立相册",
       "无广告",
       "原始画质",
+      "iCloud 备份",
       "照片编辑",
       "相册互移",
       "原片清理",
@@ -273,6 +293,7 @@
       "日常相册与私密相册分别使用独立密码、密钥和安全恢复码，照片和视频在本机加密保存。",
       "无需注册账号，没有开屏广告、广告弹窗、分析或用户跟踪 SDK。浏览和整理照片时不受广告打扰。",
       "支持照片、视频、Live Photo 和 GIF，保存系统“照片”提供的原始资源，不主动压缩或替换。",
+      "Freezon Pro 可将加密备份存入你的个人 iCloud 空间。换机后，用对应的安全恢复码恢复相册。",
       "裁剪、旋转、调整滤镜，添加文字或贴纸。需要遮住画面中的一部分时，可以使用马赛克或实色遮挡。 支持撤销与重做。编辑完成后，可以另存副本、替换照片，或直接分享。",
       "可将选中内容移到日常相册或私密相册。确认目标和所选内容、验证两个相册的密码后，使用目标相册的密钥保护。",
       "可保留系统相册原件，也可稍后选择清理。申请删除前重新检查 App 内副本、备份状态和所选内容，再由你确认。系统原件通常先进入“最近删除”。",
@@ -295,6 +316,7 @@
       "兩個獨立相簿",
       "沒有廣告打擾",
       "保留原始媒體",
+      "iCloud 加密備份",
       "照片編輯，讓畫面更合心意",
       "在相簿之間移動",
       "逐項確認原始檔清理",
@@ -304,6 +326,7 @@
       "獨立相簿",
       "無廣告",
       "原始畫質",
+      "iCloud 備份",
       "照片編輯",
       "相簿互移",
       "原始檔清理",
@@ -313,6 +336,7 @@
       "日常相簿與私密相簿分別使用獨立密碼、金鑰與安全復原碼，照片與影片在本機加密儲存。",
       "無須註冊帳號，沒有開屏廣告、廣告彈出視窗、分析或使用者追蹤 SDK。瀏覽與整理照片時不受廣告打擾。",
       "支援照片、影片、Live Photo 與 GIF，儲存系統「照片」提供的原始資源，不主動壓縮或取代。",
+      "Freezon Pro 可將加密備份存入你的個人 iCloud 空間。更換裝置後，使用對應的安全復原碼還原相簿。",
       "裁切、旋轉、調整濾鏡，加入文字或貼圖。需要遮住畫面中的一部分時，可以使用馬賽克或實色遮擋。 支援復原與重做。編輯完成後，可以另存副本、取代照片，或直接分享。",
       "可將所選內容移至日常相簿或私密相簿。確認目的地與所選內容、驗證兩個相簿的密碼後，使用目的地相簿的金鑰保護。",
       "可保留系統「照片」原始檔，也可稍後選擇清理。要求刪除前重新檢查 App 內副本、備份狀態與所選內容，再由你確認。原始檔通常先進入「最近刪除」。",
@@ -335,6 +359,7 @@
       "Two separate albums",
       "No advertising interruptions",
       "Keep original media",
+      "Encrypted iCloud backup",
       "Photo editing, your way",
       "Move between albums",
       "Review originals before removal",
@@ -344,6 +369,7 @@
       "Separate albums",
       "No ads",
       "Original quality",
+      "iCloud backup",
       "Photo editing",
       "Move photos",
       "Review originals",
@@ -353,6 +379,7 @@
       "The Everyday and Private Albums each use separate passwords, keys, and Recovery Codes. Photos and videos are encrypted on your device.",
       "No account, splash-screen ads, ad pop-ups, analytics, or tracking SDKs. Browse and organize photos without advertising interruptions.",
       "Supports photos, videos, Live Photos, and GIFs. Saves original resources from Photos without intentionally compressing or replacing them.",
+      "With Freezon Pro, keep an encrypted backup in your personal iCloud storage. Restore your album on a new device with its Recovery Code.",
       "Crop, rotate, try a filter, or add text and stickers. Use mosaic or a solid cover to hide part of an image. Undo and redo as you go. When you’re done, save a copy, replace the photo, or share it.",
       "Move selected items to the Everyday or Private Album. Freezon confirms the destination and items, verifies both passwords, then protects the moved items with the destination album’s keys.",
       "Keep originals in Photos or select them for removal later. Freezon rechecks the in-app copy, backup status, and selected items before asking you to confirm. Removed originals normally go to Recently Deleted.",
@@ -375,6 +402,7 @@
       "独立した2つのアルバム",
       "広告による中断なし",
       "オリジナルのメディアを保存",
+      "iCloud に暗号化バックアップ",
       "写真編集で、思いどおりの一枚に",
       "アルバム間で移動",
       "削除前にオリジナルを確認",
@@ -384,6 +412,7 @@
       "独立アルバム",
       "広告なし",
       "元の画質",
+      "iCloud バックアップ",
       "写真編集",
       "アルバム間移動",
       "オリジナルの整理",
@@ -393,6 +422,7 @@
       "日常用とプライベート、それぞれに専用のパスワード、暗号鍵、リカバリーコードがあります。写真とビデオは端末内で暗号化して保存します。",
       "アカウント登録不要。起動画面の広告や広告ポップアップ、分析・追跡SDKはありません。写真の閲覧や整理を広告に中断されずに行えます。",
       "写真、ビデオ、Live Photos、GIFに対応。「写真」から取得できるオリジナルを意図的に圧縮・置換せずに保存します。",
+      "Freezon Pro では、個人の iCloud ストレージに暗号化バックアップを保存できます。機種変更後は、対応するリカバリーコードでアルバムを復元できます。",
       "トリミング、回転、フィルタの調整や、文字・ステッカーの追加ができます。隠したい部分には、モザイクや塗りつぶしを使えます。 取り消し・やり直しにも対応。編集後はコピーを保存、写真を置き換え、または共有できます。",
       "選択した項目を日常用またはプライベートアルバムへ移動できます。移動先と項目を確認し、両方のパスワードを検証して、移動先の暗号鍵で保護します。",
       "「写真」のオリジナルは残すことも、後から整理することもできます。削除の前にアプリ内のコピー、バックアップ状態、選択内容を再確認し、同意を求めます。削除後は通常「最近削除した項目」に移ります。",
@@ -429,7 +459,7 @@
     topics.append(button);
     return button;
   });
-  const asset = (lang, target, name, width) => `/assets/vault-campaign/${lang}/${target}/${name}-${width}.webp?v=20261206`;
+  const asset = (lang, target, name, width) => `/assets/vault-campaign/${lang}/${target}/${name}-${width}.webp?v=20261216-seabreeze`;
   const render = () => {
     const lang = document.documentElement.lang;
     const text = copy[lang] || copy['zh-Hans'];
@@ -470,17 +500,17 @@
     if (dialog.open) { full.src = asset(lang, device, names[index], widths[1]); full.alt = alt; }
     document.querySelectorAll('[data-vault-ui]').forEach(image => {
       const name = image.dataset.vaultUi;
-      const source = width => `/assets/vault-ui/${lang}/${name}-${width}.webp?v=20261206`;
+      const source = width => `/assets/vault-ui/${lang}/${name}-${width}.webp?v=20261216-seabreeze`;
       image.srcset = [480, 800].map(width => `${source(width)} ${width}w`).join(', ');
       image.src = source(480);
       image.alt = `${lang.startsWith('zh') ? '定格' : 'Freezon'} · ${name === 'photos' ? text.photoUI : text.albumUI}`;
     });
-    const shareImage = `https://freezonapp.com/assets/vault-campaign/${lang}/duo/01_dual_vault-1100.webp?v=20261206`;
+    const shareImage = `https://freezonapp.com/assets/vault-campaign/${lang}/duo/01_dual_vault-1100.webp?v=20261216-seabreeze`;
     document.querySelector('meta[property="og:image"]').content = shareImage;
     document.querySelector('meta[property="og:image:alt"]').content = `${lang.startsWith('zh') ? '定格' : 'Freezon'} / iPhone Duo / ${text.titles[0]}`;
     document.querySelector('meta[name="twitter:image"]').content = shareImage;
     const localeNote = document.querySelector('.vault-locale-note');
-    localeNote.hidden = !(['de', 'fr', 'it'].includes(lang) && device === 'duo' && index !== 3);
+    localeNote.hidden = !(['de', 'fr', 'it'].includes(lang) && device === 'duo' && ![3, 4].includes(index));
     const countries = { de: 'de', fr: 'fr', it: 'it', 'zh-Hans': 'cn', 'zh-Hant': 'tw', en: 'us', ja: 'jp', ko: 'kr', 'es-419': 'mx', 'pt-BR': 'br' };
     document.querySelector('[data-vault-download]').href = `https://apps.apple.com/${countries[lang]}/app/id6810494416`;
   };

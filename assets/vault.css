@@ -23,7 +23,7 @@
 .vault-compatibility span { padding-inline: 8px; color: #727a83; }
 .vault-product-view { display: grid; grid-template-columns: minmax(0, 1fr) 200px 200px minmax(0, 1fr); align-items: center; gap: 32px; width: min(100% - 48px, 1040px); margin: 36px auto 56px; }
 .vault-native-screen { min-width: 0; margin: 0; }
-.vault-native-screen img { display: block; width: 100%; height: auto; aspect-ratio: 1206 / 2622; object-fit: contain; border: 1px solid #2c3036; border-radius: 20px; }
+.vault-native-screen img { display: block; width: 100%; height: auto; aspect-ratio: 1350 / 2760; object-fit: contain; }
 .vault-native-screen figcaption { margin-top: 10px; color: var(--paper-dim); font-size: 12px; line-height: 1.5; }
 .vault-view-note { margin: 0; font-size: 18px; line-height: 1.65; font-weight: 500; text-wrap: balance; }
 .vault-view-note-left { text-align: right; }
@@ -120,7 +120,6 @@ html:has(.vault-lightbox[open]) { overflow: hidden; }
   .vault-home .store-qr-download { display: none; }
   .vault-home .store-download-group .vault-hero-actions { gap: 20px; justify-content: center; }
   .vault-product-view { width: min(100% - 36px, 354px); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-block: 30px 40px; }
-  .vault-native-screen img { border-radius: 16px; }
   .vault-section { width: calc(100% - 36px); padding-block: 48px; }
   .vault-section h2 { font-size: 30px; }
   .vault-section p { font-size: 15px; }
