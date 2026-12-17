@@ -1,0 +1,925 @@
+{
+  "slug": "can-ai-remove-mosaic-iphone-photo-privacy",
+  "product": "vault",
+  "screens": [
+    "photo-editor-mosaic",
+    "develop-mosaic-sticker",
+    "develop-solid-cover",
+    "develop-blackout-block"
+  ],
+  "content": {
+    "en": {
+      "title": "Can AI Remove Mosaic from Photos? How to Protect Your iPhone Photo Privacy",
+      "deck": "AI may guess lightly obscured details, so edit sharing copies cleanly and keep private originals in an encrypted local vault.",
+      "download": "Download on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "AI cannot magically restore every pixelated or blurred photo, because heavy redaction discards pixel detail for good. Still, people ask whether AI can remove mosaic or unblur photos for a practical reason: light blur and light pixelation leave behind color transitions and shapes that software can sometimes sharpen or guess—especially when the hidden detail is predictable text like a phone number or chat handle. For real iPhone photo privacy, the smartest approach is to separate the copy you share from the original you keep private. Use solid cover blocks, stickers, mosaic, or blur to clean up a photo before sending it, and keep truly private originals inside a local encrypted vault like “Freezon” on iPhone and iPad, where photos and videos are encrypted locally on your device with AES-256-GCM the moment you import them."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why People Talk About AI Unblurring and Removing Mosaic",
+          "paragraphs": [
+            "When people ask whether AI can remove mosaic from photos or unblur a screenshot, they are usually worried about one practical risk: sharing an edited image and accidentally exposing what sits underneath.",
+            "Blur and mosaic work by softening or averaging the pixels already in an image rather than replacing them with a completely opaque layer. If the underlying content follows a predictable structure—standard system fonts, short strings of digits, or familiar interface layouts—pattern-matching tools can sometimes narrow down what used to be there. That does not mean every pixelated photo can be reversed, nor does it mean masking tools have lost their value. It simply means visual edits are sharing tools, not a storage strategy for private originals.",
+            "Treating those two jobs separately removes the guesswork:"
+          ],
+          "bullets": [
+            "Photos you plan to send or post should be edited cleanly for the audience seeing them.",
+            "Originals you never want exposed should stay out of everyday circulation and live in encrypted local storage on your device."
+          ]
+        },
+        {
+          "heading": "How to Handle Photos Before Sharing",
+          "paragraphs": [
+            "If the only goal is to hide a few sensitive details so the rest of the image is safe to send, edit a sharing copy. If the photo itself is personal and meant only for you, skip the blur tool and move the original straight into a private encrypted album."
+          ],
+          "bullets": [
+            "Chat screenshots: Names, avatars, phone numbers, and private lines are easy to overlook when forwarding a conversation. Mask identifying text completely before sending the edited copy, and keep the full original screenshot private if you need it for your own records.",
+            "Shipping labels and addresses: Packages and delivery slips put your full name, street address, and phone number in high-contrast print. Cover the entire label with an opaque block before sharing an update or unboxing photo, and keep the unedited photo in a private album if you need the tracking details later.",
+            "Receipts and order details: Order numbers, billing details, and reference codes should never travel in a group chat or public post. Hide those lines on the copy you share, and store the unedited receipt in an encrypted album if you want to reference it later.",
+            "Passersby in group photos: Friends and family photos often catch strangers in the background. Obscuring bystanders lets you share the moment politely without putting unrelated people on social platforms.",
+            "Photos headed for social platforms: Scan the edges of the frame for house numbers, work badges, screens, or documents before posting. Share only the cleaned-up version rather than sending the unedited original."
+          ]
+        },
+        {
+          "heading": "How to Keep Truly Private Originals Safe on iPhone and iPad",
+          "paragraphs": [
+            "Visual edits protect the copy that leaves your device, but they do nothing for the unedited originals you want to keep for yourself. Leaving sensitive screenshots, receipts, or personal photos in an open gallery means anyone who unlocks your iPhone or iPad—or glances over your shoulder—can stumble across them.",
+            "Freezon is built as a local encrypted photo vault for iPhone and iPad so your private originals stay separated and protected from the start:"
+          ],
+          "bullets": [
+            "Encrypted on your device upon import: Every photo and video you import into Freezon is encrypted locally on your device using AES-256-GCM. Your photos are never uploaded to a developer-readable photo server.",
+            "Two independent albums with separate passwords: Enter either password at the same unlock screen to open its matching album. Your Everyday Album and Private Album are separated with different passwords, independent encryption keys, separate media directories, and separate encrypted indexes. On supported devices, your Everyday Album can unlock with Face ID or Touch ID, while your Private Album uses its own separate password.",
+            "Offline viewing, no account, and no ads: You can view your imported photos and videos completely offline, without creating a Freezon account and without ads getting in the way.",
+            "Easy to organize privately: Add or edit notes on your photos and search inside the app by filename, notes, media type, or date—so important receipts, documents, and personal shots stay easy to find without sitting in your regular Photos library."
+          ]
+        },
+        {
+          "heading": "Step-by-Step: Edit for Sharing and Keep Originals Private on iPhone or iPad",
+          "paragraphs": [
+            "With Freezon, you do not have to juggle separate editing apps or export unencrypted duplicates just to hide a detail before sending a photo. Follow this order on your iPhone or iPad to keep your shared copy and original strictly separate:",
+            "1. Import the original into Freezon: Add the photo to your Private Album for truly sensitive originals—or your Everyday Album for general private storage—so it is encrypted locally on your device right away.",
+            "2. Open the built-in photo editor: Select any imported static JPEG, HEIC, or PNG photo to edit it right inside Freezon. All built-in editing tools are available with no Pro paywall.",
+            "3. Mask sensitive details cleanly: Apply solid cover blocks, mosaic, blur, built-in emoji stickers, or text—and crop, rotate, flip horizontally, or apply filters if needed. Use undo and redo freely until the photo looks right.",
+            "4. Share directly or save a new copy: Send the edited photo straight from the editor when you only need a one-time sharing version—direct sharing does not automatically save an extra copy. If you want to keep the masked version for later, save it as a new encrypted photo inside Freezon while your original stays untouched."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When to Use Mosaic, Blur, Solid Cover Blocks, or Stickers",
+          "paragraphs": [
+            "When in doubt over readable text or numbers, reach for a solid cover block or a sticker first. Save mosaic and blur for visual context that does not carry crisp personal details."
+          ],
+          "bullets": [
+            "Solid cover blocks: Best for text, phone numbers, street addresses, order IDs, and chat screenshots. A solid block replaces the underlying area with a flat, opaque color so no faint letter shapes or high-contrast edges remain.",
+            "Built-in emoji stickers (and optional text): Built-in emoji stickers are a fast, opaque choice for covering faces of passersby in group photos or blocking out a sensitive detail before posting to social platforms, and you can add text when you want to label or annotate the shared copy.",
+            "Mosaic: Useful when you want to obscure background figures, clutter, or secondary objects while keeping the general color balance of the photo intact.",
+            "Blur: Works well for gently softening backgrounds or casual visual context where you want a softer look rather than hiding sharp, readable text."
+          ]
+        },
+        {
+          "heading": "Keep Your Shared Copies and Private Originals Separate",
+          "paragraphs": [
+            "Concerns about AI removing mosaic or unblurring photos point to a straightforward habit for iPhone photo privacy: use opaque blocks, stickers, mosaic, and blur to prepare photos for sharing, and store the originals you want to keep private in an encrypted local vault.",
+            "If you want a closer look at masking tools and editing techniques, read our step-by-step guide on how to blur or pixelate photos on iPhone and iPad. Ready to keep your private originals encrypted locally and prepare clean copies before you share? Download Freezon for iPhone and iPad on the App Store."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "The current Freezon photo editor applies mosaic to a sample image before sharing.",
+        "Freezon's Cover panel shows square and hex mosaic styles available now, alongside a sticker-pattern masking style currently under testing.",
+        "The released editor's opaque blackout stroke covers readable details.",
+        "The released editor's Solid Cover mode places opaque blocks over private text."
+      ],
+      "figureNote": "The first image shows the current App Store editor. The remaining images show the released mosaic, blur and opaque cover tools; the sticker-pattern masking shown in the first of those images is the only feature currently under testing. Its availability will follow an App Store update."
+    },
+    "zh-Hans": {
+      "title": "AI 能去除照片马赛克吗？如何保护 iPhone 照片隐私",
+      "deck": "AI 有时能猜出轻度遮挡的细节，因此分享前应彻底编辑副本，并把私密原图保存在本地加密保险库中。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "AI 不可能神奇地恢复每一张像素化或模糊的照片，因为重度遮挡会永久丢失像素细节。不过，人们会问 AI 能否去除马赛克或让照片变清晰，通常是出于一个实际原因：轻度模糊和轻度像素化仍会留下颜色过渡和形状，软件有时可以将其锐化或猜测出来，尤其是被隐藏内容属于电话号码或聊天账号这类可预测文字时。要真正保护 iPhone 照片隐私，最稳妥的做法是把要分享的副本与要私下保留的原图分开。发送前，用纯色遮挡块、贴纸、马赛克或模糊处理照片；真正私密的原图则放进 iPhone 和 iPad 上的本地加密保险库，例如「定格私密相册」，导入后照片和视频会立即在设备上使用 AES-256-GCM 加密。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "为什么人们会讨论 AI 消除模糊和马赛克",
+          "paragraphs": [
+            "当人们问 AI 能否去除照片马赛克或让截图变清晰时，通常担心一个实际风险：分享编辑过的图片时，不小心暴露了遮挡下的内容。",
+            "模糊和马赛克是软化或平均图片中已有像素，而不是用完全不透明的图层替换它们。如果底层内容遵循可预测的结构，例如系统标准字体、短数字串或熟悉的界面布局，模式匹配工具有时可以缩小原内容的可能范围。这并不意味着每张像素化照片都能被还原，也不意味着遮挡工具失去了价值。这只说明视觉编辑是分享工具，而不是保存私密原图的方案。",
+            "把这两项工作分开，就不必再猜测："
+          ],
+          "bullets": [
+            "准备发送或发布的照片，应针对看到它的受众进行彻底编辑。",
+            "绝不想曝光的原图，应离开日常流转，保存在设备上的本地加密存储中。"
+          ]
+        },
+        {
+          "heading": "分享照片前该怎么处理",
+          "paragraphs": [
+            "如果只是隐藏几个敏感细节，让图片其他部分可以安全发送，就编辑一份分享副本。如果照片本身很私密，只打算自己查看，就跳过模糊工具，直接把原图移入私密加密相册。"
+          ],
+          "bullets": [
+            "聊天截图：转发对话时，很容易忽略姓名、头像、电话号码和私密文字。发送编辑后的副本前，彻底遮住可识别文字；如果你还需要留作记录，就把完整原图截图私下保存。",
+            "快递标签和地址：包裹和配送单上通常会用高对比度文字写出全名、街道地址和电话号码。分享动态或开箱照片前，用不透明色块盖住整张标签；如果之后还要查看物流信息，就把未编辑照片放进私密相册。",
+            "收据和订单详情：订单号、账单信息和参考代码不应出现在群聊或公开帖子里。分享的副本中隐藏这些行；如果以后要查询，就把未编辑收据保存在加密相册中。",
+            "合照中的路人：朋友和家人的照片常会把陌生人拍进背景。遮住路人，可以礼貌地分享当下瞬间，而不会把无关人员放到社交平台上。",
+            "准备发布到社交平台的照片：发布前检查画面边缘是否有门牌号、工作证、屏幕或文件。只分享清理后的版本，不要发送未编辑原图。"
+          ]
+        },
+        {
+          "heading": "如何在 iPhone 和 iPad 上保护真正私密的原图",
+          "paragraphs": [
+            "视觉编辑只能保护离开设备的副本，对你想自己保留的未编辑原图没有作用。把敏感截图、收据或个人照片留在公开图库中，任何解锁你 iPhone 或 iPad 的人，甚至只是从你身后瞥见屏幕的人，都可能看到它们。",
+            "「定格私密相册」为 iPhone 和 iPad 打造本地加密照片保险库，让私密原图从一开始就彼此分开并受到保护："
+          ],
+          "bullets": [
+            "导入时在设备上加密：导入「定格私密相册」的每张照片和每段视频，都会在设备上使用 AES-256-GCM 本地加密。照片绝不会上传到开发者可读取的照片服务器。",
+            "两个独立相册，使用不同密码：在同一个解锁界面输入任一密码，即可打开对应相册。日常相册和私密相册使用不同密码、独立加密密钥、分开的媒体目录和独立的加密索引。支持的设备上，日常相册可以使用 Face ID 或 Touch ID 解锁，私密相册则使用自己的独立密码。",
+            "离线查看、无需账号、没有广告：无需创建「定格私密相册」账号，也不会被广告打扰，你可以完全离线查看已导入的照片和视频。",
+            "轻松私密整理：可以添加或编辑照片备注，并在应用内按文件名、备注、媒体类型或日期搜索，让重要收据、文件和个人照片不用放在系统照片图库里，也能快速找到。"
+          ]
+        },
+        {
+          "heading": "分步操作：在 iPhone 或 iPad 上编辑分享副本并保留私密原图",
+          "paragraphs": [
+            "使用「定格私密相册」，你不必在不同编辑应用之间切换，也不必为了发送前隐藏细节而导出未加密副本。按下面的顺序在 iPhone 或 iPad 上操作，就能严格分开分享副本和原图：",
+            "1. 导入原图：真正敏感的原图添加到私密相册；一般的私密存储添加到日常相册。照片会立即在设备上本地加密。",
+            "2. 打开内置照片编辑器：选择已导入的 JPEG、HEIC 或 PNG 静态照片，就能直接在「定格私密相册」内编辑。所有内置编辑工具都可以使用，无需购买 Pro。",
+            "3. 彻底遮挡敏感细节：使用纯色遮挡块、马赛克、模糊、内置表情贴纸或文字；如有需要，还可以裁剪、旋转、水平翻转或应用滤镜。可以随时撤销和重做，直到照片效果合适。",
+            "4. 直接分享或保存新副本：只需要一次性分享时，可直接从编辑器发送编辑后的照片；直接分享不会自动保存额外副本。如果想以后继续使用遮挡版本，就在「定格私密相册」中将它保存为新的加密照片，原图保持不变。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "什么时候该用马赛克、模糊、纯色遮挡块或贴纸",
+          "paragraphs": [
+            "如果不确定，而内容是可读文字或数字，优先使用纯色遮挡块或贴纸。把马赛克和模糊留给不包含清晰个人细节的视觉背景。"
+          ],
+          "bullets": [
+            "纯色遮挡块：最适合文字、电话号码、街道地址、订单号和聊天截图。纯色遮挡块用平整的不透明颜色替换底层区域，不会留下淡淡的字形或高对比度边缘。",
+            "内置表情贴纸（以及可选文字）：内置表情贴纸是不透明且快速的选择，适合遮住合照中的路人脸部，或在发布到社交平台前挡住敏感细节；如果想给分享副本加标签或注释，也可以添加文字。",
+            "马赛克：适合遮挡背景人物、杂乱物体或次要对象，同时保留照片整体的色彩平衡。",
+            "模糊：适合轻柔处理背景或一般视觉环境，让画面更柔和；对于清晰可读的文字，不应依赖模糊。"
+          ]
+        },
+        {
+          "heading": "分开保存分享副本和私密原图",
+          "paragraphs": [
+            "人们担心 AI 去除马赛克或恢复模糊，其实可以归结为一个简单的 iPhone 照片隐私习惯：使用不透明色块、贴纸、马赛克和模糊来准备分享照片，并把想要保密的原图存进本地加密保险库。",
+            "如果你想进一步了解遮挡工具和编辑技巧，可以阅读我们的分步指南《如何在 iPhone 和 iPad 上模糊或像素化照片》。准备好在分享前，让私密原图保持本地加密并制作干净的副本了吗？现在就从 App Store 下载适用于 iPhone 和 iPad 的「定格私密相册」。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "当前「定格私密相册」照片编辑器正在示例图片上应用马赛克。",
+        "「遮挡」面板展示已上线的方格、六边形马赛克，以及正在测试的贴纸图案遮挡。",
+        "已上线的涂黑笔画效果，用来遮住可读信息。",
+        "已上线的「纯色遮挡」面板，用不透明色块遮住私密文字。"
+      ],
+      "figureNote": "首张图展示当前 App Store 版本的编辑器。后面的截图展示已上线的马赛克、模糊和不透明遮挡功能；其中第一张截图里的贴纸图案遮挡目前仍在测试中，具体开放时间以上架版本为准。"
+    },
+    "zh-Hant": {
+      "title": "AI 可以移除照片馬賽克嗎？如何保護 iPhone 照片隱私",
+      "deck": "AI 有時能猜出輕度遮擋的細節，因此分享前應徹底編輯副本，並把私密原圖保存在本機加密保管庫中。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "AI 不可能神奇地恢復每一張像素化或模糊的照片，因為重度遮擋會永久丟失像素細節。不過，人們會問 AI 能否移除馬賽克或讓照片變清晰，通常是出於一個實際原因：輕度模糊和輕度像素化仍會留下顏色過渡和形狀，軟體有時可以將其銳化或猜測出來，尤其是被隱藏內容屬於電話號碼或聊天帳號這類可預測文字時。要真正保護 iPhone 照片隱私，最穩妥的做法是把要分享的副本與要私下保留的原圖分開。傳送前，用純色遮擋區塊、貼圖、馬賽克或模糊處理照片；真正私密的原圖則放進 iPhone 和 iPad 上的本機加密保管庫，例如「定格私密相簿」，匯入後照片和影片會立即在裝置上使用 AES-256-GCM 加密。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "為什麼人們會討論 AI 消除模糊和馬賽克",
+          "paragraphs": [
+            "當人們問 AI 能否移除照片馬賽克或讓截圖變清晰時，通常擔心一個實際風險：分享編輯過的圖片時，不小心暴露了遮擋下的內容。",
+            "模糊和馬賽克是柔化或平均圖片中已有的像素，而不是用完全不透明的圖層替換它們。如果底層內容遵循可預測的結構，例如系統標準字型、短數字串或熟悉的介面配置，模式匹配工具有時可以縮小原內容的可能範圍。這並不表示每張像素化照片都能被還原，也不表示遮擋工具失去價值。這只說明視覺編輯是分享工具，而不是保存私密原圖的方案。",
+            "把這兩項工作分開，就不必再猜測："
+          ],
+          "bullets": [
+            "準備傳送或發布的照片，應針對看到它的受眾進行徹底編輯。",
+            "絕不想曝光的原圖，應離開日常流轉，保存在裝置上的本機加密儲存空間中。"
+          ]
+        },
+        {
+          "heading": "分享照片前該怎麼處理",
+          "paragraphs": [
+            "如果只是隱藏幾個敏感細節，讓圖片其他部分可以安全傳送，就編輯一份分享副本。如果照片本身很私密，只打算自己查看，就跳過模糊工具，直接把原圖移入私密加密相簿。"
+          ],
+          "bullets": [
+            "聊天截圖：轉發對話時，很容易忽略姓名、頭像、電話號碼和私密文字。傳送編輯後的副本前，徹底遮住可識別文字；如果你還需要留作記錄，就把完整原始截圖私下保存。",
+            "運送標籤和地址：包裹和配送單上通常會用高對比度文字寫出全名、街道地址和電話號碼。分享動態或開箱照片前，用不透明色塊蓋住整張標籤；如果之後還要查看物流資訊，就把未編輯照片放進私密相簿。",
+            "收據和訂單詳情：訂單號碼、帳單資訊和參考代碼不應出現在群組聊天或公開貼文中。分享的副本中隱藏這些行；如果以後要查詢，就把未編輯收據保存在加密相簿中。",
+            "合照中的路人：朋友和家人的照片常會把陌生人拍進背景。遮住路人，可以禮貌地分享當下瞬間，而不會把無關人士放到社交平台上。",
+            "準備發布到社交平台的照片：發布前檢查畫面邊緣是否有門牌號碼、工作證、螢幕或文件。只分享清理後的版本，不要傳送未編輯原圖。"
+          ]
+        },
+        {
+          "heading": "如何在 iPhone 和 iPad 上保護真正私密的原圖",
+          "paragraphs": [
+            "視覺編輯只能保護離開裝置的副本，對你想自己保留的未編輯原圖沒有作用。把敏感截圖、收據或個人照片留在公開圖庫中，任何解鎖你 iPhone 或 iPad 的人，甚至只是從你身後瞥見螢幕的人，都可能看到它們。",
+            "「定格私密相簿」為 iPhone 和 iPad 打造本機加密照片保管庫，讓私密原圖從一開始就彼此分開並受到保護："
+          ],
+          "bullets": [
+            "匯入時在裝置上加密：匯入「定格私密相簿」的每張照片和每段影片，都會在裝置上使用 AES-256-GCM 本機加密。照片絕不會上傳到開發者可讀取的照片伺服器。",
+            "兩個獨立相簿，使用不同密碼：在同一個解鎖畫面輸入任一密碼，即可打開對應相簿。日常相簿和私密相簿使用不同密碼、獨立加密金鑰、分開的媒體目錄和獨立的加密索引。在支援的裝置上，日常相簿可以使用 Face ID 或 Touch ID 解鎖，私密相簿則使用自己的獨立密碼。",
+            "離線檢視、無需帳號、沒有廣告：無需建立「定格私密相簿」帳號，也不會被廣告打擾，你可以完全離線檢視已匯入的照片和影片。",
+            "輕鬆私密整理：可以新增或編輯照片備註，並在 App 內按檔案名稱、備註、媒體類型或日期搜尋，讓重要收據、文件和個人照片不用放在一般照片圖庫中，也能快速找到。"
+          ]
+        },
+        {
+          "heading": "分步操作：在 iPhone 或 iPad 上編輯分享副本並保留私密原圖",
+          "paragraphs": [
+            "使用「定格私密相簿」，你不必在不同編輯 App 之間切換，也不必為了傳送前隱藏細節而匯出未加密副本。按以下順序在 iPhone 或 iPad 上操作，就能嚴格分開分享副本和原圖：",
+            "1. 匯入原圖：真正敏感的原圖新增到私密相簿；一般的私密儲存新增到日常相簿。照片會立即在裝置上本機加密。",
+            "2. 開啟內建照片編輯器：選擇已匯入的 JPEG、HEIC 或 PNG 靜態照片，就能直接在「定格私密相簿」內編輯。所有內建編輯工具都可以使用，無需購買 Pro。",
+            "3. 徹底遮擋敏感細節：使用純色遮擋區塊、馬賽克、模糊、內建表情貼圖或文字；如有需要，還可以裁剪、旋轉、水平翻轉或套用濾鏡。可以隨時復原和重做，直到照片效果合適。",
+            "4. 直接分享或儲存新副本：只需要一次性分享時，可直接從編輯器傳送編輯後的照片；直接分享不會自動儲存額外副本。如果想日後繼續使用遮擋版本，就在「定格私密相簿」中將它儲存為新的加密照片，原圖保持不變。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "什麼時候該用馬賽克、模糊、純色遮擋區塊或貼圖",
+          "paragraphs": [
+            "如果不確定，而內容是可讀文字或數字，優先使用純色遮擋區塊或貼圖。把馬賽克和模糊留給不包含清晰個人細節的視覺背景。"
+          ],
+          "bullets": [
+            "純色遮擋區塊：最適合文字、電話號碼、街道地址、訂單編號和聊天截圖。純色遮擋區塊用平整的不透明顏色替換底層區域，不會留下淡淡的字形或高對比度邊緣。",
+            "內建表情貼圖（以及可選文字）：內建表情貼圖是不透明且快速的選擇，適合遮住合照中的路人臉部，或在發布到社交平台前擋住敏感細節；如果想給分享副本加上標籤或註解，也可以新增文字。",
+            "馬賽克：適合遮擋背景人物、雜亂物體或次要物件，同時保留照片整體的色彩平衡。",
+            "模糊：適合柔和處理背景或一般視覺環境，讓畫面更柔和；對於清晰可讀的文字，不應依賴模糊。"
+          ]
+        },
+        {
+          "heading": "分開保存分享副本和私密原圖",
+          "paragraphs": [
+            "人們擔心 AI 移除馬賽克或恢復模糊，其實可以歸結為一個簡單的 iPhone 照片隱私習慣：使用不透明色塊、貼圖、馬賽克和模糊來準備分享照片，並把想要保密的原圖存進本機加密保管庫。",
+            "如果你想進一步了解遮擋工具和編輯技巧，可以閱讀我們的分步指南《如何在 iPhone 和 iPad 上模糊或像素化照片》。準備好在分享前，讓私密原圖保持本機加密並製作乾淨的副本了嗎？現在就從 App Store 下載適用於 iPhone 和 iPad 的「定格私密相簿」。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "目前「定格私密相簿」照片編輯器正在示例圖片上套用馬賽克。",
+        "「遮擋」面板展示已上線的方格、六邊形馬賽克，以及正在測試的貼紙圖案遮擋。",
+        "已上線的塗黑筆畫效果，用來遮住可讀資訊。",
+        "已上線的「純色遮擋」面板，用不透明色塊遮住私密文字。"
+      ],
+      "figureNote": "第一張圖展示目前 App Store 版本的編輯器。後面的截圖展示已上線的馬賽克、模糊和不透明遮擋功能；其中第一張截圖裡的貼紙圖案遮擋目前仍在測試中，具體開放時間以上架版本為準。"
+    },
+    "ja": {
+      "title": "AIで写真のモザイクは消せる？ iPhoneの写真プライバシーを守る方法",
+      "deck": "AIは薄いぼかしの内容を推測できる場合があるため、共有用コピーをきちんと編集し、非公開の原本はローカル暗号化ボールトに保管しましょう。",
+      "download": "App Storeでダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "AIがモザイクやぼかしの写真を魔法のように完全復元できるわけではありません。強いマスキングでは画素の情報が完全に失われるためです。それでも、AIでモザイクを消したり写真を鮮明にしたりできるか尋ねる人がいるのは、実用的な理由があります。弱いぼかしや弱いピクセル化には色の変化や形が残っており、ソフトウェアがそれを強調したり推測したりできる場合があるからです。特に、電話番号やチャットのIDのように、隠された内容が予測しやすい文字列の場合に起こりやすくなります。iPhoneの写真プライバシーを守るには、共有するコピーと手元に残す原本を分けるのが最も確実です。送信前に不透明なカバー、ステッカー、モザイク、ぼかしで写真を整え、本当に非公開にしたい原本は、iPhoneとiPadのローカル暗号化ボールト「Freezon」に保管しましょう。読み込んだ瞬間に、写真と動画は端末上でAES-256-GCMによりローカル暗号化されます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "AIによるぼかし解除やモザイク除去が話題になる理由",
+          "paragraphs": [
+            "AIで写真のモザイクを消したりスクリーンショットのぼかしを解除したりできるかと尋ねるとき、多くの人が心配しているのは、編集した画像を共有した結果、下にある内容を誤って見せてしまうことです。",
+            "ぼかしやモザイクは、画像内の既存の画素を柔らかくしたり平均化したりする処理で、完全に不透明なレイヤーに置き換えるものではありません。元の内容が、標準的なシステムフォント、短い数字列、見慣れた画面レイアウトのように予測しやすい構造なら、パターン照合ツールが元の内容をある程度絞り込める場合があります。だからといって、すべてのピクセル化写真を元に戻せるわけでも、マスキングツールに意味がなくなったわけでもありません。視覚的な編集は共有のためのツールであり、非公開の原本を保管する方法ではないということです。",
+            "この2つの役割を分ければ、迷う必要がなくなります。"
+          ],
+          "bullets": [
+            "送信や投稿を予定している写真は、見る相手に合わせてきれいに編集する。",
+            "絶対に見せたくない原本は日常の共有から外し、端末上の暗号化されたローカルストレージに保管する。"
+          ]
+        },
+        {
+          "heading": "共有前に写真をどう処理するか",
+          "paragraphs": [
+            "数個の機微な部分を隠して画像の残りを安全に送ることだけが目的なら、共有用コピーを編集します。写真そのものが個人的で自分だけのものなら、ぼかしツールを使わず、原本をそのまま非公開の暗号化アルバムへ移してください。"
+          ],
+          "bullets": [
+            "チャットのスクリーンショット：会話を転送するとき、名前、アバター、電話番号、個人的な文章を見落としがちです。編集したコピーを送る前に、個人を特定できる文字を完全に隠し、自分の記録として必要なら元のスクリーンショットは非公開で保管してください。",
+            "配送ラベルと住所：荷物や配送伝票には、氏名、住所、電話番号が高いコントラストで印刷されています。近況や開封写真を共有する前に、ラベル全体を不透明なブロックで覆い、後で追跡情報が必要なら未編集の写真を非公開アルバムに保管してください。",
+            "レシートと注文情報：注文番号、請求情報、参照コードをグループチャットや公開投稿に載せるべきではありません。共有コピーでは該当する行を隠し、後で確認したい未編集のレシートは暗号化アルバムに保存しましょう。",
+            "集合写真の通行人：友人や家族との写真には、背景に見知らぬ人が写り込むことがあります。通行人を隠せば、関係のない人をソーシャルプラットフォームに載せず、気持ちよく写真を共有できます。",
+            "ソーシャルプラットフォームに投稿する写真：投稿前に、画面の端に番地、社員証、画面、書類が写っていないか確認してください。未編集の原本を送らず、整えたバージョンだけを共有しましょう。"
+          ]
+        },
+        {
+          "heading": "iPhoneとiPadで本当に非公開にしたい原本を守る方法",
+          "paragraphs": [
+            "視覚的な編集で守れるのは端末から出ていくコピーだけで、自分用に残したい未編集の原本は守れません。機密性の高いスクリーンショット、レシート、個人的な写真を開いたギャラリーに置いておくと、iPhoneやiPadのロックを解除した人や、肩越しに画面を見た人に見つかる可能性があります。",
+            "「Freezon」はiPhoneとiPad向けのローカル暗号化フォトボールトとして設計されており、非公開の原本を最初から分離して守ります。"
+          ],
+          "bullets": [
+            "読み込み時に端末上で暗号化：Freezonに読み込んだすべての写真と動画は、端末上でAES-256-GCMを使ってローカル暗号化されます。写真が開発者から読み取れるサーバーにアップロードされることはありません。",
+            "別々のパスワードを使う2つの独立アルバム：同じロック解除画面でどちらかのパスワードを入力すると、対応するアルバムが開きます。Everyday AlbumとPrivate Albumは、異なるパスワード、独立した暗号鍵、別々のメディアディレクトリ、別々の暗号化インデックスで分離されています。対応端末では、Everyday AlbumをFace IDまたはTouch IDで解除でき、Private Albumは専用の別パスワードを使います。",
+            "オフライン表示、アカウント不要、広告なし：Freezonのアカウントを作成せず、広告に邪魔されることもなく、読み込んだ写真と動画を完全にオフラインで表示できます。",
+            "非公開の整理も簡単：写真にメモを追加・編集し、ファイル名、メモ、メディアの種類、日付でアプリ内検索できます。重要なレシート、書類、個人的な写真を通常の写真ライブラリに置かなくても、すぐに見つけられます。"
+          ]
+        },
+        {
+          "heading": "手順：iPhoneまたはiPadで共有用に編集し、原本を非公開に保つ",
+          "paragraphs": [
+            "Freezonなら、写真を送る前に細部を隠すため、複数の編集アプリを使い分けたり、暗号化されていない複製を書き出したりする必要はありません。iPhoneまたはiPadで次の順番に操作し、共有コピーと原本を厳密に分けてください。",
+            "1. 原本をFreezonに読み込む：特に機密性の高い原本はPrivate Albumへ、一般的なプライベート保管用はEveryday Albumへ追加します。すぐに端末上でローカル暗号化されます。",
+            "2. 内蔵フォトエディタを開く：読み込んだJPEG、HEIC、PNGの静止画を選び、Freezon内で直接編集します。内蔵の編集ツールはすべて、Proの課金なしで利用できます。",
+            "3. 機微な部分をきれいに隠す：不透明なカバーブロック、モザイク、ぼかし、内蔵絵文字ステッカー、テキストを使い、必要ならトリミング、回転、左右反転、フィルターも適用します。写真に納得するまで、取り消しとやり直しを自由に使えます。",
+            "4. 直接共有するか新しいコピーを保存する：一度だけ共有したい場合は、編集画面から編集済み写真を直接送信できます。直接共有しても、追加コピーは自動保存されません。マスクしたバージョンを後で使いたい場合は、原本を変更せず、Freezon内に新しい暗号化写真として保存してください。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "モザイク、ぼかし、不透明なカバーブロック、ステッカーの使い分け",
+          "paragraphs": [
+            "読める文字や数字で迷ったら、まず不透明なカバーブロックかステッカーを選びましょう。モザイクとぼかしは、鮮明な個人情報を含まない視覚的な背景に使ってください。"
+          ],
+          "bullets": [
+            "不透明なカバーブロック：文字、電話番号、住所、注文ID、チャットのスクリーンショットに最適です。単色の不透明なブロックで元の領域を置き換えるため、薄い文字の形や高コントラストの輪郭が残りません。",
+            "内蔵絵文字ステッカー（任意のテキストも可）：集合写真の通行人の顔を隠したり、ソーシャルプラットフォームへの投稿前に機微な部分を覆ったりする、素早く不透明な方法です。共有コピーにラベルや注釈を付けたいときはテキストも追加できます。",
+            "モザイク：背景の人物、雑然とした物、二次的な対象を隠しながら、写真全体の色のバランスを保ちたいときに便利です。",
+            "ぼかし：背景やカジュアルな視覚情報を柔らかくしたいときに向いています。はっきり読める文字を隠す目的ではなく、柔らかな見た目にしたい場合に使います。"
+          ]
+        },
+        {
+          "heading": "共有コピーと非公開の原本を分けて保管する",
+          "paragraphs": [
+            "AIがモザイクを消したりぼかしを解除したりする心配は、iPhoneの写真プライバシーについての単純な習慣につながります。共有用の写真には不透明なブロック、ステッカー、モザイク、ぼかしを使い、非公開にしたい原本は暗号化されたローカルボールトに保管しましょう。",
+            "マスキングツールや編集方法を詳しく知りたい場合は、「iPhoneとiPadで写真をぼかす・ピクセル化する方法」の手順ガイドを読んでください。非公開の原本をローカルで暗号化し、共有前にきれいなコピーを用意しませんか？ App StoreからiPhoneとiPad用のFreezonをダウンロードしましょう。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "現在の「Freezon」写真編集画面で、共有前のサンプル画像にモザイクを適用しています。",
+        "「隠す」パネルで、提供中の四角・六角形モザイクと、テスト中のステッカー柄を表示しています。",
+        "提供中の不透明な黒塗りで、読める情報を隠しています。",
+        "提供中の「塗りつぶし」で、私的な文字を不透明なブロックで隠しています。"
+      ],
+      "figureNote": "最初の画像は現在 App Store 版の編集画面です。続く画像は、提供中のモザイク・ぼかし・不透明な塗りつぶし機能を示しています。最初の画像にあるステッカー柄の隠し方だけは現在テスト中で、提供時期は App Store の更新に従います。"
+    },
+    "ko": {
+      "title": "AI로 사진 모자이크를 제거할 수 있을까? iPhone 사진 개인정보를 보호하는 방법",
+      "deck": "AI는 약하게 가린 세부 정보를 추측할 수 있으므로, 공유용 사본은 깔끔하게 편집하고 비공개 원본은 로컬 암호화 보관함에 보관하세요.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "AI가 픽셀화되거나 흐려진 모든 사진을 마법처럼 복원할 수 있는 것은 아닙니다. 강하게 가린 부분은 픽셀 정보가 영구적으로 사라지기 때문입니다. 그래도 AI로 모자이크를 제거하거나 사진의 흐림을 없앨 수 있는지 묻는 이유는 실용적입니다. 약한 흐림이나 약한 픽셀화에는 색상 변화와 형태가 남아 있어 소프트웨어가 이를 선명하게 만들거나 추측할 수 있기 때문입니다. 특히 숨겨진 내용이 전화번호나 채팅 아이디처럼 예측 가능한 텍스트일 때 그렇습니다. iPhone 사진 개인정보를 제대로 보호하려면 공유할 사본과 비공개로 보관할 원본을 분리하는 것이 가장 현명합니다. 보내기 전에 단색 가림 블록, 스티커, 모자이크 또는 흐림 효과로 사진을 정리하고, 정말 비공개로 남길 원본은 iPhone과 iPad의 로컬 암호화 보관함인 ‘Freezon’에 보관하세요. 가져오는 순간 사진과 동영상은 기기에서 AES-256-GCM으로 로컬 암호화됩니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "AI로 흐림을 해제하거나 모자이크를 제거하는 이야기가 나오는 이유",
+          "paragraphs": [
+            "AI가 사진의 모자이크를 제거하거나 스크린샷의 흐림을 없앨 수 있는지 물을 때, 사람들은 대개 한 가지 현실적인 위험을 걱정합니다. 편집한 이미지를 공유하다가 아래에 있던 내용을 실수로 드러내는 것입니다.",
+            "흐림과 모자이크는 이미지에 이미 있는 픽셀을 부드럽게 하거나 평균 내는 방식으로 작동하며, 완전히 불투명한 레이어로 교체하지는 않습니다. 원래 내용이 표준 시스템 글꼴, 짧은 숫자 문자열 또는 익숙한 인터페이스 배치처럼 예측 가능한 구조라면 패턴 매칭 도구가 원래 내용을 어느 정도 좁혀 볼 수 있습니다. 그렇다고 모든 픽셀화 사진을 되돌릴 수 있다는 뜻도 아니고, 가림 도구의 가치가 사라졌다는 뜻도 아닙니다. 시각적 편집은 공유를 위한 도구이며, 비공개 원본을 보관하는 방법은 아니라는 뜻입니다.",
+            "두 가지 용도를 분리하면 추측할 필요가 없습니다."
+          ],
+          "bullets": [
+            "보내거나 게시할 사진은 보는 사람에 맞게 깔끔하게 편집합니다.",
+            "절대 공개하고 싶지 않은 원본은 일상적인 공유에서 제외하고 기기의 암호화된 로컬 저장 공간에 보관합니다."
+          ]
+        },
+        {
+          "heading": "공유하기 전에 사진을 처리하는 방법",
+          "paragraphs": [
+            "몇 가지 민감한 세부 정보만 숨겨 이미지의 나머지를 안전하게 보내려는 것이라면 공유용 사본을 편집하세요. 사진 자체가 개인적이고 나만을 위한 것이라면 흐림 도구를 건너뛰고 원본을 바로 비공개 암호화 앨범으로 옮기세요."
+          ],
+          "bullets": [
+            "채팅 스크린샷: 대화를 전달할 때 이름, 프로필 사진, 전화번호, 사적인 문장을 놓치기 쉽습니다. 편집한 사본을 보내기 전에 신원을 드러내는 텍스트를 완전히 가리고, 기록을 위해 필요하다면 전체 원본 스크린샷은 비공개로 보관하세요.",
+            "배송 라벨과 주소: 택배와 배송 전표에는 전체 이름, 도로명 주소, 전화번호가 높은 대비로 인쇄되어 있습니다. 소식이나 개봉 사진을 공유하기 전에 라벨 전체를 불투명한 블록으로 가리고, 나중에 배송 조회 정보가 필요하다면 편집하지 않은 사진을 비공개 앨범에 보관하세요.",
+            "영수증과 주문 정보: 주문 번호, 결제 정보, 참조 코드는 단체 채팅이나 공개 게시물에 올리면 안 됩니다. 공유 사본에서 해당 줄을 숨기고, 나중에 확인하고 싶다면 편집하지 않은 영수증을 암호화 앨범에 저장하세요.",
+            "단체 사진 속 행인: 친구나 가족 사진에는 배경에 모르는 사람이 찍히는 경우가 많습니다. 행인을 가리면 관계없는 사람을 소셜 플랫폼에 올리지 않고도 사진을 예의 있게 공유할 수 있습니다.",
+            "소셜 플랫폼에 올릴 사진: 게시하기 전에 화면 가장자리에 집 주소, 사원증, 화면 또는 문서가 있는지 확인하세요. 편집하지 않은 원본을 보내지 말고 정리한 버전만 공유하세요."
+          ]
+        },
+        {
+          "heading": "iPhone과 iPad에서 정말 비공개인 원본을 안전하게 보관하는 방법",
+          "paragraphs": [
+            "시각적 편집은 기기 밖으로 나가는 사본을 보호할 뿐, 자신만을 위해 보관하려는 편집하지 않은 원본에는 아무런 도움이 되지 않습니다. 민감한 스크린샷, 영수증 또는 개인 사진을 공개 갤러리에 두면 iPhone이나 iPad를 잠금 해제한 사람, 또는 어깨 너머로 화면을 본 사람이 우연히 볼 수 있습니다.",
+            "‘Freezon’은 iPhone과 iPad를 위한 로컬 암호화 사진 보관함으로 설계되어 비공개 원본을 처음부터 분리하고 보호합니다."
+          ],
+          "bullets": [
+            "가져오는 순간 기기에서 암호화: Freezon으로 가져오는 모든 사진과 동영상은 기기에서 AES-256-GCM을 사용해 로컬 암호화됩니다. 사진은 개발자가 읽을 수 있는 사진 서버에 업로드되지 않습니다.",
+            "서로 다른 비밀번호를 사용하는 두 개의 독립 앨범: 같은 잠금 해제 화면에서 어느 비밀번호를 입력하느냐에 따라 해당 앨범이 열립니다. Everyday Album과 Private Album은 서로 다른 비밀번호, 독립적인 암호화 키, 별도의 미디어 디렉터리, 별도의 암호화 인덱스로 분리됩니다. 지원되는 기기에서는 Everyday Album을 Face ID 또는 Touch ID로 열 수 있고, Private Album은 별도의 전용 비밀번호를 사용합니다.",
+            "오프라인 보기, 계정 없음, 광고 없음: Freezon 계정을 만들지 않아도 되고 광고에 방해받지 않으면서 가져온 사진과 동영상을 완전히 오프라인으로 볼 수 있습니다.",
+            "비공개 정리가 간편함: 사진에 메모를 추가하거나 편집하고 파일 이름, 메모, 미디어 유형 또는 날짜로 앱 안에서 검색할 수 있습니다. 중요한 영수증, 문서, 개인 사진을 기본 사진 보관함에 두지 않아도 쉽게 찾을 수 있습니다."
+          ]
+        },
+        {
+          "heading": "단계별 안내: iPhone 또는 iPad에서 공유용으로 편집하고 원본은 비공개로 보관하기",
+          "paragraphs": [
+            "Freezon을 사용하면 사진을 보내기 전에 세부 정보를 가리기 위해 여러 편집 앱을 오가거나 암호화되지 않은 복사본을 내보낼 필요가 없습니다. iPhone 또는 iPad에서 다음 순서로 진행해 공유 사본과 원본을 확실히 분리하세요.",
+            "1. 원본을 Freezon으로 가져오기: 정말 민감한 원본은 Private Album에, 일반적인 비공개 보관용 사진은 Everyday Album에 추가하세요. 즉시 기기에서 로컬 암호화됩니다.",
+            "2. 내장 사진 편집기 열기: 가져온 JPEG, HEIC 또는 PNG 정지 사진을 선택하면 Freezon 안에서 바로 편집할 수 있습니다. 모든 내장 편집 도구를 Pro 결제 없이 사용할 수 있습니다.",
+            "3. 민감한 세부 정보를 깔끔하게 가리기: 단색 가림 블록, 모자이크, 흐림, 내장 이모지 스티커 또는 텍스트를 적용하고, 필요하면 자르기, 회전, 좌우 반전 또는 필터도 사용하세요. 사진이 마음에 들 때까지 실행 취소와 다시 실행을 자유롭게 사용할 수 있습니다.",
+            "4. 바로 공유하거나 새 사본 저장하기: 한 번만 공유할 때는 편집기에서 편집한 사진을 바로 보낼 수 있으며, 직접 공유해도 추가 사본이 자동으로 저장되지는 않습니다. 가린 버전을 나중에 사용하고 싶다면 원본은 그대로 둔 채 Freezon 안에 새 암호화 사진으로 저장하세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "모자이크, 흐림, 단색 가림 블록, 스티커는 언제 사용할까",
+          "paragraphs": [
+            "읽을 수 있는 텍스트나 숫자를 가려야 할지 확신이 없다면 단색 가림 블록이나 스티커를 먼저 사용하세요. 모자이크와 흐림은 선명한 개인정보가 없는 시각적 배경에 사용하세요."
+          ],
+          "bullets": [
+            "단색 가림 블록: 텍스트, 전화번호, 도로명 주소, 주문 ID, 채팅 스크린샷에 가장 적합합니다. 단색 블록이 아래 영역을 평평하고 불투명한 색으로 바꾸므로 희미한 글자 형태나 대비가 높은 가장자리가 남지 않습니다.",
+            "내장 이모지 스티커(선택 가능한 텍스트 포함): 단체 사진 속 행인의 얼굴을 가리거나 소셜 플랫폼에 게시하기 전에 민감한 세부 정보를 막을 때 빠르고 불투명한 방법입니다. 공유 사본에 라벨이나 주석을 넣고 싶다면 텍스트를 추가할 수도 있습니다.",
+            "모자이크: 배경 인물, 어수선한 물체 또는 부수적인 대상을 가리면서 사진의 전반적인 색 균형은 유지하고 싶을 때 유용합니다.",
+            "흐림: 배경이나 가벼운 시각적 맥락을 부드럽게 만들 때 잘 맞습니다. 선명하고 읽을 수 있는 텍스트를 숨기기보다는 부드러운 느낌을 원할 때 사용하세요."
+          ]
+        },
+        {
+          "heading": "공유 사본과 비공개 원본을 분리해 보관하기",
+          "paragraphs": [
+            "AI가 모자이크를 제거하거나 흐림을 되돌릴 수 있다는 걱정은 iPhone 사진 개인정보 보호를 위한 간단한 습관으로 이어집니다. 불투명한 블록, 스티커, 모자이크, 흐림으로 공유용 사진을 준비하고, 비공개로 남길 원본은 암호화된 로컬 보관함에 저장하세요.",
+            "가림 도구와 편집 방법을 더 자세히 알아보고 싶다면 ‘iPhone과 iPad에서 사진을 흐리게 하거나 픽셀화하는 방법’ 단계별 안내를 읽어보세요. 비공개 원본을 로컬에서 암호화하고 공유 전에 깔끔한 사본을 준비할 준비가 되었나요? App Store에서 iPhone과 iPad용 Freezon을 다운로드하세요."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "현재 ‘Freezon’ 사진 편집기에서 공유 전에 예시 이미지에 모자이크를 적용한 화면입니다.",
+        "가리기 패널에서 현재 제공되는 사각형·육각형 모자이크와 테스트 중인 스티커 패턴 가리기를 보여 줍니다.",
+        "현재 제공되는 불투명한 검은색 덧칠로 읽을 수 있는 정보를 가린 화면입니다.",
+        "현재 제공되는 단색 가리기로 비공개 문자를 불투명한 블록으로 덮은 화면입니다."
+      ],
+      "figureNote": "첫 번째 이미지는 현재 App Store 버전의 편집 화면입니다. 이어지는 이미지는 현재 제공 중인 모자이크, 흐림 및 불투명 가리기 기능을 보여 줍니다. 그중 첫 번째 이미지에 있는 스티커 패턴 가리기만 현재 테스트 중이며, 제공 시점은 App Store 업데이트를 따릅니다."
+    },
+    "es-419": {
+      "title": "¿Puede la IA quitar el mosaico o recuperar una foto desenfocada? Cómo proteger la privacidad de tus fotos en iPhone",
+      "deck": "La IA puede adivinar detalles ocultos con poco desenfoque, así que edita bien las copias que compartes y guarda los originales privados en una bóveda local cifrada.",
+      "download": "Descargar en App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "La IA no puede restaurar mágicamente cada píxel de una foto pixelada o desenfocada, porque una censura intensa elimina los detalles para siempre. Aun así, la gente pregunta si la IA puede quitar mosaicos o recuperar fotos desenfocadas por una razón práctica: un desenfoque leve y una pixelación leve dejan transiciones de color y formas que el software a veces puede afilar o adivinar, sobre todo cuando el detalle oculto es texto predecible, como un número de teléfono o un usuario de chat. Para proteger de verdad la privacidad de tus fotos en iPhone, lo más sensato es separar la copia que compartes del original que mantienes privado. Usa bloques de cobertura sólida, stickers, mosaico o desenfoque para limpiar una foto antes de enviarla, y guarda los originales realmente privados en una bóveda local cifrada como «Freezon» en iPhone y iPad, donde las fotos y los videos se cifran localmente en tu dispositivo con AES-256-GCM en cuanto los importas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué se habla de quitar el desenfoque y el mosaico con IA",
+          "paragraphs": [
+            "Cuando la gente pregunta si la IA puede quitar el mosaico de una foto o recuperar detalles de una captura desenfocada, normalmente le preocupa un riesgo práctico: compartir una imagen editada y exponer por accidente lo que está debajo.",
+            "El desenfoque y el mosaico suavizan o promedian los píxeles que ya existen en una imagen, en lugar de reemplazarlos por una capa totalmente opaca. Si el contenido original sigue una estructura predecible, como fuentes estándar del sistema, cadenas cortas de números o diseños de interfaz conocidos, las herramientas de coincidencia de patrones a veces pueden reducir las posibilidades de lo que había antes. Eso no significa que todas las fotos pixeladas puedan revertirse ni que las herramientas de ocultación hayan perdido su valor. Simplemente significa que las ediciones visuales sirven para compartir, no para almacenar originales privados.",
+            "Separar esas dos tareas elimina las dudas:"
+          ],
+          "bullets": [
+            "Las fotos que piensas enviar o publicar deben editarse bien para el público que las verá.",
+            "Los originales que nunca quieres exponer deben quedar fuera de la circulación diaria y guardarse en almacenamiento local cifrado en tu dispositivo."
+          ]
+        },
+        {
+          "heading": "Cómo tratar las fotos antes de compartirlas",
+          "paragraphs": [
+            "Si el único objetivo es ocultar algunos datos sensibles para que el resto de la imagen se pueda enviar sin problema, edita una copia para compartir. Si la foto es personal y está destinada solo a ti, omite la herramienta de desenfoque y mueve el original directamente a un álbum privado cifrado."
+          ],
+          "bullets": [
+            "Capturas de chats: Al reenviar una conversación es fácil pasar por alto nombres, avatares, números de teléfono y mensajes privados. Oculta por completo el texto que identifica a alguien antes de enviar la copia editada, y conserva privada la captura original completa si la necesitas como registro.",
+            "Etiquetas de envío y direcciones: Los paquetes y comprobantes de entrega muestran tu nombre completo, dirección y número de teléfono con texto de alto contraste. Cubre toda la etiqueta con un bloque opaco antes de compartir una actualización o una foto de un desempaque, y guarda la foto sin editar en un álbum privado si después necesitas los datos de seguimiento.",
+            "Recibos y detalles de pedidos: Los números de pedido, datos de facturación y códigos de referencia nunca deben circular en un chat grupal o una publicación pública. Oculta esas líneas en la copia que compartes y guarda el recibo sin editar en un álbum cifrado si quieres consultarlo más adelante.",
+            "Personas que pasan en fotos grupales: En las fotos con amigos y familiares suelen aparecer desconocidos al fondo. Ocultar a quienes pasan te permite compartir el momento con respeto sin poner a personas ajenas en las plataformas sociales.",
+            "Fotos destinadas a plataformas sociales: Revisa los bordes del encuadre para detectar números de casa, credenciales de trabajo, pantallas o documentos antes de publicar. Comparte solo la versión limpia en lugar de enviar el original sin editar."
+          ]
+        },
+        {
+          "heading": "Cómo mantener a salvo los originales realmente privados en iPhone y iPad",
+          "paragraphs": [
+            "Las ediciones visuales protegen la copia que sale de tu dispositivo, pero no hacen nada por los originales sin editar que quieres conservar. Dejar capturas sensibles, recibos o fotos personales en una galería abierta significa que cualquiera que desbloquee tu iPhone o iPad, o que mire por encima de tu hombro, podría encontrarlos.",
+            "«Freezon» está diseñado como una bóveda local cifrada para fotos en iPhone y iPad, para que tus originales privados permanezcan separados y protegidos desde el principio:"
+          ],
+          "bullets": [
+            "Cifrado en el dispositivo al importar: Cada foto y video que importas a Freezon se cifra localmente en tu dispositivo con AES-256-GCM. Tus fotos nunca se suben a un servidor de fotos que pueda leer el desarrollador.",
+            "Dos álbumes independientes con contraseñas separadas: Introduce cualquiera de las dos contraseñas en la misma pantalla de desbloqueo para abrir el álbum correspondiente. Everyday Album y Private Album están separados mediante contraseñas diferentes, claves de cifrado independientes, directorios de medios separados e índices cifrados separados. En los dispositivos compatibles, Everyday Album puede desbloquearse con Face ID o Touch ID, mientras que Private Album usa su propia contraseña independiente.",
+            "Visualización sin conexión, sin cuenta y sin anuncios: Puedes ver tus fotos y videos importados completamente sin conexión, sin crear una cuenta de Freezon y sin anuncios que te interrumpan.",
+            "Organización privada sencilla: Añade o edita notas en tus fotos y busca dentro de la aplicación por nombre de archivo, notas, tipo de contenido o fecha. Así, los recibos, documentos y fotos personales importantes siguen siendo fáciles de encontrar sin estar en tu fototeca habitual."
+          ]
+        },
+        {
+          "heading": "Paso a paso: edita para compartir y conserva los originales privados en iPhone o iPad",
+          "paragraphs": [
+            "Con Freezon no tienes que alternar entre distintas aplicaciones de edición ni exportar duplicados sin cifrar solo para ocultar un detalle antes de enviar una foto. Sigue este orden en tu iPhone o iPad para mantener completamente separadas la copia que compartes y el original:",
+            "1. Importa el original a Freezon: Añade la foto a Private Album si es un original muy sensible, o a Everyday Album si es para almacenamiento privado general. Se cifrará localmente en tu dispositivo de inmediato.",
+            "2. Abre el editor de fotos integrado: Selecciona cualquier foto estática JPEG, HEIC o PNG importada para editarla directamente dentro de Freezon. Todas las herramientas de edición integradas están disponibles sin pagar por Pro.",
+            "3. Oculta los datos sensibles de forma limpia: Aplica bloques de cobertura sólida, mosaico, desenfoque, stickers de emoji integrados o texto; y recorta, gira, voltea horizontalmente o aplica filtros si hace falta. Usa deshacer y rehacer libremente hasta que la foto quede bien.",
+            "4. Comparte directamente o guarda una copia nueva: Si solo necesitas una versión para compartir una vez, envía la foto editada directamente desde el editor; compartir de forma directa no guarda automáticamente una copia adicional. Si quieres conservar la versión oculta para después, guárdala como una foto cifrada nueva dentro de Freezon y deja intacto el original."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo usar mosaico, desenfoque, bloques sólidos o stickers",
+          "paragraphs": [
+            "Cuando tengas dudas sobre texto o números legibles, usa primero un bloque de cobertura sólida o un sticker. Reserva el mosaico y el desenfoque para contextos visuales que no contengan datos personales nítidos."
+          ],
+          "bullets": [
+            "Bloques de cobertura sólida: Son ideales para textos, números de teléfono, direcciones, identificadores de pedidos y capturas de chats. Un bloque sólido reemplaza el área subyacente con un color plano y opaco, por lo que no quedan formas de letras tenues ni bordes de alto contraste.",
+            "Stickers de emoji integrados (y texto opcional): Los stickers de emoji integrados son una opción rápida y opaca para cubrir las caras de personas que pasan en fotos grupales o bloquear un dato sensible antes de publicar en plataformas sociales. Puedes añadir texto si quieres etiquetar o anotar la copia que compartes.",
+            "Mosaico: Es útil para ocultar figuras del fondo, desorden u objetos secundarios sin alterar el equilibrio general de color de la foto.",
+            "Desenfoque: Funciona bien para suavizar fondos o un contexto visual casual cuando quieres una apariencia más suave, en lugar de ocultar texto nítido y legible."
+          ]
+        },
+        {
+          "heading": "Mantén separadas las copias que compartes y los originales privados",
+          "paragraphs": [
+            "La preocupación por quitar mosaicos o recuperar detalles de fotos desenfocadas con IA apunta a un hábito sencillo para la privacidad de las fotos en iPhone: usa bloques opacos, stickers, mosaico y desenfoque para preparar las fotos que compartirás, y guarda los originales que quieres mantener privados en una bóveda local cifrada.",
+            "Si quieres conocer mejor las herramientas de ocultación y las técnicas de edición, lee nuestra guía paso a paso sobre cómo desenfocar o pixelar fotos en iPhone y iPad. ¿Listo para mantener tus originales privados cifrados localmente y preparar copias limpias antes de compartirlas? Descarga Freezon para iPhone y iPad en App Store."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "El editor de fotos actual de Freezon aplica un mosaico a una imagen de ejemplo antes de compartirla.",
+        "El panel de ocultación muestra los estilos de mosaico cuadrado y hexagonal disponibles, junto con un patrón de stickers que sigue en pruebas.",
+        "El trazo negro opaco disponible en el editor cubre los detalles legibles.",
+        "El modo de cobertura sólida disponible coloca bloques opacos sobre el texto privado."
+      ],
+      "figureNote": "La primera imagen muestra el editor actual de App Store. Las siguientes muestran mosaico, desenfoque y cobertura opaca disponibles en la versión publicada. El patrón de stickers de la primera de ellas es la única función en pruebas y llegará con una actualización."
+    },
+    "pt-BR": {
+      "title": "A IA pode remover mosaicos ou recuperar detalhes de fotos desfocadas? Como proteger a privacidade das suas fotos no iPhone",
+      "deck": "A IA pode adivinhar detalhes levemente ocultos, então edite bem as cópias que você compartilha e guarde os originais privados em um cofre local criptografado.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "A IA não consegue restaurar magicamente cada pixel de uma foto pixelada ou desfocada, porque uma ocultação intensa elimina os detalhes dos pixels para sempre. Mesmo assim, as pessoas perguntam se a IA pode remover mosaicos ou recuperar detalhes de fotos desfocadas por um motivo prático: um desfoque leve e uma pixelização leve deixam transições de cor e formas que o software às vezes consegue aguçar ou adivinhar, especialmente quando o detalhe oculto é um texto previsível, como um número de telefone ou identificador de chat. Para proteger de verdade a privacidade das fotos no iPhone, a abordagem mais inteligente é separar a cópia que você compartilha do original que mantém privado. Use blocos de cobertura sólida, stickers, mosaico ou desfoque para limpar uma foto antes de enviá-la, e mantenha os originais realmente privados em um cofre local criptografado como “Freezon” no iPhone e no iPad, onde fotos e vídeos são criptografados localmente no dispositivo com AES-256-GCM assim que você os importa."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por que se fala em recuperar detalhes de fotos desfocadas com IA",
+          "paragraphs": [
+            "Quando alguém pergunta se a IA pode remover o mosaico de uma foto ou recuperar detalhes de uma captura desfocada, geralmente está preocupado com um risco prático: compartilhar uma imagem editada e expor sem querer o que está por baixo.",
+            "Desfoque e mosaico funcionam suavizando ou fazendo uma média dos pixels que já existem na imagem, em vez de substituí-los por uma camada totalmente opaca. Se o conteúdo original segue uma estrutura previsível, como fontes padrão do sistema, sequências curtas de números ou layouts de interface conhecidos, as ferramentas de correspondência de padrões às vezes conseguem restringir o que havia ali. Isso não significa que toda foto pixelada possa ser revertida, nem que as ferramentas de ocultação perderam seu valor. Significa apenas que edições visuais são ferramentas para compartilhar, não uma estratégia de armazenamento para originais privados.",
+            "Separar essas duas tarefas elimina a dúvida:"
+          ],
+          "bullets": [
+            "As fotos que você pretende enviar ou publicar devem ser editadas de forma limpa para o público que vai vê-las.",
+            "Os originais que você nunca quer expor devem ficar fora da circulação diária e ser armazenados em um espaço local criptografado no dispositivo."
+          ]
+        },
+        {
+          "heading": "Como lidar com fotos antes de compartilhar",
+          "paragraphs": [
+            "Se o único objetivo é esconder alguns detalhes sensíveis para que o restante da imagem possa ser enviado com segurança, edite uma cópia para compartilhar. Se a foto for pessoal e destinada apenas a você, ignore a ferramenta de desfoque e mova o original diretamente para um álbum privado criptografado."
+          ],
+          "bullets": [
+            "Capturas de conversas: Nomes, avatares, números de telefone e mensagens privadas são fáceis de ignorar ao encaminhar uma conversa. Oculte completamente o texto identificável antes de enviar a cópia editada e mantenha a captura original completa em privado se precisar dela para seus registros.",
+            "Etiquetas de envio e endereços: Pacotes e comprovantes de entrega exibem seu nome completo, endereço e número de telefone em texto de alto contraste. Cubra toda a etiqueta com um bloco opaco antes de compartilhar uma atualização ou foto de unboxing e guarde a foto sem edição em um álbum privado se precisar dos dados de rastreamento depois.",
+            "Recibos e detalhes de pedidos: Números de pedido, dados de cobrança e códigos de referência nunca devem circular em um grupo de mensagens ou publicação pública. Oculte essas linhas na cópia que você compartilha e armazene o recibo sem edição em um álbum criptografado se quiser consultá-lo mais tarde.",
+            "Pessoas ao fundo em fotos de grupo: Fotos com amigos e familiares costumam registrar desconhecidos ao fundo. Ocultar essas pessoas permite compartilhar o momento com respeito sem colocar pessoas que não têm relação na rede social.",
+            "Fotos destinadas às redes sociais: Verifique as bordas do enquadramento para encontrar números de casa, crachás de trabalho, telas ou documentos antes de publicar. Compartilhe apenas a versão limpa, em vez de enviar o original sem edição."
+          ]
+        },
+        {
+          "heading": "Como manter originais realmente privados protegidos no iPhone e no iPad",
+          "paragraphs": [
+            "As edições visuais protegem a cópia que sai do dispositivo, mas não fazem nada pelos originais sem edição que você quer guardar. Deixar capturas sensíveis, recibos ou fotos pessoais em uma galeria aberta significa que qualquer pessoa que desbloquear seu iPhone ou iPad, ou olhar por cima do seu ombro, pode encontrá-los.",
+            "“Freezon” foi criado como um cofre de fotos local criptografado para iPhone e iPad, para que seus originais privados permaneçam separados e protegidos desde o começo:"
+          ],
+          "bullets": [
+            "Criptografia no dispositivo durante a importação: Todas as fotos e vídeos importados para o Freezon são criptografados localmente no dispositivo com AES-256-GCM. Suas fotos nunca são enviadas para um servidor de fotos que possa ser lido pelo desenvolvedor.",
+            "Dois álbuns independentes com senhas separadas: Digite qualquer uma das duas senhas na mesma tela de desbloqueio para abrir o álbum correspondente. O Everyday Album e o Private Album são separados por senhas diferentes, chaves de criptografia independentes, diretórios de mídia separados e índices criptografados separados. Em dispositivos compatíveis, o Everyday Album pode ser desbloqueado com Face ID ou Touch ID, enquanto o Private Album usa sua própria senha separada.",
+            "Visualização offline, sem conta e sem anúncios: Você pode ver suas fotos e vídeos importados totalmente offline, sem criar uma conta do Freezon e sem anúncios atrapalhando.",
+            "Organização privada fácil: Adicione ou edite notas nas fotos e pesquise dentro do app por nome do arquivo, notas, tipo de mídia ou data. Assim, recibos, documentos e fotos pessoais importantes continuam fáceis de encontrar sem ficar na biblioteca normal de Fotos."
+          ]
+        },
+        {
+          "heading": "Passo a passo: edite para compartilhar e mantenha os originais privados no iPhone ou iPad",
+          "paragraphs": [
+            "Com o Freezon, você não precisa alternar entre vários apps de edição nem exportar cópias sem criptografia apenas para esconder um detalhe antes de enviar uma foto. Siga esta ordem no iPhone ou iPad para manter a cópia compartilhada e o original rigorosamente separados:",
+            "1. Importe o original para o Freezon: Adicione a foto ao Private Album se o original for realmente sensível ou ao Everyday Album para armazenamento privado geral. Ela será criptografada localmente no dispositivo imediatamente.",
+            "2. Abra o editor de fotos integrado: Selecione qualquer foto estática JPEG, HEIC ou PNG importada para editá-la dentro do Freezon. Todas as ferramentas de edição integradas estão disponíveis sem pagar pelo Pro.",
+            "3. Oculte os detalhes sensíveis com cuidado: Aplique blocos de cobertura sólida, mosaico, desfoque, stickers de emoji integrados ou texto; e recorte, gire, vire na horizontal ou aplique filtros se necessário. Use desfazer e refazer livremente até a foto ficar como você quer.",
+            "4. Compartilhe diretamente ou salve uma nova cópia: Se você só precisa de uma versão para compartilhar uma vez, envie a foto editada diretamente pelo editor; o compartilhamento direto não salva automaticamente uma cópia extra. Se quiser guardar a versão ocultada para depois, salve-a como uma nova foto criptografada dentro do Freezon, mantendo o original intacto."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando usar mosaico, desfoque, blocos sólidos ou stickers",
+          "paragraphs": [
+            "Quando houver dúvida sobre textos ou números legíveis, use primeiro um bloco de cobertura sólida ou um sticker. Reserve mosaico e desfoque para contextos visuais que não contenham detalhes pessoais nítidos."
+          ],
+          "bullets": [
+            "Blocos de cobertura sólida: São melhores para textos, números de telefone, endereços, IDs de pedidos e capturas de conversas. Um bloco sólido substitui a área subjacente por uma cor opaca e uniforme, sem deixar formas de letras apagadas ou bordas de alto contraste.",
+            "Stickers de emoji integrados (e texto opcional): São uma opção rápida e opaca para cobrir rostos de pessoas ao fundo em fotos de grupo ou bloquear um detalhe sensível antes de publicar nas redes sociais. Você também pode adicionar texto para identificar ou anotar a cópia compartilhada.",
+            "Mosaico: É útil quando você quer ocultar figuras ao fundo, desordem ou objetos secundários, mantendo o equilíbrio geral de cores da foto.",
+            "Desfoque: Funciona bem para suavizar fundos ou um contexto visual casual quando você quer um visual mais suave, em vez de esconder textos nítidos e legíveis."
+          ]
+        },
+        {
+          "heading": "Mantenha separadas as cópias compartilhadas e os originais privados",
+          "paragraphs": [
+            "A preocupação com a IA remover mosaicos ou recuperar detalhes de fotos desfocadas aponta para um hábito simples de privacidade no iPhone: use blocos opacos, stickers, mosaico e desfoque para preparar fotos para compartilhar e armazene os originais que deseja manter privados em um cofre local criptografado.",
+            "Se quiser conhecer melhor as ferramentas de ocultação e as técnicas de edição, leia nosso guia passo a passo sobre como desfocar ou pixelizar fotos no iPhone e no iPad. Pronto para manter seus originais privados criptografados localmente e preparar cópias limpas antes de compartilhar? Baixe o Freezon para iPhone e iPad na App Store."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "O editor de fotos atual do Freezon aplica mosaico a uma imagem de exemplo antes do compartilhamento.",
+        "O painel de cobertura mostra os estilos de mosaico quadrado e hexagonal disponíveis, além de um padrão de sticker que ainda está em testes.",
+        "O traço preto opaco disponível no editor cobre detalhes legíveis.",
+        "O modo de cobertura sólida disponível coloca blocos opacos sobre o texto privado."
+      ],
+      "figureNote": "A primeira imagem mostra o editor da versão atual na App Store. As seguintes mostram mosaico, desfoque e cobertura opaca disponíveis na versão publicada. O padrão de sticker da primeira delas é o único recurso ainda em testes e seguirá uma atualização da App Store."
+    },
+    "de": {
+      "title": "Kann KI Mosaike aus Fotos entfernen? So schützt du deine Privatsphäre auf dem iPhone",
+      "deck": "KI kann leicht verdeckte Details erraten. Bearbeite deshalb deine geteilten Kopien gründlich und bewahre private Originale in einem lokal verschlüsselten Tresor auf.",
+      "download": "Im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "KI kann nicht jedes verpixelte oder verschwommene Foto wie durch Zauberei wiederherstellen, denn eine starke Abdeckung löscht Pixeldetails dauerhaft. Trotzdem fragen Menschen, ob KI Mosaike entfernen oder Fotos schärfer machen kann, aus einem praktischen Grund: Leichte Unschärfe und leichte Pixelierung lassen Farbübergänge und Formen zurück, die Software manchmal schärfen oder erraten kann – besonders wenn das verborgene Detail vorhersehbarer Text wie eine Telefonnummer oder ein Chat-Name ist. Für echten Fotoschutz auf dem iPhone ist es am sinnvollsten, die Kopie zum Teilen vom Original zu trennen, das du privat behalten möchtest. Verwende deckende Abdeckblöcke, Sticker, Mosaik oder Unschärfe, bevor du ein Foto sendest, und bewahre wirklich private Originale in einem lokalen verschlüsselten Tresor wie „Freezon“ auf iPhone und iPad auf. Fotos und Videos werden beim Import sofort mit AES-256-GCM lokal auf deinem Gerät verschlüsselt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum über das Aufheben von Unschärfe und das Entfernen von Mosaiken mit KI gesprochen wird",
+          "paragraphs": [
+            "Wenn Menschen fragen, ob KI ein Mosaik aus Fotos entfernen oder einen Screenshot schärfen kann, geht es meist um ein praktisches Risiko: Sie könnten ein bearbeitetes Bild teilen und dabei versehentlich zeigen, was darunter liegt.",
+            "Unschärfe und Mosaik machen die bereits vorhandenen Pixel weicher oder mitteln sie, anstatt sie durch eine vollständig deckende Ebene zu ersetzen. Wenn der ursprüngliche Inhalt einer vorhersehbaren Struktur folgt – etwa Standardschriftarten, kurzen Zahlenfolgen oder vertrauten Oberflächen – können Mustervergleichswerkzeuge manchmal eingrenzen, was dort zuvor stand. Das bedeutet weder, dass jedes verpixelte Foto rückgängig gemacht werden kann, noch dass Abdeckwerkzeuge ihren Wert verloren haben. Es bedeutet lediglich, dass visuelle Bearbeitungen zum Teilen dienen und keine Aufbewahrungsstrategie für private Originale sind.",
+            "Wenn du diese beiden Aufgaben trennst, musst du nicht mehr raten:"
+          ],
+          "bullets": [
+            "Fotos, die du senden oder veröffentlichen möchtest, sollten passend für die Menschen bearbeitet werden, die sie sehen.",
+            "Originale, die du niemals offenlegen möchtest, sollten aus dem normalen Umlauf herausgehalten und auf deinem Gerät lokal verschlüsselt gespeichert werden."
+          ]
+        },
+        {
+          "heading": "So behandelst du Fotos vor dem Teilen",
+          "paragraphs": [
+            "Wenn du nur einige sensible Details verstecken möchtest, damit der Rest des Bildes sicher verschickt werden kann, bearbeite eine Kopie zum Teilen. Wenn das Foto selbst persönlich ist und nur für dich bestimmt ist, überspringe das Unschärfe-Werkzeug und verschiebe das Original direkt in ein privates verschlüsseltes Album."
+          ],
+          "bullets": [
+            "Chat-Screenshots: Beim Weiterleiten eines Gesprächs übersieht man leicht Namen, Avatare, Telefonnummern und private Zeilen. Verdecke identifizierende Texte vollständig, bevor du die bearbeitete Kopie sendest, und bewahre den vollständigen Original-Screenshot privat auf, wenn du ihn für deine Unterlagen brauchst.",
+            "Versandetiketten und Adressen: Auf Paketen und Lieferscheinen stehen dein vollständiger Name, deine Straßenadresse und deine Telefonnummer in kontrastreicher Schrift. Decke das gesamte Etikett mit einem deckenden Block ab, bevor du ein Update oder ein Unboxing-Foto teilst, und bewahre das unbearbeitete Foto in einem privaten Album auf, wenn du später die Sendungsdaten brauchst.",
+            "Quittungen und Bestelldetails: Bestellnummern, Zahlungsdaten und Referenzcodes gehören nicht in Gruppenchats oder öffentliche Beiträge. Verstecke diese Zeilen in der geteilten Kopie und speichere die unbearbeitete Quittung in einem verschlüsselten Album, wenn du später darauf zurückgreifen möchtest.",
+            "Passanten auf Gruppenfotos: Auf Fotos mit Freunden und Familie sind oft fremde Menschen im Hintergrund zu sehen. Wenn du Passanten unkenntlich machst, kannst du den Moment respektvoll teilen, ohne unbeteiligte Personen auf soziale Plattformen zu stellen.",
+            "Fotos für soziale Plattformen: Prüfe vor dem Posten die Bildränder auf Hausnummern, Arbeitsausweise, Bildschirme oder Dokumente. Teile nur die bereinigte Version, statt das unbearbeitete Original zu senden."
+          ]
+        },
+        {
+          "heading": "So schützt du wirklich private Originale auf iPhone und iPad",
+          "paragraphs": [
+            "Visuelle Bearbeitungen schützen die Kopie, die dein Gerät verlässt, aber nicht die unbearbeiteten Originale, die du für dich behalten möchtest. Wenn sensible Screenshots, Quittungen oder persönliche Fotos in einer offenen Galerie liegen, kann sie jeder entdecken, der dein iPhone oder iPad entsperrt – oder über deine Schulter schaut.",
+            "„Freezon“ ist als lokaler verschlüsselter Fototresor für iPhone und iPad entwickelt, damit deine privaten Originale von Anfang an getrennt und geschützt bleiben:"
+          ],
+          "bullets": [
+            "Beim Import auf dem Gerät verschlüsselt: Jedes Foto und Video, das du in Freezon importierst, wird mit AES-256-GCM lokal auf deinem Gerät verschlüsselt. Deine Fotos werden nie auf einen für Entwickler lesbaren Fotoserver hochgeladen.",
+            "Zwei unabhängige Alben mit getrennten Passwörtern: Gib auf demselben Entsperrbildschirm eines der beiden Passwörter ein, um das passende Album zu öffnen. Everyday Album und Private Album sind durch unterschiedliche Passwörter, unabhängige Verschlüsselungsschlüssel, getrennte Medienverzeichnisse und getrennte verschlüsselte Indizes voneinander getrennt. Auf unterstützten Geräten lässt sich Everyday Album mit Face ID oder Touch ID öffnen, während Private Album ein eigenes separates Passwort verwendet.",
+            "Offline-Anzeige, kein Konto und keine Werbung: Du kannst importierte Fotos und Videos vollständig offline ansehen, ohne ein Freezon-Konto zu erstellen und ohne störende Werbung.",
+            "Privat einfach organisieren: Füge Fotos Notizen hinzu oder bearbeite sie und suche in der App nach Dateiname, Notizen, Medientyp oder Datum. So bleiben wichtige Quittungen, Dokumente und persönliche Aufnahmen leicht auffindbar, ohne in deiner normalen Fotosammlung zu liegen."
+          ]
+        },
+        {
+          "heading": "Schritt für Schritt: Auf iPhone oder iPad zum Teilen bearbeiten und Originale privat halten",
+          "paragraphs": [
+            "Mit Freezon musst du nicht zwischen verschiedenen Bearbeitungs-Apps wechseln oder unverschlüsselte Duplikate exportieren, nur um vor dem Senden eines Fotos ein Detail zu verbergen. Befolge diese Reihenfolge auf deinem iPhone oder iPad, damit geteilte Kopie und Original strikt getrennt bleiben:",
+            "1. Original in Freezon importieren: Füge besonders sensible Originale zum Private Album hinzu oder nutze das Everyday Album für allgemeine private Aufbewahrung. Das Foto wird sofort lokal auf deinem Gerät verschlüsselt.",
+            "2. Integrierten Fotoeditor öffnen: Wähle ein importiertes statisches JPEG-, HEIC- oder PNG-Foto aus, um es direkt in Freezon zu bearbeiten. Alle integrierten Bearbeitungswerkzeuge sind ohne Pro-Bezahlwand verfügbar.",
+            "3. Sensible Details sauber abdecken: Verwende deckende Abdeckblöcke, Mosaik, Unschärfe, integrierte Emoji-Sticker oder Text. Bei Bedarf kannst du außerdem zuschneiden, drehen, horizontal spiegeln oder Filter anwenden. Nutze Rückgängig und Wiederholen, bis das Foto passt.",
+            "4. Direkt teilen oder eine neue Kopie speichern: Wenn du nur eine einmalige Version zum Teilen brauchst, sende das bearbeitete Foto direkt aus dem Editor. Beim direkten Teilen wird keine zusätzliche Kopie automatisch gespeichert. Wenn du die abgedeckte Version später behalten möchtest, speichere sie als neues verschlüsseltes Foto in Freezon, während das Original unverändert bleibt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Wann du Mosaik, Unschärfe, deckende Abdeckblöcke oder Sticker verwenden solltest",
+          "paragraphs": [
+            "Wenn es um lesbaren Text oder Zahlen geht, greife im Zweifel zuerst zu einem deckenden Abdeckblock oder einem Sticker. Verwende Mosaik und Unschärfe für visuelle Zusammenhänge ohne klare persönliche Details."
+          ],
+          "bullets": [
+            "Deckende Abdeckblöcke: Am besten für Text, Telefonnummern, Straßenadressen, Bestell-IDs und Chat-Screenshots. Ein deckender Block ersetzt den darunterliegenden Bereich durch eine flache, undurchsichtige Farbe, sodass keine schwachen Buchstabenformen oder kontrastreichen Kanten bleiben.",
+            "Integrierte Emoji-Sticker (und optionaler Text): Integrierte Emoji-Sticker sind eine schnelle, deckende Möglichkeit, Gesichter von Passanten auf Gruppenfotos zu verdecken oder sensible Details vor dem Posten in sozialen Netzwerken abzudecken. Wenn du die geteilte Kopie beschriften oder kommentieren möchtest, kannst du Text hinzufügen.",
+            "Mosaik: Nützlich, wenn du Personen im Hintergrund, Unordnung oder nebensächliche Objekte verbergen und dabei die allgemeine Farbbalance des Fotos erhalten möchtest.",
+            "Unschärfe: Gut geeignet, um Hintergründe oder beiläufige visuelle Zusammenhänge sanft abzuschwächen, wenn du einen weicheren Look möchtest, statt scharfen, lesbaren Text zu verbergen."
+          ]
+        },
+        {
+          "heading": "Geteilte Kopien und private Originale getrennt halten",
+          "paragraphs": [
+            "Die Sorge, dass KI Mosaike entfernen oder Fotos schärfen könnte, führt zu einer einfachen Gewohnheit für den Fotoschutz auf dem iPhone: Bereite Fotos zum Teilen mit undurchsichtigen Blöcken, Stickern, Mosaik und Unschärfe vor und speichere die Originale, die du privat halten möchtest, in einem verschlüsselten lokalen Tresor.",
+            "Wenn du mehr über Abdeckwerkzeuge und Bearbeitungstechniken erfahren möchtest, lies unseren Schritt-für-Schritt-Leitfaden zum Verwischen oder Pixeln von Fotos auf iPhone und iPad. Möchtest du deine privaten Originale lokal verschlüsselt halten und vor dem Teilen saubere Kopien erstellen? Lade Freezon für iPhone und iPad im App Store herunter."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Der aktuelle Freezon-Fotoeditor wendet vor dem Teilen ein Mosaik auf ein Beispielbild an.",
+        "Der Abdeckungsbereich zeigt die verfügbaren quadratischen und sechseckigen Mosaikstile sowie ein Sticker-Muster, das derzeit getestet wird.",
+        "Der verfügbare deckende schwarze Strich im Editor verdeckt lesbare Details.",
+        "Der verfügbare Modus „Deckende Abdeckung“ legt opake Flächen über privaten Text."
+      ],
+      "figureNote": "Das erste Bild zeigt den Editor der aktuellen App-Store-Version. Die folgenden Bilder zeigen verfügbare Mosaik-, Weichzeichner- und deckende Abdeckungsfunktionen. Das Sticker-Muster im ersten dieser Bilder wird als einzige Funktion noch getestet und folgt mit einem App-Store-Update."
+    },
+    "fr": {
+      "title": "L’IA peut-elle supprimer la mosaïque des photos ? Comment protéger la confidentialité de vos photos sur iPhone",
+      "deck": "L’IA peut deviner des détails légèrement masqués. Modifiez donc soigneusement les copies partagées et gardez les originaux privés dans un coffre local chiffré.",
+      "download": "Télécharger sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "L’IA ne peut pas restaurer comme par magie chaque pixel d’une photo pixelisée ou floutée, car un masquage important supprime définitivement les détails des pixels. Pourtant, on demande si l’IA peut supprimer une mosaïque ou déflouter une photo pour une raison pratique : un flou léger et une pixellisation légère laissent des transitions de couleur et des formes que les logiciels peuvent parfois accentuer ou deviner, surtout lorsque le détail caché est un texte prévisible comme un numéro de téléphone ou un identifiant de discussion. Pour protéger réellement la confidentialité de vos photos sur iPhone, le plus judicieux est de séparer la copie que vous partagez de l’original que vous gardez privé. Utilisez des blocs de masquage opaques, des stickers, une mosaïque ou un flou avant d’envoyer une photo, et conservez les originaux vraiment privés dans un coffre local chiffré comme « Freezon » sur iPhone et iPad. Les photos et les vidéos sont chiffrées localement sur votre appareil avec AES-256-GCM dès leur importation."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi parle-t-on de défloutage et de suppression de mosaïque par l’IA ?",
+          "paragraphs": [
+            "Quand on demande si l’IA peut supprimer une mosaïque d’une photo ou déflouter une capture d’écran, on s’inquiète généralement d’un risque concret : partager une image retouchée et révéler accidentellement ce qui se trouve dessous.",
+            "Le flou et la mosaïque adoucissent ou moyennent les pixels déjà présents dans une image, au lieu de les remplacer par une couche complètement opaque. Si le contenu d’origine suit une structure prévisible, comme des polices système standard, de courtes suites de chiffres ou des interfaces familières, les outils de comparaison de motifs peuvent parfois réduire les possibilités de ce qui se trouvait auparavant. Cela ne signifie pas que toutes les photos pixellisées peuvent être restaurées, ni que les outils de masquage ont perdu leur intérêt. Cela signifie simplement que les retouches visuelles servent au partage et ne constituent pas une stratégie de stockage des originaux privés.",
+            "Séparer ces deux usages permet d’éviter les suppositions :"
+          ],
+          "bullets": [
+            "Les photos que vous prévoyez d’envoyer ou de publier doivent être retouchées proprement pour les personnes qui les verront.",
+            "Les originaux que vous ne voulez jamais exposer doivent rester hors de la circulation quotidienne et être conservés dans un stockage local chiffré sur votre appareil."
+          ]
+        },
+        {
+          "heading": "Comment traiter les photos avant de les partager",
+          "paragraphs": [
+            "Si votre seul objectif est de cacher quelques détails sensibles afin que le reste de l’image puisse être envoyé en toute sécurité, retouchez une copie destinée au partage. Si la photo est personnelle et réservée à votre usage, ignorez l’outil de flou et déplacez directement l’original dans un album privé chiffré."
+          ],
+          "bullets": [
+            "Captures de discussions : Les noms, avatars, numéros de téléphone et messages privés sont faciles à oublier lorsqu’on transfère une conversation. Masquez complètement les textes identifiants avant d’envoyer la copie retouchée, et gardez la capture originale complète privée si vous en avez besoin pour vos archives.",
+            "Étiquettes d’expédition et adresses : Les colis et bordereaux de livraison affichent votre nom complet, votre adresse et votre numéro de téléphone en caractères très contrastés. Recouvrez toute l’étiquette d’un bloc opaque avant de partager une mise à jour ou une photo de déballage, et conservez la photo non retouchée dans un album privé si vous devez retrouver les informations de suivi.",
+            "Reçus et détails de commande : Les numéros de commande, informations de facturation et codes de référence ne doivent jamais circuler dans une conversation de groupe ou une publication publique. Masquez ces lignes sur la copie partagée et stockez le reçu non retouché dans un album chiffré si vous souhaitez le consulter plus tard.",
+            "Personnes de passage sur les photos de groupe : Les photos avec des amis ou la famille montrent souvent des inconnus en arrière-plan. Masquer les passants permet de partager le moment avec respect sans exposer des personnes qui ne sont pas concernées sur les réseaux sociaux.",
+            "Photos destinées aux réseaux sociaux : Avant de publier, inspectez les bords de l’image pour repérer les numéros de maison, badges professionnels, écrans ou documents. Partagez uniquement la version nettoyée au lieu d’envoyer l’original non retouché."
+          ]
+        },
+        {
+          "heading": "Comment protéger les originaux vraiment privés sur iPhone et iPad",
+          "paragraphs": [
+            "Les retouches visuelles protègent la copie qui quitte votre appareil, mais elles ne font rien pour les originaux non retouchés que vous souhaitez conserver. Laisser des captures sensibles, des reçus ou des photos personnelles dans une galerie ouverte signifie que toute personne qui déverrouille votre iPhone ou iPad, ou qui regarde par-dessus votre épaule, peut tomber dessus.",
+            "« Freezon » est conçu comme un coffre photo local chiffré pour iPhone et iPad afin que vos originaux privés restent séparés et protégés dès le départ :"
+          ],
+          "bullets": [
+            "Chiffrement sur l’appareil à l’importation : Chaque photo et vidéo importée dans Freezon est chiffrée localement sur votre appareil avec AES-256-GCM. Vos photos ne sont jamais envoyées vers un serveur photo lisible par le développeur.",
+            "Deux albums indépendants avec des mots de passe distincts : Saisissez l’un ou l’autre mot de passe sur le même écran de déverrouillage pour ouvrir l’album correspondant. Everyday Album et Private Album sont séparés par des mots de passe différents, des clés de chiffrement indépendantes, des répertoires multimédias distincts et des index chiffrés séparés. Sur les appareils compatibles, Everyday Album peut être déverrouillé avec Face ID ou Touch ID, tandis que Private Album utilise son propre mot de passe séparé.",
+            "Consultation hors ligne, sans compte et sans publicité : Vous pouvez consulter vos photos et vidéos importées entièrement hors ligne, sans créer de compte Freezon et sans publicités gênantes.",
+            "Organisation privée facile : Ajoutez ou modifiez des notes sur vos photos et recherchez dans l’app par nom de fichier, notes, type de média ou date. Vos reçus, documents et photos personnelles restent ainsi faciles à retrouver sans être dans votre photothèque habituelle."
+          ]
+        },
+        {
+          "heading": "Étapes : retoucher pour partager et garder les originaux privés sur iPhone ou iPad",
+          "paragraphs": [
+            "Avec Freezon, vous n’avez pas besoin de jongler entre plusieurs apps de retouche ni d’exporter des doublons non chiffrés simplement pour masquer un détail avant d’envoyer une photo. Suivez cet ordre sur votre iPhone ou iPad pour séparer strictement la copie partagée et l’original :",
+            "1. Importez l’original dans Freezon : Ajoutez la photo à Private Album pour les originaux très sensibles, ou à Everyday Album pour un stockage privé général. Elle est immédiatement chiffrée localement sur votre appareil.",
+            "2. Ouvrez l’éditeur photo intégré : Sélectionnez une photo statique JPEG, HEIC ou PNG importée pour la modifier directement dans Freezon. Tous les outils de retouche intégrés sont disponibles sans abonnement Pro.",
+            "3. Masquez proprement les détails sensibles : Appliquez des blocs opaques, une mosaïque, un flou, des stickers emoji intégrés ou du texte ; recadrez, faites pivoter, retournez horizontalement ou appliquez des filtres si nécessaire. Utilisez librement les commandes d’annulation et de rétablissement jusqu’à obtenir le résultat voulu.",
+            "4. Partagez directement ou enregistrez une nouvelle copie : Si vous avez besoin d’une version à partager une seule fois, envoyez la photo retouchée directement depuis l’éditeur ; le partage direct n’enregistre pas automatiquement une copie supplémentaire. Pour conserver la version masquée, enregistrez-la comme nouvelle photo chiffrée dans Freezon et laissez l’original intact."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quand utiliser une mosaïque, un flou, des blocs opaques ou des stickers",
+          "paragraphs": [
+            "En cas de doute sur du texte ou des chiffres lisibles, choisissez d’abord un bloc opaque ou un sticker. Réservez la mosaïque et le flou aux éléments visuels qui ne contiennent pas de détails personnels nets."
+          ],
+          "bullets": [
+            "Blocs opaques : Idéals pour les textes, numéros de téléphone, adresses, identifiants de commande et captures de conversations. Un bloc opaque remplace la zone sous-jacente par une couleur uniforme et non transparente, sans laisser de formes de lettres fantômes ni de contours très contrastés.",
+            "Stickers emoji intégrés (et texte facultatif) : Les stickers emoji intégrés offrent une solution rapide et opaque pour couvrir les visages des passants sur une photo de groupe ou masquer un détail sensible avant une publication sur les réseaux sociaux. Vous pouvez ajouter du texte pour étiqueter ou annoter la copie partagée.",
+            "Mosaïque : Utile pour masquer des personnes en arrière-plan, du désordre ou des objets secondaires tout en conservant l’équilibre général des couleurs de la photo.",
+            "Flou : Convient pour adoucir légèrement un arrière-plan ou un contexte visuel décontracté lorsque vous souhaitez un rendu plus doux, plutôt que cacher du texte net et lisible."
+          ]
+        },
+        {
+          "heading": "Séparer les copies partagées des originaux privés",
+          "paragraphs": [
+            "La crainte que l’IA retire une mosaïque ou défloute une photo conduit à une habitude simple pour protéger ses photos sur iPhone : utilisez des blocs opaques, des stickers, une mosaïque et un flou pour préparer les photos à partager, puis stockez les originaux que vous souhaitez garder privés dans un coffre local chiffré.",
+            "Pour en savoir plus sur les outils de masquage et les techniques de retouche, consultez notre guide pas à pas sur la façon de flouter ou de pixelliser des photos sur iPhone et iPad. Prêt à garder vos originaux privés chiffrés localement et à préparer des copies propres avant de les partager ? Téléchargez Freezon pour iPhone et iPad sur l’App Store."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "L’éditeur photo actuel de Freezon applique une mosaïque à une image d’exemple avant le partage.",
+        "Le panneau de masquage présente les mosaïques carrées et hexagonales disponibles, ainsi qu’un motif de stickers encore en test.",
+        "Le trait noir opaque disponible dans l’éditeur couvre les détails lisibles.",
+        "Le mode de masquage opaque disponible place des aplats sur le texte privé."
+      ],
+      "figureNote": "La première image montre l’éditeur actuel de l’App Store. Les suivantes présentent la mosaïque, le flou et le masquage opaque disponibles dans la version publiée. Le motif de stickers de la première est la seule fonction encore en test et suivra une mise à jour."
+    },
+    "it": {
+      "title": "L’IA può rimuovere il mosaico dalle foto? Come proteggere la privacy delle foto su iPhone",
+      "deck": "L’IA può indovinare dettagli coperti solo leggermente: modifica bene le copie da condividere e conserva gli originali privati in un archivio locale crittografato.",
+      "download": "Scarica sull’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "L’IA non può ripristinare magicamente ogni pixel di una foto pixelata o sfocata, perché una copertura intensa elimina per sempre i dettagli dei pixel. Tuttavia, si chiede se l’IA possa rimuovere il mosaico o rendere nitide le foto per un motivo pratico: una sfocatura leggera e una pixelatura leggera lasciano transizioni di colore e forme che il software a volte può rendere più nitide o indovinare, soprattutto quando il dettaglio nascosto è un testo prevedibile come un numero di telefono o un nome utente di chat. Per proteggere davvero la privacy delle foto su iPhone, la scelta più intelligente è separare la copia che condividi dall’originale che tieni privato. Usa blocchi di copertura opachi, sticker, mosaico o sfocatura per sistemare una foto prima di inviarla, e conserva gli originali davvero privati in un archivio locale crittografato come «Freezon» su iPhone e iPad, dove foto e video vengono crittografati localmente sul dispositivo con AES-256-GCM appena li importi."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché si parla di rimuovere sfocatura e mosaico con l’IA",
+          "paragraphs": [
+            "Quando si chiede se l’IA possa rimuovere il mosaico dalle foto o rendere nitido uno screenshot, di solito si teme un rischio concreto: condividere un’immagine modificata ed esporre accidentalmente ciò che si trova sotto.",
+            "Sfocatura e mosaico funzionano ammorbidendo o facendo la media dei pixel già presenti in un’immagine, invece di sostituirli con un livello completamente opaco. Se il contenuto originale segue una struttura prevedibile, come caratteri di sistema standard, brevi sequenze di cifre o layout di interfacce familiari, gli strumenti di riconoscimento dei modelli possono talvolta restringere ciò che c’era prima. Questo non significa che ogni foto pixelata possa essere ripristinata, né che gli strumenti di mascheramento abbiano perso la loro utilità. Significa semplicemente che le modifiche visive servono per condividere, non per archiviare gli originali privati.",
+            "Separare questi due compiti elimina i dubbi:"
+          ],
+          "bullets": [
+            "Le foto che intendi inviare o pubblicare devono essere modificate con cura per il pubblico che le vedrà.",
+            "Gli originali che non vuoi mai esporre devono restare fuori dalla circolazione quotidiana e vivere in uno spazio di archiviazione locale crittografato sul dispositivo."
+          ]
+        },
+        {
+          "heading": "Come gestire le foto prima di condividerle",
+          "paragraphs": [
+            "Se l’unico obiettivo è nascondere alcuni dettagli sensibili così che il resto dell’immagine possa essere inviato in sicurezza, modifica una copia da condividere. Se la foto è personale e destinata solo a te, salta lo strumento di sfocatura e sposta direttamente l’originale in un album privato crittografato."
+          ],
+          "bullets": [
+            "Screenshot delle chat: Quando inoltri una conversazione è facile trascurare nomi, avatar, numeri di telefono e messaggi privati. Nascondi completamente il testo identificativo prima di inviare la copia modificata e conserva privatamente lo screenshot originale completo se ti serve per i tuoi archivi.",
+            "Etichette di spedizione e indirizzi: Pacchi e bolle di consegna mostrano il tuo nome completo, l’indirizzo e il numero di telefono con caratteri ad alto contrasto. Copri l’intera etichetta con un blocco opaco prima di condividere un aggiornamento o una foto dell’unboxing, e conserva la foto non modificata in un album privato se ti servono in seguito i dati di tracciamento.",
+            "Ricevute e dettagli degli ordini: Numeri d’ordine, dati di fatturazione e codici di riferimento non dovrebbero mai finire in una chat di gruppo o in un post pubblico. Nascondi quelle righe nella copia che condividi e conserva la ricevuta non modificata in un album crittografato se vuoi consultarla più avanti.",
+            "Persone di passaggio nelle foto di gruppo: Nelle foto con amici e familiari spesso compaiono sconosciuti sullo sfondo. Nascondere i passanti ti permette di condividere il momento con rispetto senza mettere persone estranee sui social.",
+            "Foto destinate ai social: Prima di pubblicare, controlla i bordi dell’inquadratura per verificare la presenza di numeri civici, badge di lavoro, schermi o documenti. Condividi solo la versione ripulita invece di inviare l’originale non modificato."
+          ]
+        },
+        {
+          "heading": "Come proteggere gli originali davvero privati su iPhone e iPad",
+          "paragraphs": [
+            "Le modifiche visive proteggono la copia che lascia il dispositivo, ma non fanno nulla per gli originali non modificati che vuoi conservare per te. Lasciare screenshot sensibili, ricevute o foto personali in una galleria aperta significa che chiunque sblocchi il tuo iPhone o iPad, o dia un’occhiata sopra la tua spalla, potrebbe trovarli.",
+            "«Freezon» è progettato come archivio fotografico locale crittografato per iPhone e iPad, così i tuoi originali privati restano separati e protetti fin dall’inizio:"
+          ],
+          "bullets": [
+            "Crittografia sul dispositivo al momento dell’importazione: Ogni foto e video importato in Freezon viene crittografato localmente sul dispositivo con AES-256-GCM. Le tue foto non vengono mai caricate su un server fotografico leggibile dallo sviluppatore.",
+            "Due album indipendenti con password separate: Inserisci una delle due password nella stessa schermata di sblocco per aprire l’album corrispondente. Everyday Album e Private Album sono separati da password diverse, chiavi di crittografia indipendenti, directory multimediali separate e indici crittografati separati. Sui dispositivi supportati, Everyday Album può essere sbloccato con Face ID o Touch ID, mentre Private Album usa una propria password separata.",
+            "Visualizzazione offline, nessun account e nessuna pubblicità: Puoi vedere foto e video importati completamente offline, senza creare un account Freezon e senza pubblicità che interrompa la visione.",
+            "Organizzazione privata semplice: Aggiungi o modifica le note sulle foto e cerca nell’app per nome file, note, tipo di contenuto o data. Così ricevute, documenti e foto personali importanti restano facili da trovare senza stare nella libreria Foto normale."
+          ]
+        },
+        {
+          "heading": "Passo dopo passo: modifica per condividere e mantieni privati gli originali su iPhone o iPad",
+          "paragraphs": [
+            "Con Freezon non devi alternare diverse app di modifica né esportare duplicati non crittografati solo per nascondere un dettaglio prima di inviare una foto. Segui questo ordine su iPhone o iPad per tenere copia condivisa e originale rigorosamente separati:",
+            "1. Importa l’originale in Freezon: Aggiungi la foto a Private Album se l’originale è davvero sensibile, oppure a Everyday Album per l’archiviazione privata generale. Verrà crittografata localmente sul dispositivo subito dopo.",
+            "2. Apri l’editor fotografico integrato: Seleziona una foto statica JPEG, HEIC o PNG importata per modificarla direttamente in Freezon. Tutti gli strumenti di modifica integrati sono disponibili senza pagare Pro.",
+            "3. Nascondi con cura i dettagli sensibili: Applica blocchi di copertura opachi, mosaico, sfocatura, sticker emoji integrati o testo; se serve, ritaglia, ruota, capovolgi orizzontalmente o applica filtri. Usa liberamente annulla e ripristina finché la foto non è come vuoi.",
+            "4. Condividi direttamente o salva una nuova copia: Se ti serve una versione da condividere una sola volta, invia la foto modificata direttamente dall’editor; la condivisione diretta non salva automaticamente una copia aggiuntiva. Se vuoi conservare la versione mascherata, salvala come nuova foto crittografata in Freezon lasciando intatto l’originale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando usare mosaico, sfocatura, blocchi di copertura opachi o sticker",
+          "paragraphs": [
+            "Quando hai dubbi su testo o numeri leggibili, scegli prima un blocco di copertura opaco o uno sticker. Riserva mosaico e sfocatura ai contesti visivi che non contengono dettagli personali nitidi."
+          ],
+          "bullets": [
+            "Blocchi di copertura opachi: Ideali per testo, numeri di telefono, indirizzi, ID degli ordini e screenshot delle chat. Un blocco opaco sostituisce l’area sottostante con un colore piatto e non trasparente, così non restano forme di lettere appena visibili o bordi ad alto contrasto.",
+            "Sticker emoji integrati (e testo facoltativo): Gli sticker emoji integrati sono un modo rapido e opaco per coprire i volti dei passanti nelle foto di gruppo o bloccare un dettaglio sensibile prima di pubblicare sui social. Puoi aggiungere testo quando vuoi etichettare o annotare la copia condivisa.",
+            "Mosaico: Utile per nascondere figure sullo sfondo, disordine o oggetti secondari mantenendo il bilanciamento generale dei colori della foto.",
+            "Sfocatura: Funziona bene per ammorbidire delicatamente gli sfondi o un contesto visivo informale quando vuoi un aspetto più morbido invece di nascondere testo nitido e leggibile."
+          ]
+        },
+        {
+          "heading": "Tieni separate le copie condivise e gli originali privati",
+          "paragraphs": [
+            "La preoccupazione che l’IA possa rimuovere il mosaico o annullare la sfocatura indica una semplice abitudine per la privacy delle foto su iPhone: usa blocchi opachi, sticker, mosaico e sfocatura per preparare le foto da condividere, e conserva gli originali che vuoi mantenere privati in un archivio locale crittografato.",
+            "Se vuoi approfondire gli strumenti di mascheramento e le tecniche di modifica, leggi la nostra guida passo passo su come sfocare o pixelare le foto su iPhone e iPad. Vuoi mantenere i tuoi originali privati crittografati localmente e preparare copie pulite prima di condividerle? Scarica Freezon per iPhone e iPad sull’App Store."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "L’editor fotografico attuale di Freezon applica un mosaico a un’immagine di esempio prima della condivisione.",
+        "Il pannello di mascheratura mostra i mosaici quadrato ed esagonale disponibili, insieme a un motivo a sticker ancora in fase di test.",
+        "Il tratto nero opaco disponibile nell’editor copre i dettagli leggibili.",
+        "La modalità di copertura opaca disponibile sovrappone blocchi al testo privato."
+      ],
+      "figureNote": "La prima immagine mostra l’editor attuale sull’App Store. Le successive mostrano mosaico, sfocatura e copertura opaca disponibili nella versione pubblicata. Il motivo a sticker della prima è l’unica funzione ancora in test e seguirà un aggiornamento dell’App Store."
+    }
+  },
+  "screenLocale": "en",
+  "screenSections": [
+    5,
+    5,
+    5,
+    5
+  ],
+  "screenKinds": [
+    "capture",
+    "capture",
+    "capture",
+    "capture"
+  ]
+}
