@@ -1,0 +1,501 @@
+{
+  "slug": "store-passport-id-photos-iphone",
+  "product": "vault",
+  "screens": [
+    "create-new-album"
+  ],
+  "content": {
+    "en": {
+      "title": "Is It Safe to Keep a Copy of Your Passport and ID on iPhone?",
+      "deck": "Keep passport and ID copies under a separate passcode, look them up offline and share just the details you need.",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Keeping a copy of your passport or ID on your iPhone comes in handy when you’re filling out an arrival card mid-flight and need your passport number offline. If a friend booking tickets just wants to double-check the spelling of your name, there’s no need to leave a full copy of your passport in the chat.",
+            "“Freezon” encrypts the photos you import on your iPhone or iPad and lets you protect your private album with a separate passcode. If you need to send a photo, you can crop it down to the name field and share it directly while keeping the full image in your private album."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Organize Your Travel Scans Before You Leave",
+          "paragraphs": [
+            "Setting up a dedicated spot for your documents takes just a couple of minutes before you pack. In Freezon, you start with a regular space and can also set up a private space. Both open from the same entry screen, and the passcode you enter decides which space loads. Your private space uses its own independent passcode, keeping sensitive documents cleanly separated from everything else.",
+            "1. Take sharp, glare-free photos of your passport bio page along with the front and back of your ID.",
+            "2. Open your private space with its independent passcode and import those photos so Freezon encrypts the imported copies locally on your device.",
+            "3. Importing does not automatically hide or remove the originals from your system Photos library. If iOS shows a prompt asking whether to delete the originals, you can choose to remove them, or delete them manually in Photos so those scans do not remain visible in your everyday gallery.",
+            "4. Create a new travel documents album, add those imported photos to it, and pin the album to the top. Add short photo notes like “passport”, “ID”, or a family member’s name so you can search for “passport” to pull up the scan instead of retyping your document numbers.",
+            "For a closer look at how local encryption and dual passcodes work together, see our [offline photo vault guide](https://freezonapp.com/guides/offline-photo-vault-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Look Up ID Numbers Offline Anywhere",
+          "paragraphs": [
+            "The exact moments you need a document number tend to happen with no signal at all. Filling out an arrival card mid-flight, pulling up your ID in an underground train station, or checking into a hotel before roaming kicks in can quickly turn frustrating when your files depend on a cloud connection.",
+            "Because Freezon stores encrypted copies directly on your iPhone or iPad, opening your passport or ID scan works completely offline. Jump straight into your pinned travel album, or search your photo notes for “passport” or “ID” to pull up the right document in seconds without scrolling. When you want an extra safety net for switching devices later, Freezon supports encrypted file backups, and Pro users can also turn on automatic encrypted backup to their personal iCloud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Share Only Your Name When Friends Help Book Tickets",
+          "paragraphs": [
+            "When traveling with friends, someone booking flights or train tickets often asks to verify the exact spelling of your English name on your passport. Most of the time, typing out your name in a plain text message is all they need, and sending an image is unnecessary.",
+            "If they want to double-check against the document itself, avoid forwarding the full page. Open the passport photo in Freezon and tap … on the photo detail screen to edit JPEG, HEIC, or PNG images right inside the app. Crop tightly around just your name, or use solid-color masking to block out every unrelated field.",
+            "Watch out for one detail travelers frequently miss, the two-line machine-readable zone along the bottom edge of your passport page. Even if you cover your photo, passport number, and date of birth near the top, that bottom strip still carries your passport number, date of birth, and expiration date. Cropping strictly to the name line or masking the machine-readable zone completely keeps that data private.",
+            "Once your edit looks clean, you can share the edited version directly without saving an extra copy, or save it as a new encrypted photo if you plan to reuse it. Either way, your original encrypted scan stays intact inside Freezon for the rest of your trip. You can explore more masking and cropping tips in our guide to [editing private photos on iPhone](https://freezonapp.com/guides/edit-private-photos-iphone-ipad/)."
+          ],
+          "bullets": []
+        }
+      ],
+      "download": "Download on the App Store",
+      "captions": [
+        "Create a New App Album with the name IDs."
+      ]
+    },
+    "zh-Hans": {
+      "title": "护照和身份证照片放在 iPhone 里安全吗？",
+      "deck": "给护照和身份证照片单独加密，旅途中离线查号码，订票时只分享需要的部分。",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "在 iPhone 里存一份护照和身份证照片很方便。飞机上填入境卡，没网也能查护照号。朋友帮忙订票，如果只是想核对姓名拼写，就没必要把整页护照留在聊天记录里。",
+            "用「定格私密相册」可以把这些照片单独收好。导入的照片会在 iPhone 或 iPad 上加密保存，打开私密相册需要独立密码。需要发图时，裁出姓名那一栏就能直接分享，完整的原图还留在私密相册里。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "出发前把证件照收进独立私密空间",
+          "paragraphs": [
+            "收拾行李前花两分钟把护照资料页和身份证正反面整理好，后面整趟行程都会轻松很多。定格私密相册先建立日常相册，再让你额外开启私密相册。两个空间共用同一个入口，输入不同密码就会打开对应空间，其中私密相册只用独立密码验证，把证件副本和日常内容隔离开来。",
+            "1. 拍清楚护照资料页以及身份证正反面，确认姓名、证件号和边角文字都能看清。",
+            "2. 用独立密码进入私密相册并导入这几张照片，应用会把导入的副本加密保存在本机。",
+            "3. 导入不会自动从系统相册隐藏或删掉原件。如果 iOS 弹出删除提示，可以按提示选择删除，也可以事后去系统相册手动清掉，免得证件照继续留在日常图库里。",
+            "4. 在私密相册里新建一个旅行证件相册，把刚导入的证件照加进这个新相册并置顶。点开每张照片加上简短备注，比如写上「护照」「身份证」或家人姓名，以后直接搜「护照」就能快速找到原图，不用在备注里重复抄录证件号。",
+            "如果你想详细了解这套本机加密和双密码入口的用法，可以看看[离线私密相册设置指南](https://freezonapp.com/guides/zh-Hans/offline-photo-vault-iphone-ipad/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "路上没网也能直接查证件号",
+          "paragraphs": [
+            "真正需要翻证件副本的时刻，往往正好赶上网络不给力。飞机落地前填入境卡、进地下高铁站核对信息，或者刚到陌生城市还没连上漫游信号，如果照片存在云盘里，光是转圈加载就够让人着急。",
+            "因为定格私密相册把导入的副本加密保存在本机，打开私密空间查看证件照完全不依赖网络。直接点进置顶的旅行证件相册就能放大看清细节，连图都懒得翻的时候，直接搜之前写好的照片备注，输入「护照」或「身份证」就能立刻跳出对应证件。担心以后换手机或数据丢失，平时可以做一份加密文件备份，Pro 用户还能开启个人 iCloud 自动加密备份，本地随查和备份两头都顾得上。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "朋友帮忙订票核对姓名，只发真正需要的部分",
+          "paragraphs": [
+            "结伴出行时，常会遇到朋友帮忙统一订机票或车票，发消息来确认你的护照英文姓名拼写。碰到这种情况，如果对方只需要核对字母和顺序，直接打成文字发过去就行，根本没必要发整张证件照。",
+            "要是对方确实想对照照片再确认一遍，也别直接转发整页护照。在定格私密相册里点开照片详情，点右上角的「…」就能直接编辑 JPEG、HEIC 或 PNG 格式的图片，用裁剪只留下英文姓名那一小条，或者用实色遮挡盖住其他敏感栏位。",
+            "这里有一个特别容易漏掉的细节，就是护照资料页最底部的两行机读区字符。很多人把上半部分的头像、护照号和出生日期都遮严实了，却忘了底部的机读区同样藏着护照号、生日和有效期。只要打算发图，干脆只裁出姓名区域，或者顺手把底部机读区也用实色彻底盖住。",
+            "编辑完成后，你可以直接把处理好的结果分享给朋友，软件不会自动多存一张副本，如果想留着下次再用，也可以选择另存为新的加密照片。无论选哪种方式，相册里原本那张完整的加密原图都会原封不动地留着，行程后面办入住或查完整信息照常能用。更多打码和裁剪的操作细节，可以参考[给私密照片遮挡和裁剪](https://freezonapp.com/guides/zh-Hans/edit-private-photos-iphone-ipad/)。"
+          ],
+          "bullets": []
+        }
+      ],
+      "download": "在 App Store 下载",
+      "captions": [
+        "在相册页新建一个名为 IDs 的相册，集中存放证件照片。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "在 iPhone 上保存護照與身分證照片安全嗎？",
+      "deck": "用本機加密與獨立密碼安心收好護照和證件照，離線也能快速查號碼，需要傳給親友時只分享裁切後的姓名欄位。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "在 iPhone 上留一份護照或身分證照片其實很實用，例如在飛機上填寫入境卡、離線需要查護照號碼的時候。如果朋友幫忙訂票只是想確認你的姓名拼法，也不用把完整的護照照片留在聊天室裡。",
+            "「定格私密相簿」會在 iPhone 或 iPad 上加密你匯入的照片，並讓你用獨立密碼保護私密相簿。需要傳送照片時，你可以只裁切出姓名欄位直接分享，同時把完整原圖安心留在私密相簿裡。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "出發前先整理好旅遊證件照",
+          "paragraphs": [
+            "整理行李前，只要花幾分鐘就能幫證件準備好專屬空間。在「定格私密相簿」中，預設會有一組一般空間，你也可以另外建立私密空間。兩者從同一個入口畫面進入，系統會依照你輸入的密碼決定開啟哪一個空間。私密空間使用獨立密碼，能把敏感證件和其他照片清楚隔開。",
+            "想進一步了解本機加密與雙密碼如何搭配運作，歡迎參考我們的[離線私密相簿指南](https://freezonapp.com/guides/zh-Hant/offline-photo-vault-iphone-ipad/)。"
+          ],
+          "bullets": [
+            "拍下清晰、無反光的護照資料頁，以及身分證正反面照片。",
+            "輸入獨立密碼進入私密空間並匯入這些照片，讓「定格私密相簿」在裝置本機加密匯入的副本。",
+            "匯入照片並不會自動隱藏或移除系統「照片」圖庫中的原圖。如果 iOS 顯示提示詢問是否刪除原圖，你可以選擇移除，或手動到「照片」中刪除，避免這些證件照繼續留在日常相簿裡。",
+            "建立新的旅遊證件相簿，把匯入的照片加進去並將相簿置頂。你也可以為照片加上簡短備註，例如「護照」、「身分證」或家人的名字，需要時直接搜尋「護照」就能找到照片，不用再手動重打證件號碼。"
+          ]
+        },
+        {
+          "heading": "沒網路也能隨時查詢證件號碼",
+          "paragraphs": [
+            "最需要查證件號碼的時刻，往往剛好完全沒有訊號。不論是在機上填寫入境卡、在地下車站調出身分證，還是在漫遊還沒連上線就辦理飯店入住，只要檔案得靠雲端連線才能開啟，當下就會非常麻煩。",
+            "因為「定格私密相簿」會把加密後的副本直接儲存在 iPhone 或 iPad 本機，所以完全離線也能打開護照或身分證照片。直接點開置頂的旅遊相簿，或搜尋照片備註裡的「護照」或「身分證」，幾秒內就能找到正確證件，不用一直滑動翻找。如果你想為日後換機多留一層保障，App 支援加密檔案備份，Pro 用戶也可以開啟自動加密備份到個人 iCloud。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "朋友幫忙訂票時，只分享姓名就好",
+          "paragraphs": [
+            "和朋友一起出遊時，負責訂機票或車票的人常會想確認你護照上的英文姓名拼法。大多數時候，直接用純文字訊息打出姓名就夠了，並不需要傳照片。",
+            "如果對方還是想對照證件確認，別直接轉傳整頁照片。在「定格私密相簿」中打開護照照片，點一下照片詳細畫面上的「…」，就能直接在 App 裡編輯 JPEG、HEIC 或 PNG 圖片。把畫面緊貼著姓名欄位裁切，或是用純色遮罩把所有無關的資訊全部蓋掉。",
+            "這裡有一個旅客常忽略的細節：護照資料頁最下方的兩行機讀區。就算你已經把上方的大頭照、護照號碼和出生日期遮住，底下那兩行依然包含護照號碼、出生日期和效期。只裁切出姓名那一行，或把機讀區整個遮蔽，才能真正保護這些資料不外洩。",
+            "確認編輯沒問題後，你可以直接分享修改後的版本而不另外存檔；如果之後還會用到，也可以存成一張新的加密照片。無論選哪一種方式，原本加密保存的完整證件照都會在「定格私密相簿」裡完好無損，陪伴你完成接下來的旅程。更多遮罩與裁切技巧，可以參考我們的[在 iPhone 上編輯私密照片](https://freezonapp.com/guides/zh-Hant/edit-private-photos-iphone-ipad/)指南。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "建立名為「IDs」的新 App 相簿。"
+      ]
+    },
+    "ja": {
+      "title": "iPhoneにパスポートや身分証の写真を保存しても安全？",
+      "deck": "iPhoneやiPadでパスポートや身分証の写真をオフラインで安全に保管し、必要な情報だけを共有する方法を解説します。",
+      "download": "App Storeからダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "機内で入国カードを書くときなど、オフラインでパスポート番号を確認したい場面では、iPhoneにパスポートや身分証の写真を残しておくと便利です。チケットを予約する友人に名前のつづりを確認してもらうだけなら、パスポート全体の画像をチャットに残す必要もありません。",
+            "「Freezon」は、iPhoneやiPadに取り込んだ写真を暗号化し、別のパスコードでプライベートアルバムを保護できます。写真を送る必要があるときも、元の全体画像はプライベートアルバムに残したまま、名前欄だけを切り抜いて直接共有できます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "出発前に旅行用の書類写真を整理する",
+          "paragraphs": [
+            "荷造りの前に数分かけるだけで、書類専用の保管場所を用意できます。Freezonでは通常スペースに加えてプライベートスペースも設定できます。どちらも同じ入力画面から開き、入力したパスコードによって開くスペースが決まります。プライベートスペースは独立したパスコードで管理されるため、大切な書類をほかの写真とすっきり分けられます。",
+            "ローカル暗号化と2つのパスコードの仕組みについて詳しくは、[オフライン写真保管ガイド](https://freezonapp.com/guides/ja/offline-photo-vault-iphone-ipad/)をご覧ください。"
+          ],
+          "bullets": [
+            "パスポートの顔写真ページと、身分証の表裏を、光の反射が入らないよう鮮明に撮影します。",
+            "独立したパスコードでプライベートスペースを開いて写真を取り込むと、Freezonがコピーを端末上でローカル暗号化します。",
+            "写真を取り込んでも、iPhone標準の「写真」ライブラリにある元の写真は自動で非表示・削除されません。iOSに元の写真を削除するか確認する表示が出たときに削除を選ぶか、「写真」アプリから手動で削除して、普段のアルバムに残らないようにします。",
+            "旅行書類用の新しいアルバムを作成して取り込んだ写真を追加し、先頭にピン留めします。「パスポート」「身分証」や家族の名前など短い写真メモを付けておくと、番号を打ち直す代わりに「パスポート」で検索してすぐ呼び出せます。"
+          ]
+        },
+        {
+          "heading": "オフラインでもどこでも書類番号を確認する",
+          "paragraphs": [
+            "書類番号が必要になるのは、電波が届かない場面が多いものです。機内で入国カードを書くときや、地下鉄の駅で身分証を確認したいとき、ローミングが切り替わる前にホテルへチェックインするときなど、クラウド接続頼みだとすぐに困ってしまいます。",
+            "Freezonは暗号化したコピーをiPhoneやiPad本体に直接保存するため、パスポートや身分証の写真は完全オフラインで開けます。ピン留めした旅行アルバムをすぐ開くか、写真メモから「パスポート」や「身分証」で検索すれば、スクロールせず数秒で目的の書類が見つかります。将来の機種変更に備えておきたいときは、暗号化ファイルのバックアップも利用できます。さらにProユーザーは、個人のiCloudへの自動暗号化バックアップもオンにできます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "友人にチケット予約を頼むときは名前だけを共有する",
+          "paragraphs": [
+            "友人と旅行するとき、航空券や列車のチケットを予約する担当から、パスポートに記載された英語表記の名前を確認したいと頼まれることがあります。多くの場合、テキストメッセージで名前を入力して送るだけで十分であり、画像を送る必要はありません。",
+            "書類そのもので再確認したいと言われた場合でも、ページ全体をそのまま送るのは避けましょう。Freezonでパスポート写真を開き、写真詳細画面の「…」をタップすると、JPEG、HEIC、PNG画像をアプリ内でそのまま編集できます。名前部分だけをぴったり切り抜くか、単色の塗りつぶしマスクで関係のない項目をすべて隠しましょう。",
+            "旅行者が見落としやすいのが、パスポートの下端にある2行の機械読取領域です。上部の顔写真、パスポート番号、生年月日を隠しても、その下部2行にはパスポート番号、生年月日、有効期限が残っています。名前の行だけを切り抜くか、機械読取領域を完全にマスクすれば、それらの情報を非公開に保てます。",
+            "編集が終わったら、余分なコピーを保存せずにそのまま共有できます。あとで再利用する予定があれば、新しい暗号化写真として保存することも可能です。どちらを選んでも、元の暗号化スキャンは旅行中ずっとFreezon内にそのまま残ります。マスクや切り抜きの詳しいコツは、[iPhoneでプライベート写真を編集するガイド](https://freezonapp.com/guides/ja/edit-private-photos-iphone-ipad/)をご覧ください。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "「IDs」という名前で新しいアプリアルバムを作成する画面。"
+      ]
+    },
+    "ko": {
+      "title": "아이폰에 여권·신분증 사본을 저장해도 안전할까?",
+      "deck": "오프라인에서도 아이폰과 아이패드에서 여권과 신분증 사본을 안전하게 보관하고, 필요할 때 이름만 남기고 나머지 정보를 가려 공유하는 방법을 안내합니다.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "아이폰에 여권이나 신분증 사본을 보관해 두면 비행기 안에서 입국신고서를 작성할 때 오프라인에서도 여권 번호를 바로 확인할 수 있어 편리합니다. 항공권이나 기차표를 예매하는 친구가 이름 철자만 확인하려 할 때 채팅방에 여권 전체 사본을 남겨 둘 필요는 없습니다.",
+            "‘Freezon’은 아이폰과 아이패드로 가져온 사진을 기기 내부에서 암호화하고, 별도 암호로 비공개 앨범을 보호할 수 있게 해 줍니다. 사진을 보내야 할 때도 전체 이미지는 비공개 앨범에 그대로 둔 채 이름 부분만 잘라 바로 공유할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "출발 전에 여행 서류 스캔본 정리하기",
+          "paragraphs": [
+            "짐을 싸기 전 몇 분만 투자하면 여행 서류 전용 공간을 간편하게 준비할 수 있습니다. Freezon은 기본 공간으로 시작하며 별도의 비공개 공간도 함께 설정할 수 있습니다. 두 공간 모두 같은 진입 화면에서 열리고, 입력한 암호에 따라 열리는 공간이 달라집니다. 비공개 공간은 독립된 암호를 사용하므로 민감한 서류를 일반 사진과 깔끔하게 분리해 둘 수 있습니다.",
+            "로컬 암호화와 이중 암호가 함께 작동하는 방식은 [아이폰·아이패드 오프라인 사진 금고 가이드](https://freezonapp.com/guides/ko/offline-photo-vault-iphone-ipad/)에서 자세히 확인할 수 있습니다."
+          ],
+          "bullets": [
+            "여권 인적 사항 면과 신분증 앞뒷면을 빛 반사 없이 선명하게 촬영합니다.",
+            "독립된 암호로 비공개 공간을 열고 촬영한 사진을 가져옵니다. 가져온 사본은 Freezon이 기기 내부에 로컬로 암호화해 저장합니다.",
+            "사진을 가져와도 시스템 사진 앱의 원본은 자동으로 숨겨지거나 삭제되지 않습니다. iOS에서 원본 삭제 여부를 묻는 알림이 나타나면 삭제를 선택하거나, 사진 앱에서 직접 지워 일반 앨범에 스캔본이 남지 않도록 정리합니다.",
+            "여행 서류용 새 앨범을 만들어 가져온 사진을 넣고 상단에 고정합니다. 각 사진에 ‘여권’, ‘신분증’, 또는 가족 이름 같은 짧은 메모를 남겨 두면 문서 번호를 다시 입력할 필요 없이 ‘여권’만 검색해 스캔본을 바로 찾을 수 있습니다."
+          ]
+        },
+        {
+          "heading": "어디서나 오프라인으로 신분증 번호 확인하기",
+          "paragraphs": [
+            "문서 번호가 꼭 필요한 순간은 대개 신호가 잡히지 않는 상황에서 찾아옵니다. 비행 중 입국신고서를 작성하거나 지하 기차역에서 신분증을 확인해야 할 때, 또는 로밍이 연결되기 전 호텔에 체크인할 때 클라우드 연결이 필요하면 금세 번거로워집니다.",
+            "Freezon은 암호화된 사본을 아이폰이나 아이패드에 직접 저장하므로, 여권이나 신분증 스캔본을 완전한 오프라인 상태에서도 열 수 있습니다. 상단에 고정한 여행 앨범으로 바로 이동하거나 사진 메모에서 ‘여권’ 또는 ‘신분증’을 검색하면 스크롤할 필요 없이 몇 초 만에 원하는 문서를 찾을 수 있습니다. 나중에 기기를 바꿀 때를 대비해 추가 안전장치가 필요하다면 암호화된 파일 백업을 이용할 수 있으며, Pro 사용자는 개인 iCloud로의 자동 암호화 백업도 켤 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "친구가 표를 예매할 때 이름만 공유하기",
+          "paragraphs": [
+            "친구들과 여행할 때 항공권이나 기차표를 예매하는 사람이 여권상 영문 이름 철자를 정확히 확인하자고 하는 경우가 많습니다. 대부분은 메시지로 이름만 텍스트로 보내면 충분하며, 이미지를 보낼 필요는 없습니다.",
+            "문서 자체를 대조해 보고 싶어 하더라도 여권 전체 페이지를 그대로 전달하지 않는 편이 좋습니다. Freezon에서 여권 사진을 열고 사진 상세 화면의 … 버튼을 누르면 앱 안에서 JPEG, HEIC, PNG 이미지를 바로 편집할 수 있습니다. 이름 부분만 좁게 자르거나 단색 마스킹으로 관련 없는 항목을 모두 가려 주세요.",
+            "여행자들이 자주 놓치는 부분이 하나 있습니다. 바로 여권 페이지 맨 아래 가장자리에 있는 두 줄짜리 기계판독영역입니다. 위쪽의 사진, 여권 번호, 생년월일을 가렸더라도 하단의 이 영역에는 여권 번호와 생년월일, 만료일이 그대로 담겨 있습니다. 이름 줄만 정확히 잘라내거나 기계판독영역까지 완전히 마스킹해야 이 정보를 안전하게 보호할 수 있습니다.",
+            "편집을 마쳤다면 별도 사본을 저장하지 않고 수정본을 바로 공유할 수 있으며, 다시 사용할 계획이라면 새 암호화 사진으로 저장해 둘 수도 있습니다. 어느 쪽을 선택하든 암호화된 원본 스캔본은 남은 여행 기간 동안 Freezon 안에 그대로 유지됩니다. 마스킹과 자르기 활용법은 [아이폰에서 비공개 사진 편집하기 가이드](https://freezonapp.com/guides/ko/edit-private-photos-iphone-ipad/)에서 더 자세히 살펴볼 수 있습니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "이름이 ‘IDs’인 새 앱 앨범을 만드는 화면"
+      ]
+    },
+    "es-419": {
+      "title": "¿Es seguro guardar una copia de tu pasaporte e identificación en el iPhone?",
+      "deck": "Guarda copias encriptadas de tu pasaporte e identificación sin conexión en el iPhone y comparte solo tu nombre cuando sea necesario.",
+      "download": "Descargar en el App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Guardar una copia de tu pasaporte o identificación en el iPhone resulta muy útil cuando llenas una tarjeta de llegada en pleno vuelo y necesitas tu número de pasaporte sin conexión. Si un amigo que reserva boletos solo quiere confirmar cómo se escribe tu nombre, no hace falta dejar una copia completa de tu pasaporte en el chat.",
+            "«Freezon» encripta las fotos que importas en tu iPhone o iPad y te permite proteger tu álbum privado con un código independiente. Si necesitas enviar una imagen, puedes recortarla hasta dejar solo el campo del nombre y compartirla directamente mientras conservas la foto completa en tu álbum privado."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Organiza tus documentos de viaje antes de salir",
+          "paragraphs": [
+            "Preparar un espacio dedicado para tus documentos solo toma un par de minutos antes de empacar. En Freezon, comienzas con un espacio normal y también puedes configurar un espacio privado. Ambos se abren desde la misma pantalla de acceso, y el código que ingreses determina cuál se carga. Tu espacio privado usa su propio código independiente, lo que mantiene tus documentos confidenciales bien separados del resto.",
+            "Para conocer más a fondo cómo funcionan juntos la encriptación local y los códigos dobles, consulta nuestra [guía de bóveda de fotos sin conexión](https://freezonapp.com/guides/es-419/offline-photo-vault-iphone-ipad/)."
+          ],
+          "bullets": [
+            "1. Toma fotos nítidas y sin reflejos de la página de datos de tu pasaporte, así como del frente y el reverso de tu identificación.",
+            "2. Abre tu espacio privado con su código independiente e importa esas fotos para que Freezon encripte las copias importadas de forma local en tu dispositivo.",
+            "3. Importar no oculta ni elimina automáticamente los originales de tu biblioteca de Fotos del sistema. Si iOS te pregunta si deseas eliminar los originales, puedes elegir borrarlos o eliminarlos manualmente en Fotos para que esas copias no queden visibles en tu galería de uso diario.",
+            "4. Crea un nuevo álbum para documentos de viaje, agrega las fotos importadas y fija el álbum en la parte superior. Añade notas breves en las fotos, como «pasaporte», «identificación» o el nombre de un familiar, para buscar «pasaporte» y abrir la imagen al instante en lugar de volver a escribir los números de tus documentos."
+          ]
+        },
+        {
+          "heading": "Consulta tus números de identificación sin conexión en cualquier lugar",
+          "paragraphs": [
+            "Los momentos exactos en que necesitas el número de un documento suelen ocurrir cuando no hay señal. Llenar una tarjeta de llegada en pleno vuelo, consultar tu identificación en una estación de tren subterránea o hacer el check-in en un hotel antes de que se active el roaming puede volverse frustrante cuando tus archivos dependen de una conexión a la nube.",
+            "Como Freezon guarda copias encriptadas directamente en tu iPhone o iPad, puedes abrir tu pasaporte o identificación totalmente sin conexión. Entra directo a tu álbum de viaje fijado o busca «pasaporte» o «identificación» en tus notas de fotos para encontrar el documento correcto en segundos sin tener que desplazarte. Si quieres un respaldo adicional para cuando cambies de dispositivo, Freezon admite respaldos de archivos encriptados, y quienes tienen Pro también pueden activar el respaldo encriptado automático en su cuenta personal de iCloud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comparte solo tu nombre cuando tus amigos reserven boletos",
+          "paragraphs": [
+            "Cuando viajas con amigos, quien reserva los vuelos o boletos de tren suele pedirte confirmar cómo aparece escrito tu nombre en inglés en el pasaporte. La mayoría de las veces basta con escribir tu nombre en un mensaje de texto y no hace falta enviar ninguna imagen.",
+            "Si prefieren verificarlo directamente con el documento, evita reenviar la página completa. Abre la foto del pasaporte en Freezon y toca … en la pantalla de detalle de la foto para editar imágenes JPEG, HEIC o PNG dentro de la misma app. Recorta de forma ajustada alrededor de tu nombre o usa el enmascarado de color sólido para ocultar todos los demás datos.",
+            "Presta atención a un detalle que muchos viajeros pasan por alto: la zona de lectura mecánica de dos líneas en el borde inferior del pasaporte. Aunque cubras tu foto, número de pasaporte y fecha de nacimiento en la parte superior, esa franja inferior sigue incluyendo tu número de pasaporte, tu fecha de nacimiento y la fecha de vencimiento. Recortar únicamente la línea del nombre o cubrir por completo la zona de lectura mecánica mantiene privados esos datos.",
+            "Cuando la edición quede lista, puedes compartir la versión editada directamente sin guardar una copia extra, o guardarla como una nueva foto encriptada si planeas volver a usarla. En cualquier caso, tu copia encriptada original permanece intacta dentro de Freezon durante el resto del viaje. Puedes ver más consejos de recorte y ocultamiento en nuestra guía para [editar fotos privadas en iPhone](https://freezonapp.com/guides/es-419/edit-private-photos-iphone-ipad/)."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Crear un nuevo álbum en la app con el nombre IDs."
+      ]
+    },
+    "pt-BR": {
+      "title": "É seguro guardar cópia do passaporte e do documento de identidade no iPhone?",
+      "deck": "Veja como guardar fotos criptografadas do passaporte e da identidade no iPhone, consultar números offline e compartilhar apenas o seu nome.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Guardar uma cópia do passaporte ou do documento de identidade no iPhone quebra um galho enorme quando você precisa preencher um formulário de imigração durante o voo e consultar o número do passaporte offline. E se um amigo estiver comprando passagens e só quiser conferir a grafia do seu nome, não há motivo para deixar uma cópia completa do passaporte na conversa.",
+            "O “Freezon” criptografa as fotos que você importa no iPhone ou iPad e permite proteger seu álbum privado com uma senha separada. Se precisar enviar uma imagem, você pode cortar apenas o campo do nome e compartilhar na hora, mantendo a foto completa segura no seu álbum privado."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Organize as cópias dos seus documentos antes de viajar",
+          "paragraphs": [
+            "Separar um espaço dedicado aos seus documentos leva apenas alguns minutos antes de arrumar as malas. No Freezon, você começa com um espaço comum e também pode configurar um espaço privado. Os dois abrem na mesma tela inicial, e a senha digitada define qual espaço será carregado. Seu espaço privado usa uma senha independente, mantendo os documentos sensíveis bem separados do restante das fotos.",
+            "Para entender melhor como a criptografia local e as duas senhas funcionam juntas, confira nosso [guia do cofre de fotos offline](https://freezonapp.com/guides/pt-BR/offline-photo-vault-iphone-ipad/)."
+          ],
+          "bullets": [
+            "Tire fotos nítidas e sem reflexo da página de dados do passaporte, além da frente e do verso do documento de identidade.",
+            "Abra o espaço privado com a senha independente e importe essas imagens para que o Freezon criptografe as cópias importadas localmente no seu aparelho.",
+            "A importação não oculta nem apaga automaticamente os originais da biblioteca do app Fotos do sistema. Se o iOS perguntar se deseja apagar os originais, você pode optar por removê-los ou excluí-los manualmente no Fotos para que essas cópias não fiquem visíveis na galeria do dia a dia.",
+            "Crie um novo álbum para documentos de viagem, adicione as fotos importadas e fixe o álbum no topo. Inclua notas curtas nas fotos, como “passaporte”, “identidade” ou o nome de um familiar, para buscar por “passaporte” e abrir a imagem direto, sem precisar digitar os números novamente."
+          ]
+        },
+        {
+          "heading": "Consulte números de documentos offline em qualquer lugar",
+          "paragraphs": [
+            "Os momentos em que você mais precisa do número de um documento costumam acontecer justamente sem sinal. Preencher um formulário de entrada durante o voo, abrir a identidade em uma estação de trem subterrânea ou fazer check-in no hotel antes de o roaming ativar pode virar dor de cabeça quando seus arquivos dependem da nuvem.",
+            "Como o Freezon armazena as cópias criptografadas diretamente no iPhone ou iPad, abrir a foto do passaporte ou da identidade funciona totalmente offline. Entre direto no álbum de viagem fixado ou busque por “passaporte” ou “identidade” nas notas das fotos para encontrar o documento certo em segundos, sem ficar rolando a tela. Se quiser uma camada extra de segurança ao trocar de aparelho no futuro, o Freezon oferece backup criptografado de arquivos, e assinantes Pro também podem ativar o backup criptografado automático no iCloud pessoal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Compartilhe apenas o seu nome quando amigos ajudarem com as passagens",
+          "paragraphs": [
+            "Ao viajar com amigos, quem vai reservar voos ou passagens de trem costuma pedir para confirmar a grafia exata do seu nome em inglês no passaporte. Na maioria das vezes, enviar o nome por mensagem de texto já resolve, sem precisar mandar nenhuma imagem.",
+            "Se precisarem conferir diretamente no documento, evite encaminhar a página inteira. Abra a foto do passaporte no Freezon e toque em … na tela de detalhes da foto para editar imagens JPEG, HEIC ou PNG dentro do próprio app. Recorte bem rente apenas ao seu nome ou use o preenchimento em cor sólida para cobrir todos os outros campos.",
+            "Fique atento a um detalhe que muita gente esquece: a zona de leitura óptica de duas linhas na borda inferior da página do passaporte. Mesmo cobrindo a foto, o número do passaporte e a data de nascimento na parte de cima, essa faixa inferior ainda contém o número do passaporte, a data de nascimento e a data de validade. Recortar estritamente a linha do nome ou cobrir por completo a zona de leitura óptica mantém esses dados protegidos.",
+            "Quando a edição estiver limpa, você pode compartilhar a versão editada diretamente sem salvar uma cópia extra, ou salvá-la como uma nova foto criptografada se pretende reutilizá-la. De qualquer forma, a cópia criptografada original continua intacta dentro do Freezon pelo resto da viagem. Você encontra mais dicas de ocultação e recorte no nosso guia para [editar fotos privadas no iPhone](https://freezonapp.com/guides/pt-BR/edit-private-photos-iphone-ipad/)."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Criar um novo álbum no app com o nome IDs."
+      ]
+    },
+    "de": {
+      "title": "Ist es sicher, eine Kopie von Reisepass und Ausweis auf dem iPhone zu speichern?",
+      "deck": "Speichere Kopien von Reisepass und Ausweis lokal verschlüsselt und offline auf dem iPhone und teile bei Bedarf nur deinen Namen.",
+      "download": "Im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Eine Kopie von Reisepass oder Ausweis auf dem iPhone ist praktisch, wenn du im Flugzeug eine Einreisekarte ausfüllst und deine Passnummer offline brauchst. Wenn Freunde bei der Ticketbuchung nur kurz die Schreibweise deines Namens prüfen wollen, musst du keine vollständige Passkopie im Chat hinterlassen.",
+            "„Freezon“ verschlüsselt die Fotos, die du auf deinem iPhone oder iPad importierst, und schützt dein privates Album mit einem eigenen Code. Wenn du ein Foto verschicken musst, kannst du es auf das Namensfeld zuschneiden und direkt teilen, während das vollständige Bild in deinem privaten Album bleibt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Reisedokumente vor der Abreise ordentlich ablegen",
+          "paragraphs": [
+            "Einen eigenen Bereich für deine Dokumente einzurichten, dauert vor dem Packen nur wenige Minuten. In Freezon startest du mit einem normalen Bereich und kannst zusätzlich einen privaten Bereich anlegen. Beide öffnest du über denselben Startbildschirm, und der eingegebene Code entscheidet, welcher Bereich geladen wird. Dein privater Bereich nutzt einen eigenen, unabhängigen Code und hält sensible Dokumente sauber vom Rest getrennt.",
+            "Wie lokale Verschlüsselung und zwei Codes zusammenspielen, erfährst du genauer in unserem [Leitfaden zum Offline-Fototresor für iPhone und iPad](https://freezonapp.com/guides/de/offline-photo-vault-iphone-ipad/)."
+          ],
+          "bullets": [
+            "Fotografiere die Datenseite deines Reisepasses sowie Vorder- und Rückseite deines Ausweises scharf und ohne Spiegelungen.",
+            "Öffne deinen privaten Bereich mit dem eigenen Code und importiere die Fotos, damit Freezon die importierten Kopien lokal auf deinem Gerät verschlüsselt.",
+            "Beim Import werden die Originale nicht automatisch aus der Fotos-App ausgeblendet oder gelöscht. Falls iOS fragt, ob die Originale gelöscht werden sollen, kannst du das bestätigen oder sie manuell in „Fotos“ entfernen, damit die Scans nicht in deiner normalen Mediathek sichtbar bleiben.",
+            "Erstelle ein neues Album für Reisedokumente, füge die importierten Fotos hinzu und hefte das Album oben an. Ergänze kurze Fotonotizen wie „Reisepass“, „Ausweis“ oder den Namen eines Familienmitglieds, damit du nach „Reisepass“ suchen und den Scan sofort öffnen kannst, statt Dokumentnummern abzutippen."
+          ]
+        },
+        {
+          "heading": "Ausweisnummern überall offline nachschlagen",
+          "paragraphs": [
+            "Genau dann, wenn du eine Dokumentnummer brauchst, hast du oft keinen Empfang. Eine Einreisekarte im Flugzeug auszufüllen, deinen Ausweis im unterirdischen Bahnhof herauszusuchen oder im Hotel einzuchecken, bevor das Roaming greift, wird schnell mühsam, wenn deine Dateien von einer Cloud-Verbindung abhängen.",
+            "Da Freezon verschlüsselte Kopien direkt auf deinem iPhone oder iPad speichert, öffnest du deinen Reisepass- oder Ausweisscan komplett offline. Tippe direkt auf dein angeheftetes Reisealbum oder suche in deinen Fotonotizen nach „Reisepass“ oder „Ausweis“, um das richtige Dokument in Sekunden ohne Scrollen zu finden. Für zusätzliche Sicherheit bei einem späteren Gerätewechsel unterstützt Freezon verschlüsselte Datei-Backups; mit Pro lässt sich außerdem ein automatisches verschlüsseltes Backup in die eigene iCloud aktivieren."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Nur den Namen teilen, wenn Freunde Tickets buchen",
+          "paragraphs": [
+            "Wenn du mit Freunden verreist, fragt jemand bei der Flug- oder Zugbuchung oft nach der genauen englischen Schreibweise deines Namens im Reisepass. Meist reicht es völlig aus, den Namen einfach als Textnachricht zu schicken, ohne ein Bild zu senden.",
+            "Falls doch ein Abgleich mit dem Dokument gewünscht ist, leite nicht die ganze Seite weiter. Öffne das Passfoto in Freezon und tippe in der Detailansicht auf „…“, um JPEG-, HEIC- oder PNG-Bilder direkt in der App zu bearbeiten. Schneide das Bild eng auf deinen Namen zu oder decke alle übrigen Felder mit einer einfarbigen Abdeckung ab.",
+            "Achte dabei auf ein Detail, das viele übersehen: die zweizeilige maschinenlesbare Zone am unteren Rand der Passseite. Selbst wenn du oben dein Foto, deine Passnummer und dein Geburtsdatum abdeckst, enthält dieser untere Streifen weiterhin Passnummer, Geburtsdatum und Ablaufdatum. Wenn du strikt auf die Namenszeile zuschneidest oder die maschinenlesbare Zone vollständig abdeckst, bleiben diese Daten geschützt.",
+            "Sobald die Bearbeitung passt, kannst du die bearbeitete Version direkt teilen, ohne eine zusätzliche Kopie zu speichern, oder sie als neues verschlüsseltes Foto sichern, wenn du sie später noch einmal brauchst. In beiden Fällen bleibt dein ursprünglicher verschlüsselter Scan für den Rest der Reise unverändert in Freezon erhalten. Weitere Tipps zum Abdecken und Zuschneiden findest du in unserem Leitfaden zum [Bearbeiten privater Fotos auf dem iPhone](https://freezonapp.com/guides/de/edit-private-photos-iphone-ipad/)."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Neues App-Album mit dem Namen „IDs“ erstellen."
+      ]
+    },
+    "fr": {
+      "title": "Est-il sûr de garder une copie de son passeport et de sa pièce d’identité sur iPhone ?",
+      "deck": "Conservez vos copies de passeport et de pièce d’identité hors ligne sur iPhone avec un chiffrement local, un code distinct et un partage limité à votre nom.",
+      "download": "Télécharger dans l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Garder une copie de votre passeport ou de votre pièce d’identité sur iPhone est bien pratique pour remplir une carte d’arrivée en plein vol et consulter votre numéro de passeport hors ligne. Si un proche qui réserve des billets souhaite simplement vérifier l’orthographe de votre nom, inutile de laisser une copie complète de votre passeport dans la conversation.",
+            "« Freezon » chiffre les photos que vous importez sur votre iPhone ou iPad et vous permet de protéger votre album privé avec un code d’accès distinct. Si vous devez envoyer une photo, vous pouvez la recadrer uniquement sur le champ du nom et la partager directement, tout en conservant l’image complète dans votre album privé."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Organisez vos documents de voyage avant le départ",
+          "paragraphs": [
+            "Créer un espace dédié à vos documents ne prend que quelques minutes avant de faire votre valise. Dans Freezon, vous commencez avec un espace standard et pouvez aussi configurer un espace privé. Les deux s’ouvrent depuis le même écran d’accueil, et le code saisi détermine l’espace chargé. Votre espace privé utilise son propre code indépendant, ce qui sépare nettement vos documents sensibles du reste.",
+            "Pour découvrir en détail comment le chiffrement local et le double code fonctionnent ensemble, consultez notre [guide du coffre-fort photo hors ligne](https://freezonapp.com/guides/fr/offline-photo-vault-iphone-ipad/)."
+          ],
+          "bullets": [
+            "Prenez des photos nettes et sans reflets de la page d’identité de votre passeport ainsi que du recto et du verso de votre pièce d’identité.",
+            "Ouvrez votre espace privé avec son code indépendant et importez ces photos afin que Freezon chiffre localement les copies importées sur votre appareil.",
+            "L’importation ne masque pas et ne supprime pas automatiquement les originaux de votre photothèque Photos. Si iOS vous propose de supprimer les originaux, vous pouvez choisir de les effacer, ou les supprimer manuellement dans Photos pour que ces copies ne restent pas visibles dans votre galerie habituelle.",
+            "Créez un nouvel album pour vos documents de voyage, ajoutez-y les photos importées et épinglez l’album en haut. Ajoutez de courtes notes sur les photos comme « passeport », « pièce d’identité » ou le nom d’un membre de votre famille, afin de pouvoir rechercher « passeport » pour retrouver le scan au lieu de ressaisir vos numéros de document."
+          ]
+        },
+        {
+          "heading": "Consultez vos numéros de documents hors ligne, partout",
+          "paragraphs": [
+            "Les moments où vous avez besoin d’un numéro de document surviennent souvent sans aucun réseau. Remplir une carte d’arrivée en plein vol, sortir votre pièce d’identité dans une gare souterraine ou vous enregistrer à l’hôtel avant l’activation de l’itinérance devient vite frustrant lorsque vos fichiers dépendent d’une connexion au cloud.",
+            "Comme Freezon stocke les copies chiffrées directement sur votre iPhone ou iPad, l’ouverture de votre scan de passeport ou de pièce d’identité fonctionne entièrement hors ligne. Accédez directement à votre album de voyage épinglé ou recherchez « passeport » ou « pièce d’identité » dans vos notes de photos pour retrouver le bon document en quelques secondes, sans faire défiler votre galerie. Si vous souhaitez une sécurité supplémentaire pour changer d’appareil plus tard, Freezon prend en charge les sauvegardes de fichiers chiffrées, et les utilisateurs Pro peuvent aussi activer la sauvegarde chiffrée automatique sur leur compte iCloud personnel."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ne partagez que votre nom lorsque des amis réservent des billets",
+          "paragraphs": [
+            "Lorsque vous voyagez entre amis, la personne qui réserve les billets d’avion ou de train demande souvent de vérifier l’orthographe exacte de votre nom telle qu’elle figure sur votre passeport. La plupart du temps, envoyer votre nom dans un simple message texte suffit, sans avoir besoin d’envoyer une image.",
+            "S’ils souhaitent tout de même vérifier sur le document, évitez de transférer la page complète. Ouvrez la photo du passeport dans Freezon et touchez le bouton … sur l’écran de détail de la photo pour modifier les images JPEG, HEIC ou PNG directement dans l’app. Recadrez au plus près de votre nom, ou utilisez un masquage de couleur unie pour cacher tous les autres champs.",
+            "Faites attention à un détail souvent oublié par les voyageurs : la zone de lecture optique sur deux lignes au bas de la page du passeport. Même si vous masquez votre photo, votre numéro de passeport et votre date de naissance en haut, cette bande inférieure contient toujours votre numéro de passeport, votre date de naissance et la date d’expiration. Recadrer strictement sur la ligne du nom ou masquer entièrement cette zone de lecture optique permet de garder ces données privées.",
+            "Une fois la retouche terminée, vous pouvez partager la version modifiée directement sans enregistrer de copie supplémentaire, ou l’enregistrer comme nouvelle photo chiffrée si vous comptez la réutiliser. Dans les deux cas, votre scan chiffré d’origine reste intact dans Freezon pour le reste du voyage. Vous trouverez d’autres conseils de masquage et de recadrage dans notre guide pour [modifier des photos privées sur iPhone](https://freezonapp.com/guides/fr/edit-private-photos-iphone-ipad/)."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Création d’un nouvel album dans l’app nommé « IDs »."
+      ]
+    },
+    "it": {
+      "title": "È sicuro tenere una copia di passaporto e carta d’identità su iPhone?",
+      "deck": "Come custodire le copie di passaporto e carta d’identità offline su iPhone e condividere solo il nome quando serve.",
+      "download": "Scarica su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Tenere una copia del passaporto o della carta d’identità su iPhone è molto utile, per esempio quando compili un modulo d’ingresso in volo e ti serve il numero del passaporto offline. Se un amico che prenota i biglietti vuole solo verificare come si scrive il tuo nome, non serve lasciare in chat una copia completa del documento.",
+            "«Freezon» cifra le foto che importi su iPhone o iPad e ti permette di proteggere il tuo album privato con un codice separato. Se devi inviare una foto, puoi ritagliarla sul solo campo del nome e condividerla direttamente, conservando l’immagine completa nell’album privato."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Organizza le scansioni dei documenti prima di partire",
+          "paragraphs": [
+            "Preparare uno spazio dedicato ai tuoi documenti richiede solo un paio di minuti prima di fare la valigia. Su Freezon parti da uno spazio normale e puoi configurare anche uno spazio privato. Entrambi si aprono dalla stessa schermata iniziale ed è il codice che inserisci a determinare quale spazio viene caricato. Lo spazio privato usa un codice indipendente, così i documenti sensibili restano ben separati da tutto il resto.",
+            "Per approfondire come funzionano insieme la cifratura locale e il doppio codice, leggi la nostra [guida alla cassaforte fotografica offline](https://freezonapp.com/guides/it/offline-photo-vault-iphone-ipad/)."
+          ],
+          "bullets": [
+            "Scatta foto nitide e senza riflessi della pagina dei dati del passaporto e del fronte e retro della carta d’identità.",
+            "Apri lo spazio privato con il suo codice indipendente e importa le foto, così Freezon cifra le copie importate in locale sul dispositivo.",
+            "L’importazione non nasconde né rimuove automaticamente gli originali dalla libreria Foto di sistema. Se iOS mostra una richiesta per eliminare gli originali, puoi scegliere di rimuoverli oppure eliminarli manualmente in Foto, così le scansioni non restano visibili nella galleria di tutti i giorni.",
+            "Crea un nuovo album per i documenti di viaggio, aggiungi le foto importate e fissalo in alto. Aggiungi brevi note alle foto come «passaporto», «carta d’identità» o il nome di un familiare, così ti basterà cercare «passaporto» per aprire la scansione invece di riscrivere i numeri dei documenti."
+          ]
+        },
+        {
+          "heading": "Consulta i numeri dei documenti offline ovunque",
+          "paragraphs": [
+            "I momenti in cui serve il numero di un documento capitano spesso proprio quando non c’è campo. Compilare un modulo d’ingresso in volo, recuperare il documento in una stazione sotterranea o fare il check-in in hotel prima che si attivi il roaming può diventare frustrante se i file dipendono da una connessione al cloud.",
+            "Poiché Freezon salva le copie cifrate direttamente su iPhone o iPad, puoi aprire le scansioni di passaporto e carta d’identità completamente offline. Entra subito nell’album di viaggio fissato in alto oppure cerca «passaporto» o «carta d’identità» nelle note delle foto per trovare il documento giusto in pochi secondi, senza scorrere la galleria. Se vuoi una sicurezza in più quando dovrai cambiare dispositivo, Freezon supporta i backup cifrati su file, mentre chi ha il piano Pro può attivare anche il backup cifrato automatico sul proprio iCloud personale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Condividi solo il nome quando gli amici prenotano i biglietti",
+          "paragraphs": [
+            "Quando viaggi con amici, chi prenota voli o treni spesso chiede di verificare come è scritto esattamente il tuo nome in inglese sul passaporto. Quasi sempre basta scriverlo in un semplice messaggio di testo, senza inviare alcuna immagine.",
+            "Se vogliono comunque verificare direttamente sul documento, evita di inoltrare l’intera pagina. Apri la foto del passaporto su Freezon e tocca … nella schermata di dettaglio della foto per modificare immagini JPEG, HEIC o PNG direttamente nell’app. Ritaglia con precisione solo intorno al tuo nome oppure usa la mascheratura a tinta unita per coprire tutti gli altri campi.",
+            "Fai attenzione a un dettaglio che molti viaggiatori dimenticano: la zona a lettura ottica su due righe lungo il bordo inferiore della pagina del passaporto. Anche se copri foto, numero di passaporto e data di nascita nella parte superiore, quella fascia in basso contiene comunque numero di passaporto, data di nascita e data di scadenza. Ritagliare esattamente sulla riga del nome o oscurare del tutto la zona a lettura ottica protegge questi dati.",
+            "Quando la modifica è pronta, puoi condividere direttamente la versione modificata senza salvare una copia aggiuntiva, oppure salvarla come nuova foto cifrata se pensi di riutilizzarla. In entrambi i casi, la scansione cifrata originale resta intatta su Freezon per il resto del viaggio. Puoi scoprire altri consigli su ritaglio e oscuramento nella nostra guida su come [modificare le foto private su iPhone](https://freezonapp.com/guides/it/edit-private-photos-iphone-ipad/)."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Creazione di un nuovo album dell’app con il nome IDs."
+      ]
+    }
+  },
+  "screenLocale": "en",
+  "screenSections": [
+    1
+  ]
+}
