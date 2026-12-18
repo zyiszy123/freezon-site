@@ -42,6 +42,12 @@ function guideParagraph(value) {
 }
 
 function guideComparison({ columns, rows, scrollHint }, headingId) {
+  if (columns.length <= 4) {
+    return `<table class="guide-comparison" aria-labelledby="${headingId}">
+        <thead><tr>${columns.map(column => `<th scope="col">${html(column)}</th>`).join('')}</tr></thead>
+        <tbody>${rows.map(([criterion, ...cells]) => `<tr><th scope="row">${html(criterion)}</th>${cells.map(cell => `<td>${html(cell)}</td>`).join('')}</tr>`).join('\n        ')}</tbody>
+      </table>`;
+  }
   return `<p class="guide-comparison-hint" id="${headingId}-hint">${html(scrollHint)}</p>
       <div class="guide-comparison-scroll" role="region" aria-labelledby="${headingId}" aria-describedby="${headingId}-hint" tabindex="0">
         <table class="guide-comparison guide-comparison-options" aria-labelledby="${headingId}">
@@ -49,6 +55,75 @@ function guideComparison({ columns, rows, scrollHint }, headingId) {
           <tbody>${rows.map(([criterion, ...cells]) => `<tr><th scope="row">${html(criterion)}</th>${cells.map(cell => `<td>${html(cell)}</td>`).join('')}</tr>`).join('\n          ')}</tbody>
         </table>
       </div>`;
+}
+
+const stripInlineMarkdown = (value) => String(value)
+  .replace(/\[([^\]\n]+)\]\(https?:\/\/[^)]+\)/g, '$1')
+  .replace(/\*\*([^*]+)\*\*/g, '$1')
+  .replace(/~~([^~]+)~~/g, '$1')
+  .trim();
+
+const faqHeadingPattern = /faq|frequently asked|よくある質問|常见问题|常見問題|자주 묻는 질문|preguntas frecuentes|perguntas frequentes|häufige fragen|questions fréquentes|domande frequenti/i;
+
+function extractFaqEntries(sections = []) {
+  const faqSection = sections.find(section => faqHeadingPattern.test(section.heading || ''));
+  if (!faqSection) return [];
+  const entries = [];
+  for (const paragraph of faqSection.paragraphs || []) {
+    const match = /^\*\*([^*]+)\*\*\s*(.+)$/.exec(paragraph);
+    if (!match) continue;
+    const question = stripInlineMarkdown(match[1]);
+    const answer = stripInlineMarkdown(match[2]);
+    if (question && answer) entries.push({ question, answer });
+  }
+  return entries;
+}
+
+function guideStructuredData({ lang, topic, title, description, product, canonical, cover, icon, publishedAt, updatedAt, faqEntries }) {
+  if (!topic || topic === productGuides[product].topic) return '';
+  const [, , , , , , , , , ] = locales[lang];
+  const [, , productGuidesTitle] = guideProductLabels[lang][product];
+  const articleNode = {
+    '@type': 'Article',
+    headline: title,
+    description,
+    inLanguage: lang,
+    url: canonical,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+    author: { '@type': 'Organization', name: 'Freezon', url: origin },
+    publisher: {
+      '@type': 'Organization',
+      name: 'Freezon',
+      url: origin,
+      logo: { '@type': 'ImageObject', url: `${origin}/assets/${icon}` },
+    },
+  };
+  if (cover) articleNode.image = [`${origin}${cover}`];
+  if (publishedAt) articleNode.datePublished = publishedAt;
+  if (updatedAt) articleNode.dateModified = updatedAt;
+
+  const breadcrumbNode = {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Freezon', item: `${origin}${productURL(lang, product)}` },
+      { '@type': 'ListItem', position: 2, name: productGuidesTitle, item: `${origin}${guidePath(lang, productGuides[product].topic)}` },
+      { '@type': 'ListItem', position: 3, name: title, item: canonical },
+    ],
+  };
+
+  const graph = [articleNode, breadcrumbNode];
+  if (faqEntries && faqEntries.length > 0) {
+    graph.push({
+      '@type': 'FAQPage',
+      mainEntity: faqEntries.map(({ question, answer }) => ({
+        '@type': 'Question',
+        name: question,
+        acceptedAnswer: { '@type': 'Answer', text: answer },
+      })),
+    });
+  }
+  const payload = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+  return `\n  <script type="application/ld+json">${payload}</script>`;
 }
 
 function guidePricing({ heading, choose, defaultPeer, cards }, names, id, notes) {
@@ -84,8 +159,8 @@ function guideCover(topic) {
   return topic && existsSync(resolve(root, url.slice(1))) ? url : '';
 }
 const coverMeta = cover => cover ? `<meta property="og:image" content="${origin}${cover}">` : '';
-const coverImage = (cover, thumbnail = false) => cover
-  ? `<img${thumbnail ? ' loading="lazy"' : ' class="guide-cover"'} src="${cover}" width="1200" height="630" decoding="async" alt="">`
+const coverImage = (cover, thumbnail = false, altText = '') => cover
+  ? `<img${thumbnail ? ' loading="lazy"' : ' class="guide-cover"'} src="${cover}" width="1200" height="630" decoding="async" alt="${html(thumbnail ? '' : altText)}">`
   : '';
 const appleSupport = { 'zh-Hans': 'zh-cn', 'zh-Hant': 'zh-tw', ja: 'ja-jp', ko: 'ko-kr', 'es-419': 'es-lamr', 'pt-BR': 'pt-br', de: 'de-de', fr: 'fr-fr', it: 'it-it' };
 const screenshotNote = (lang, kind) => `<p class="guide-screenshot-note">${html(kind === 'render' ? englishRenderNotes[lang] : englishScreenshotNotes[lang])}</p>`;
@@ -106,7 +181,7 @@ function replaceRegion(path, key, content) {
   write(path, `${source.slice(0, first + start.length)}\n${content}\n${source.slice(last)}`);
 }
 
-function layout(lang, topic, title, description, body, product = 'vault', hasComparison = false, guideStyleVersion = '20261126-1') {
+function layout(lang, topic, title, description, body, product = 'vault', hasComparison = false, guideStyleVersion = '20261126-1', meta = {}) {
   const [ , , guides, , , , support, privacy, skip ] = locales[lang];
   const canonical = origin + guidePath(lang, topic);
   const { icon, key } = products[product];
@@ -115,6 +190,10 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   const guideLandingPath = topic && topic !== productGuides[product].topic
     ? guidePath(lang, productGuides[product].topic)
     : guidePath(lang);
+  const structuredData = guideStructuredData({
+    lang, topic, title, description, product, canonical, cover, icon,
+    publishedAt: meta.publishedAt, updatedAt: meta.updatedAt, faqEntries: meta.faqEntries,
+  });
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -129,7 +208,7 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   <meta property="og:title" content="${html(title)}">
   <meta property="og:description" content="${html(description)}">
   <meta property="og:url" content="${canonical}">
-  ${coverMeta(cover)}
+  ${coverMeta(cover)}${structuredData}
   <link rel="icon" href="/assets/${icon}">
   <link rel="stylesheet" href="/assets/site.css?v=20261027-1">
   ${topic ? '<link rel="stylesheet" href="/assets/app-store-qr.css?v=20261120-3">' : ''}
@@ -211,7 +290,7 @@ function localizedArticle(lang, data) {
   const rows = [unlock, storage, backup].map(row => row.split('|'));
   return { title, deck, body: `<article class="guide-article">
     ${heading(title, deck, lang, slug)}
-    ${coverImage(guideCover(slug))}
+    ${coverImage(guideCover(slug), false, title)}
     ${p(intro)}${p(summary)}
     <section aria-labelledby="comparison">
       <h2 id="comparison">${html(comparison)}</h2>
@@ -273,9 +352,9 @@ function guidePager(lang, topic, product) {
     </nav>` : '';
 }
 
-const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLocale, screenKind, screenKinds, screenSections, content }) => guideLanguages(product).map(lang => {
+const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLocale, screenKind, screenKinds, screenSections, publishedAt, updatedAt, content }) => guideLanguages(product).map(lang => {
   const { title, deck, releaseNotice, figureNote, sections, download, captions } = content[lang];
-  const hasComparison = sections.some(section => section.comparison);
+  const hasWideComparison = sections.some(section => section.pricing || (section.comparison && section.comparison.columns.length > 4));
   const images = new Map();
   screenSections.forEach((section, i) => {
     const figures = images.get(section) ?? [];
@@ -284,19 +363,19 @@ const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLoca
   });
   const firstScreenshot = screenLocale === 'en' || vaultOnlyLanguages.includes(lang) ? Math.min(...screenSections) : -1;
   const pager = guidePager(lang, topic, product);
-  const cover = coverImage(guideCover(topic));
+  const cover = coverImage(guideCover(topic), false, title);
   const body = `<article class="guide-article">
-    ${heading(title, deck, lang, topic, product)}${hasComparison ? '' : `\n    ${cover}`}
+    ${heading(title, deck, lang, topic, product)}${hasWideComparison ? '' : `\n    ${cover}`}
     ${sections.map(({ heading: title, paragraphs, bullets, comparison, pricing }, i) => `${pricing ? `${guidePricing(pricing, comparison.columns.slice(1), `pricing-${i}`, paragraphs)}
     ` : ''}<section>
       ${title ? `<h2${comparison ? ` id="comparison-${i}"` : ''}>${html(title)}</h2>` : ''}${comparison ? `\n      ${guideComparison(comparison, `comparison-${i}`)}` : ''}
       ${i === 0 && releaseNotice ? `<p class="guide-release-note">${html(releaseNotice)}</p>\n      ` : ''}${pricing ? '' : paragraphs.map(guideParagraph).join('\n      ')}
       ${bullets.length ? `<ul>${bullets.map(item => `<li>${html(item)}</li>`).join('')}</ul>` : ''}
       ${i === firstScreenshot ? `${figureNote ? `<p class="guide-screenshot-note">${html(figureNote)}</p>` : screenshotNote(lang, screenKind ?? (screenKinds?.every(kind => kind === 'render') ? 'render' : undefined))}\n      ` : ''}${(images.get(i) ?? []).join('\n      ')}
-    </section>${hasComparison && i === 0 && cover ? `\n    ${cover}` : ''}`).join('\n    ')}
+    </section>${hasWideComparison && i === 0 && cover ? `\n    ${cover}` : ''}`).join('\n    ')}
     <div class="guide-download">${downloadActions(lang, download, appStoreURL(topic, product, lang), product)}</div>${pager ? `\n    ${pager}` : ''}
   </article>${sections.some(section => section.pricing) ? '\n    <script defer src="/assets/guide-price-picker.js?v=20261127-1"></script>' : ''}`;
-  return [`${guidePath(lang, topic)}index.html`, layout(lang, topic, title, deck, body, product, hasComparison)];
+  return [`${guidePath(lang, topic)}index.html`, layout(lang, topic, title, deck, body, product, hasWideComparison, '20261126-1', { publishedAt, updatedAt, faqEntries: extractFaqEntries(sections) })];
 }));
 
 function guideCard(lang, topic, { title, deck }) {
@@ -401,7 +480,7 @@ for (const lang of languages.filter(lang => lang !== 'en')) {
 replaceRegion(`guides/${slug}/index.html`, 'guide-alternates', alternates(slug));
 replaceRegion(`guides/${slug}/index.html`, 'guide-languages', languageNav('en', slug));
 replaceRegion(`guides/${slug}/index.html`, 'guide-cover-meta', coverMeta(guideCover(slug)));
-replaceRegion(`guides/${slug}/index.html`, 'guide-cover', coverImage(guideCover(slug)));
+replaceRegion(`guides/${slug}/index.html`, 'guide-cover', coverImage(guideCover(slug), false, flagship.title));
 replaceRegion(`guides/${slug}/index.html`, 'guide-download-actions', downloadActions('en', 'View Freezon on the App Store',
   'https://apps.apple.com/app/apple-store/id6810494416?pt=129433115&ct=website_hidden_album_guide&mt=8'));
 replaceRegion(`guides/${slug}/index.html`, 'guide-related-links', guidePager('en', slug, 'vault'));

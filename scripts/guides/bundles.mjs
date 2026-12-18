@@ -23,9 +23,12 @@ export const appStoreURL = (slug, product, lang) => {
 export function guideBundles(dir, reservedSlug) {
   const reserved = new Set([reservedSlug, 'photo-vault', 'banner', ...Object.keys(locales).map(lang => lang.toLowerCase())]);
   return readdirSync(dir).filter(name => name.endsWith('.json')).sort().map(name => {
-    const { slug, product, screens, content, screenLocale, screenKind, screenKinds: plannedKinds, screenSections: plannedSections } = JSON.parse(readFileSync(join(dir, name), 'utf8'));
+    const { slug, product, screens, content, screenLocale, screenKind, screenKinds: plannedKinds, screenSections: plannedSections, publishedAt, updatedAt } = JSON.parse(readFileSync(join(dir, name), 'utf8'));
     const check = (ok, message) => { if (!ok) throw new Error(`${name}: ${message}`); };
     const plain = (value, max = 2500) => typeof value === 'string' && value.trim() === value && value.length > 0 && value.length <= max && !/[\n\r<>]/.test(value);
+    const isoDate = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value);
+    check(publishedAt === undefined || isoDate(publishedAt), 'invalid publishedAt date');
+    check(updatedAt === undefined || isoDate(updatedAt), 'invalid updatedAt date');
     check(typeof slug === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) && slug.length <= 90 && name === `${slug}.json` && !reserved.has(slug), 'invalid or reserved slug');
     check(Object.hasOwn(products, product), 'unknown product');
     check(Array.isArray(screens) && screens.length <= 6 && new Set(screens).size === screens.length && screens.every(screen => typeof screen === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(screen)), 'invalid screenshot keys');
@@ -71,6 +74,6 @@ export function guideBundles(dir, reservedSlug) {
       }
       check(screenSections.every(i => i < entry.sections.length), `screenshot section missing in ${lang}`);
     }
-    return { slug, product, screens, screenLocale, screenKind, screenKinds, screenSections, content };
+    return { slug, product, screens, screenLocale, screenKind, screenKinds, screenSections, publishedAt, updatedAt, content };
   });
 }
