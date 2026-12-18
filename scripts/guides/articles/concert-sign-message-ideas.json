@@ -80,7 +80,7 @@
           "bullets": [
             "Length: Aim for two to four short words so the text fills the screen.",
             "Motion: Use large static text instead of horizontal or vertical scrolling so a short message can be understood at a glance.",
-            "Contrast: Pair contrasting foreground and background colors, and test the free Neon text effect to make sure every letter stands out.",
+            "Contrast: Pair contrasting foreground and background colors, and test the Neon text effect to make sure every letter stands out.",
             "Emoji: Add one emoji at most so it does not shrink your words."
           ]
         },
@@ -88,7 +88,7 @@
           "heading": "Setting up Freezon Banner",
           "paragraphs": [
             "Once you pick a phrase for the moment, type your text and optional emoji straight into “Freezon Banner” on iPhone or iPad. The examples above are suggestions rather than built-in templates, and core creation and display work offline so your message stays ready without an internet connection.",
-            "Choose static fullscreen on one or multiple lines if the layout fits, and pick automatic or adjustable text size. Customize foreground and background colors, and try the free Neon text effect if you want that look. Venue and event device policies vary, so simply use your display where allowed."
+            "Choose static fullscreen on one or multiple lines if the layout fits, and pick automatic or adjustable text size. Customize foreground and background colors, and try the Neon text effect if you want that look. Venue and event device policies vary, so simply use your display where allowed."
           ],
           "bullets": []
         }
@@ -172,7 +172,7 @@
           "bullets": [
             "长度：尽量用两到四个简短的词，让文字充分利用屏幕空间。",
             "动态：使用大字静态显示，避免横向或纵向滚动，让简短的信息一眼就能看懂。",
-            "对比度：文字和背景使用对比鲜明的颜色，并试试免费的霓虹文字效果，确认每个字都足够醒目。",
+            "对比度：文字和背景使用对比鲜明的颜色，并试试霓虹文字效果，确认每个字都足够醒目。",
             "表情符号：最多加一个，避免挤小文字。"
           ]
         },
@@ -180,7 +180,7 @@
           "heading": "设置「定格手持弹幕」",
           "paragraphs": [
             "选好适合当下的文案后，在 iPhone 或 iPad 上打开「定格手持弹幕」，直接输入文字，也可以加上表情符号。上面的例子是文案建议，并非 App 内置模板。核心制作和显示功能支持离线使用，没有网络也能准备好你的应援内容。",
-            "根据排版空间，选择单行或多行静态全屏显示，并选择自动字号或自行调整文字大小。自定义文字和背景颜色，喜欢霓虹风格的话，也可以试试免费的霓虹文字效果。不同场馆和活动对设备的规定有所不同，在允许的地方使用即可。"
+            "根据排版空间，选择单行或多行静态全屏显示，并选择自动字号或自行调整文字大小。自定义文字和背景颜色，喜欢霓虹风格的话，也可以试试霓虹文字效果。不同场馆和活动对设备的规定有所不同，在允许的地方使用即可。"
           ],
           "bullets": []
         }
@@ -264,7 +264,7 @@
           "bullets": [
             "長度：盡量用兩到四個簡短的詞，讓文字充分利用螢幕空間。",
             "動態：使用大字靜態顯示，避免橫向或直向捲動，讓簡短的訊息一眼就能看懂。",
-            "對比：文字與背景使用對比鮮明的顏色，並試試免費的霓虹文字效果，確認每個字都夠醒目。",
+            "對比：文字與背景使用對比鮮明的顏色，並試試霓虹文字效果，確認每個字都夠醒目。",
             "表情符號：最多加一個，避免擠小文字。"
           ]
         },
@@ -272,7 +272,7 @@
           "heading": "設定「定格手持彈幕」",
           "paragraphs": [
             "選好適合當下的文案後，在 iPhone 或 iPad 上開啟「定格手持彈幕」，直接輸入文字，也可以加上表情符號。上面的例子是文案建議，並非 App 內建範本。核心製作與顯示功能支援離線使用，沒有網路也能準備好你的應援內容。",
-            "依版面空間，選擇單行或多行靜態全螢幕顯示，並選擇自動字級或自行調整文字大小。自訂文字與背景顏色，喜歡霓虹風格的話，也可以試試免費的霓虹文字效果。不同場館與活動對裝置的規定有所不同，在允許的地方使用即可。"
+            "依版面空間，選擇單行或多行靜態全螢幕顯示，並選擇自動字級或自行調整文字大小。自訂文字與背景顏色，喜歡霓虹風格的話，也可以試試霓虹文字效果。不同場館與活動對裝置的規定有所不同，在允許的地方使用即可。"
           ],
           "bullets": []
         }
@@ -356,7 +356,7 @@
           "bullets": [
             "長さ：短い言葉を2〜4語にまとめ、画面いっぱいに表示できるようにします。",
             "動き：横や縦にスクロールさせず、大きな静止テキストを使います。短いメッセージがひと目で伝わります。",
-            "コントラスト：文字色と背景色にはっきり差をつけ、無料のネオン文字エフェクトも試して、一文字ずつ目立つか確認します。",
+            "コントラスト：文字色と背景色にはっきり差をつけ、ネオン文字エフェクトも試して、一文字ずつ目立つか確認します。",
             "絵文字：言葉が小さくならないよう、追加する絵文字は多くても1つにします。"
           ]
         },
@@ -364,7 +364,7 @@
           "heading": "Freezon Bannerの設定",
           "paragraphs": [
             "その場に合うフレーズを選んだら、iPhoneまたはiPadの「Freezon Banner」に文字を直接入力し、必要なら絵文字も添えます。上の例はフレーズの提案で、アプリに内蔵されたテンプレートではありません。基本的な作成・表示機能はオフラインで使えるので、インターネットにつながらなくてもメッセージを用意しておけます。",
-            "レイアウトに収まる範囲で、1行または複数行の静止テキストを全画面表示にし、文字サイズは自動設定にするか、自分で調整します。文字色や背景色を変え、ネオン風にしたいときは無料のネオン文字エフェクトも試してみてください。端末の使用ルールは会場やイベントによって異なるので、使用が認められている場所で表示しましょう。"
+            "レイアウトに収まる範囲で、1行または複数行の静止テキストを全画面表示にし、文字サイズは自動設定にするか、自分で調整します。文字色や背景色を変え、ネオン風にしたいときはネオン文字エフェクトも試してみてください。端末の使用ルールは会場やイベントによって異なるので、使用が認められている場所で表示しましょう。"
           ],
           "bullets": []
         }
@@ -448,7 +448,7 @@
           "bullets": [
             "길이: 짧은 단어 두 개에서 네 개 정도로 구성해 글자가 화면을 충분히 채우도록 하세요.",
             "움직임: 가로나 세로로 스크롤하는 대신 큰 고정 텍스트를 사용해 짧은 메시지를 한눈에 알아볼 수 있게 하세요.",
-            "대비: 글자색과 배경색의 대비를 뚜렷하게 하고, 무료 네온 텍스트 효과도 시험해 모든 글자가 잘 보이는지 확인하세요.",
+            "대비: 글자색과 배경색의 대비를 뚜렷하게 하고, 네온 텍스트 효과도 시험해 모든 글자가 잘 보이는지 확인하세요.",
             "이모지: 글자가 작아지지 않도록 이모지는 최대 하나만 넣으세요."
           ]
         },
@@ -456,7 +456,7 @@
           "heading": "Freezon Banner 설정하기",
           "paragraphs": [
             "상황에 맞는 문구를 골랐다면 iPhone이나 iPad에서 ‘Freezon Banner’에 텍스트를 바로 입력하고, 원하면 이모지도 더하세요. 위의 예시는 문구 제안이며 앱에 내장된 템플릿은 아닙니다. 핵심 제작 및 표시 기능은 오프라인으로 작동하므로 인터넷 연결이 없어도 메시지를 준비해둘 수 있습니다.",
-            "화면 배치에 맞게 한 줄 또는 여러 줄의 고정 전체 화면 표시를 선택하고, 글자 크기를 자동으로 설정하거나 직접 조절하세요. 글자색과 배경색을 바꾸고, 네온 느낌을 원한다면 무료 네온 텍스트 효과도 사용해보세요. 기기 사용 규정은 공연장과 행사마다 다르므로 허용된 곳에서 사용하면 됩니다."
+            "화면 배치에 맞게 한 줄 또는 여러 줄의 고정 전체 화면 표시를 선택하고, 글자 크기를 자동으로 설정하거나 직접 조절하세요. 글자색과 배경색을 바꾸고, 네온 느낌을 원한다면 네온 텍스트 효과도 사용해보세요. 기기 사용 규정은 공연장과 행사마다 다르므로 허용된 곳에서 사용하면 됩니다."
           ],
           "bullets": []
         }
@@ -540,7 +540,7 @@
           "bullets": [
             "Longitud: Usa de dos a cuatro palabras cortas para que el texto llene la pantalla.",
             "Movimiento: Usa texto grande y fijo en lugar de desplazamiento horizontal o vertical para que un mensaje corto se entienda de un vistazo.",
-            "Contraste: Combina colores de texto y fondo que contrasten, y prueba el efecto de texto Neón gratuito para comprobar que cada letra destaque.",
+            "Contraste: Combina colores de texto y fondo que contrasten, y prueba el efecto de texto Neón para comprobar que cada letra destaque.",
             "Emoji: Agrega como máximo un emoji para evitar que las palabras se hagan más pequeñas."
           ]
         },
@@ -548,7 +548,7 @@
           "heading": "Cómo configurar Freezon Banner",
           "paragraphs": [
             "Cuando elijas una frase para el momento, escribe el texto y, si quieres, un emoji directamente en «Freezon Banner» en tu iPhone o iPad. Los ejemplos anteriores son sugerencias, no plantillas integradas. Las funciones principales de creación y visualización funcionan sin conexión, así que tu mensaje puede estar listo aunque no tengas internet.",
-            "Elige una visualización fija a pantalla completa, en una o varias líneas si el diseño cabe, y usa el tamaño de texto automático o ajústalo. Personaliza los colores del texto y del fondo, y prueba el efecto de texto Neón gratuito si te gusta ese estilo. Las reglas sobre dispositivos varían según el recinto y el evento, así que usa tu pantalla donde esté permitido."
+            "Elige una visualización fija a pantalla completa, en una o varias líneas si el diseño cabe, y usa el tamaño de texto automático o ajústalo. Personaliza los colores del texto y del fondo, y prueba el efecto de texto Neón si te gusta ese estilo. Las reglas sobre dispositivos varían según el recinto y el evento, así que usa tu pantalla donde esté permitido."
           ],
           "bullets": []
         }
@@ -632,7 +632,7 @@
           "bullets": [
             "Comprimento: Procure usar de duas a quatro palavras curtas para que o texto preencha a tela.",
             "Movimento: Use texto grande e parado em vez de rolagem horizontal ou vertical para que uma mensagem curta seja entendida de relance.",
-            "Contraste: Combine cores de texto e fundo que contrastem e teste o efeito de texto Neon gratuito para conferir se todas as letras se destacam.",
+            "Contraste: Combine cores de texto e fundo que contrastem e teste o efeito de texto Neon para conferir se todas as letras se destacam.",
             "Emoji: Adicione no máximo um emoji para não diminuir as palavras."
           ]
         },
@@ -640,7 +640,7 @@
           "heading": "Como configurar o Freezon Banner",
           "paragraphs": [
             "Depois de escolher uma frase para o momento, digite o texto e, se quiser, um emoji diretamente no “Freezon Banner” no iPhone ou iPad. Os exemplos acima são sugestões, não modelos integrados ao app. As funções principais de criação e exibição funcionam offline, então sua mensagem fica pronta mesmo sem conexão com a internet.",
-            "Escolha a exibição estática em tela cheia, com uma ou várias linhas se o layout comportar, e use o tamanho de texto automático ou ajuste o tamanho. Personalize as cores do texto e do fundo e experimente o efeito de texto Neon gratuito se quiser esse visual. As regras sobre dispositivos variam conforme o local e o evento, então use sua tela onde for permitido."
+            "Escolha a exibição estática em tela cheia, com uma ou várias linhas se o layout comportar, e use o tamanho de texto automático ou ajuste o tamanho. Personalize as cores do texto e do fundo e experimente o efeito de texto Neon se quiser esse visual. As regras sobre dispositivos variam conforme o local e o evento, então use sua tela onde for permitido."
           ],
           "bullets": []
         }

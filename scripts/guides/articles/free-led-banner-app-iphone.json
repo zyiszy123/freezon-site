@@ -7,13 +7,13 @@
   "content": {
     "en": {
       "title": "Free LED Banner App for iPhone: Make a Full-Screen Sign in Seconds",
-      "deck": "Create a free full-screen scrolling LED banner or static sign on iPhone or iPad, offline and with no account required.",
+      "deck": "Create a full-screen scrolling LED banner or static sign on iPhone or iPad, with no account required and offline support.",
       "download": "Download on the App Store",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "“Freezon Banner” is a free LED banner app for iPhone that lets you turn your screen into a full-screen scrolling message or a static sign right away. Type a short phrase like MEET HERE, set readable large text with adjustable speed and high-contrast colors, check the preview, and display it full screen on your device. Creating and showing a basic sign is free, requires no account, and works offline—making it a practical iPhone scrolling text app for everyday use on iPhone or iPad (iOS or iPadOS 17 or later)."
+            "“Freezon Banner” is a free LED banner app for iPhone that lets you turn your screen into a full-screen scrolling message or a static sign right away. Type a short phrase like MEET HERE, set readable large text with adjustable speed and high-contrast colors, check the preview, and display it full screen on your device. Creating and showing a sign requires no account and works offline—making it a practical iPhone scrolling text app for everyday use on iPhone or iPad (iOS or iPadOS 17 or later)."
           ],
           "bullets": []
         },
@@ -26,7 +26,7 @@
           "bullets": [
             "Enter your text: Type a short, clear phrase such as MEET HERE.",
             "Choose scrolling or static mode: Pick horizontal or vertical scrolling—moving left, right, up, or down—or switch to static mode to keep the whole message on one screen.",
-            "Adjust size, speed, and style: Set the text size and scroll speed, pick high-contrast text and background colors, and select one of the five free text effects: standard, outline, neon, LED dot, or rainbow gradient.",
+            "Adjust size, speed, and style: Set the text size and scroll speed, pick high-contrast text and background colors, and choose a clear text treatment such as standard, outline, or dot-style effects, then preview other visual styles.",
             "Preview and go full screen: Check the preview to make sure the words are easy to read, then switch to full screen on your device."
           ]
         },
@@ -46,13 +46,14 @@
           "bullets": []
         },
         {
-          "heading": "What is free and what is Pro",
+          "heading": "Choose a style that fits the moment",
           "paragraphs": [
-            "Freezon Banner gives you everything needed to create and show an everyday sign for free, though not every feature in the app is included without Pro:"
+            "Start with a short message, then adjust its size, movement, contrast, and visual treatment until it reads clearly at the distance where you will use it."
           ],
           "bullets": [
-            "Included free: Scrolling mode (horizontal and vertical, in all four directions) and static mode, adjustable text size and speed, high-contrast text and background colors, preview, full-screen display on your device, and five text effects (standard, outline, neon, LED dot, and rainbow gradient).",
-            "Pro extras: Additional features such as the Breathing Neon effect—which is separate from the free basic Neon style—and sequential looping of saved favorites."
+            "Standard, outline, and dot-style effects keep short messages clear and easy to read.",
+            "Neon, gradient, and animated styles let you explore different moods in the live preview.",
+            "Preview the finished sign, then switch to full screen when the composition feels right."
           ]
         },
         {
@@ -72,13 +73,13 @@
     },
     "zh-Hans": {
       "title": "iPhone 免费手持弹幕与滚动字幕应用：几秒钟做好全屏 LED 灯牌",
-      "deck": "在 iPhone 或 iPad 上几秒内制作高对比度全屏滚动字幕或静止灯牌，基础功能免费、无需登录且支持离线使用。",
+      "deck": "在 iPhone 或 iPad 上制作高对比度全屏滚动字幕或静止灯牌，无需登录并支持离线使用。",
       "download": "在 App Store 下载",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "「定格手持弹幕」是一款免费的 iPhone LED 弹幕应用，可以让你立刻把屏幕变成全屏滚动字幕或静止灯牌。只需输入“在这里集合”等简短文字，设置清晰易读的大号字体、可调节的滚动速度和高对比度配色，查看预览后即可在设备上全屏展示。制作和展示基础灯牌完全免费，无需注册账号，且支持离线使用，是在 iPhone 或 iPad（需 iOS 17 或 iPadOS 17 及以上系统）上日常使用的实用手持弹幕与滚动字幕工具。"
+            "「定格手持弹幕」是一款适合 iPhone 的 LED 弹幕应用，可以让你立刻把屏幕变成全屏滚动字幕或静止灯牌。只需输入“在这里集合”等简短文字，设置清晰易读的大号字体、可调节的滚动速度和高对比度配色，查看预览后即可在设备上全屏展示。制作和展示灯牌无需注册账号，且支持离线使用，是在 iPhone 或 iPad（需 iOS 17 或 iPadOS 17 及以上系统）上日常使用的实用手持弹幕与滚动字幕工具。"
           ],
           "bullets": []
         },
@@ -91,7 +92,7 @@
           "bullets": [
             "输入文字内容：输入“在这里集合”等简短清晰的语句。",
             "选择滚动或静止模式：选择水平或垂直滚动（支持向左、向右、向上或向下四个方向），或切换为静止模式，让整条文字固定显示在同一屏幕上。",
-            "调整字号、速度与样式：设置文字大小和滚动速度，挑选高对比度的文字与背景颜色，并从五种免费文字效果中任选一种：标准、描边、霓虹、LED 点阵或彩虹渐变。",
+            "调整字号、速度与样式：设置文字大小和滚动速度，挑选高对比度的文字与背景颜色，并选择标准、描边或灯珠等文字效果，也可以在预览中尝试其他视觉风格。",
             "预览并全屏展示：检查预览效果以确保文字清晰易读，随后在设备上切换至全屏显示。"
           ]
         },
@@ -111,20 +112,21 @@
           "bullets": []
         },
         {
-          "heading": "免费功能与 Pro 版包含哪些内容",
+          "heading": "按现场氛围选择样式",
           "paragraphs": [
-            "「定格手持弹幕」将日常制作和展示灯牌所需的全套基础功能免费提供给用户，不过应用内也有部分进阶功能需要 Pro 版才能使用："
+            "先输入简短文字，再调整字号、移动方式、对比度和视觉效果，直到在实际使用距离上依然清晰。"
           ],
           "bullets": [
-            "免费包含：滚动模式（水平和垂直四个方向）与静止模式、可调字号与滚动速度、高对比度文字与背景配色、实时预览、设备全屏展示，以及五种文字效果（标准、描边、霓虹、LED 点阵和彩虹渐变）。",
-            "Pro 版进阶功能：提供呼吸霓虹效果（区别于免费版的基础霓虹样式）以及已收藏灯牌的顺序循环播放等功能。"
+            "标准、空心和灯珠效果适合短句展示，字形清楚，远处也容易辨认。",
+            "霓虹、渐变和动态样式可以在预览中切换，找到更贴合现场氛围的画面。",
+            "确认构图和可读性后，再切换到全屏展示。"
           ]
         },
         {
           "heading": "常见问题",
           "paragraphs": [
             "使用「定格手持弹幕」需要登录或联网吗？",
-            "不需要。你无需注册或登录账号，制作和展示基础灯牌均可离线完成。",
+            "不需要。你无需注册或登录账号，制作和展示灯牌均可离线完成。",
             "哪些设备可以运行「定格手持弹幕」？",
             "该应用适用于运行 iOS 17 或 iPadOS 17 及以上系统的 iPhone 和 iPad，可直接将做好的灯牌在设备上全屏显示。"
           ],
@@ -137,13 +139,13 @@
     },
     "zh-Hant": {
       "title": "iPhone 免費跑馬燈 App：幾秒鐘就能做出全螢幕燈牌",
-      "deck": "用「定格手持彈幕」將 iPhone 或 iPad 變成高對比全螢幕跑馬燈或靜態看板，免費、免登入且支援離線使用。",
+      "deck": "用「定格手持彈幕」將 iPhone 或 iPad 變成高對比全螢幕跑馬燈或靜態看板，免登入並支援離線使用。",
       "download": "在 App Store 下載",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "「定格手持彈幕」是一款免費的 iPhone 跑馬燈 App，能立刻將螢幕轉換為全螢幕捲動字幕或靜態看板。只要輸入像「我在這裡」這樣的簡短字句，設定好清晰易讀的大字體、可調整的捲動速度與高對比色彩，確認預覽後就能直接在裝置上全螢幕顯示。建立與展示基本看板完全免費、不需要註冊帳號，也能離線使用，是一款適合在 iPhone 或 iPad（iOS 17 或 iPadOS 17 及以上版本）日常使用的實用捲動字幕 App。"
+            "「定格手持彈幕」是一款適合 iPhone 的跑馬燈 App，能立刻將螢幕轉換為全螢幕捲動字幕或靜態看板。只要輸入像「我在這裡」這樣的簡短字句，設定好清晰易讀的大字體、可調整的捲動速度與高對比色彩，確認預覽後就能直接在裝置上全螢幕顯示。建立與展示看板不需要註冊帳號，也能離線使用，是一款適合在 iPhone 或 iPad（iOS 17 或 iPadOS 17 及以上版本）日常使用的實用捲動字幕 App。"
           ],
           "bullets": []
         },
@@ -156,7 +158,7 @@
           "bullets": [
             "輸入文字：輸入簡短明確的字句，例如「我在這裡」。",
             "選擇捲動或靜態模式：挑選水平或垂直捲動（可向左、向右、向上或向下移動），或切換為靜態模式讓整段訊息固定在單一畫面上。",
-            "調整大小、速度與樣式：設定文字大小與捲動速度、搭配高對比的文字與背景色彩，並選擇五種免費文字效果之一：標準、外框、霓虹、LED 點陣或彩虹漸層。",
+            "調整大小、速度與樣式：設定文字大小與捲動速度、搭配高對比的文字與背景色彩，並選擇標準、外框或燈珠等文字效果，也可以在預覽中嘗試其他視覺風格。",
             "預覽並切換全螢幕：檢查預覽畫面以確認文字清楚好讀，接著即可在裝置上切換為全螢幕顯示。"
           ]
         },
@@ -176,19 +178,20 @@
           "bullets": []
         },
         {
-          "heading": "免費功能與 Pro 進階功能的差異",
+          "heading": "依現場氣氛選擇樣式",
           "paragraphs": [
-            "「定格手持彈幕」免費提供製作與顯示日常看板所需的所有核心功能，不過 App 中仍有部分進階項目屬於 Pro 範圍："
+            "先輸入簡短文字，再調整字級、移動方式、對比度與視覺效果，直到在實際使用距離仍然清楚。"
           ],
           "bullets": [
-            "免費包含項目：捲動模式（水平與垂直，涵蓋四個方向）及靜態模式、可調整的文字大小與速度、高對比文字與背景色彩、預覽功能、裝置全螢幕顯示，以及五種文字效果（標準、外框、霓虹、LED 點陣與彩虹漸層）。",
-            "Pro 額外功能：例如呼吸霓虹效果（與免費的基本霓虹樣式不同），以及依序循環播放已儲存的常用項目等進階功能。"
+            "標準、外框與燈珠效果適合短句展示，字形清楚，遠處也容易辨認。",
+            "霓虹、漸層與動態樣式可以在預覽中切換，找到更符合現場氣氛的畫面。",
+            "確認版面與可讀性後，再切換到全螢幕展示。"
           ]
         },
         {
           "heading": "常見問題",
           "paragraphs": [
-            "使用「定格手持彈幕」需要登入或保持連線嗎？不需要。你不必註冊帳號，製作與顯示基本看板皆可離線完成。",
+            "使用「定格手持彈幕」需要登入或保持連線嗎？不需要。你不必註冊帳號，製作與顯示看板皆可離線完成。",
             "哪些裝置可以執行「定格手持彈幕」？本 App 支援執行 iOS 17 或 iPadOS 17 及以上版本的 iPhone 與 iPad，並可直接於裝置上全螢幕顯示完成的看板。"
           ],
           "bullets": []
@@ -200,7 +203,7 @@
     },
     "ja": {
       "title": "iPhoneで全画面スクロールできる無料電光掲示板アプリの使い方",
-      "deck": "「Freezon Banner」なら、登録なしで文字を全画面に表示できます。スクロールも静止表示も無料。文字の色や大きさ、流れる速さも自由に選べます。",
+      "deck": "「Freezon Banner」なら、登録なしで文字を全画面に表示できます。静止表示とスクロールを使い分け、文字の色や大きさ、流れる速さも調整できます。",
       "download": "App Storeでダウンロード",
       "sections": [
         {
@@ -221,11 +224,11 @@
           "bullets": []
         },
         {
-          "heading": "無料で使える文字の効果とスクロール",
+          "heading": "文字効果とスクロールを使い分ける",
           "paragraphs": [
-            "文字の効果は、標準、アウトライン、ネオン、LEDドット、レインボーグラデーションの5種類が無料です。",
+            "文字効果は標準、アウトライン、ネオン、LEDドット、レインボーグラデーションなどから選べます。",
             "文字を流す向きは上下左右の4方向から選べます。長い案内を縦に流したいときは、[スクロールの向きと速さの調整方法](https://freezonapp.com/guides/ja/set-up-scrolling-text-on-iphone/)をご覧ください。",
-            "Proでは、呼吸するようにふわっと光るネオンや、お気に入りに保存したメッセージを順番に繰り返し表示する機能も使えます。"
+            "呼吸するようにふわっと明滅するネオンや、お気に入りに保存したメッセージを順番に繰り返し表示する機能も試せます。"
           ],
           "bullets": []
         },
@@ -243,15 +246,15 @@
       ]
     },
     "ko": {
-      "title": "무료 아이폰 전광판 앱: 몇 초 만에 전체 화면 메시지 띄우기",
-      "deck": "계정이나 인터넷 연결 없이 아이폰과 아이패드에서 무료로 스크롤 문구나 고정 화면을 바로 전체 화면으로 표시하는 방법을 알아보세요.",
+      "title": "아이폰 전광판 앱: 몇 초 만에 전체 화면 메시지 띄우기",
+      "deck": "계정이나 인터넷 연결 없이 아이폰과 아이패드에서 스크롤 문구나 고정 화면을 바로 전체 화면으로 표시하는 방법을 알아보세요.",
       "download": "App Store에서 다운로드",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "‘Freezon Banner’는 화면을 즉시 전체 화면 스크롤 메시지나 고정 안내 화면으로 바꿔 주는 무료 아이폰 전광판 앱입니다. '여기서 만나요'처럼 짧은 문구를 입력하고 읽기 쉬운 큰 글자 크기와 조절 가능한 속도, 고대비 색상을 설정한 뒤 미리보기를 확인해 기기 전체 화면으로 띄울 수 있습니다.",
-            "기본 문구를 만들고 표시하는 것은 무료이며 계정이 필요 없고 오프라인에서도 작동합니다. iOS 17 이상이 설치된 아이폰이나 iPadOS 17 이상이 설치된 아이패드에서 일상적으로 활용하기 좋은 실용적인 아이폰 스크롤 문구 앱입니다."
+            "‘Freezon Banner’는 화면을 즉시 전체 화면 스크롤 메시지나 고정 안내 화면으로 바꿔 주는 아이폰 전광판 앱입니다. '여기서 만나요'처럼 짧은 문구를 입력하고 읽기 쉬운 큰 글자 크기와 조절 가능한 속도, 고대비 색상을 설정한 뒤 미리보기를 확인해 기기 전체 화면으로 띄울 수 있습니다.",
+            "문구를 만들고 표시할 수 있으며 계정이 필요 없고 오프라인에서도 작동합니다. iOS 17 이상이 설치된 아이폰이나 iPadOS 17 이상이 설치된 아이패드에서 일상적으로 활용하기 좋은 실용적인 아이폰 스크롤 문구 앱입니다."
           ],
           "bullets": []
         },
@@ -264,7 +267,7 @@
           "bullets": [
             "문구 입력: '여기서 만나요'처럼 짧고 분명한 문구를 입력합니다.",
             "스크롤 또는 고정 모드 선택: 왼쪽, 오른쪽, 위, 아래로 움직이는 가로 또는 세로 스크롤을 선택하거나, 한 화면에 전체 문구를 고정해 두는 고정 모드로 전환합니다.",
-            "크기, 속도 및 스타일 조절: 글자 크기와 스크롤 속도를 정하고 대비가 뚜렷한 글자색과 배경색을 고른 뒤, 기본, 윤곽선, 네온, LED 도트, 무지개 그라데이션 등 다섯 가지 무료 텍스트 효과 중 하나를 선택합니다.",
+            "크기, 속도 및 스타일 조절: 글자 크기와 스크롤 속도를 정하고 대비가 뚜렷한 글자색과 배경색을 고른 뒤, 기본, 윤곽선, 네온, LED 도트, 무지개 그라데이션 등 여러 텍스트 효과를 미리 비교해 봅니다.",
             "미리보기 확인 및 전체 화면 전환: 미리보기에서 문구가 잘 읽히는지 확인한 다음 기기에서 전체 화면으로 전환합니다."
           ]
         },
@@ -284,13 +287,14 @@
           "bullets": []
         },
         {
-          "heading": "무료 기능과 Pro 기능 비교",
+          "heading": "현장 분위기에 맞는 스타일 고르기",
           "paragraphs": [
-            "Freezon Banner는 일상적인 전광판 문구를 만들고 표시하는 데 필요한 기능을 무료로 제공하지만, 앱 내 모든 기능이 Pro 없이 포함되는 것은 아닙니다."
+            "짧은 문구를 입력한 뒤 글자 크기, 움직임, 대비와 시각 효과를 조절해 실제로 사용할 거리에서도 잘 보이도록 다듬어 보세요."
           ],
           "bullets": [
-            "무료 포함 기능: 네 방향 모두 지원하는 가로 및 세로 스크롤 모드와 고정 모드, 글자 크기 및 속도 조절, 고대비 글자색과 배경색 설정, 미리보기, 기기 전체 화면 표시, 다섯 가지 텍스트 효과(기본, 윤곽선, 네온, LED 도트, 무지개 그라데이션)",
-            "Pro 추가 기능: 무료 기본 네온 스타일과 별도로 제공되는 브리딩 네온(Breathing Neon) 효과, 저장된 즐겨찾기 문구의 순차 반복 재생 등 추가 기능"
+            "기본, 윤곽선, 도트 스타일은 짧은 문구를 선명하고 읽기 쉽게 보여 줍니다.",
+            "네온, 그라데이션, 움직이는 스타일은 미리보기에서 바꿔 보며 현장 분위기에 맞는 화면을 찾을 수 있습니다.",
+            "구성과 가독성을 확인한 뒤 전체 화면으로 전환하세요."
           ]
         },
         {
@@ -329,7 +333,7 @@
           "bullets": [
             "Escribe tu texto: ingresa una frase corta y clara, como “NOS VEMOS AQUÍ”.",
             "Elige el modo de desplazamiento o el modo estático: selecciona desplazamiento horizontal o vertical (hacia la izquierda, derecha, arriba o abajo) o cambia al modo estático para mantener todo el mensaje en una sola pantalla.",
-            "Ajusta el tamaño, la velocidad y el estilo: define el tamaño del texto y la velocidad de desplazamiento, elige colores de texto y fondo de alto contraste y selecciona uno de los cinco efectos gratuitos: estándar, contorno, neón, puntos LED o degradado arcoíris.",
+            "Ajusta el tamaño, la velocidad y el estilo: define el tamaño del texto y la velocidad de desplazamiento, elige colores de texto y fondo de alto contraste y elige entre distintos efectos de texto, como estándar, contorno, neón, puntos LED y degradado arcoíris.",
             "Revisa la vista previa y pasa a pantalla completa: comprueba en la vista previa que las palabras se lean con facilidad y luego activa la pantalla completa en tu dispositivo."
           ]
         },
@@ -349,13 +353,14 @@
           "bullets": []
         },
         {
-          "heading": "Qué es gratis y qué incluye Pro",
+          "heading": "Elige un estilo para cada momento",
           "paragraphs": [
-            "Freezon Banner te ofrece todo lo necesario para crear y mostrar un cartel cotidiano gratis, aunque no todas las funciones de la app están incluidas sin Pro:"
+            "Escribe un mensaje corto y ajusta el tamaño, el movimiento, el contraste y el tratamiento visual hasta que se lea bien desde la distancia en la que vas a usarlo."
           ],
           "bullets": [
-            "Incluido gratis: modo de desplazamiento (horizontal y vertical, en las cuatro direcciones) y modo estático, tamaño y velocidad del texto ajustables, colores de texto y fondo de alto contraste, vista previa, visualización en pantalla completa en tu dispositivo y cinco efectos de texto (estándar, contorno, neón, puntos LED y degradado arcoíris).",
-            "Funciones adicionales de Pro: opciones extra como el efecto Neón respirante (distinto del estilo Neón básico gratuito) y la reproducción en bucle secuencial de favoritos guardados."
+            "Los estilos estándar, de contorno y de puntos LED mantienen los mensajes cortos claros y fáciles de leer.",
+            "Los estilos neón, degradado y animados se pueden probar en la vista previa para encontrar el ambiente adecuado.",
+            "Revisa la composición y cambia a pantalla completa cuando todo se vea bien."
           ]
         },
         {
@@ -381,7 +386,7 @@
         {
           "heading": "",
           "paragraphs": [
-            "O “Freezon Banner” é um aplicativo de letreiro LED grátis para iPhone que permite transformar sua tela na hora em uma mensagem rolante em tela cheia ou em um aviso estático. Digite uma frase curta como ESTOU AQUI, defina um texto grande e legível com velocidade ajustável e cores de alto contraste, confira a prévia e exiba em tela cheia no seu aparelho. Criar e mostrar um aviso básico é gratuito, não exige conta e funciona off-line, tornando-o um aplicativo prático de texto rolante para o dia a dia no iPhone ou iPad (iOS 17 ou iPadOS 17 ou posterior)."
+            "O “Freezon Banner” é um aplicativo de letreiro LED grátis para iPhone que permite transformar sua tela na hora em uma mensagem rolante em tela cheia ou em um aviso estático. Digite uma frase curta como ESTOU AQUI, defina um texto grande e legível com velocidade ajustável e cores de alto contraste, confira a prévia e exiba em tela cheia no seu aparelho. Criar e mostrar um aviso básico é simples, não exige conta e funciona off-line, tornando-o um aplicativo prático de texto rolante para o dia a dia no iPhone ou iPad (iOS 17 ou iPadOS 17 ou posterior)."
           ],
           "bullets": []
         },
@@ -394,7 +399,7 @@
           "bullets": [
             "Digite seu texto: escreva uma frase curta e clara, como ESTOU AQUI.",
             "Escolha o modo rolante ou estático: selecione a rolagem horizontal ou vertical — movendo para a esquerda, direita, cima ou baixo — ou mude para o modo estático para manter toda a mensagem em uma única tela.",
-            "Ajuste tamanho, velocidade e estilo: defina o tamanho do texto e a velocidade de rolagem, escolha cores de texto e fundo com alto contraste e selecione um dos cinco efeitos de texto gratuitos: padrão, contorno, neon, ponto de LED ou gradiente arco-íris.",
+            "Ajuste tamanho, velocidade e estilo: defina o tamanho do texto e a velocidade de rolagem, escolha cores de texto e fundo com alto contraste e compare diferentes efeitos de texto na prévia, como padrão, contorno, neon, ponto de LED e gradiente arco-íris.",
             "Confira a prévia e vá para a tela cheia: verifique a prévia para garantir que as palavras estejam fáceis de ler e depois mude para a tela cheia no seu aparelho."
           ]
         },
@@ -414,13 +419,14 @@
           "bullets": []
         },
         {
-          "heading": "O que é gratuito e o que é Pro",
+          "heading": "Escolha um estilo para cada momento",
           "paragraphs": [
-            "O Freezon Banner oferece tudo o que é necessário para criar e exibir um aviso do dia a dia gratuitamente, embora nem todos os recursos do aplicativo estejam incluídos sem o Pro:"
+            "Digite uma mensagem curta e ajuste o tamanho, o movimento, o contraste e o tratamento visual até que ela fique legível na distância em que será usada."
           ],
           "bullets": [
-            "Incluído gratuitamente: modo rolante (horizontal e vertical, nas quatro direções) e modo estático, tamanho de texto e velocidade ajustáveis, cores de texto e fundo de alto contraste, prévia, exibição em tela cheia no aparelho e cinco efeitos de texto (padrão, contorno, neon, ponto de LED e gradiente arco-íris).",
-            "Extras do Pro: recursos adicionais, como o efeito Neon pulsante — que é separado do estilo Neon básico gratuito — e repetição sequencial de favoritos salvos."
+            "Os estilos padrão, de contorno e de pontos LED mantêm mensagens curtas claras e fáceis de ler.",
+            "Os estilos neon, gradiente e animados podem ser testados na prévia para encontrar o clima certo.",
+            "Confira a composição e mude para tela cheia quando tudo estiver bem visível."
           ]
         },
         {
