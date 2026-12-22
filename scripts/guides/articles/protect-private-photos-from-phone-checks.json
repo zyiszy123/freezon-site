@@ -1,0 +1,1216 @@
+{
+  "slug": "protect-private-photos-from-phone-checks",
+  "product": "vault",
+  "screens": [],
+  "content": {
+    "en": {
+      "title": "How to Protect Private Photos on iPhone When Your Partner Checks Your Phone",
+      "deck": "Apple Photos' Hidden album shares your iPhone lock-screen passcode. Learn how to separate everyday and private photos behind independent passwords on your device.",
+      "download": "Download Freezon on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "When your partner asks to check your phone—asking you to unlock the screen, type in your passcode, or hand over your iPhone so they can look through your chats and camera roll—the tension usually has less to do with secrecy and more to do with having zero boundary between everyday photos and personal space. Even in steady relationships, couples often know each other's lock-screen passcodes or agree to regular phone checks, while still having photos they prefer not to leave sitting in the main gallery: personal records, sensitive screenshots, private keepsakes, or items meant only for themselves.",
+            "The short answer to the most common question is straightforward: if your partner knows your iPhone lock-screen passcode, Apple Photos' built-in Hidden album cannot protect your private photos with its own separate password. Apple's Hidden album relies on the exact same device authentication—Face ID, Touch ID, or your device passcode—so once your phone is unlocked or your passcode is known, it offers no independent password barrier."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why Apple Photos' Hidden Album Isn't Enough for Phone Checks",
+          "paragraphs": [
+            "Apple's built-in Hidden album moves selected photos out of your main camera roll feed, which is helpful for casual scrolling or briefly handing over a phone. During an active phone check, however, its limitation shows up immediately: there is no way to assign a dedicated password just for private photos.",
+            "If your partner already knows your iPhone passcode, they can open the Hidden album with the same code that unlocks your home screen. And if you unlock your phone yourself when asked to show your gallery, the Hidden album is still behind the same system authentication. To truly separate private photos from the system camera roll, you need a private photo vault with an independent password that is completely decoupled from your iPhone passcode."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "A Cleaner Boundary: Separate Everyday and Private Photos with Freezon",
+          "paragraphs": [
+            "“Freezon” is a private photo vault built for iPhone and iPad (iOS and iPadOS 18 or later) designed around a clear boundary: move the photos and videos you want to protect out of Apple Photos and into an encrypted space secured by its own independent password.",
+            "Instead of forcing an all-or-nothing choice—or asking you to create an account, watch ads, or upload unencrypted photos to a third-party server—Freezon keeps your encrypted library directly on your device.",
+            "Two Independent Albums, Two Separate Passwords: What makes Freezon especially practical for relationship phone checks is its two-album architecture. Inside one app, you can maintain two completely separate albums: a Daily Album and a Private Album. In practice, this solves the awkwardness of an all-or-nothing vault. You can keep ordinary personal records—like receipts, ID scans, medical notes, work whiteboards, or gift plans—in your Daily Album, and even open that album if asked. Meanwhile, your most personal photos remain isolated in your Private Album behind a second password known only to you.",
+            "On-Device Encryption, Offline Viewing, No Account, and No Ads: Every photo and video you import into Freezon is encrypted directly on your iPhone or iPad—using AES-256-GCM for media files and SQLCipher for the encrypted index. Unlock credentials are protected in your device's local Keychain and are never synced through iCloud Keychain."
+          ],
+          "bullets": [
+            "Even if your Daily Album can be shown, your Private Album stays behind its own password: Both albums share the same unlock screen, and Freezon opens only the album matching the password you enter. While inside one album, only the photos and videos belonging to that album appear.",
+            "Completely isolated storage and credentials: Each album has its own password, its own recovery code, its own encryption keys, and its own separate media directory and encrypted index.",
+            "Convenient daily access, strict private access: Your Daily Album can optionally use Face ID or Touch ID (bound to the biometrics currently enrolled on your device), while your Private Album relies strictly on its own independent password—never your iPhone lock-screen passcode and never Face ID or Touch ID.",
+            "No Freezon account required: There is no sign-up, no email login, and no developer server holding copies of your photos.",
+            "Offline viewing and management: Because your encrypted library lives locally, you can browse, organize, search, and edit your imported photos completely offline—on a flight, during a commute, or with Wi-Fi turned off.",
+            "No ads: Opening the app or looking through your library is never interrupted by ad pop-ups or banners."
+          ]
+        },
+        {
+          "heading": "How to Use Freezon in Couple & Spouse Phone-Check Scenarios",
+          "paragraphs": [
+            "A privacy tool only works well if it fits real routines without creating unnecessary friction. Here is a practical way to structure your photo library when your partner regularly checks your phone or knows your passcode."
+          ],
+          "bullets": [
+            "1. Build a Clear Three-Layer Photo Structure — Apple Photos (System Camera Roll): Keep everyday shared memories here—trips, meals, family moments, and daily snapshots—so your system gallery always stays clean and open to view.",
+            "Freezon Daily Album: Store routine personal items you prefer not to mix into the main feed, such as expense receipts, health documents, travel confirmations, or surprise gift ideas. If your partner sees the app and wants to take a look, unlocking your Daily Album shows a tidy, everyday personal folder without exposing anything more sensitive.",
+            "Freezon Private Album: Reserve this space strictly for photos you want to keep completely private, protected by an independent second password with no biometric shortcut.",
+            "2. Tighten Auto-Lock for Mid-Check Interruptions — Instant lock and short idle timers: When your partner asks to see a chat or you put your phone down between apps, leaving an album open defeats the purpose of a separate password. Freezon handles those transitions automatically—tap to lock immediately when you finish, or set automatic idle lock to 30 seconds or 1 minute for tighter protection (available options: 30 seconds, 1 minute, 2 minutes [default], 5 minutes, 10 minutes, or Never to disable the idle timer).",
+            "Cover on leave, lock in background: The moment Freezon leaves the active foreground—such as when you switch to Messages or pull up the app switcher—it covers your album screen immediately, and once it moves to the background, it locks automatically so returning requires unlocking again.",
+            "Screen capture protection: If Freezon detects screen recording, screen mirroring, or a screenshot notification, it triggers a lock automatically. (Because iOS delivers screenshot notifications after a screenshot is taken, this locks the session afterward rather than blocking system screenshots.)",
+            "3. Edit and Blur Inside the Vault Before Sharing: If you need to send a screenshot or personal document from your vault—and want to blur an address, mask an account number, or crop the background first—exporting the unedited original back into Apple Photos leaves a copy right where a phone check would see it. Editing directly inside Freezon avoids creating unnecessary copies in your system camera roll."
+          ]
+        },
+        {
+          "heading": "Step-by-Step Setup: Separating Private Photos from Apple Photos",
+          "paragraphs": [
+            "Setting up your two-album workflow takes only a few minutes."
+          ],
+          "bullets": [
+            "Step 1: Create Your Daily Album, Add Your Private Album, and Save Both Recovery Codes. Open Freezon and create your Daily Album using a password different from your iPhone lock-screen passcode. Decide whether you want Face ID or Touch ID enabled for quick Daily Album access. Create your Private Album during onboarding—or add it later anytime in Settings—with a second, completely separate password. Save the Recovery Code generated for each album in a safe place outside the app. You can write it down and re-enter it to confirm, or copy it via a time-limited local clipboard and confirm you have saved it.",
+            "Because Freezon uses no accounts, your Recovery Code is essential: if you ever forget an album password, the matching Recovery Code lets you reset the password while keeping all your photos intact, and it is required if you restore an encrypted backup on a new device. You can also change your current album password or rotate its Recovery Code anytime in Settings after verifying your current password (once rotated, the previous code no longer resets your current password, though older backups still require the code they were created with until replaced or cleaned up).",
+            "Step 2: Import Photos and Videos from Apple Photos. Unlock the album you want to move photos into and tap to import from Apple Photos. You can pick individual photos and videos (up to 1,000 items per batch) or choose an entire system album to inspect and import. Full or Limited Photos Access: If you prefer not to grant access to your entire library, Freezon works smoothly with iOS Limited Photos Access—authorize only the specific items you want, swipe to multi-select, and update your authorized selection anytime. Preserves your formats: Imports photos, videos, Live Photos (with press-and-hold playback and zoom), GIFs, RAW/ProRAW, bursts, and available edited versions, showing a pre-import check and live progress you can cancel anytime.",
+            "Step 3: Clean Up System Originals—and Empty Apple's Recently Deleted. Importing saves encrypted copies inside Freezon without silently deleting anything from Apple Photos. For each batch, you can choose Ask to delete originals after import (default)—Freezon verifies the successfully imported encrypted copies first, then prompts iOS to show the standard deletion confirmation—or Keep originals for now to keep the originals during import and run cleanup later from the import summary or Settings (with a Pending list to retry or cancel cleanup requests anytime).",
+            "Don't skip this iOS step: After iOS deletes originals from Apple Photos, they move to Apple's Recently Deleted album first (and follow Apple's iCloud Photos rules if enabled). Before your next phone check, open Apple Photos and empty Recently Deleted as well so no copies remain in the system gallery.",
+            "Step 4: Organize and Move Items Between Albums Securely. If you later decide a photo in your Daily Album belongs in your Private Album—or vice versa—go to Private Album Settings to move selected items in either direction (along with their history). Before moving anything, Freezon checks target album limits and duplicates and requires entering both album passwords in sequence; Face ID or Touch ID cannot substitute for dual-password verification."
+          ]
+        },
+        {
+          "heading": "Everyday Features That Keep Your Vault Fast and Practical",
+          "paragraphs": [
+            "A private album shouldn't feel clunky when you actually need to find, edit, or manage a photo."
+          ],
+          "bullets": [
+            "Notes, Fast Search, and Clean Organization — 500-character notes: Attach notes to any photo or video—such as a document reference, appointment date, receipt detail, or gift note.",
+            "Instant search inside your current album: Search by notes, file names, media type keywords (photos, videos, Live Photos, screenshots), or dates (year, year and month, or exact day).",
+            "Structured browsing & local map privacy: Browse by Year, Month, or Day, filter by Favorites or media types, and create, rename, or pin custom albums. You can also turn off online map lookups in Settings so photo details display only a local placeholder and raw coordinates.",
+            "Built-In Photo Editor (Included Free): From the ... menu of any unlocked JPEG, HEIC, or PNG photo—or the still frame of a Live Photo—you can edit directly inside Freezon with no Pro upgrade required. Crop (freeform or preset ratios), rotate, and flip horizontally; mask sensitive areas with mosaic, blur, or solid color blocks; and add text, built-in emoji stickers, and filters, with undo and redo during the session. When finished, save the result as a new encrypted copy, replace an eligible static photo in place (preserving its album placement and note while leaving any system original untouched; for Live Photos, Freezon keeps the original Live Photo intact and lets you save or share the edited still frame), or share directly via the iOS share sheet without saving an extra copy.",
+            "Separate 7-Day Recently Deleted: Deleting an item inside Freezon sends it to that album's own Recently Deleted folder for 7 days—completely separate from Apple Photos' Recently Deleted. Restoring puts it back into its original custom albums, while manually deleting permanently or emptying Recently Deleted requires confirming your current album password."
+          ]
+        },
+        {
+          "heading": "Optional Encrypted Backups for New Devices and Peace of Mind",
+          "paragraphs": [
+            "Keeping private photos out of Apple Photos doesn't mean risking them if you lose your phone or upgrade your iPhone. In Settings, you can configure encrypted backups independently per album: Off, Local Folder Backup, or iCloud Automatic Backup."
+          ],
+          "bullets": [
+            "Local Encrypted Folder Backup (Free): Choose any folder through the iOS Files picker—on your device, on an external drive, or in a folder managed by your preferred file provider—to save each album as an independent .pvb encrypted backup. It supports incremental updates, pausing and resuming, changing backup locations, and cleaning up older backups. (Whether a chosen folder syncs to the cloud depends on your file provider; background continuation applies only to verified local device locations and stops at the device lock protection boundary.)",
+            "End-to-End Encrypted iCloud Backup (Optional with Pro) — Encrypted before upload: With Freezon Pro, you can enable automatic iCloud encrypted backup using your own Apple iCloud account and storage. Your backup is end-to-end encrypted on your device before it is stored in your private CloudKit database, so the developer cannot read your backup contents.",
+            "Built for daily life: Defaults to Wi-Fi only (with a toggle for cellular), updates incrementally after imports, saved edits, or permanent deletions, and can continue in the background during system-granted time (including while locked when system read conditions allow; on iOS 26 and later, Live Activities can display backup progress).",
+            "Restoring on a New iPhone or iPad: When setting up an empty Daily Album or Private Album on a new device, you can restore from a local .pvb folder backup or from your completed iCloud backup. Restoring from iCloud does not require Pro—you only need the same Apple iCloud account, your matching Recovery Code, sufficient device storage, and a network connection (keep Freezon in the foreground while restoring). Backup and restore are built for safeguarding your library and migrating to a new device, rather than merging into an existing album or real-time multi-device syncing."
+          ]
+        },
+        {
+          "heading": "Apple Photos Hidden Album vs. Freezon for Phone Checks",
+          "paragraphs": [
+            "Here is how Apple Photos' Hidden album compares with Freezon across common phone-check needs:"
+          ],
+          "bullets": [
+            "Partner knows your iPhone passcode: Apple Photos Hidden Album unlocks with the same device passcode. Freezon is protected by an independent password; the Private Album never uses device passcode or Face ID/Touch ID.",
+            "Showing an album during a phone check: Apple Photos Hidden Album offers one Hidden album for everything. Freezon offers two separate albums from one unlock screen; the Daily Album can be opened while the Private Album stays behind its own password.",
+            "Switching apps or setting phone down: Apple Photos Hidden Album stays accessible while unlocked. Freezon covers immediately on leaving the foreground, locks in the background, and offers 30s–10m idle auto-lock.",
+            "Finding a specific photo fast: Apple Photos Hidden Album relies on standard system Photos search. Freezon supports up to 500-character notes and lets you search by note, filename, media type, or date.",
+            "Blurring or cropping before sharing: Apple Photos Hidden Album edits in the main Photos library. Freezon includes a built-in editor (mosaic, blur, solid blocks, crop, text, filters) inside the encrypted vault.",
+            "Accounts, ads, and offline access: Apple Photos Hidden Album is tied to Apple ID. Freezon requires no Freezon account, has no ads, and provides offline viewing and editing for imported photos.",
+            "Independent encrypted backups: Apple Photos Hidden Album is tied to iCloud Photos. Freezon provides per-album local .pvb folder backup (free) or end-to-end encrypted iCloud backup (Pro)."
+          ]
+        },
+        {
+          "heading": "Start Free on iPhone and iPad—No Subscription Required",
+          "paragraphs": [
+            "Freezon supports iPhone and iPad running iOS / iPadOS 18 or later. You can start for free with up to 100 items in the Daily Album and 10 items in the Private Album, including all core privacy features: on-device encryption, two independent albums, auto-lock, notes and search, the built-in photo editor, local .pvb folder backup and restore, and iCloud restore.",
+            "If you need more room, Freezon Pro is a one-time lifetime purchase with no recurring subscription. It removes the app's item limits (device storage, photo permissions, the 1,000-item per-batch selection cap, and personal iCloud storage limits still apply) and unlocks automatic encrypted iCloud backup, additional album layouts, and extra home-screen app icons.",
+            "You don't have to turn every phone check into an awkward moment just to keep a small corner of your photo library private. Separating everyday photos from truly personal ones with an independent password keeps both your daily camera roll and your private space clear and manageable."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "zh-Hans": {
+      "title": "伴侣查手机时，如何保护 iPhone 里的私密照片",
+      "deck": "当伴侣知道你的 iPhone 锁屏密码时，苹果“照片”自带的“已隐藏”相簿无法用独立密码拦截访问。了解如何通过「定格私密相册」的双层独立密码相册，在本地加密隔离私密照片。",
+      "download": "在 App Store 下载「定格私密相册」",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "当伴侣提出要查手机——让你解锁屏幕、输入锁屏密码，或把 iPhone 递过去翻看聊天记录和相册时，让人感到局促的往往不是刻意隐瞒，而是日常照片与个人隐私之间毫无边界。即便在稳定的亲密关系中，双方常常彼此知道锁屏密码，或约定可以随时查看手机，但每个人依然可能有一些不想直接留在系统主相册里的内容，比如个人记录、敏感截图、私密留念，或只想自己保留的照片。",
+            "针对大家最关心的问题，直接答案很明确：如果伴侣知道你的 iPhone 锁屏密码，苹果“照片”自带的“已隐藏”相簿无法用单独的密码来保护私密照片。苹果的“已隐藏”相簿依赖的正是同一套设备验证机制——面容 ID、触控 ID 或设备锁屏密码——因此一旦手机已解锁或对方知道锁屏密码，它就不具备独立的密码屏障。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "为什么苹果“照片”自带的“已隐藏”相簿在查手机时不够用",
+          "paragraphs": [
+            "苹果自带的“已隐藏”相簿可以把选中的照片移出主图库信息流，在日常随意翻看或临时递出手机时确实有一定帮助。但真正遇到主动查手机的场景时，它的局限性会立刻显现：你无法只为私密照片单独设置一套专用密码。",
+            "如果伴侣本来就知道你的 iPhone 锁屏密码，他们用解锁主屏幕的同一个密码就能打开“已隐藏”相簿；哪怕是你在对方要求看相册时亲手解锁手机，“已隐藏”相簿背后依然是同一套系统验证。想要真正把私密照片与系统相册隔离开来，你需要一款具备独立密码、且与 iPhone 锁屏密码完全解耦的私密相册工具。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "更清晰的边界：用「定格私密相册」分开日常与私密照片",
+          "paragraphs": [
+            "「定格私密相册」是一款专为 iPhone 和 iPad（需 iOS 及 iPadOS 18 或更高版本）打造的私密相册应用，围绕清晰边界的理念设计：将需要保护的照片和视频移出苹果“照片”，存放在由独立密码保护的本地加密空间中。它不强迫你做“全藏或全露”的极端选择，也不要求注册账号、观看广告或把未加密照片上传到第三方服务器，而是将整个加密图库直接保存在你的设备本地。",
+            "在伴侣查手机的场景下，最实用的是它的双相册架构：在同一个应用内，你可以同时维护完全独立的“日常相册”和“私密相册”。这解决了传统私密空间“要么全看、要么全挡”的尴尬——你可以把收据、证件扫描件、病历记录、工作白板或礼物计划这类普通个人资料放在日常相册里，对方想看时也能坦然打开；而真正私密的照片则继续隔离在只有你知道第二套密码的私密相册中。",
+            "你导入的每一张照片和视频都会在 iPhone 或 iPad 本地直接加密：媒体文件采用 AES-256-GCM 加密，加密索引采用 SQLCipher，解锁凭据保存在设备本地钥匙串中，且绝不通过 iCloud 钥匙串同步。"
+          ],
+          "bullets": [
+            "日常相册可展示，私密相册仍由独立密码守护：两个相册共用同一个解锁界面，应用只会打开与所输密码对应的相册，进入其中一个相册后也仅显示该相册内的照片和视频。",
+            "存储与凭据完全隔离：日常相册和私密相册各自拥有独立的密码、独立的恢复码、独立的加密密钥，以及彼此分离的媒体目录和加密索引。",
+            "日常便捷访问与私密严格验证兼顾：日常相册可按需启用面容 ID 或触控 ID（绑定当前设备已录入的生物识别信息），而私密相册严格仅通过自身独立密码解锁，绝不使用 iPhone 锁屏密码，也绝不启用面容 ID 或触控 ID。",
+            "无需注册账号：没有账号注册或邮箱登录流程，也没有开发者服务器保存你的照片副本。",
+            "支持离线浏览与管理：由于加密图库存储在设备本地，你在坐飞机、通勤或关闭无线局域网时，依然可以完全离线地浏览、整理、搜索和编辑已导入的照片。",
+            "全程无广告：打开应用或翻看图库时，不会被广告弹窗或横幅打扰。"
+          ]
+        },
+        {
+          "heading": "伴侣查手机场景下，如何用「定格私密相册」做好隐私隔离",
+          "paragraphs": [
+            "隐私工具只有融入日常习惯、不额外制造摩擦，才能真正发挥作用。如果伴侣经常查看手机或知道你的锁屏密码，可以通过建立清晰的三层照片结构、收紧自动锁定机制，以及分享前在加密空间内直接编辑打码，来让整个照片库既整洁又稳妥。"
+          ],
+          "bullets": [
+            "第一层（苹果系统“照片”）：存放旅行、聚餐、家庭瞬间和日常随拍等适合共享的回忆，让系统主相册始终保持清爽、随时可看。",
+            "第二层（日常相册）：存放不想混进主图库的普通个人资料，如报销收据、健康文档、行程确认单或惊喜礼物构思。如果伴侣看到这个应用并想看一眼，解锁日常相册展示的是一个井井有条的个人日常文件夹，不会暴露更敏感的内容。",
+            "第三层（私密相册）：专门留给需要完全保密的照片，由第二套独立密码保护，且不设任何生物识别快捷入口。",
+            "即时锁定与更短的空闲自动锁定：看完后可一键立即锁定，或将空闲自动锁定设为 30 秒或 1 分钟以获得更严密的保护（可选时长包括 30 秒、1 分钟、2 分钟默认值、5 分钟、10 分钟，或选择“永不”以关闭空闲计时器）。",
+            "离开即遮挡、进后台自动锁定：当伴侣让你切去看聊天记录或你随手放下手机时，只要应用一离开当前前台（例如切换到信息应用或唤出多任务切换器），就会立即遮盖相册画面；一旦进入后台便自动锁定，切回时必须重新解锁。",
+            "录屏与截屏保护：一旦检测到屏幕录制、屏幕镜像或系统截屏通知，应用会自动触发锁定。由于 iOS 是在完成截屏后才下发通知，该机制会在截屏后立即锁定当前会话，而非阻止系统截屏本身。",
+            "分享前在应用内编辑打码：如果需要把加密空间里的截图或个人文档发给他人，并想先模糊住址、遮挡账号或裁剪背景，不要把未处理的原图导回苹果“照片”，以免在查手机时留下副本；直接在应用内编辑处理可避免在系统相册中产生多余拷贝。"
+          ]
+        },
+        {
+          "heading": "分步配置：将私密照片与苹果“照片”彻底分开",
+          "paragraphs": [
+            "搭建好双相册工作流只需几分钟，按照下面四个步骤操作即可完成迁移与整理。",
+            "开始前有两点关键事项需要注意：首先，由于应用没有账号体系，为每个相册生成的恢复码非常重要——如果你日后忘记某个相册密码，可以凭对应的恢复码重置密码并完整保留照片，在新设备上恢复加密备份时也必须使用它；你随时可以在“设置”中验证当前密码后更改密码或轮换恢复码（轮换后，旧恢复码无法再用来重置当前密码，但旧备份在被替换或清理前仍需使用创建时对应的恢复码）。其次，当 iOS 从苹果“照片”删除原图后，原图会先进入苹果“照片”的“最近删除”相簿（若开启了 iCloud 照片，则遵循苹果的同步规则），请务必在下次查手机前打开苹果“照片”清空“最近删除”，确保系统图库中不再留有副本。"
+          ],
+          "bullets": [
+            "第一步，创建日常相册与私密相册：打开「定格私密相册」，先用一套不同于 iPhone 锁屏密码的密码创建“日常相册”，并决定是否为其开启面容 ID 或触控 ID 快捷访问；随后在引导流程中创建“私密相册”（也可以稍后随时在“设置”中添加），为其设定第二套完全独立的密码。",
+            "妥善保存两套恢复码：将两个相册各自生成的“恢复码”保存在应用外部的安全位置，可以手写记录并重新输入以确认，或通过限时本地剪贴板复制后确认已保存。",
+            "第二步，从苹果“照片”导入照片和视频：解锁目标相册并点击导入，可单选照片和视频（单批次最多 1,000 项），或选择整个系统相簿查看后再导入。若不想开放全部照片权限，应用完全兼容 iOS 的“受限访问”模式，可仅授权特定项目、滑动多选，并随时调整授权范围。",
+            "保留原格式且过程可控：支持导入照片、视频、实况照片（支持长按播放与缩放）、GIF、RAW/ProRAW、连拍及可用的已编辑版本，导入前会展示检查信息并实时显示进度，可随时取消。",
+            "第三步，清理系统原图并清空苹果“最近删除”：导入只会在应用内生成加密副本，不会静默删除系统原图。每个批次均可选择“导入后询问删除原图”（默认选项，先校验加密副本已成功导入，再触发 iOS 标准删除确认框）或“暂保留原图”（稍后可在导入摘要或“设置”的待处理列表中随时重试或取消清理）；删除完成后别忘了清空苹果“照片”的“最近删除”。",
+            "第四步，在两个相册间安全互移项目：如果之后发现日常相册中的某张照片更适合放进私密相册，或需要反向移动，可进入“私密相册设置”将所选项目连同历史记录一起双向迁移。移动前，应用会先检查目标相册的容量限制和重复项，并要求依次输入两个相册的密码，面容 ID 或触控 ID 无法替代双密码验证。"
+          ]
+        },
+        {
+          "heading": "让私密空间既安全又顺手的日常实用功能",
+          "paragraphs": [
+            "一款私密相册在平时真正需要找图、修图或整理资料时，不应该变得笨重难用。",
+            "在内置照片编辑器方面，无需升级 Pro，打开任意已解锁的 JPEG、HEIC、PNG 照片或实况照片的静态帧，点击“...”菜单即可直接在应用内编辑。编辑完成后，你可以保存为新的加密副本、原地替换符合条件的静态照片（会保留原本的自定义相簿归属和备注，且不会改动任何系统原图；针对实况照片，应用会完整保留原实况照片，并允许保存或分享编辑后的静态帧），也可以直接通过 iOS 分享面板发出而无需额外存一份副本。",
+            "在删除保护方面，在应用内删除照片或视频时，项目会先移入当前相册专属的“最近删除”文件夹并保留 7 天，与苹果“照片”的“最近删除”完全独立。恢复项目时会自动放回原来的自定义相簿，而手动永久删除或清空“最近删除”则需要再次验证当前相册密码。"
+          ],
+          "bullets": [
+            "支持最多 500 字备注：可为任意照片或视频添加备注，用于记录证件编号、预约时间、收据明细或礼物备忘。",
+            "当前相册内即时搜索：支持按备注、文件名、媒体类型关键词（照片、视频、实况照片、截屏）或日期（年份、年月或具体某一天）快速查找。",
+            "结构化浏览与本地地图隐私：支持按年、月、日浏览，按收藏或媒体类型筛选，并可新建、重命名或置顶自定义相簿；还可在“设置”中关闭在线地图查询，让照片详情仅展示本地占位信息和原始坐标。",
+            "基础裁剪与旋转：内置编辑器支持自由比例或预设比例裁剪、旋转以及水平翻转。",
+            "敏感区域打码遮挡：支持用马赛克、模糊或纯色色块遮挡照片中的敏感信息。",
+            "文字、贴纸与滤镜：支持添加文字、内置表情贴纸和滤镜，并在当次编辑过程中随时撤销与重做。"
+          ]
+        },
+        {
+          "heading": "可选的加密备份方案，换机也安心",
+          "paragraphs": [
+            "把私密照片移出苹果“照片”，并不意味着手机丢失或更换新 iPhone 时照片就会失去保障。你可以在“设置”中为每个相册单独配置加密备份方式，包括“关闭”、“本地文件夹备份”或“iCloud 自动备份”。",
+            "在新 iPhone 或 iPad 上初始化空的日常相册或私密相册时，你可以从本地 .pvb 文件夹备份或已完成的 iCloud 备份中恢复数据。从 iCloud 恢复并不要求开通 Pro，只需登录相同的苹果 iCloud 账号、提供对应的恢复码、保证设备有足够存储空间并保持网络连接（恢复期间请将应用保持在前台运行）。备份与恢复的设计初衷是保护图库安全以及向新设备迁移，不支持向已有相册合并数据，也不是多设备实时同步方案。"
+          ],
+          "bullets": [
+            "本地加密文件夹备份（免费）：通过 iOS“文件”选择器任选设备本地、外接硬盘或你偏好的文件提供方文件夹，将每个相册保存为独立的 .pvb 加密备份，支持增量更新、暂停与继续、更换备份位置以及清理旧备份。所选文件夹是否会同步至云端取决于对应文件提供方；后台继续备份仅适用于经验证的本地设备路径，且会在达到设备锁屏保护边界时停止。",
+            "端到端加密的 iCloud 自动备份（开通 Pro 可选）：开通「定格私密相册」Pro 后，可使用你自己的苹果 iCloud 账号与云端空间开启自动加密备份。",
+            "上传前本地端到端加密：备份内容在设备端完成端到端加密后才会写入你的私有 CloudKit 数据库，开发者无法读取你的任何备份内容。",
+            "贴合日常的自动同步体验：默认仅在无线局域网下运行（提供蜂窝网络开关），在导入、保存编辑或永久删除后自动增量更新，并可在系统允许的后台时间内继续执行（在系统读取条件满足时，锁屏状态下同样可以继续；在 iOS 26 及更高版本中，实时活动还可以展示备份进度）。"
+          ]
+        },
+        {
+          "heading": "伴侣查手机场景对比：苹果“已隐藏”相簿与「定格私密相册」",
+          "paragraphs": [
+            "在伴侣查手机的真实使用场景下，苹果“照片”自带的“已隐藏”相簿与「定格私密相册」在以下七个核心维度上各有明显差异。"
+          ],
+          "bullets": [
+            "伴侣知道你的 iPhone 锁屏密码：苹果“已隐藏”相簿直接使用同一套设备密码解锁；「定格私密相册」采用独立密码保护，私密相册绝不使用设备密码，也绝不启用面容 ID 或触控 ID。",
+            "查手机时需要展示相册：苹果“照片”只有一个“已隐藏”相簿存放全部隐藏内容；「定格私密相册」通过同一个解锁界面管理两个独立相册，日常相册可正常打开查看，私密相册仍被独立密码隔离。",
+            "切换应用或放下手机：手机处于解锁状态时，苹果“已隐藏”相簿始终可直接访问；「定格私密相册」离开前台立即遮挡画面、进入后台自动锁定，并提供 30 秒至 10 分钟空闲自动锁定。",
+            "快速查找某张照片：苹果“照片”提供系统标准搜索；「定格私密相册」支持最多 500 字备注，并可按备注、文件名、媒体类型或日期快速搜索。",
+            "分享前打码或裁剪：苹果“照片”需在系统主图库中编辑；「定格私密相册」在加密空间内内置了编辑器，支持马赛克、模糊、纯色遮挡、裁剪、文字和滤镜。",
+            "账号、广告与离线访问：苹果“照片”与 Apple ID 绑定；「定格私密相册」无需注册应用账号、没有广告，已导入照片可完全离线浏览和编辑。",
+            "独立加密备份：苹果“照片”与 iCloud 照片绑定；「定格私密相册」支持按相册分别配置免费的本地 .pvb 文件夹备份，或通过 Pro 开启端到端加密的 iCloud 备份。"
+          ]
+        },
+        {
+          "heading": "在 iPhone 和 iPad 上免费开始使用，无需订阅",
+          "paragraphs": [
+            "「定格私密相册」支持运行 iOS 或 iPadOS 18 及更高版本的 iPhone 和 iPad。你可以免费开始使用，免费版提供日常相册最多 100 项、私密相册最多 10 项的额度，并完整包含所有核心隐私功能：本地加密、双独立相册、自动锁定、备注与搜索、内置照片编辑器、本地 .pvb 文件夹备份与恢复，以及 iCloud 备份恢复。",
+            "如果你需要更大容量，「定格私密相册」Pro 采用一次性永久买断制，没有任何持续订阅费用。升级后可解除应用内的项目数量限制（设备存储空间、照片访问权限、单批次 1,000 项选择上限及个人 iCloud 存储空间限制依然适用），并解锁自动加密 iCloud 备份、更多相册布局样式以及额外的主屏幕应用图标。",
+            "想为自己的图库保留一小块私密角落，并不必让每一次查手机都变成尴尬时刻。用独立密码把日常照片与真正私密的内容分离开来，既能让系统相册保持坦然整洁，也能让个人隐私边界清晰可控。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "zh-Hant": {
+      "title": "伴侶查手機時，如何保護 iPhone 上的私密照片",
+      "deck": "如果伴侶知道你的 iPhone 鎖定螢幕密碼，Apple「照片」內建的「已隱藏」相簿無法單獨設密。了解如何用獨立密碼與本機雙層加密相簿，安心區隔日常照片與個人隱私。",
+      "download": "在 App Store 下載「定格私密相簿」",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "當伴侶要求查看你的手機——請你解鎖螢幕、輸入密碼，或直接交出 iPhone 翻看聊天紀錄與相簿時——讓人緊繃的往往不是想隱瞞什麼，而是日常照片與個人空間之間毫無界線。即使感情穩定、雙方都知道彼此的鎖定螢幕密碼或約定定期檢查手機，每個人還是難免有些不想留在主相簿裡的照片，例如個人紀錄、敏感截圖、私密紀念，或只想留給自己看的內容。",
+            "對於最常見的疑問，答案其實很直接：只要伴侶知道你的 iPhone 鎖定螢幕密碼，Apple「照片」內建的「已隱藏」相簿就無法以獨立密碼保護你的私密照片。Apple 的「已隱藏」相簿沿用的是同一套裝置驗證機制——Face ID、Touch ID 或裝置密碼——因此只要手機已解鎖或對方知道密碼，這層保護就無法形成獨立的密碼屏障。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "為什麼 Apple「照片」的「已隱藏」相簿不足以應付查手機",
+          "paragraphs": [
+            "Apple 內建的「已隱藏」相簿會將所選照片移出主相簿動態，適合平常滑照片或暫時借人看手機時使用。但只要遇到主動查手機的情境，它的限制立刻就會浮現：系統完全無法為私密照片單獨設定專屬密碼。",
+            "如果伴侶本來就知道你的 iPhone 密碼，對方只要輸入解鎖主畫面的同一組密碼，就能打開「已隱藏」相簿。就算對方要求看相簿時是由你親自解鎖手機，「已隱藏」相簿背後依然受同一套系統驗證保護。想要真正將私密照片與系統相簿區隔開來，你需要一款具備獨立密碼、與 iPhone 鎖定螢幕密碼完全脫鉤的私密相簿。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "更俐落的界線：用「定格私密相簿」區隔日常與私密照片",
+          "paragraphs": [
+            "「定格私密相簿」是專為 iPhone 與 iPad（iOS 與 iPadOS 18 或以上版本）打造的私密相簿，核心設計就是建立清楚的界線：將想保護的照片與影片移出 Apple「照片」，存進由獨立密碼保護的本機加密空間。",
+            "它不會逼你在全盤公開或完全封鎖之間二選一，也不會要求註冊帳號、看廣告，或把未加密的照片上傳到第三方伺服器，而是將加密相簿直接保存在你的裝置上。",
+            "這款 App 在伴侶查手機情境下特別實用的原因，在於它的雙相簿架構：在同一個 App 裡，你可以同時維護兩本完全獨立的相簿——日常相簿與私密相簿。實際使用時，這徹底化解了非黑即白的尷尬：你可以把一般個人資料（例如收據、證件掃描、就醫紀錄、工作白板或禮物計畫）放在日常相簿中，對方想看時也能大方開啟；同時，最私人的照片則安全隔離在私密相簿裡，由只有你知道的第二組密碼把關。",
+            "匯入的所有照片與影片都會直接在你的 iPhone 或 iPad 上加密，媒體檔案採用 AES-256-GCM 加密，索引資料庫採用 SQLCipher 加密；解鎖憑證受裝置本機鑰匙圈保護，絕不透過 iCloud 鑰匙圈同步。"
+          ],
+          "bullets": [
+            "日常相簿可大方展示，私密相簿仍有獨立密碼把關：兩本相簿共用同一個解鎖畫面，App 只會開啟符合你所輸入密碼的那一本相簿；進入其中一本時，畫面上也只會顯示該相簿專屬的照片與影片。",
+            "儲存空間與憑證完全隔離：每本相簿都擁有各自獨立的密碼、還原碼、加密金鑰、獨立媒體目錄以及加密索引。",
+            "日常開啟方便，私密防護嚴格：日常相簿可選擇啟用 Face ID 或 Touch ID（綁定裝置目前註冊的生物辨識），而私密相簿則嚴格限定使用獨立密碼，絕不使用 iPhone 鎖定螢幕密碼，也不使用 Face ID 或 Touch ID。",
+            "無須註冊帳號：不必建立帳號或使用電子郵件登入，也沒有開發者伺服器會留存你的照片副本。",
+            "完全離線瀏覽與管理：由於加密相簿保存在本機，不論搭飛機、通勤或關閉 Wi-Fi，都能完全離線瀏覽、整理、搜尋與編輯已匯入的照片。",
+            "完全沒有廣告：開啟 App 或瀏覽相簿的過程，絕不會被彈出式廣告或橫幅打擾。"
+          ]
+        },
+        {
+          "heading": "伴侶查手機時如何運用「定格私密相簿」",
+          "paragraphs": [
+            "隱私工具唯有融入真實生活習慣、不製造多餘摩擦，才算好用。如果伴侶會定期看你的手機或知道你的解鎖密碼，你可以透過清楚的三層照片架構、嚴密的自動鎖定機制，以及在加密空間內直接編輯再分享的流程來整理相簿。",
+            "需要從私密空間傳送截圖或個人文件給別人，並先模糊地址、遮蓋帳號或裁切背景時，若先把未編輯的原圖匯出回 Apple「照片」，系統相簿就會留下一份查手機時一眼可見的副本。直接在「定格私密相簿」內完成編輯再分享，就能避免在系統相簿產生不必要的殘留檔案。"
+          ],
+          "bullets": [
+            "三層架構——Apple「照片」（系統相簿）：保留日常共享回憶，例如旅遊、聚餐、家庭時光與生活隨拍，讓系統相簿始終保持清爽、隨時可看。",
+            "三層架構——日常相簿：存放不希望混進主相簿的一般個人資料，像是報帳收據、健康文件、旅遊確認單或驚喜禮物點子。就算伴侶看到 App 想看一下，解鎖日常相簿只會看到整齊的日常個人資料夾，不會曝光更私密的內容。",
+            "三層架構——私密相簿：專門保留完全不公開的個人照片，由獨立的第二組密碼保護，不提供生物辨識快捷解鎖。",
+            "自動鎖定——即時鎖定與短閒置計時：當伴侶突然想看聊天訊息或你在切換 App 間放下手機時，可輕點立即鎖定，或將自動閒置鎖定設為 30 秒或 1 分鐘以加強防護（可選 30 秒、1 分鐘、預設 2 分鐘、5 分鐘、10 分鐘，或選擇「永不」以停用閒置計時器）。",
+            "自動鎖定——離開即遮罩、退至背景自動鎖定：只要 App 離開前景畫面（例如切換到「訊息」或拉出 App 切換器），畫面會立刻遮蓋；一旦進入背景便會自動鎖定，再次返回時必須重新解鎖。",
+            "自動鎖定——螢幕擷取防護：一旦偵測到螢幕錄影、螢幕鏡像輸出或截圖通知，App 會自動觸發鎖定（由於 iOS 是在截圖完成後才發送通知，因此該機制會在截圖後鎖定目前階段，而非阻擋系統截圖）。"
+          ]
+        },
+        {
+          "heading": "逐步設定：將私密照片從 Apple「照片」獨立出來",
+          "paragraphs": [
+            "只要幾分鐘，就能完成雙相簿隱私流程的設定，依照以下步驟即可將私密照片安全地從系統相簿中獨立出來。"
+          ],
+          "bullets": [
+            "步驟一：建立日常相簿、加入私密相簿並保存兩組還原碼——開啟「定格私密相簿」，先設定一組不同於 iPhone 鎖定螢幕密碼的密碼來建立日常相簿，並決定是否啟用 Face ID 或 Touch ID 快速解鎖；接著在引導流程中（或日後前往「設定」）以另一組完全獨立的密碼建立私密相簿，並將每本相簿各自產生的還原碼妥善保存在 App 之外（可手寫記下並重新輸入確認，或透過限時本機剪貼簿複製並確認已保存）。",
+            "妥善保存與輪換還原碼：由於 App 不設帳號，還原碼至關重要。若忘記相簿密碼，可用對應的還原碼重設密碼並完整保留所有照片；在新裝置還原加密備份時也必須使用它。你隨時可在「設定」驗證目前密碼後更改密碼或輪換還原碼（輪換後舊碼便無法再重設目前密碼，但先前建立的舊備份在被取代或清理前，仍需使用當時對應的還原碼）。",
+            "步驟二：從 Apple「照片」匯入照片與影片——解鎖目標相簿後點選匯入，可個別挑選照片與影片（每批最多 1,000 個項目）或選擇整本系統相簿檢視並匯入。若不想授權整個圖庫，App 也能流暢搭配 iOS「有限取用照片」運作，只授權指定項目、滑動多選並隨時更新授權清單；同時支援保留照片、影片、原況照片（支援長按播放與縮放）、GIF、RAW／ProRAW、連拍與既有編輯版本，並提供匯入前檢查與可隨時取消的即時進度。",
+            "步驟三：清理系統原始檔——匯入只會在 App 內建立加密副本，不會靜默刪除 Apple「照片」裡的任何內容。每批匯入可選擇「匯入後詢問是否刪除原始檔」（預設，會先驗證加密副本已成功匯入，再請 iOS 跳出標準刪除確認），或選擇「先保留原始檔」，日後再從匯入摘要或「設定」執行清理（待處理清單可隨時重試或取消清理請求）。",
+            "別漏掉這個 iOS 步驟：經 iOS 刪除的系統原始檔會先移至 Apple「照片」的「最近刪除」相簿（若已開啟 iCloud 照片，亦會遵循 Apple 的 iCloud 照片規則）。在下次查手機前，請記得打開 Apple「照片」並清空「最近刪除」，確保系統相簿不再留存任何副本。",
+            "步驟四：在兩本相簿間安全移動項目——若之後覺得日常相簿裡某張照片更適合放進私密相簿（或反向移動），可前往「私密相簿設定」將選取項目連同紀錄一起雙向搬移。移動前系統會先檢查目標相簿上限與重複項目，且必須依序輸入兩本相簿的密碼，無法以 Face ID 或 Touch ID 替代雙重密碼驗證。"
+          ]
+        },
+        {
+          "heading": "讓私密相簿快速又實用的日常功能",
+          "paragraphs": [
+            "真正好用的私密相簿，在你需要找照片、編輯或整理時不該顯得笨手笨腳。",
+            "免費內建照片編輯器無須升級 Pro 即可使用：在任何已解鎖的 JPEG、HEIC、PNG 照片，或原況照片的靜態影格中，打開「⋯」選單即可直接在「定格私密相簿」內編輯。完成後，你可以將結果存成新的加密副本、原地取代符合條件的靜態照片（保留原本的相簿歸屬與備註，且不影響任何系統原始檔；若是原況照片，App 會完整保留原本的原況照片，並讓你儲存或分享編輯後的靜態影格），或直接透過 iOS 分享表單分享而不另存額外副本。",
+            "獨立的 7 天「最近刪除」：在 App 內刪除項目時，該項目會移至所屬相簿獨立的「最近刪除」資料夾保留 7 天，與 Apple「照片」的「最近刪除」完全分離。還原時項目會自動回到原本的自訂相簿；若要手動永久刪除或清空「最近刪除」，則需再次確認目前相簿密碼。"
+          ],
+          "bullets": [
+            "500 字備註：可為任何照片或影片加上備註，例如文件編號、預約日期、收據明細或禮物筆記。",
+            "目前相簿內即時搜尋：可依備註、檔案名稱、媒體類型關鍵字（照片、影片、原況照片、截圖）或日期（年份、年月或確切日期）快速搜尋。",
+            "條理瀏覽與本機地圖隱私：可依年、月、日瀏覽，按「喜愛項目」或媒體類型篩選，並建立、重新命名或釘選自訂相簿；也可在「設定」中關閉線上地圖查詢，讓照片詳情只顯示本機預留位置與原始座標。",
+            "免費裁切與畫面調整：內建編輯器支援自由比例或預設比例裁切、旋轉與水平翻轉。",
+            "免費隱私遮蔽工具：可使用馬賽克、模糊或純色色塊快速遮蓋敏感區域。",
+            "免費文字、貼圖與濾鏡：可加入文字、內建表情符號貼圖與濾鏡，編輯期間隨時支援復原與重做。"
+          ]
+        },
+        {
+          "heading": "可選加密備份：換新機也能安心無虞",
+          "paragraphs": [
+            "把私密照片移出 Apple「照片」，並不代表遺失手機或升級新 iPhone 時就得承擔照片遺失的風險。在「設定」中，你可以為每本相簿分別設定加密備份方式：關閉、本機資料夾備份，或 iCloud 自動備份。",
+            "本機加密資料夾備份（免費）：透過 iOS「檔案」選擇器指定任何資料夾——無論位於裝置本機、外接硬碟或你偏好的檔案提供者所管理的資料夾——都能將每本相簿另存為獨立的 .pvb 加密備份。這項功能支援增量更新、暫停與繼續、變更備份位置及清理舊備份（所選資料夾是否會同步到雲端取決於檔案提供者；背景續傳僅適用於經確認的本機裝置位置，並會在裝置鎖定保護邊界停止）。",
+            "若搭配「定格私密相簿」Pro，還能使用自己的 Apple iCloud 帳號與空間開啟自動端對端加密 iCloud 備份，換機時也可依需求透過本機或 iCloud 備份還原："
+          ],
+          "bullets": [
+            "上傳前即完成端對端加密（Pro 選用）：備份資料會先在你的裝置上完成端對端加密，再存入你的私人 CloudKit 資料庫，開發者無法讀取任何備份內容。",
+            "貼合日常生活的自動更新（Pro 選用）：預設僅透過 Wi-Fi 執行（另提供行動網路開關），在匯入項目、儲存編輯或永久刪除後自動增量更新，並能在系統授予的背景時間內繼續執行（在系統允許讀取的條件下，裝置鎖定期間亦可續傳；在 iOS 26 及以上版本，還能透過「即時動態」顯示備份進度）。",
+            "在新 iPhone 或 iPad 上還原：在新裝置設定空的日常相簿或私密相簿時，可從本機 .pvb 資料夾備份或已完成的 iCloud 備份還原。從 iCloud 還原不需要 Pro，只要使用相同的 Apple iCloud 帳號、對應的還原碼、具備足夠的裝置儲存空間與網路連線即可（還原期間請讓 App 保持在前景執行）。備份與還原是為保護相簿與移轉至新裝置而設計，並非合併至既有相簿或即時多裝置同步。"
+          ]
+        },
+        {
+          "heading": "查手機情境比較：Apple「照片」已隱藏相簿 vs.「定格私密相簿」",
+          "paragraphs": [
+            "在伴侶實際查看手機的各種情境下，Apple「照片」內建的「已隱藏」相簿與「定格私密相簿」在以下七項實際需求上有著明確差異："
+          ],
+          "bullets": [
+            "伴侶知道你的 iPhone 密碼：Apple「已隱藏」相簿用同一組裝置密碼就能解鎖；「定格私密相簿」由獨立密碼保護，且私密相簿絕不使用裝置密碼或 Face ID／Touch ID。",
+            "查手機時需要展示相簿：Apple「已隱藏」相簿只有一個集中存放所有項目的隱藏空間；「定格私密相簿」在同一個解鎖畫面下區分兩本獨立相簿，可打開日常相簿展示，同時讓私密相簿維持在專屬密碼之後。",
+            "切換 App 或放下手機：Apple「已隱藏」相簿在手機解鎖期間都可存取；「定格私密相簿」離開前景立刻遮蔽畫面、進入背景自動鎖定，並提供 30 秒至 10 分鐘的閒置自動鎖定。",
+            "快速尋找特定照片：Apple「已隱藏」相簿使用標準系統「照片」搜尋；「定格私密相簿」支援最多 500 字備註，並可依備註、檔名、媒體類型或日期搜尋。",
+            "分享前打碼或裁切：Apple「已隱藏」相簿需在主「照片」圖庫中編輯；「定格私密相簿」在加密空間內建編輯器，提供馬賽克、模糊、純色色塊、裁切、文字與濾鏡。",
+            "帳號、廣告與離線存取：Apple「已隱藏」相簿綁定 Apple ID；「定格私密相簿」無須註冊帳號、沒有廣告，已匯入的照片可完全離線瀏覽與編輯。",
+            "獨立加密備份：Apple「已隱藏」相簿綁定 iCloud 照片；「定格私密相簿」支援依相簿獨立設定本機 .pvb 資料夾備份（免費）或端對端加密 iCloud 備份（Pro）。"
+          ]
+        },
+        {
+          "heading": "在 iPhone 與 iPad 免費開始使用，無須訂閱",
+          "paragraphs": [
+            "「定格私密相簿」支援執行 iOS／iPadOS 18 或以上版本的 iPhone 與 iPad。免費版即可在日常相簿存放最多 100 個項目、在私密相簿存放最多 10 個項目，並完整包含所有核心隱私功能：本機加密、兩本獨立相簿、自動鎖定、備註與搜尋、內建照片編輯器、本機 .pvb 資料夾備份與還原，以及 iCloud 還原。",
+            "如果需要更大容量，「定格私密相簿」Pro 採一次性買斷終身制，沒有任何定期訂閱費用。升級後即可解除 App 內的項目數量限制（裝置儲存空間、照片權限、每批最多選取 1,000 個項目的上限，以及個人 iCloud 儲存空間限制仍適用），並解鎖自動加密 iCloud 備份、更多相簿版面配置，以及額外的主畫面 App 圖示。",
+            "你不必為了保留相簿裡一小塊個人空間，就讓每次查手機都變成尷尬的考驗。透過獨立密碼把日常照片與真正私密的內容分開，既能維持日常相簿的清爽大方，也能讓個人空間井然有序、安心可控。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "ja": {
+      "title": "パートナーにiPhoneをチェックされてもプライベートな写真を守る方法",
+      "deck": "iPhoneのパスコードを知られていても、標準の「非表示」アルバムに頼らず独立したパスワードと二層アルバムでプライベートな写真を安全に分けて管理する方法を解説します。",
+      "download": "App StoreでFreezonをダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "パートナーからスマホを見せてほしいと言われ、ロックを解除したりパスコードを入力したり、そのままiPhoneを手渡してトーク履歴やカメラロールを確認される場面では、何かを隠しているというよりも、日常の写真と個人の空間との境界がまったくないこと自体がストレスになりがちです。安定した関係であっても、お互いのロック画面のパスコードを知っていたり、定期的なスマホチェックに合意していたりするカップルや夫婦は少なくありません。それでも、個人の記録や機密性の高いスクリーンショット、大切な思い出、自分だけのメモなど、メインの写真一覧には置いておきたくない写真はあるものです。",
+            "最もよくある疑問に対する結論は明確です。パートナーがiPhoneのロック画面パスコードを知っている場合、Appleの「写真」アプリに内蔵されている「非表示」アルバムでは、専用の別パスワードでプライベートな写真を守ることはできません。「非表示」アルバムはFace ID、Touch ID、または端末のパスコードというシステムと同じ認証方式に依存しているため、一度ロックを解除するかパスコードを知られていれば、独立したパスワードの壁にはならないのです。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "スマホチェックにApple「写真」の「非表示」アルバムだけでは不十分な理由",
+          "paragraphs": [
+            "Apple標準の「非表示」アルバムは、選んだ写真をメインのカメラロール一覧から移せるため、普段のスクロールや一時的にスマホを手渡す場面では便利です。しかし、実際に中身を確認されるスマホチェックの場面では、プライベート写真専用のパスワードを設定できないという限界がすぐに表れます。",
+            "パートナーがすでにiPhoneのパスコードを知っていれば、ホーム画面を開くのと同じパスコードで「非表示」アルバムも開けてしまいます。また、ギャラリーを見せるために自分でロックを解除した場合でも、「非表示」アルバムは同じシステム認証の先にあるままです。標準のカメラロールからプライベートな写真を本当に切り離すには、iPhoneのパスコードとは完全に独立したパスワードで守られるプライベート写真アルバムが必要になります。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "「Freezon」で日常の写真とプライベートな写真を明確に分ける",
+          "paragraphs": [
+            "「Freezon」は、iPhoneおよびiPad（iOS / iPadOS 18以降）向けに設計されたプライベート写真アルバムアプリです。守りたい写真や動画をAppleの「写真」から移し、独立したパスワードで保護された暗号化スペースに保管することで、明確な境界をつくることを目的としています。すべて見せるか一切見せないかの二択を迫ったり、アカウント作成や広告視聴、暗号化されていない写真の第三者サーバーへのアップロードを求めたりすることなく、Freezonは暗号化されたライブラリを端末内に直接保管します。",
+            "パートナーのスマホチェックという場面で特に実用的なのが、1つのアプリ内に「日常アルバム」と「プライベートアルバム」という2つの完全に独立した空間を持てる二層アルバム構造です。これにより、すべてを隠すことによる不自然さを解消できます。領収書や身分証のスキャン、医療メモ、仕事のホワイトボード、プレゼントの計画といった普段の個人記録は日常アルバムにまとめ、求められればそのアルバムを開くこともできます。一方で、本当に見られたくない写真は、自分だけが知る2つ目のパスワードの奥にあるプライベートアルバムに隔離しておけます。",
+            "Freezonに取り込んだ写真や動画はすべて、メディアファイルにはAES-256-GCM、暗号化インデックスにはSQLCipherを使用してiPhoneやiPad上で直接暗号化されます。ロック解除用の認証情報は端末のローカルキーチェーンで保護され、iCloudキーチェーンを通じて同期されることはありません。"
+          ],
+          "bullets": [
+            "日常アルバムを見せてもプライベートアルバムは別パスワードで保護：両アルバムは同じロック解除画面を共有し、入力したパスワードに対応するアルバムだけが開きます。一方のアルバムを開いている間は、そのアルバムに属する写真と動画のみが表示されます。",
+            "ストレージと認証情報を完全に分離：各アルバムにはそれぞれ独自のパスワード、リカバリーコード、暗号化キー、独立したメディア保存ディレクトリ、暗号化インデックスが割り当てられます。",
+            "日常の使いやすさと厳格な保護を両立：日常アルバムでは端末に登録済みの生体情報に紐付いたFace IDやTouch IDを任意で利用できる一方、プライベートアルバムは独自の独立パスワードのみでロック解除し、iPhoneのロック画面パスコードやFace ID / Touch IDは一切使用しません。",
+            "Freezonアカウント不要：会員登録やメールアドレスでのログインは不要で、開発者のサーバーに写真のコピーが保存されることはありません。",
+            "オフラインでの閲覧と管理：暗号化ライブラリは端末内にローカル保存されるため、機内や移動中、Wi-Fiをオフにした環境でも、取り込んだ写真の閲覧・整理・検索・編集を完全にオフラインで行えます。",
+            "広告なし：アプリの起動時やライブラリの閲覧中に、広告のポップアップやバナーが表示されることはありません。"
+          ]
+        },
+        {
+          "heading": "カップル・夫婦のスマホチェックを想定したFreezonの活用法",
+          "paragraphs": [
+            "プライバシー保護ツールは、余計な摩擦を生まず日常の使い方に自然になじんでこそ意味があります。パートナーが定期的にスマホを確認したりパスコードを知っていたりする場合は、写真ライブラリを明確な3層構造に整理し、自動ロックを強めておく運用が効果的です。",
+            "また、パートナーからメッセージを見せてほしいと言われたり、アプリを行き来する合間に端末を置いたりした際、アルバムが開いたままだと別パスワードの意味が薄れます。さらに、保管しているスクリーンショットや個人書類を誰かに送る前に、住所にぼかしを入れたり口座番号を隠したり背景をトリミングしたい場合、未編集の原本をAppleの「写真」へ書き戻すとスマホチェック時に見られる場所にコピーが残ってしまいます。Freezonの中で直接編集・加工してから共有すれば、標準のカメラロールに不要なコピーを作らずに済みます。"
+          ],
+          "bullets": [
+            "第1層・Appleの「写真」（標準カメラロール）：旅行、食事、家族の思い出、日常のスナップなど共有したい思い出を保管し、標準ギャラリーをいつでも安心して見せられる状態に保ちます。",
+            "第2層・Freezonの日常アルバム：経費の領収書、健康関連の書類、旅行の予約確認、サプライズプレゼントのアイデアなど、メイン一覧には混ぜたくない日常の個人データを保管します。パートナーがアプリを見かけて確認したいと言っても、日常アルバムを開けば整った個人用フォルダだけを見せられ、より機密性の高い写真に触れられずに済みます。",
+            "第3層・Freezonのプライベートアルバム：生体認証のショートカットを使わず、独立した2つ目のパスワードだけで保護する、完全に非公開にしたい写真専用の領域として使います。",
+            "即時ロックと短い無操作タイマー：見終わったらタップですぐロックできるほか、自動ロックの無操作タイマーを30秒または1分に設定して保護を強められます（選択できる間隔は30秒、1分、2分［デフォルト］、5分、10分、およびタイマーを無効にする「しない」）。",
+            "画面を離れた瞬間のカバーとバックグラウンドロック：メッセージアプリへ切り替えたりAppスイッチャーを開いたりしてFreezonがアクティブなフォアグラウンドから離れた瞬間にアルバム画面をすぐ隠し、バックグラウンドへ移行すると自動ロックされるため、戻る際には再度ロック解除が必要になります。",
+            "画面キャプチャ保護：画面収録、画面ミラーリング、またはスクリーンショット通知を検出すると自動でロックが発動します（iOSではスクリーンショット撮影後に通知が届く仕様のため、システム側の撮影を阻止するのではなく撮影後にセッションをロックします）。"
+          ]
+        },
+        {
+          "heading": "ステップ別セットアップ：Apple「写真」からプライベート写真を分離する手順",
+          "paragraphs": [
+            "2つのアルバムを使った運用のセットアップは、数分で完了します。",
+            "ステップ1として、日常アルバムとプライベートアルバムを作成し、両方のリカバリーコードを保管します。まずFreezonを開き、iPhoneのロック画面パスコードとは異なるパスワードで日常アルバムを作成し、素早く開くためにFace IDやTouch IDを有効にするか選びます。次に、初期設定の途中または後から「設定」でいつでも追加できるプライベートアルバムを、完全に別の2つ目のパスワードで作成します。各アルバムで生成されるリカバリーコードは、アプリ外の安全な場所に保管してください。書き留めて再入力で確認するか、時間制限付きのローカルクリップボードにコピーして保存完了を確認できます。Freezonはアカウントを使わないため、万が一パスワードを忘れた場合でも対応するリカバリーコードがあれば写真を残したままパスワードをリセットでき、新しい端末で暗号化バックアップを復元する際にも必要になります。なお、現在のパスワードを確認したうえで、「設定」から現在のアルバムパスワードの変更やリカバリーコードの再発行もいつでも可能です（再発行すると以前のコードでは現在のパスワードをリセットできなくなりますが、古いバックアップについては置き換えや整理を行うまで作成時のコードが引き続き必要になります）。",
+            "ステップ2として、Appleの「写真」から写真や動画を取り込みます。移動先のアルバムをロック解除して取り込みをタップすると、個別の写真や動画（1回のバッチあたり最大1,000件）を選ぶことも、システム内のアルバム全体を選んで確認しながら取り込むこともできます。ライブラリ全体へのアクセスを許可したくない場合は、iOSの「選択した写真へのアクセス（制限付きアクセス）」にもスムーズに対応しており、許可したい項目だけを指定してスワイプで複数選択し、許可範囲はいつでも更新できます。取り込みでは、写真、動画、Live Photos（長押し再生とズームに対応）、GIF、RAW / ProRAW、バースト、利用可能な編集済みバージョンといった形式を維持でき、取り込み前チェックと、いつでもキャンセルできるリアルタイムの進捗表示を備えています。",
+            "ステップ3として、システム側の原本を整理し、Appleの「最近削除した項目」も空にします。取り込みを行うと暗号化されたコピーがFreezon内に保存されますが、Appleの「写真」から無断で削除されることはありません。バッチごとに「取り込み後に元の項目を削除するか確認する（デフォルト：暗号化コピーの取り込み成功を検証したあと、iOS標準の削除確認を表示）」か、「元の項目はいったん残す（取り込み結果画面や「設定」の保留リストから、後から削除の実行・再試行・キャンセルが可能）」かを選べます。ここで見落とせないのがiOS側の手順です。iOSで元の写真を削除すると、まずAppleの「写真」の「最近削除した項目」アルバムへ移動します（iCloud写真を有効にしている場合はAppleのルールに従います）。次のスマホチェックの前に、Appleの「写真」アプリを開いて「最近削除した項目」も必ず空にして、標準ギャラリーにコピーが残らないようにしてください。",
+            "ステップ4として、必要に応じてアルバム間で項目を安全に移動します。日常アルバムに入れた写真を後からプライベートアルバムへ移したくなった場合や、その逆の場合も、「プライベートアルバム設定」から選択した項目を履歴ごと双方向に移動できます。移動の前には移行先アルバムの上限と重複をチェックし、2つのアルバムのパスワードを順番に入力する必要があります。この二重パスワード確認は、Face IDやTouch IDでは代替できません。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "保管庫を快適に使い続けられる日常向け機能",
+          "paragraphs": [
+            "プライベートアルバムは、いざ特定の写真を探したり編集・管理したりしたいときに動作がもたついたり使いにくかったりすると長続きしません。Freezonは、日常の整理から編集、削除の安全管理まで、実用性を高める機能を一通り備えています。",
+            "ロック解除したJPEG、HEIC、PNGの写真、およびLive Photosの静止フレームは、「...」メニューからFreezon内で直接編集でき、Proへのアップグレードは不要です。編集を終えたら、新しい暗号化コピーとして保存するか、対象となる静止画をその場で上書き保存する（アルバムの配置やメモを保持しつつシステム側の原本には一切触れません。Live Photosの場合は元のLive Photosをそのまま残し、編集済みの静止フレームを保存または共有できます）か、余分なコピーを残さずiOSの共有シートから直接共有できます。",
+            "また、Freezon内で項目を削除すると、Appleの「写真」の「最近削除した項目」とは完全に独立した各アルバム専用の「最近削除した項目」フォルダに7日間保管されます。復元すれば元のカスタムアルバムに戻り、手動で完全削除したり「最近削除した項目」を空にしたりする際には、現在のアルバムパスワードの確認が求められます。"
+          ],
+          "bullets": [
+            "最大500文字のメモ：書類の参照番号、予約日時、領収書の詳細、プレゼントのメモなど、あらゆる写真や動画にメモを付けられます。",
+            "現在のアルバム内の高速検索：メモ、ファイル名、メディア種別のキーワード（写真、動画、Live Photos、スクリーンショット）、日付（年、年月、正確な年月日）で素早く検索できます。",
+            "見やすい整理機能とローカル地図プライバシー：年・月・日ごとの閲覧、お気に入りやメディア種別による絞り込み、カスタムアルバムの作成・名称変更・ピン留めに対応しています。設定でオンライン地図参照をオフにすれば、写真の詳細画面にローカルのプレースホルダーと生の座標だけを表示できます。",
+            "トリミングと回転・反転（無料エディタ）：自由比率またはプリセット比率での切り抜き、回転、左右反転ができます。",
+            "機密情報のマスキング（無料エディタ）：モザイク、ぼかし、単色塗りつぶしブロックを使って、見せたくない部分を隠せます。",
+            "テキスト・スタンプ・フィルター（無料エディタ）：テキスト追加、内蔵絵文字スタンプ、フィルターに対応し、編集セッション中の取り消しとやり直しも行えます。"
+          ]
+        },
+        {
+          "heading": "機種変更や万が一に備える任意の暗号化バックアップ",
+          "paragraphs": [
+            "プライベート写真をAppleの「写真」から移したとしても、iPhoneの紛失や機種変更で大切な写真を失うリスクを抱える必要はありません。「設定」からアルバムごとに独立して暗号化バックアップを設定でき、「オフ」「ローカルフォルダバックアップ」「iCloud自動バックアップ」から選べます。",
+            "無料で使えるローカル暗号化フォルダバックアップでは、iOSのファイルピッカーを使って端末内、外部ドライブ、またはお好みのファイルプロバイダが管理する任意のフォルダを指定し、各アルバムを独立した.pvb形式の暗号化バックアップとして保存できます。差分更新、一時停止と再開、保存先フォルダの変更、古いバックアップの整理に対応しています（選んだフォルダがクラウドに同期されるかはファイルプロバイダ次第であり、バックグラウンドでの処理継続は検証済みの端末内ローカル保存先にのみ適用され、端末のロック保護境界で停止します）。",
+            "Freezon Proを利用すれば、ご自身のApple iCloudアカウントとストレージを使った自動のiCloud暗号化バックアップを有効にできます。そして、新しいiPhoneやiPadで空の日常アルバムまたはプライベートアルバムをセットアップする際には、ローカルの.pvbフォルダバックアップまたは完了済みのiCloudバックアップから復元できます。iCloudからの復元自体はPro不要で、同じApple iCloudアカウント、対応するリカバリーコード、十分な端末の空き容量、ネットワーク接続があれば実行できます（復元中はFreezonをフォアグラウンドに保ってください）。なお、バックアップと復元はライブラリの保護および新端末への移行を目的としており、既存アルバムへの統合や複数端末間のリアルタイム同期を行う仕組みではありません。"
+          ],
+          "bullets": [
+            "アップロード前にエンドツーエンド暗号化（Pro）：バックアップはご自身のプライベートCloudKitデータベースに保存される前に端末上で暗号化されるため、開発者がバックアップ内容を読み取ることはできません。",
+            "日常使いに配慮した自動更新（Pro）：デフォルトはWi-Fi接続時のみ（モバイルデータ通信のオン・オフ切り替え可能）で、取り込み、編集の保存、完全削除のあとに差分更新されます。システムから許可された時間の範囲でバックグラウンド継続でき（システムの読み取り条件を満たす場合はロック中も継続可能）、iOS 26以降ではライブアクティビティでバックアップの進捗を確認できます。"
+          ]
+        },
+        {
+          "heading": "スマホチェックにおけるApple「写真」の非表示アルバムとFreezonの比較",
+          "paragraphs": [
+            "パートナーのスマホチェックという実生活のニーズに照らすと、Apple標準の「非表示」アルバムとFreezonの違いは以下のように整理できます。"
+          ],
+          "bullets": [
+            "パートナーがiPhoneのパスコードを知っている場合：Appleの「非表示」アルバムは同じ端末パスコードで開いてしまいますが、Freezonは独立したパスワードで保護され、プライベートアルバムでは端末パスコードやFace ID / Touch IDを一切使用しません。",
+            "スマホチェック中にアルバムを見せる場面：Appleの「非表示」アルバムはすべてをまとめる1つだけですが、Freezonは1つのロック解除画面から2つの独立したアルバムを運用でき、日常アルバムを開きつつプライベートアルバムは別のパスワードの奥に保てます。",
+            "アプリの切り替えや端末を置いた瞬間：Appleの「非表示」アルバムは端末のロック解除中そのままアクセス可能ですが、Freezonはフォアグラウンドから離れた瞬間に画面をカバーし、バックグラウンドでロックされるほか、30秒〜10分の無操作自動ロックにも対応します。",
+            "特定の写真を素早く探す場面：Appleの「写真」は標準検索のみですが、Freezonは最大500文字のメモに対応し、メモ、ファイル名、メディア種別、日付で検索できます。",
+            "共有前のぼかしやトリミング：Appleの「写真」ではメインライブラリ上で編集することになりますが、Freezonは暗号化アルバム内の内蔵エディタ（モザイク、ぼかし、塗りつぶしブロック、トリミング、テキスト、フィルター）で完結できます。",
+            "アカウント、広告、オフライン利用：Appleの「写真」はApple IDに紐付きますが、FreezonはFreezonアカウント不要・広告なしで、取り込んだ写真のオフライン閲覧と編集が可能です。",
+            "独立した暗号化バックアップ：Appleの「写真」はiCloud写真に連動しますが、Freezonはアルバム単位のローカル.pvbフォルダバックアップ（無料）やエンドツーエンド暗号化iCloudバックアップ（Pro）を選べます。"
+          ]
+        },
+        {
+          "heading": "iPhone・iPadで無料から開始、サブスクリプション不要",
+          "paragraphs": [
+            "FreezonはiOS / iPadOS 18以降を搭載したiPhoneおよびiPadに対応しています。日常アルバムに最大100件、プライベートアルバムに最大10件まで無料で使い始められ、端末内暗号化、2つの独立したアルバム、自動ロック、メモと検索、内蔵写真エディタ、ローカルの.pvbフォルダバックアップと復元、iCloud復元といった中核的なプライバシー機能はすべて含まれています。",
+            "より多くの容量が必要になった場合のFreezon Proは、継続課金のない買い切り型です。アプリ側の件数上限を解除し（端末の空き容量、写真へのアクセス権限、1回のバッチあたり1,000件の選択上限、個人のiCloudストレージ容量の制限は引き続き適用されます）、自動のiCloud暗号化バックアップ、追加のアルバムレイアウト、追加のホーム画面アプリアイコンを利用できるようになります。",
+            "写真ライブラリの一角をプライベートに保つために、スマホチェックのたびに気まずい空気にする必要はありません。独立したパスワードで日常の写真と本当に個人的な写真を分けておけば、普段のカメラロールも自分だけの空間もすっきりと管理できます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "ko": {
+      "title": "연인이나 배우자의 폰 검사 시 아이폰 비공개 사진을 안전하게 보호하는 방법",
+      "deck": "아이폰 잠금 화면 암호를 공유하는 사이에서도 기본 가려진 항목 앨범의 한계를 넘어, 독립된 비밀번호와 이중 앨범 구조로 일상 사진과 개인 사진을 깔끔하게 분리하는 방법을 안내합니다.",
+      "download": "App Store에서 Freezon 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "연인이나 배우자가 휴대전화를 확인하자고 할 때, 화면 잠금을 풀거나 암호를 입력해 메시지와 사진 앱을 살펴볼 수 있도록 아이폰을 건네는 상황에서는 무언가를 숨기기 때문이라기보다 일상 사진과 개인 공간 사이에 경계가 전혀 없어서 긴장감이 생기는 경우가 많습니다. 안정적인 관계에서도 서로의 잠금 화면 암호를 알고 있거나 정기적으로 휴대전화를 확인하기로 합의하는 경우가 흔하지만, 그럼에도 메인 갤러리에 그대로 두고 싶지 않은 사진은 있기 마련입니다. 개인 기록, 민감한 스크린샷, 사적인 추억, 혹은 혼자만 간직하고 싶은 항목 등이 그렇습니다.",
+            "가장 자주 묻는 질문에 대한 짧은 답은 분명합니다. 연인이나 배우자가 아이폰 잠금 화면 암호를 알고 있다면, Apple 사진 앱에 기본 내장된 가려진 항목 앨범만으로는 별도의 비밀번호로 개인 사진을 보호할 수 없습니다. Apple의 가려진 항목 앨범은 Face ID, Touch ID, 기기 암호 등 아이폰의 동일한 기기 인증 방식을 그대로 사용하기 때문에, 휴대전화 잠금이 해제되거나 암호가 알려져 있는 상태에서는 독립적인 비밀번호 보호막이 되지 못합니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "폰 검사 상황에서 Apple 사진 앱의 가려진 항목 앨범만으로는 부족한 이유",
+          "paragraphs": [
+            "Apple 사진 앱에 기본 포함된 가려진 항목 앨범은 선택한 사진을 메인 카메라 롤 피드에서 치워 주기 때문에, 가볍게 화면을 넘기거나 잠시 휴대전화를 건넬 때는 도움이 됩니다. 하지만 본격적으로 휴대전화를 확인하는 상황에서는 한계가 바로 드러납니다. 개인 사진만을 위한 전용 비밀번호를 따로 지정할 방법이 없기 때문입니다.",
+            "상대방이 이미 아이폰 암호를 알고 있다면 홈 화면 잠금을 푸는 것과 똑같은 암호로 가려진 항목 앨범을 열 수 있습니다. 또한 갤러리를 보여 달라는 요청에 직접 휴대전화 잠금을 해제하더라도 가려진 항목 앨범 역시 같은 시스템 인증 뒤에 놓여 있습니다. 개인 사진을 시스템 카메라 롤에서 확실하게 분리하려면, 아이폰 잠금 화면 암호와 완전히 분리된 독립 비밀번호를 지원하는 비공개 사진 보관함이 필요합니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Freezon으로 일상 사진과 개인 사진을 깔끔하게 분리하는 방법",
+          "paragraphs": [
+            "‘Freezon’은 iOS 및 iPadOS 18 이상이 설치된 아이폰과 아이패드를 위한 비공개 사진 보관함으로, 명확한 경계를 세우는 데 초점을 맞춰 설계되었습니다. 보호하고 싶은 사진과 동영상을 Apple 사진 앱에서 옮겨, 독립된 비밀번호로 잠긴 암호화 공간에 따로 보관할 수 있습니다. 전부 보여주거나 전부 숨겨야 하는 극단적인 선택을 강요하거나 계정을 만들고 광고를 보며 암호화되지 않은 사진을 제3자 서버에 업로드하게 하는 대신, 암호화된 라이브러리를 기기 내부에 직접 보관합니다.",
+            "연인이나 배우자의 폰 검사 상황에서 특히 실용적인 이유는 하나의 앱 안에 완전히 분리된 일상 앨범과 비밀 앨범을 함께 운영하는 이중 앨범 구조 때문입니다. 영수증, 신분증 사본, 진료 기록, 업무 화이트보드, 선물 계획 같은 일반적인 개인 기록은 일상 앨범에 넣어 두고 요청을 받으면 열어 보여 줄 수 있으며, 가장 개인적인 사진은 본인만 아는 두 번째 비밀번호 뒤의 비밀 앨범에 격리해 둘 수 있어 전부 숨겨야 하는 어색함을 해결해 줍니다.",
+            "또한 기기 내 암호화, 오프라인 열람, 무계정, 무광고 환경을 기본으로 제공합니다. 가져온 모든 사진과 동영상은 미디어 파일에 AES-256-GCM, 암호화 인덱스에 SQLCipher를 적용해 아이폰이나 아이패드에서 직접 암호화됩니다. 잠금 해제 자격 증명은 기기의 로컬 키체인에 보호되며 iCloud 키체인을 통해 동기화되지 않습니다."
+          ],
+          "bullets": [
+            "일상 앨범을 보여 주더라도 비밀 앨범은 별도 비밀번호로 보호: 두 앨범은 동일한 잠금 해제 화면을 공유하며, 입력한 비밀번호에 해당하는 앨범만 열리고 해당 앨범에 속한 사진과 동영상만 표시됩니다.",
+            "완전히 격리된 저장소와 자격 증명: 각 앨범은 자체 비밀번호, 자체 복구 코드, 자체 암호화 키, 별도의 미디어 디렉터리와 암호화 인덱스를 독립적으로 가집니다.",
+            "편리한 일상 접근과 엄격한 비밀 접근: 일상 앨범은 기기에 현재 등록된 생체 정보에 연동된 Face ID 또는 Touch ID를 선택적으로 사용할 수 있는 반면, 비밀 앨범은 아이폰 잠금 화면 암호나 Face ID, Touch ID를 전혀 사용하지 않고 오직 자체 독립 비밀번호로만 열립니다.",
+            "Freezon 계정 불필요: 회원가입이나 이메일 로그인이 없으며, 사진 사본을 보관하는 개발자 서버도 존재하지 않습니다.",
+            "오프라인 열람 및 관리: 암호화된 라이브러리가 기기에 로컬로 저장되므로 비행기 안, 출퇴근길, Wi-Fi가 꺼진 상태에서도 가져온 사진을 완전히 오프라인으로 탐색, 정리, 검색, 편집할 수 있습니다.",
+            "광고 없음: 앱을 열거나 라이브러리를 살펴볼 때 광고 팝업이나 배너로 방해받지 않습니다."
+          ]
+        },
+        {
+          "heading": "연인 및 배우자 폰 검사 상황에서 Freezon 활용하기",
+          "paragraphs": [
+            "개인정보 보호 도구는 불필요한 마찰을 만들지 않으면서 실제 생활 패턴에 자연스럽게 녹아들어야 제 역할을 합니다. 상대방이 정기적으로 휴대전화를 확인하거나 암호를 알고 있는 상황에서 사진 라이브러리를 실용적으로 구성하는 방법은 다음과 같습니다.",
+            "먼저 사진을 명확한 3단계 구조로 나누어 관리하고, 대화를 보여 주거나 앱 사이를 전환하며 휴대전화를 잠시 내려놓는 중간 상황을 대비해 자동 잠금 설정을 촘촘하게 조정해 두는 것이 좋습니다. 앨범이 열린 채 남아 있으면 별도 비밀번호의 의미가 퇴색되지만, Freezon은 이러한 전환 상황을 자동으로 처리합니다.",
+            "보관함에 있는 스크린샷이나 개인 문서를 공유하기 전에 주소를 흐리게 처리하거나 계좌번호를 가리거나 배경을 잘라내고 싶을 때도 주의가 필요합니다. 편집하지 않은 원본을 Apple 사진 앱으로 다시 내보내면 폰 검사 시 바로 눈에 띄는 위치에 사본이 남게 되므로, Freezon 안에서 직접 편집하고 흐림 처리를 마친 뒤 공유하면 시스템 카메라 롤에 불필요한 사본이 생기는 일을 피할 수 있습니다."
+          ],
+          "bullets": [
+            "Apple 사진 앱(시스템 카메라 롤): 여행, 식사, 가족과의 순간, 일상 스냅사진 등 함께 나누는 일상 추억을 이곳에 보관해 시스템 갤러리를 언제나 깔끔하고 공개 가능한 상태로 유지합니다.",
+            "Freezon 일상 앨범: 지출 영수증, 건강 관련 문서, 여행 예약 확인서, 깜짝 선물 아이디어처럼 메인 피드에 섞고 싶지 않은 평범한 개인 항목을 보관합니다. 상대방이 앱을 보고 확인하고 싶어 할 때 일상 앨범의 잠금을 풀면, 더 민감한 항목은 노출하지 않으면서도 정돈된 일상 개인 폴더를 보여 줄 수 있습니다.",
+            "Freezon 비밀 앨범: 생체 인증 단축키 없이 독립된 두 번째 비밀번호로 보호되는 공간으로, 완전히 비공개로 남기고 싶은 사진만 전용으로 보관합니다.",
+            "즉시 잠금 및 짧은 유휴 자동 잠금 타이머: 사용을 마치면 탭 한 번으로 즉시 잠글 수 있으며, 더 엄격한 보호를 위해 자동 유휴 잠금을 30초 또는 1분으로 설정할 수 있습니다. 사용 가능한 옵션은 30초, 1분, 2분(기본값), 5분, 10분이며, 유휴 타이머를 끄는 안 함 옵션도 제공합니다.",
+            "화면 이탈 시 가림 및 백그라운드 자동 잠금: 메시지 앱으로 전환하거나 앱 전환기를 여는 등 Freezon이 활성 포그라운드를 벗어나는 즉시 앨범 화면을 가리며, 백그라운드로 이동하면 자동으로 잠겨 다시 돌아올 때 잠금을 해제해야 합니다.",
+            "화면 캡처 보호: 화면 녹화, 화면 미러링 또는 스크린샷 알림이 감지되면 자동으로 잠금을 실행합니다. iOS는 스크린샷이 촬영된 뒤에 알림을 전달하므로, 시스템 스크린샷 자체를 차단하기보다는 촬영 직후 세션을 잠그는 방식으로 동작합니다."
+          ]
+        },
+        {
+          "heading": "단계별 설정: Apple 사진 앱에서 개인 사진 분리하기",
+          "paragraphs": [
+            "이중 앨범 워크플로를 설정하는 데는 몇 분밖에 걸리지 않습니다. 아래 단계를 순서대로 따르면 Apple 사진 앱과 비공개 공간을 안전하게 분리할 수 있습니다."
+          ],
+          "bullets": [
+            "1단계, 일상 앨범과 비밀 앨범 생성: Freezon을 열고 아이폰 잠금 화면 암호와 다른 비밀번호로 일상 앨범을 만든 뒤, 빠른 일상 앨범 접근을 위해 Face ID 또는 Touch ID를 사용할지 결정합니다. 이어서 온보딩 과정이나 나중에 설정에서 완전히 별개인 두 번째 비밀번호로 비밀 앨범을 추가합니다.",
+            "1단계, 두 앨범의 복구 코드 보관: 각 앨범에 생성된 복구 코드는 앱 외부의 안전한 곳에 저장합니다. 직접 적어 다시 입력해 확인하거나 시간제한이 있는 로컬 클립보드로 복사한 뒤 보관 완료를 확인할 수 있습니다. 계정이 없는 구조이므로 복구 코드는 매우 중요하며, 앨범 비밀번호를 잊었을 때 모든 사진을 유지한 채 비밀번호를 재설정하거나 새 기기에서 암호화 백업을 복원할 때 반드시 필요합니다. 설정에서 현재 비밀번호를 확인하면 언제든 앨범 비밀번호를 변경하거나 복구 코드를 재발급할 수 있으며, 재발급 후 이전 코드는 현재 비밀번호 재설정에 사용할 수 없지만 이전 백업은 교체되거나 정리되기 전까지 생성 당시의 코드가 여전히 필요합니다.",
+            "2단계, Apple 사진 앱에서 사진과 동영상 가져오기: 사진을 옮길 앨범의 잠금을 풀고 가져오기를 눌러 개별 사진과 동영상(배치당 최대 1,000개)을 선택하거나 전체 시스템 앨범을 골라 확인한 뒤 가져옵니다. 전체 라이브러리에 접근 권한을 주고 싶지 않다면 iOS 사진 제한적 접근 권한으로 원하는 특정 항목만 승인하고 스와이프로 다중 선택하며 언제든 승인 목록을 업데이트할 수 있습니다. 사진, 동영상, Live Photo(길게 눌러 재생 및 확대 지원), GIF, RAW/ProRAW, 고속 연사, 사용 가능한 편집본 등 기존 포맷을 그대로 유지하며, 가져오기 전 점검과 언제든 취소할 수 있는 실시간 진행률을 보여 줍니다.",
+            "3단계, 시스템 원본 정리 방식 선택: 가져오기를 실행하면 Apple 사진 앱에서 항목을 몰래 삭제하지 않고 Freezon 내부에 암호화 사본을 저장합니다. 배치마다 가져오기 후 원본 삭제 요청(기본값으로, 성공적으로 가져온 암호화 사본을 먼저 검증한 뒤 iOS 표준 삭제 확인 창을 표시) 또는 일단 원본 유지(가져오는 동안 원본을 유지하고 나중에 가져오기 요약이나 설정에서 정리 실행, 대기 목록을 통해 언제든 정리 요청 재시도 또는 취소 가능) 중 하나를 선택할 수 있습니다.",
+            "3단계, Apple 최근 삭제된 항목 비우기: iOS에서 Apple 사진 앱의 원본을 삭제하면 먼저 Apple의 최근 삭제된 항목 앨범으로 이동하며, iCloud 사진이 켜져 있다면 Apple의 iCloud 사진 규칙을 따릅니다. 다음 폰 검사 전에는 반드시 Apple 사진 앱을 열어 최근 삭제된 항목도 함께 비워 시스템 갤러리에 사본이 남지 않도록 해야 합니다.",
+            "4단계, 앨범 간 안전한 항목 이동: 나중에 일상 앨범의 사진이 비밀 앨범에 있어야 한다고 판단되거나 그 반대의 경우라면, 비밀 앨범 설정으로 이동해 선택한 항목을 기록과 함께 양방향으로 옮길 수 있습니다. 이동하기 전 대상 앨범 한도와 중복 여부를 확인하며 두 앨범의 비밀번호를 순서대로 모두 입력해야 하고, Face ID나 Touch ID는 이중 비밀번호 인증을 대신할 수 없습니다."
+          ]
+        },
+        {
+          "heading": "보관함을 빠르고 실용적으로 유지해 주는 일상 기능",
+          "paragraphs": [
+            "실제로 사진을 찾거나 편집하고 관리해야 할 때 비공개 앨범이 번거롭게 느껴져서는 안 됩니다. Freezon은 빠른 검색과 정리 기능, 무료 내장 사진 편집기, 독립적인 최근 삭제된 항목 관리 기능을 함께 제공합니다.",
+            "잠금이 해제된 JPEG, HEIC, PNG 사진이나 Live Photo의 정지 프레임에서는 더보기(...) 메뉴를 열어 Pro 업그레이드 없이도 앱 안에서 바로 편집할 수 있습니다. 편집을 마치면 새 암호화 사본으로 저장하거나, 조건에 맞는 정지 사진은 시스템 원본을 건드리지 않으면서 앨범 위치와 메모를 유지한 채 원본 위치에 덮어쓸 수 있으며, 추가 사본을 저장하지 않고 iOS 공유 시트로 바로 공유할 수도 있습니다. Live Photo의 경우 원본 Live Photo를 그대로 보존한 상태에서 편집된 정지 프레임을 저장하거나 공유할 수 있습니다.",
+            "또한 별도의 7일 최근 삭제된 항목 폴더를 지원합니다. Freezon 안에서 항목을 삭제하면 Apple 사진 앱의 최근 삭제된 항목과 완전히 분리된 해당 앨범 자체의 최근 삭제된 항목 폴더로 이동해 7일간 보관됩니다. 복원하면 원래의 사용자 지정 앨범으로 돌아가며, 수동으로 영구 삭제하거나 최근 삭제된 항목을 비울 때는 현재 앨범 비밀번호를 확인해야 합니다."
+          ],
+          "bullets": [
+            "최대 500자 메모: 문서 참조 번호, 예약 날짜, 영수증 세부 내용, 선물 메모 등 원하는 메모를 모든 사진과 동영상에 첨부할 수 있습니다.",
+            "현재 앨범 내 즉시 검색: 메모, 파일 이름, 미디어 유형 키워드(사진, 동영상, Live Photo, 스크린샷), 날짜(연도, 연·월 또는 정확한 날짜)로 빠르게 검색할 수 있습니다.",
+            "체계적인 탐색과 로컬 지도 개인정보 보호: 연, 월, 일 단위로 둘러보고 즐겨찾기나 미디어 유형별로 필터링하며 사용자 지정 앨범을 생성, 이름 변경, 고정할 수 있습니다. 설정에서 온라인 지도 조회를 끄면 사진 상세 정보에 로컬 자리표시자와 원시 좌표만 표시됩니다.",
+            "자르기, 회전 및 좌우 반전: 자유 비율 또는 기본 비율 자르기, 회전, 좌우 반전을 무료로 지원합니다.",
+            "민감한 영역 가리기: 모자이크, 흐림 처리, 단색 블록으로 민감한 정보를 깔끔하게 가릴 수 있습니다.",
+            "텍스트, 스티커 및 필터: 텍스트, 기본 제공 이모지 스티커, 필터를 추가할 수 있으며 편집 세션 중 실행 취소와 다시 실행을 지원합니다."
+          ]
+        },
+        {
+          "heading": "새 기기 이전과 안심을 위한 선택형 암호화 백업",
+          "paragraphs": [
+            "개인 사진을 Apple 사진 앱 밖에 보관한다고 해서 휴대전화를 분실하거나 새 아이폰으로 업그레이드할 때 사진을 잃을 위험을 감수할 필요는 없습니다. 설정에서 앨범별로 암호화 백업을 독립적으로 구성할 수 있으며, 끔, 로컬 폴더 백업, iCloud 자동 백업 중에서 선택할 수 있습니다.",
+            "새 아이폰이나 아이패드에서 빈 일상 앨범이나 비밀 앨범을 설정할 때는 로컬 .pvb 폴더 백업이나 완료된 iCloud 백업에서 복원할 수 있습니다. iCloud 복원에는 Pro가 필요하지 않으며, 동일한 Apple iCloud 계정, 일치하는 복구 코드, 충분한 기기 저장 공간, 네트워크 연결만 있으면 됩니다. 복원하는 동안에는 Freezon을 포그라운드에 유지해야 하며, 백업과 복원은 기존 앨범에 병합하거나 여러 기기를 실시간으로 동기화하기 위한 기능이 아니라 라이브러리를 안전하게 보호하고 새 기기로 이전하기 위해 설계되었습니다."
+          ],
+          "bullets": [
+            "로컬 암호화 폴더 백업(무료): iOS 파일 선택기를 통해 기기 내부, 외장 드라이브 또는 선호하는 파일 제공자가 관리하는 폴더를 선택해 각 앨범을 독립된 .pvb 암호화 백업으로 저장할 수 있습니다. 증분 업데이트, 일시 정지 및 재개, 백업 위치 변경, 이전 백업 정리를 지원합니다. 선택한 폴더가 클라우드에 동기화되는지 여부는 파일 제공자에 따라 달라지며, 백그라운드 계속 실행은 검증된 로컬 기기 위치에만 적용되고 기기 잠금 보호 경계에서 중단됩니다.",
+            "종단간 암호화 iCloud 백업(Pro 선택 기능): Freezon Pro를 사용하면 본인의 Apple iCloud 계정과 저장 공간을 이용해 자동 iCloud 암호화 백업을 활성화할 수 있습니다.",
+            "업로드 전 기기에서 종단간 암호화: 백업 데이터는 비공개 CloudKit 데이터베이스에 저장되기 전에 기기에서 종단간 암호화되므로 개발자도 백업 내용을 읽을 수 없습니다.",
+            "일상 사용에 맞춘 자동 업데이트: 기본값은 Wi-Fi 전용이며 셀룰러 데이터 토글을 제공합니다. 가져오기, 편집 저장, 영구 삭제 후 증분 업데이트되며 시스템이 허용하는 시간 동안 백그라운드에서 계속 진행할 수 있습니다. 시스템 읽기 조건이 허용되면 잠금 상태에서도 이어서 진행되며, iOS 26 이상에서는 실시간 현황으로 백업 진행 상태를 표시할 수 있습니다."
+          ]
+        },
+        {
+          "heading": "폰 검사 기준 비교: Apple 사진 가려진 항목 앨범 vs. Freezon",
+          "paragraphs": [
+            "실제 폰 검사 상황에서 자주 부딪히는 요구 사항을 기준으로 Apple 사진 앱의 가려진 항목 앨범과 Freezon의 차이를 비교하면 다음과 같습니다."
+          ],
+          "bullets": [
+            "상대방이 아이폰 암호를 알고 있는 경우: Apple 가려진 항목 앨범은 동일한 기기 암호로 잠금이 풀리지만, Freezon은 독립된 비밀번호로 보호되며 비밀 앨범은 기기 암호나 Face ID, Touch ID를 전혀 사용하지 않습니다.",
+            "폰 검사 중 앨범을 보여 줘야 하는 경우: Apple 가려진 항목 앨범은 모든 항목이 하나의 가려진 항목 앨범에 들어 있지만, Freezon은 하나의 잠금 해제 화면에서 두 개의 분리된 앨범을 제공해 일상 앨범은 열어 보여 주고 비밀 앨범은 별도 비밀번호 뒤에 보호할 수 있습니다.",
+            "앱을 전환하거나 휴대전화를 내려놓는 경우: Apple 가려진 항목 앨범은 잠금이 해제된 동안 계속 접근할 수 있지만, Freezon은 포그라운드를 벗어나는 즉시 화면을 가리고 백그라운드에서 잠기며 30초에서 10분 사이의 유휴 자동 잠금을 지원합니다.",
+            "특정 사진을 빠르게 찾아야 하는 경우: Apple 가려진 항목 앨범은 표준 시스템 사진 검색만 제공하지만, Freezon은 최대 500자 메모를 지원하며 메모, 파일 이름, 미디어 유형, 날짜로 검색할 수 있습니다.",
+            "공유 전 흐림 처리나 자르기가 필요한 경우: Apple 가려진 항목 앨범은 메인 사진 라이브러리에서 편집하지만, Freezon은 암호화 보관함 안의 내장 편집기에서 모자이크, 흐림, 단색 블록, 자르기, 텍스트, 필터를 바로 적용할 수 있습니다.",
+            "계정, 광고 및 오프라인 사용: Apple 가려진 항목 앨범은 Apple ID에 연동되지만, Freezon은 별도 계정과 광고가 없으며 가져온 사진을 오프라인으로 열람하고 편집할 수 있습니다.",
+            "독립적인 암호화 백업: Apple 가려진 항목 앨범은 iCloud 사진에 연동되지만, Freezon은 앨범별 로컬 .pvb 폴더 백업(무료) 또는 종단간 암호화 iCloud 백업(Pro)을 지원합니다."
+          ]
+        },
+        {
+          "heading": "아이폰과 아이패드에서 구독 없이 무료로 시작하기",
+          "paragraphs": [
+            "Freezon은 iOS 및 iPadOS 18 이상이 설치된 아이폰과 아이패드를 지원합니다. 일상 앨범 최대 100개 항목과 비밀 앨범 최대 10개 항목까지 무료로 시작할 수 있으며, 기기 내 암호화, 두 개의 독립 앨범, 자동 잠금, 메모 및 검색, 내장 사진 편집기, 로컬 .pvb 폴더 백업 및 복원, iCloud 복원 등 핵심 개인정보 보호 기능이 모두 포함됩니다.",
+            "더 많은 공간이 필요하다면 정기 구독이 없는 일회성 평생 구매 방식인 Freezon Pro를 선택할 수 있습니다. Pro는 앱의 항목 수 제한을 해제하며(기기 저장 공간, 사진 권한, 배치당 1,000개 선택 한도 및 개인 iCloud 저장 공간 제한은 계속 적용), 자동 암호화 iCloud 백업, 추가 앨범 레이아웃, 추가 홈 화면 앱 아이콘 기능을 열어 줍니다.",
+            "사진 라이브러리의 작은 공간 하나를 사적으로 지키기 위해 매번 폰 검사 상황을 어색하게 만들 필요는 없습니다. 독립된 비밀번호로 일상 사진과 정말 개인적인 사진을 분리해 두면, 일상용 카메라 롤과 나만의 비공개 공간 모두 깔끔하고 관리하기 쉽게 유지할 수 있습니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "es-419": {
+      "title": "Cómo proteger fotos privadas en iPhone cuando tu pareja revisa tu teléfono",
+      "deck": "Por qué el álbum Oculto de Fotos de Apple no basta si tu pareja conoce tu código del iPhone y cómo separar tus fotos privadas con dos álbumes independientes.",
+      "download": "Descargar Freezon en el App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Cuando tu pareja te pide revisar tu teléfono —ya sea que te pida desbloquear la pantalla, ingresar tu código o entregarle el iPhone para mirar tus chats y tu galería—, la tensión suele tener menos que ver con el secretismo y más con no tener ningún límite entre las fotos cotidianas y tu espacio personal. Incluso en relaciones estables, es común que las parejas conozcan el código de bloqueo del otro o acuerden revisar sus teléfonos de vez en cuando, pero sigan teniendo fotos que prefieren no dejar a la vista en la galería principal: registros personales, capturas sensibles, recuerdos privados o archivos pensados solo para sí mismas.",
+            "La respuesta corta a la pregunta más común es directa: si tu pareja conoce el código de bloqueo de tu iPhone, el álbum Oculto integrado en Fotos de Apple no puede proteger tus fotos privadas con su propia contraseña independiente. El álbum Oculto de Apple depende exactamente de la misma autenticación del dispositivo —Face ID, Touch ID o el código del teléfono—, así que una vez desbloqueado el iPhone o conocido el código, no ofrece ninguna barrera de contraseña separada."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué el álbum Oculto de Fotos de Apple no basta cuando revisan tu teléfono",
+          "paragraphs": [
+            "El álbum Oculto integrado en Apple mueve las fotos seleccionadas fuera de tu galería principal, lo cual sirve al desplazarse de forma casual o al prestar el teléfono por un momento. Sin embargo, durante una revisión activa del teléfono su limitación queda en evidencia de inmediato: no existe forma de asignar una contraseña dedicada solo para las fotos privadas.",
+            "Si tu pareja ya conoce el código de tu iPhone, puede abrir el álbum Oculto con el mismo código que desbloquea la pantalla de inicio. Y si eres tú quien desbloquea el teléfono cuando te piden mostrar tu galería, el álbum Oculto sigue protegido por la misma autenticación del sistema. Para separar de verdad tus fotos privadas de la galería del sistema, necesitas una bóveda de fotos privada con una contraseña independiente, completamente desvinculada del código de tu iPhone."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Un límite más claro: separa tus fotos cotidianas y privadas con Freezon",
+          "paragraphs": [
+            "«Freezon» es una bóveda de fotos privada diseñada para iPhone y iPad (iOS y iPadOS 18 o posterior) en torno a un límite claro: sacar de Fotos de Apple las fotos y los videos que quieres proteger y guardarlos en un espacio cifrado con su propia contraseña independiente. En lugar de obligarte a elegir entre todo o nada —o pedirte crear una cuenta, ver anuncios o subir fotos sin cifrar a un servidor de terceros—, la app mantiene tu biblioteca cifrada directamente en tu dispositivo.",
+            "Lo que hace que Freezon resulte especialmente práctico en revisiones de teléfono en pareja es su arquitectura de dos álbumes independientes dentro de una misma aplicación: un Álbum diario y un Álbum privado. En la práctica, esto resuelve la incomodidad de una bóveda de todo o nada. Puedes guardar registros personales comunes —como recibos, escaneos de identificaciones, notas médicas, pizarrones de trabajo o planes de regalos— en tu Álbum diario e incluso abrirlo si te lo piden, mientras tus fotos más personales permanecen aisladas en tu Álbum privado detrás de una segunda contraseña que solo tú conoces.",
+            "Cada foto y video que importas a Freezon se cifra directamente en tu iPhone o iPad usando AES-256-GCM para los archivos multimedia y SQLCipher para el índice cifrado. Las credenciales de desbloqueo se resguardan en el Llavero local de tu dispositivo y nunca se sincronizan mediante el Llavero de iCloud."
+          ],
+          "bullets": [
+            "Aunque puedas mostrar tu Álbum diario, tu Álbum privado sigue detrás de su propia contraseña: ambos álbumes comparten la misma pantalla de desbloqueo y Freezon abre únicamente el álbum que coincide con la contraseña ingresada; dentro de un álbum, solo aparecen las fotos y los videos que le pertenecen.",
+            "Almacenamiento y credenciales completamente aislados: cada álbum tiene su propia contraseña, su propio código de recuperación, sus propias claves de cifrado, su directorio multimedia separado y su índice cifrado independiente.",
+            "Acceso diario cómodo y acceso privado estricto: tu Álbum diario puede usar Face ID o Touch ID de manera opcional (vinculado a los datos biométricos registrados actualmente en tu dispositivo), mientras que tu Álbum privado depende estrictamente de su propia contraseña independiente, nunca del código de bloqueo del iPhone ni de Face ID o Touch ID.",
+            "Sin cuenta de Freezon: no hay registro, ni inicio de sesión con correo electrónico, ni un servidor del desarrollador que guarde copias de tus fotos.",
+            "Visualización y organización sin conexión: como tu biblioteca cifrada vive de forma local, puedes explorar, organizar, buscar y editar tus fotos importadas completamente sin conexión, en un vuelo, durante un traslado o con el Wi-Fi apagado.",
+            "Sin anuncios: abrir la app o revisar tu biblioteca nunca se ve interrumpido por ventanas emergentes ni banners publicitarios."
+          ]
+        },
+        {
+          "heading": "Cómo usar Freezon cuando tu pareja o cónyuge revisa tu teléfono",
+          "paragraphs": [
+            "Una herramienta de privacidad solo funciona bien si se adapta a rutinas reales sin generar fricción innecesaria. Cuando tu pareja revisa tu teléfono con regularidad o conoce tu código de bloqueo, conviene estructurar tu biblioteca en tres niveles claros, ajustar el bloqueo automático para interrupciones y editar los archivos dentro de la propia bóveda.",
+            "Cuando tu pareja te pide ver un chat o dejas el teléfono sobre la mesa al cambiar de app, dejar un álbum abierto anula el sentido de tener una contraseña separada. Además, si necesitas enviar una captura de pantalla o un documento personal desde tu bóveda —y primero quieres desenfocar una dirección, tapar un número de cuenta o recortar el fondo—, exportar el archivo original sin editar de vuelta a Fotos de Apple deja una copia justo donde aparecería en una revisión. Editar directamente dentro de Freezon evita crear copias innecesarias en la galería del sistema."
+          ],
+          "bullets": [
+            "Fotos de Apple (galería del sistema): guarda aquí los recuerdos cotidianos compartidos —viajes, comidas, momentos en familia y fotos del día a día— para que tu galería del sistema siempre se mantenga ordenada y lista para mostrarse.",
+            "Álbum diario de Freezon: almacena elementos personales de rutina que prefieres no mezclar en la galería principal, como recibos de gastos, documentos de salud, confirmaciones de viaje o ideas de regalos sorpresa; si tu pareja ve la app y quiere mirar, desbloquear tu Álbum diario muestra una carpeta personal cotidiana sin exponer nada más sensible.",
+            "Álbum privado de Freezon: reserva este espacio estrictamente para las fotos que quieres mantener por completo en privado, protegidas por una segunda contraseña independiente sin atajo biométrico.",
+            "Bloqueo instantáneo y temporizadores cortos de inactividad: toca para bloquear de inmediato al terminar, o configura el bloqueo automático por inactividad en 30 segundos o 1 minuto para una protección más estricta (las opciones disponibles son 30 segundos, 1 minuto, 2 minutos como valor predeterminado, 5 minutos, 10 minutos o Nunca para desactivar el temporizador).",
+            "Cubierta al salir y bloqueo en segundo plano: en cuanto Freezon deja el primer plano activo —por ejemplo, al cambiar a Mensajes o abrir el selector de apps—, cubre de inmediato la pantalla del álbum y, una vez que pasa a segundo plano, se bloquea automáticamente para que volver requiera desbloquearlo de nuevo.",
+            "Protección contra capturas de pantalla: si Freezon detecta grabación de pantalla, duplicación de pantalla o una notificación de captura de pantalla, activa un bloqueo automático; como iOS entrega las notificaciones de captura después de tomarla, esto bloquea la sesión enseguida en lugar de bloquear las capturas del sistema."
+          ]
+        },
+        {
+          "heading": "Configuración paso a paso: cómo separar tus fotos privadas de Fotos de Apple",
+          "paragraphs": [
+            "Configurar tu flujo de trabajo con dos álbumes toma solo unos minutos. Sigue estos pasos en orden para mover tus fotos privadas fuera de Fotos de Apple y gestionar ambos espacios con seguridad."
+          ],
+          "bullets": [
+            "Paso 1, crea tu Álbum diario y tu Álbum privado: abre Freezon y crea tu Álbum diario con una contraseña distinta al código de bloqueo de tu iPhone, eligiendo si deseas activar Face ID o Touch ID para entrar rápido. Luego crea tu Álbum privado durante la configuración inicial —o agrégalo más adelante en Configuración— con una segunda contraseña completamente independiente.",
+            "Paso 1, guarda ambos códigos de recuperación: resguarda en un lugar seguro fuera de la app el Código de recuperación generado para cada álbum (puedes anotarlo y volver a ingresarlo para confirmar, o copiarlo con un portapapeles local de tiempo limitado y confirmar que lo guardaste). Como Freezon no usa cuentas, este código te permite restablecer una contraseña olvidada manteniendo intactas tus fotos y es obligatorio para restaurar un respaldo cifrado en un dispositivo nuevo; también puedes cambiar la contraseña actual o rotar su Código de recuperación en Configuración tras verificar tu contraseña actual (al rotarlo, el código anterior deja de restablecer la contraseña vigente, aunque los respaldos antiguos siguen requiriendo el código con el que se crearon hasta ser reemplazados o eliminados).",
+            "Paso 2, importa fotos y videos desde Fotos de Apple: desbloquea el álbum al que quieres mover archivos y toca para importar desde Fotos de Apple. Puedes elegir fotos y videos individuales (hasta 1,000 elementos por lote) o seleccionar un álbum completo del sistema para revisarlo e importarlo, con una revisión previa y progreso en vivo que puedes cancelar en cualquier momento.",
+            "Paso 2, permisos de acceso y formatos conservados: si prefieres no dar acceso a toda tu biblioteca, Freezon funciona sin inconvenientes con el Acceso limitado a Fotos de iOS para autorizar solo los elementos que elijas, deslizar para selección múltiple y actualizar tu selección cuando quieras. Conserva fotos, videos, Live Photos (con reproducción al mantener presionado y zoom), GIF, RAW/ProRAW, ráfagas y las versiones editadas disponibles.",
+            "Paso 3, limpia los originales del sistema: importar guarda copias cifradas dentro de Freezon sin borrar nada en silencio de Fotos de Apple. En cada lote puedes elegir Preguntar si eliminar originales después de importar (opción predeterminada, que verifica primero las copias cifradas importadas con éxito y luego pide a iOS mostrar la confirmación estándar de eliminación) o Conservar originales por ahora para limpiar después desde el resumen de importación o en Configuración, donde una lista de pendientes permite reintentar o cancelar solicitudes cuando quieras.",
+            "Paso 3, vacía Eliminados recientemente en Fotos de Apple: no te saltes este paso de iOS. Cuando iOS borra originales de Fotos de Apple, estos pasan primero al álbum Eliminados recientemente de Apple y siguen las reglas de Fotos en iCloud si está activado. Antes de la próxima revisión de tu teléfono, abre Fotos de Apple y vacía también Eliminados recientemente para que no queden copias en la galería del sistema.",
+            "Paso 4, organiza y mueve elementos entre álbumes de forma segura: si luego decides que una foto de tu Álbum diario debe estar en tu Álbum privado —o al revés—, entra a Configuración del Álbum privado para mover los elementos seleccionados en cualquier dirección junto con su historial. Antes de mover nada, Freezon revisa los límites y duplicados del álbum de destino y exige ingresar ambas contraseñas en secuencia; Face ID y Touch ID no sustituyen esta verificación con doble contraseña."
+          ]
+        },
+        {
+          "heading": "Funciones diarias que mantienen tu bóveda rápida y práctica",
+          "paragraphs": [
+            "Un álbum privado no debería resultar torpe cuando realmente necesitas encontrar, editar o administrar una foto. Freezon reúne notas, búsqueda rápida, edición gratuita y una papelera independiente para cada álbum.",
+            "Desde el menú de tres puntos (...) de cualquier foto JPEG, HEIC o PNG desbloqueada —o del fotograma fijo de una Live Photo— puedes editar directamente dentro de Freezon sin requerir una actualización a Pro. Al terminar, puedes guardar el resultado como una nueva copia cifrada, reemplazar una foto estática elegible en el mismo lugar (conservando su ubicación en álbumes y su nota sin modificar ningún original del sistema; en las Live Photos, Freezon conserva intacta la Live Photo original y te permite guardar o compartir el fotograma fijo editado) o compartir directamente mediante la hoja para compartir de iOS sin guardar una copia extra.",
+            "Al eliminar un elemento dentro de Freezon, se envía a la carpeta Eliminados recientemente de ese mismo álbum durante 7 días, por completo separada de Eliminados recientemente de Fotos de Apple. Restaurarlo lo devuelve a sus álbumes personalizados originales, mientras que borrarlo de forma permanente o vaciar Eliminados recientemente exige confirmar la contraseña del álbum actual."
+          ],
+          "bullets": [
+            "Notas de hasta 500 caracteres: añade notas a cualquier foto o video, como la referencia de un documento, la fecha de una cita, el detalle de un recibo o una nota sobre un regalo.",
+            "Búsqueda instantánea dentro de tu álbum actual: busca por notas, nombres de archivo, palabras clave de tipo de medio (fotos, videos, Live Photos, capturas de pantalla) o fechas (año, año y mes, o día exacto).",
+            "Exploración estructurada y privacidad de mapas locales: navega por Año, Mes o Día, filtra por Favoritos o tipos de archivo, y crea, renombra o fija álbumes personalizados; también puedes desactivar las consultas de mapas en línea en Configuración para que los detalles muestren solo un marcador local y las coordenadas sin procesar.",
+            "Recorte, rotación y volteo en el editor integrado: recorta de forma libre o con proporciones preestablecidas, rota y voltea horizontalmente.",
+            "Ocultamiento de áreas sensibles: cubre partes confidenciales de una imagen con mosaico, desenfoque o bloques de color sólido.",
+            "Texto, stickers y filtros: agrega texto, stickers de emoji integrados y filtros, con opciones para deshacer y rehacer durante la sesión."
+          ]
+        },
+        {
+          "heading": "Respaldos cifrados opcionales para dispositivos nuevos y mayor tranquilidad",
+          "paragraphs": [
+            "Mantener tus fotos privadas fuera de Fotos de Apple no significa arriesgarlas si pierdes tu teléfono o cambias de iPhone. En Configuración puedes elegir respaldos cifrados de manera independiente para cada álbum: Desactivado, Respaldo en carpeta local o Respaldo automático en iCloud."
+          ],
+          "bullets": [
+            "Respaldo local en carpeta cifrada (gratuito): elige cualquier carpeta mediante el selector de Archivos de iOS —en tu dispositivo, en una unidad externa o en una carpeta administrada por tu proveedor de archivos preferido— para guardar cada álbum como un respaldo cifrado .pvb independiente. Admite actualizaciones incrementales, pausar y reanudar, cambiar la ubicación del respaldo y limpiar respaldos antiguos; que la carpeta elegida se sincronice en la nube depende de tu proveedor de archivos, y la continuación en segundo plano aplica solo a ubicaciones locales verificadas del dispositivo y se detiene al llegar al límite de protección por bloqueo del dispositivo.",
+            "Respaldo automático en iCloud cifrado de extremo a extremo (opcional con Pro): con Freezon Pro puedes activar el respaldo cifrado automático usando tu propia cuenta y almacenamiento de Apple iCloud. Tu respaldo se cifra de extremo a extremo en tu dispositivo antes de guardarse en tu base de datos privada de CloudKit, por lo que el desarrollador no puede leer su contenido.",
+            "Diseñado para el día a día en iCloud: funciona solo con Wi-Fi de manera predeterminada (con interruptor para usar datos celulares), se actualiza de forma incremental tras importaciones, ediciones guardadas o eliminaciones permanentes, y puede continuar en segundo plano durante el tiempo que concede el sistema, incluso con el dispositivo bloqueado cuando las condiciones de lectura del sistema lo permiten; en iOS 26 y posterior, las Actividades en vivo pueden mostrar el progreso del respaldo.",
+            "Restauración en un iPhone o iPad nuevo: al configurar un Álbum diario o un Álbum privado vacío en un dispositivo nuevo, puedes restaurar desde un respaldo local en carpeta .pvb o desde tu respaldo completado en iCloud. Restaurar desde iCloud no requiere Pro: solo necesitas la misma cuenta de iCloud de Apple, tu Código de recuperación correspondiente, suficiente espacio en el dispositivo y conexión a internet, manteniendo Freezon en primer plano durante el proceso. El respaldo y la restauración están hechos para proteger tu biblioteca y migrar a un nuevo dispositivo, no para fusionar datos en un álbum existente ni para sincronizar varios dispositivos en tiempo real."
+          ]
+        },
+        {
+          "heading": "Álbum Oculto de Fotos de Apple frente a Freezon para revisiones de teléfono",
+          "paragraphs": [
+            "Al comparar ambas opciones frente a situaciones reales cuando tu pareja revisa tu teléfono, la diferencia clave está en contar con una contraseña independiente y dos espacios separados."
+          ],
+          "bullets": [
+            "Si tu pareja conoce el código de tu iPhone: el álbum Oculto de Fotos de Apple se desbloquea con el mismo código del dispositivo, mientras que Freezon está protegido por una contraseña independiente y el Álbum privado nunca usa el código del dispositivo ni Face ID o Touch ID.",
+            "Mostrar un álbum durante una revisión del teléfono: Fotos de Apple tiene un solo álbum Oculto para todo, mientras que Freezon ofrece dos álbumes separados desde una misma pantalla de desbloqueo, permitiendo abrir el Álbum diario mientras el Álbum privado permanece detrás de su propia contraseña.",
+            "Cambiar de app o dejar el teléfono sobre la mesa: el álbum Oculto sigue accesible mientras el teléfono esté desbloqueado, mientras que Freezon cubre la pantalla de inmediato al salir del primer plano, se bloquea en segundo plano y ofrece bloqueo automático por inactividad de 30 segundos a 10 minutos.",
+            "Encontrar una foto específica rápido: Fotos de Apple usa la búsqueda estándar del sistema, mientras que Freezon admite notas de hasta 500 caracteres y búsqueda por nota, nombre de archivo, tipo de medio o fecha.",
+            "Desenfocar o recortar antes de compartir: en Fotos de Apple se edita dentro de la galería principal, mientras que Freezon cuenta con un editor integrado dentro de la bóveda cifrada con mosaico, desenfoque, bloques sólidos, recorte, texto y filtros.",
+            "Cuentas, anuncios y acceso sin conexión: Fotos de Apple está vinculado a tu Apple ID, mientras que Freezon no requiere cuenta, no tiene anuncios y permite ver y editar fotos importadas sin conexión.",
+            "Respaldos cifrados independientes: Fotos de Apple depende de Fotos en iCloud, mientras que Freezon ofrece respaldo local en carpeta .pvb por álbum de forma gratuita o respaldo en iCloud cifrado de extremo a extremo con Pro."
+          ]
+        },
+        {
+          "heading": "Empieza gratis en iPhone y iPad, sin suscripción",
+          "paragraphs": [
+            "Freezon es compatible con iPhone y iPad con iOS o iPadOS 18 o posterior. Puedes comenzar gratis con hasta 100 elementos en el Álbum diario y 10 elementos en el Álbum privado, con todas las funciones principales de privacidad incluidas: cifrado en el dispositivo, dos álbumes independientes, bloqueo automático, notas y búsqueda, el editor de fotos integrado, respaldo y restauración local en carpeta .pvb, y restauración desde iCloud.",
+            "Si necesitas más capacidad, Freezon Pro es una compra única de por vida sin suscripción recurrente. Elimina los límites de elementos de la app (siguen aplicando el almacenamiento del dispositivo, los permisos de fotos, el límite de selección de 1,000 elementos por lote y el espacio personal de iCloud) y desbloquea el respaldo cifrado automático en iCloud, diseños adicionales de álbumes e íconos adicionales de la app para la pantalla de inicio.",
+            "No tienes que convertir cada revisión de teléfono en un momento incómodo solo para conservar un pequeño rincón privado en tu biblioteca de fotos. Separar tus fotos cotidianas de las verdaderamente personales con una contraseña independiente mantiene tanto tu galería diaria como tu espacio privado claros y fáciles de manejar."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "pt-BR": {
+      "title": "Como proteger fotos privadas no iPhone quando seu parceiro olha seu celular",
+      "deck": "O álbum Ocultos do iPhone usa o mesmo código da tela de bloqueio. Veja como separar fotos do dia a dia e fotos privadas em um cofre com senhas independentes.",
+      "download": "Baixar o Freezon na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Quando seu parceiro pede para olhar seu celular — pedindo para você desbloquear a tela, digitar o código ou entregar o iPhone para ver conversas e a galeria —, a tensão geralmente tem menos a ver com segredos e mais com a falta de limite entre fotos do cotidiano e espaço pessoal. Mesmo em relacionamentos estáveis, é comum casais saberem o código da tela de bloqueio um do outro ou combinarem de conferir o aparelho de vez em quando, mas ainda assim existirem imagens que você prefere não deixar expostas na galeria principal: registros pessoais, capturas de tela sensíveis, lembranças privadas ou arquivos pensados apenas para você.",
+            "A resposta curta para a dúvida mais comum é direta: se o seu parceiro sabe o código de bloqueio do seu iPhone, o álbum Ocultos nativo do Fotos da Apple não consegue proteger suas fotos privadas com uma senha própria. O álbum Ocultos usa exatamente a mesma autenticação do aparelho — Face ID, Touch ID ou o código do dispositivo —, então, assim que o celular é desbloqueado ou o código é conhecido, não existe nenhuma barreira de senha independente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por que o álbum Ocultos do Fotos da Apple não basta quando o parceiro olha o celular",
+          "paragraphs": [
+            "O álbum Ocultos integrado ao Fotos da Apple tira as fotos selecionadas do rolo principal da câmera, o que ajuda ao rolar a galeria casualmente ou ao emprestar o celular por alguns instantes. Durante uma conferência mais atenta do aparelho, porém, sua limitação aparece logo de cara: não há como definir uma senha exclusiva apenas para fotos privadas.",
+            "Se o seu parceiro já conhece o código do seu iPhone, ele consegue abrir o álbum Ocultos com o mesmo número usado para desbloquear a tela inicial. E, mesmo se você desbloquear o celular por conta própria quando pedirem para ver sua galeria, o álbum Ocultos continua protegido pela mesma autenticação do sistema. Para separar de verdade suas fotos privadas da galeria do sistema, você precisa de um cofre de fotos privadas com uma senha independente, totalmente desvinculada do código de bloqueio do iPhone."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Um limite mais claro: separe fotos do dia a dia e fotos privadas com o Freezon",
+          "paragraphs": [
+            "O “Freezon” é um cofre de fotos privadas criado para iPhone e iPad (iOS e iPadOS 18 ou posterior) em torno de um limite bem definido: mover as fotos e vídeos que você quer proteger para fora do Fotos da Apple, levando tudo para um espaço criptografado e protegido por sua própria senha independente. Em vez de obrigar você a escolher entre tudo ou nada — ou exigir criação de conta, exibição de anúncios ou envio de fotos sem criptografia para servidores de terceiros —, o Freezon mantém sua biblioteca criptografada diretamente no aparelho.",
+            "O que torna o Freezon especialmente prático quando o parceiro olha o celular é a arquitetura de dois álbuns: dentro de um único app, você mantém dois espaços totalmente separados, um Álbum Diário e um Álbum Privado. Na prática, isso resolve o desconforto de um cofre do tipo tudo ou nada: você pode guardar registros pessoais comuns — como recibos, documentos digitalizados, anotações médicas, quadros do trabalho ou ideias de presentes — no Álbum Diário e até abrir esse álbum se pedirem, enquanto suas fotos mais pessoais permanecem isoladas no Álbum Privado atrás de uma segunda senha conhecida apenas por você.",
+            "Cada foto e vídeo importado para o Freezon é criptografado localmente no seu iPhone ou iPad, usando AES-256-GCM para os arquivos de mídia e SQLCipher para o índice criptografado. As credenciais de desbloqueio ficam protegidas nas Chaves locais do aparelho e nunca são sincronizadas pelas Chaves do iCloud."
+          ],
+          "bullets": [
+            "Mesmo que o Álbum Diário possa ser mostrado, o Álbum Privado continua protegido pela própria senha: os dois álbuns compartilham a mesma tela de desbloqueio, mas o Freezon abre apenas o álbum correspondente à senha digitada e exibe somente as fotos e vídeos pertencentes a ele.",
+            "Armazenamento e credenciais totalmente isolados: cada álbum tem sua própria senha, código de recuperação, chaves de criptografia, diretório de mídia e índice criptografado separados.",
+            "Acesso prático no dia a dia e proteção rígida no privado: o Álbum Diário pode usar opcionalmente Face ID ou Touch ID (vinculados à biometria cadastrada no aparelho), enquanto o Álbum Privado depende exclusivamente da própria senha independente — nunca do código de bloqueio do iPhone e nunca de Face ID ou Touch ID.",
+            "Sem conta no Freezon: não há cadastro, login por e-mail nem servidor do desenvolvedor guardando cópias das suas fotos.",
+            "Visualização e gerenciamento offline: como a biblioteca criptografada fica armazenada localmente, você pode navegar, organizar, buscar e editar suas fotos importadas totalmente offline — em um voo, no trajeto diário ou com o Wi-Fi desligado.",
+            "Sem anúncios: abrir o app ou consultar sua biblioteca nunca é interrompido por banners ou janelas de propaganda."
+          ]
+        },
+        {
+          "heading": "Como usar o Freezon quando o parceiro ou cônjuge olha seu celular",
+          "paragraphs": [
+            "Uma ferramenta de privacidade só funciona bem quando acompanha a rotina real sem gerar atritos desnecessários. Quando seu parceiro costuma conferir seu celular ou sabe o código da tela de bloqueio, a abordagem mais prática é estruturar sua biblioteca em três camadas, reforçar o bloqueio automático para interrupções no meio da conferência e editar imagens sensíveis dentro do próprio cofre antes de compartilhar."
+          ],
+          "bullets": [
+            "Fotos da Apple (galeria do sistema): mantenha aqui as memórias compartilhadas do cotidiano — viagens, refeições, momentos em família e registros diários — para que a galeria do sistema fique sempre limpa e aberta para visualização.",
+            "Álbum Diário do Freezon: guarde itens pessoais rotineiros que você prefere não misturar ao feed principal, como comprovantes de despesas, documentos de saúde, confirmações de viagem ou ideias de presentes surpresa. Se seu parceiro vir o app e quiser dar uma olhada, desbloquear o Álbum Diário mostra uma pasta pessoal organizada do dia a dia sem expor nada mais sensível.",
+            "Álbum Privado do Freezon: reserve este espaço estritamente para fotos que você quer manter totalmente privadas, protegido por uma segunda senha independente e sem atalho biométrico.",
+            "Bloqueio instantâneo e temporizadores curtos: toque para bloquear na hora ao terminar ou defina o bloqueio automático por inatividade para 30 segundos ou 1 minuto para maior proteção (opções disponíveis: 30 segundos, 1 minuto, 2 minutos como padrão, 5 minutos, 10 minutos ou Nunca para desativar o temporizador).",
+            "Ocultação ao sair e bloqueio em segundo plano: no momento em que o Freezon deixa o primeiro plano ativo — como ao trocar para o app Mensagens ou abrir o seletor de apps —, ele cobre a tela do álbum imediatamente; ao passar para segundo plano, bloqueia automaticamente e exige novo desbloqueio ao voltar.",
+            "Proteção contra captura de tela: se o Freezon detectar gravação de tela, espelhamento de tela ou uma notificação de captura de tela, o bloqueio é acionado automaticamente (como o iOS entrega a notificação depois que a captura é feita, o app bloqueia a sessão logo em seguida, em vez de impedir capturas do sistema).",
+            "Edite e borre dentro do cofre antes de compartilhar: quando precisar enviar uma captura de tela ou documento pessoal guardado no cofre — borrando um endereço, ocultando um número de conta ou recortando o fundo —, exportar o original sem edição de volta para o Fotos da Apple deixa uma cópia exatamente onde a conferência do celular a encontraria. Editar diretamente no Freezon evita criar cópias desnecessárias na galeria do sistema."
+          ]
+        },
+        {
+          "heading": "Passo a passo: como separar fotos privadas do Fotos da Apple",
+          "paragraphs": [
+            "Configurar esse fluxo de dois álbuns leva apenas alguns minutos."
+          ],
+          "bullets": [
+            "Passo 1 — Crie o Álbum Diário e o Álbum Privado: abra o Freezon e crie seu Álbum Diário com uma senha diferente do código de bloqueio do iPhone, escolhendo se deseja ativar Face ID ou Touch ID para acesso rápido a ele. Depois, crie o Álbum Privado durante a configuração inicial — ou adicione-o quando quiser em Ajustes — usando uma segunda senha totalmente separada.",
+            "Salve os dois Códigos de Recuperação fora do app: anote o Código de Recuperação gerado para cada álbum e digite-o novamente para confirmar, ou copie-o por meio da área de transferência local com tempo limitado e confirme que salvou. Como o Freezon não usa contas, o código é indispensável para redefinir uma senha esquecida mantendo todas as fotos intactas e para restaurar backups criptografados em um novo aparelho. Você também pode alterar a senha atual do álbum ou girar o Código de Recuperação em Ajustes após confirmar a senha atual (após a troca, o código anterior deixa de redefinir sua senha atual, mas backups antigos ainda exigem o código usado na criação até serem substituídos ou removidos).",
+            "Passo 2 — Importe fotos e vídeos do Fotos da Apple: desbloqueie o álbum de destino e toque para importar, escolhendo fotos e vídeos individuais (até 1.000 itens por lote) ou selecionando um álbum inteiro do sistema para revisar e importar.",
+            "Acesso limitado e preservação de formatos: se preferir não liberar acesso à biblioteca inteira, o Freezon funciona perfeitamente com o Acesso Limitado às Fotos do iOS — autorize apenas os itens desejados, deslize para selecionar vários e atualize sua seleção autorizada quando quiser. O app importa fotos, vídeos, Live Photos (com reprodução ao manter pressionado e zoom), GIFs, RAW e ProRAW, sequências e versões editadas disponíveis, exibindo uma verificação pré-importação e o progresso em tempo real, com cancelamento a qualquer momento.",
+            "Passo 3 — Limpe os originais do sistema após importar: importar salva cópias criptografadas no Freezon sem apagar nada silenciosamente do Fotos da Apple. A cada lote, você escolhe entre Perguntar para apagar originais após importar (opção padrão, na qual o app verifica primeiro as cópias criptografadas importadas com sucesso e só então aciona a confirmação padrão de exclusão do iOS) ou Manter originais por enquanto (para fazer a limpeza depois pelo resumo da importação ou em Ajustes, com uma lista de pendentes para tentar novamente ou cancelar quando quiser).",
+            "Não pule a etapa do álbum Apagados no iOS: quando o iOS exclui os originais do Fotos da Apple, eles vão primeiro para o álbum Apagados do sistema (seguindo também as regras do Fotos do iCloud, se estiver ativado). Antes da próxima vez que seu parceiro olhar o celular, abra o Fotos da Apple e esvazie o álbum Apagados para não deixar nenhuma cópia restante na galeria do sistema.",
+            "Passo 4 — Mova itens entre álbuns com segurança: se decidir depois que uma foto do Álbum Diário deve ir para o Álbum Privado — ou o contrário —, acesse Ajustes do Álbum Privado para mover os itens selecionados em qualquer direção junto com o histórico. Antes da movimentação, o Freezon verifica limites e duplicatas no álbum de destino e exige digitar as duas senhas de álbum em sequência; Face ID ou Touch ID não substituem essa verificação dupla."
+          ]
+        },
+        {
+          "heading": "Recursos do dia a dia que mantêm o cofre rápido e prático",
+          "paragraphs": [
+            "Um álbum privado não deve parecer lento ou complicado quando você realmente precisa encontrar, editar ou organizar uma foto."
+          ],
+          "bullets": [
+            "Notas de até 500 caracteres: adicione anotações a qualquer foto ou vídeo, como referência de documento, data de consulta, detalhe de recibo ou lembrete de presente.",
+            "Busca instantânea dentro do álbum atual: pesquise por notas, nomes de arquivo, palavras-chave de tipo de mídia (fotos, vídeos, Live Photos, capturas de tela) ou datas (ano, ano e mês, ou dia exato).",
+            "Navegação estruturada e privacidade de mapa local: navegue por ano, mês ou dia, filtre por Favoritos ou tipos de mídia e crie, renomeie ou fixe álbuns personalizados. Você também pode desativar consultas de mapa online em Ajustes para que os detalhes da foto mostrem apenas um marcador local e as coordenadas brutas.",
+            "Editor de fotos integrado e gratuito: pelo menu de três pontos de qualquer foto desbloqueada em JPEG, HEIC ou PNG — ou do quadro estático de uma Live Photo —, você edita direto no Freezon sem precisar do Pro, com recorte livre ou em proporções predefinidas, rotação e espelhamento horizontal.",
+            "Ferramentas de ocultação e acabamento no editor: cubra áreas sensíveis com mosaico, desfoque ou blocos de cor sólida e adicione texto, figurinhas de emoji integradas e filtros, com desfazer e refazer durante a sessão.",
+            "Salvamento ou compartilhamento sem rastros extras: ao finalizar a edição, salve o resultado como nova cópia criptografada, substitua no local uma foto estática compatível (mantendo o álbum e a nota, sem alterar o original do sistema; em Live Photos, o Freezon preserva a Live Photo original intacta e permite salvar ou compartilhar o quadro editado) ou compartilhe diretamente pela folha de compartilhamento do iOS sem salvar uma cópia adicional.",
+            "Apagados separado por 7 dias: excluir um item dentro do Freezon envia o arquivo para a pasta Apagados do próprio álbum por 7 dias — totalmente separada do álbum Apagados do Fotos da Apple. Restaurar devolve o item aos seus álbuns personalizados originais, enquanto apagar permanentemente de forma manual ou esvaziar a pasta exige confirmar a senha atual do álbum."
+          ]
+        },
+        {
+          "heading": "Backups criptografados opcionais para novos aparelhos e mais tranquilidade",
+          "paragraphs": [
+            "Tirar fotos privadas do Fotos da Apple não significa correr o risco de perdê-las se você perder ou trocar de iPhone. Em Ajustes, é possível configurar backups criptografados de forma independente para cada álbum: Desativado, Backup em pasta local ou Backup automático no iCloud."
+          ],
+          "bullets": [
+            "Backup criptografado em pasta local (gratuito): escolha qualquer pasta pelo seletor do app Arquivos do iOS — no próprio aparelho, em uma unidade externa ou em uma pasta gerenciada pelo provedor de arquivos de sua preferência — para salvar cada álbum como um backup criptografado independente no formato .pvb. O recurso aceita atualizações incrementais, pausa e retomada, troca de local e limpeza de backups antigos (a sincronização da pasta com a nuvem depende do provedor escolhido; a continuação em segundo plano vale apenas para locais verificados no dispositivo e para ao atingir o limite de proteção da tela bloqueada).",
+            "Backup no iCloud com criptografia de ponta a ponta (opcional com o Pro): com o Freezon Pro, você pode ativar o backup automático criptografado no iCloud usando sua própria conta e armazenamento do iCloud. O backup recebe criptografia de ponta a ponta no aparelho antes de ser gravado no seu banco de dados privado do CloudKit, de modo que o desenvolvedor não consegue ler o conteúdo.",
+            "Feito para a rotina diária: o backup no iCloud usa apenas Wi-Fi por padrão (com opção para liberar dados celulares), atualiza de forma incremental após importações, edições salvas ou exclusões permanentes e pode continuar em segundo plano durante o tempo concedido pelo sistema (inclusive com o aparelho bloqueado quando as condições de leitura do sistema permitem; no iOS 26 e posterior, as Atividades ao Vivo podem mostrar o progresso do backup).",
+            "Restauração em um novo iPhone ou iPad: ao configurar um Álbum Diário ou Álbum Privado vazio em um novo aparelho, você pode restaurar a partir de um backup local .pvb ou de um backup concluído no iCloud. Restaurar do iCloud não exige o Pro — basta usar a mesma conta do iCloud da Apple, o Código de Recuperação correspondente, espaço suficiente no aparelho e conexão com a internet, mantendo o Freezon em primeiro plano durante o processo. Backup e restauração foram feitos para proteger sua biblioteca e migrar para um novo dispositivo, e não para mesclar itens em um álbum existente nem para sincronizar vários aparelhos em tempo real."
+          ]
+        },
+        {
+          "heading": "Álbum Ocultos do Fotos da Apple vs. Freezon quando o parceiro olha o celular",
+          "paragraphs": [
+            "Veja como o álbum Ocultos nativo do Fotos da Apple e o Freezon se comparam nas necessidades reais de quem compartilha o código do iPhone ou passa por conferências no aparelho."
+          ],
+          "bullets": [
+            "Parceiro sabe o código do seu iPhone: no álbum Ocultos do Fotos da Apple, o desbloqueio usa o mesmo código do dispositivo; no Freezon, a proteção usa senha independente, e o Álbum Privado nunca aceita o código do aparelho nem Face ID ou Touch ID.",
+            "Mostrar um álbum durante a conferência: o Fotos da Apple tem um único álbum Ocultos para tudo; o Freezon oferece dois álbuns separados a partir da mesma tela de desbloqueio, permitindo abrir o Álbum Diário enquanto o Álbum Privado permanece atrás da própria senha.",
+            "Trocar de app ou apoiar o celular: o álbum Ocultos segue acessível enquanto o aparelho estiver desbloqueado; o Freezon cobre a tela imediatamente ao sair do primeiro plano, bloqueia em segundo plano e tem bloqueio automático por inatividade de 30 segundos a 10 minutos.",
+            "Encontrar uma foto específica rapidamente: o Fotos da Apple depende da busca padrão do sistema; o Freezon aceita notas de até 500 caracteres e busca por nota, nome de arquivo, tipo de mídia ou data.",
+            "Borrar ou recortar antes de compartilhar: no Fotos da Apple, a edição ocorre na biblioteca principal; no Freezon, o editor integrado (mosaico, desfoque, blocos sólidos, recorte, texto e filtros) funciona dentro do cofre criptografado.",
+            "Contas, anúncios e uso offline: o Fotos da Apple é vinculado ao ID Apple; o Freezon não exige conta própria, não tem anúncios e permite ver e editar fotos importadas offline.",
+            "Backups criptografados independentes: o Fotos da Apple depende do Fotos do iCloud; o Freezon permite backup local em pasta .pvb por álbum (gratuito) ou backup no iCloud com criptografia de ponta a ponta (Pro)."
+          ]
+        },
+        {
+          "heading": "Comece grátis no iPhone e iPad — sem assinatura",
+          "paragraphs": [
+            "O Freezon é compatível com iPhone e iPad com iOS ou iPadOS 18 ou posterior. Você pode começar gratuitamente com até 100 itens no Álbum Diário e 10 itens no Álbum Privado, com todos os recursos essenciais de privacidade incluídos: criptografia no aparelho, dois álbuns independentes, bloqueio automático, notas e busca, editor de fotos integrado, backup e restauração em pasta local .pvb e restauração pelo iCloud.",
+            "Se precisar de mais espaço, o Freezon Pro é uma compra única vitalícia, sem assinatura recorrente. Ele remove os limites de itens do app (continuam valendo o espaço do aparelho, as permissões de fotos, o limite de 1.000 itens por lote na seleção e o armazenamento pessoal do iCloud) e libera backup automático criptografado no iCloud, layouts adicionais de álbum e ícones extras para a tela de início.",
+            "Você não precisa transformar cada momento em que seu parceiro olha o celular em uma situação desconfortável só para preservar um pequeno espaço da sua galeria. Separar fotos do dia a dia das realmente pessoais com uma senha independente mantém tanto o rolo da câmera quanto seu espaço privado claros e fáceis de gerenciar."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "de": {
+      "title": "Private Fotos auf dem iPhone schützen, wenn der Partner das Handy kontrolliert",
+      "deck": "Warum das iPhone-Album „Ausgeblendet“ bei bekanntem Gerätecode nicht ausreicht und wie Sie Alltags- und Privatfotos mit einem unabhängigen Passwort sauber trennen.",
+      "download": "Freezon im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Wenn Ihr Partner oder Ihre Partnerin darum bittet, das Handy anzusehen – den Bildschirm zu entsperren, den Code einzugeben oder das iPhone kurz abzugeben, um Chats und Fotos durchzugehen –, liegt die Spannung meist weniger an Heimlichtuerei, sondern daran, dass es zwischen Alltagsfotos und persönlichem Raum überhaupt keine Grenze gibt. Selbst in stabilen Beziehungen kennen Paare oft den Entsperrcode des anderen oder sprechen sich für gelegentliche Handykontrollen aus, haben aber dennoch Aufnahmen, die nicht offen in der Hauptmediathek liegen sollen: persönliche Unterlagen, sensible Screenshots, private Erinnerungsstücke oder Inhalte, die nur für sie selbst bestimmt sind.",
+            "Die kurze Antwort auf die häufigste Frage ist eindeutig: Kennt Ihr Partner Ihren iPhone-Entsperrcode, kann das integrierte Album „Ausgeblendet“ in Apple Fotos Ihre privaten Bilder nicht mit einem eigenen, separaten Passwort schützen. Das Album „Ausgeblendet“ nutzt genau dieselbe Geräteauthentifizierung – Face ID, Touch ID oder den iPhone-Code. Sobald das Gerät entsperrt oder der Code bekannt ist, bietet es keine eigenständige Passwortsperre."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum das Album „Ausgeblendet“ in Apple Fotos bei Handykontrollen nicht reicht",
+          "paragraphs": [
+            "Das integrierte Album „Ausgeblendet“ von Apple verschiebt ausgewählte Bilder aus der normalen Fotomediathek, was beim lockeren Durchscrollen oder kurzen Weiterreichen des iPhones praktisch ist. Bei einer gezielten Handykontrolle zeigt sich jedoch sofort die Grenze dieser Funktion: Es lässt sich kein eigenes Passwort ausschließlich für private Fotos festlegen.",
+            "Kennt Ihr Partner bereits Ihren iPhone-Entsperrcode, lässt sich das Album „Ausgeblendet“ mit genau demselben Code öffnen, der auch den Home-Bildschirm freigibt. Und selbst wenn Sie das iPhone auf Nachfrage selbst entsperren, um Ihre Galerie zu zeigen, liegt das Album „Ausgeblendet“ hinter derselben Systemfreigabe. Um private Fotos wirklich von der Systemmediathek zu trennen, brauchen Sie einen privaten Fototresor mit einem unabhängigen Passwort, das vollständig vom iPhone-Code entkoppelt ist."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Eine klarere Grenze: Alltags- und Privatfotos mit Freezon trennen",
+          "paragraphs": [
+            "„Freezon“ ist ein privater Fototresor für iPhone und iPad (iOS und iPadOS 18 oder neuer), der auf eine klare Trennung ausgelegt ist: Verschieben Sie die Fotos und Videos, die Sie schützen möchten, aus Apple Fotos in einen verschlüsselten Bereich mit einem eigenen, unabhängigen Passwort. Statt Sie vor eine Alles-oder-nichts-Entscheidung zu stellen – oder ein Benutzerkonto, Werbung oder den Upload unverschlüsselter Bilder auf fremde Server zu verlangen –, speichert Freezon Ihre verschlüsselte Mediathek direkt auf Ihrem Gerät.",
+            "Besonders praxistauglich bei Handykontrollen in der Partnerschaft ist die Zwei-Alben-Architektur von Freezon. In einer einzigen App verwalten Sie zwei vollständig getrennte Alben: ein Alltagsalbum und ein Privates Album. Das löst die unangenehme Alles-oder-nichts-Situation klassischer Tresor-Apps: Gewöhnliche persönliche Unterlagen – etwa Belege, Ausweisscans, ärztliche Hinweise, Whiteboard-Fotos aus dem Beruf oder Geschenkpläne – bleiben im Alltagsalbum und können auf Wunsch sogar gezeigt werden. Ihre besonders persönlichen Aufnahmen liegen derweil isoliert im Privaten Album hinter einem zweiten Passwort, das nur Sie kennen.",
+            "Jedes Foto und Video, das Sie in Freezon importieren, wird direkt auf Ihrem iPhone oder iPad verschlüsselt – mit AES-256-GCM für Mediendateien und SQLCipher für den verschlüsselten Index. Die Entsperrdaten werden im lokalen Schlüsselbund des Geräts geschützt und niemals über den iCloud-Schlüsselbund synchronisiert."
+          ],
+          "bullets": [
+            "Alltagsalbum zeigen, Privates Album schützen: Beide Alben teilen sich denselben Entsperrbildschirm, und Freezon öffnet jeweils nur das Album, das zum eingegebenen Passwort passt. Innerhalb eines Albums sind ausschließlich dessen eigene Fotos und Videos sichtbar.",
+            "Vollständig isolierte Daten und Zugangsdaten: Jedes Album besitzt ein eigenes Passwort, einen eigenen Wiederherstellungscode, eigene Verschlüsselungsschlüssel sowie ein eigenes Medienverzeichnis und einen separaten verschlüsselten Index.",
+            "Bequemer Alltagszugriff, strikter Privatschutz: Das Alltagsalbum kann optional Face ID oder Touch ID nutzen (gebunden an die aktuell auf dem Gerät registrierte Biometrie), während das Private Album ausschließlich über sein eigenes unabhängiges Passwort geöffnet wird – niemals über den iPhone-Code und niemals über Face ID oder Touch ID.",
+            "Kein Freezon-Konto erforderlich: Es gibt keine Registrierung, keine E-Mail-Anmeldung und keinen Entwicklerserver, auf dem Kopien Ihrer Fotos liegen.",
+            "Offline ansehen und verwalten: Da Ihre verschlüsselte Mediathek lokal gespeichert ist, können Sie importierte Fotos komplett offline durchsuchen, sortieren, ansehen und bearbeiten – im Flugzeug, unterwegs oder ohne WLAN.",
+            "Keine Werbung: Beim Öffnen der App oder Durchblättern Ihrer Mediathek werden Sie nie von Werbe-Pop-ups oder Bannern unterbrochen."
+          ]
+        },
+        {
+          "heading": "So setzen Sie Freezon bei Handykontrollen in der Beziehung sinnvoll ein",
+          "paragraphs": [
+            "Ein Datenschutz-Werkzeug funktioniert im Alltag nur dann gut, wenn es sich ohne unnötige Reibung in echte Abläufe einfügt. Mit einer klaren dreistufigen Struktur und kurzen Sperrzeiten bleibt Ihre Fotomediathek auch dann übersichtlich und geschützt, wenn Ihr Partner regelmäßig Ihr Handy durchsieht oder Ihren Code kennt.",
+            "Wenn Ihr Partner zwischendurch einen Chat sehen möchte oder Sie das iPhone zwischen zwei Apps kurz ablegen, darf ein geöffnetes Album nicht ungeschützt bleiben – Freezon übernimmt diese Übergänge automatisch. Und wenn Sie einen Screenshot oder ein persönliches Dokument aus Ihrem Tresor verschicken möchten, dabei aber vorher eine Adresse unkenntlich machen, eine Kontonummer verdecken oder den Hintergrund zuschneiden wollen, sollten Sie das unbearbeitete Original nicht erst zurück in Apple Fotos exportieren, wo es bei einer Handykontrolle sichtbar wäre. Durch die Bearbeitung direkt in Freezon entstehen keine unnötigen Kopien in der Systemmediathek."
+          ],
+          "bullets": [
+            "Apple Fotos (Systemmediathek): Bewahren Sie hier gemeinsame Alltagserinnerungen auf – Reisen, Essen, Familienmomente und Schnappschüsse –, damit die Systemgalerie jederzeit ordentlich und offen einsehbar bleibt.",
+            "Freezon-Alltagsalbum: Legen Sie hier routinemäßige persönliche Dinge ab, die nicht in die Hauptmediathek sollen, etwa Spesenbelege, Gesundheitsdokumente, Reisebestätigungen oder Geschenkideen. Sieht Ihr Partner die App und möchte hineinschauen, zeigt das Alltagsalbum einen aufgeräumten persönlichen Ordner, ohne sensiblere Inhalte preiszugeben.",
+            "Freezon-Privatalbum: Reservieren Sie diesen Bereich strikt für Fotos, die vollkommen privat bleiben sollen – geschützt durch ein eigenständiges zweites Passwort ohne biometrische Abkürzung.",
+            "Sofortsperre und kurze Inaktivitäts-Timer: Sperren Sie das Album nach der Nutzung mit einem Tipp sofort oder stellen Sie die automatische Sperre auf 30 Sekunden oder 1 Minute ein (verfügbare Optionen: 30 Sekunden, 1 Minute, 2 Minuten als Standard, 5 Minuten, 10 Minuten oder Nie zum Deaktivieren des Timers).",
+            "Sofortiges Verdecken beim Verlassen und Sperre im Hintergrund: Sobald Freezon den aktiven Vordergrund verlässt – etwa beim Wechsel zu Nachrichten oder beim Öffnen des App-Umschalters –, wird der Albuminhalt sofort verdeckt. Im Hintergrund sperrt die App automatisch, sodass bei der Rückkehr erneut entsperrt werden muss.",
+            "Schutz bei Bildschirmaufnahmen: Erkennt Freezon eine Bildschirmaufnahme, Bildschirmspiegelung oder eine Screenshot-Benachrichtigung, wird automatisch gesperrt. Da iOS Screenshot-Benachrichtigungen erst nach dem Auslösen übermittelt, sperrt diese Funktion die Sitzung im Anschluss, statt System-Screenshots zu blockieren."
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt-Einrichtung: Private Fotos von Apple Fotos trennen",
+          "paragraphs": [
+            "Die Einrichtung Ihres Zwei-Alben-Workflows dauert nur wenige Minuten. Gehen Sie die folgenden Schritte der Reihe nach durch, um Ihre Aufnahmen sauber zu trennen und dauerhaft abzusichern."
+          ],
+          "bullets": [
+            "Schritt 1 – Alltagsalbum und Privates Album anlegen: Öffnen Sie Freezon und erstellen Sie Ihr Alltagsalbum mit einem Passwort, das sich von Ihrem iPhone-Entsperrcode unterscheidet, und legen Sie fest, ob Face ID oder Touch ID für den schnellen Zugriff aktiviert sein soll. Richten Sie Ihr Privates Album direkt beim Start – oder später jederzeit in den Einstellungen – mit einem zweiten, vollständig getrennten Passwort ein.",
+            "Beide Wiederherstellungscodes sicher aufbewahren: Speichern Sie den für jedes Album erzeugten Wiederherstellungscode sicher außerhalb der App – entweder durch Aufschreiben und anschließende Bestätigung per erneuter Eingabe oder über die zeitlich begrenzte lokale Zwischenablage mit Speicherbestätigung. Da Freezon ohne Konten arbeitet, setzt der passende Code ein vergessenes Passwort zurück, ohne Fotos zu verlieren, und wird beim Wiederherstellen eines verschlüsselten Backups auf einem neuen Gerät benötigt. In den Einstellungen können Sie nach Bestätigung des aktuellen Passworts jederzeit das Passwort ändern oder den Wiederherstellungscode erneuern; danach setzt der alte Code das aktuelle Passwort nicht mehr zurück, ältere Backups benötigen jedoch weiterhin ihren ursprünglichen Code, bis sie ersetzt oder bereinigt werden.",
+            "Schritt 2 – Fotos und Videos aus Apple Fotos importieren: Entsperren Sie das gewünschte Zielalbum und wählen Sie einzelne Fotos und Videos (bis zu 1.000 Elemente pro Durchgang) oder ein ganzes Systemalbum zum Prüfen und Importieren aus. Wenn Sie nicht Ihre gesamte Mediathek freigeben möchten, funktioniert Freezon problemlos mit dem eingeschränkten Fotozugriff von iOS – geben Sie nur ausgewählte Elemente frei, markieren Sie mehrere per Wischen und passen Sie die Auswahl jederzeit an. Unterstützt werden Fotos, Videos, Live Photos (mit Wiedergabe durch Gedrückthalten und Zoom), GIFs, RAW/ProRAW, Serienaufnahmen und verfügbare bearbeitete Versionen inklusive Vorabprüfung und jederzeit abbrechbarer Fortschrittsanzeige.",
+            "Schritt 3 – Systemoriginale bereinigen: Beim Import speichert Freezon verschlüsselte Kopien, ohne ungefragt etwas aus Apple Fotos zu löschen. Pro Durchgang können Sie wählen, ob nach dem Import zum Löschen der Originale gefragt werden soll (Standard: Freezon prüft zuerst die erfolgreich importierten verschlüsselten Kopien und zeigt dann den regulären iOS-Löschdialog) oder ob die Originale zunächst behalten werden sollen, um sie später über die Importübersicht oder die Einstellungen (mit einer Liste ausstehender Bereinigungen zum erneuten Ausführen oder Abbrechen) zu entfernen.",
+            "Wichtiger iOS-Schritt – „Zuletzt gelöscht“ leeren: Wenn iOS Originale aus Apple Fotos löscht, landen sie zuerst im Album „Zuletzt gelöscht“ von Apple (und folgen bei aktivierter Synchronisierung den Regeln von iCloud-Fotos). Öffnen Sie vor der nächsten Handykontrolle Apple Fotos und leeren Sie auch „Zuletzt gelöscht“, damit keine Kopien in der Systemmediathek zurückbleiben.",
+            "Schritt 4 – Elemente sicher zwischen beiden Alben verschieben: Wenn Sie später entscheiden, dass ein Foto aus dem Alltagsalbum ins Private Album gehört – oder umgekehrt –, wechseln Sie in die Einstellungen für das Private Album, um ausgewählte Elemente samt Verlauf in beide Richtungen zu verschieben. Vor dem Verschieben prüft Freezon Zielalbum-Limits sowie Duplikate und verlangt beide Albumpasswörter nacheinander; Face ID oder Touch ID können diese doppelte Passwortprüfung nicht ersetzen."
+          ]
+        },
+        {
+          "heading": "Alltagsfunktionen, die Ihren Fototresor schnell und praktisch halten",
+          "paragraphs": [
+            "Ein privates Album sollte sich im Alltag nicht umständlich anfühlen, wenn Sie ein bestimmtes Foto schnell finden, bearbeiten oder organisieren möchten.",
+            "Über das „…“-Menü jedes entsperrten JPEG-, HEIC- oder PNG-Fotos – sowie des Standbilds eines Live Photos – bearbeiten Sie Aufnahmen direkt in Freezon, ganz ohne Pro-Upgrade. Nach der Bearbeitung speichern Sie das Ergebnis als neue verschlüsselte Kopie, ersetzen ein geeignetes statisches Foto direkt am selben Platz (Albumzuordnung und Notiz bleiben erhalten, ein eventuelles Systemoriginal bleibt unberührt; bei Live Photos bleibt das Original-Live-Photo unverändert und Sie speichern oder teilen das bearbeitete Standbild) oder teilen es direkt über das iOS-Teilen-Menü, ohne eine zusätzliche Kopie zu sichern.",
+            "Wenn Sie in Freezon ein Element löschen, wandert es zunächst für 7 Tage in den eigenen Ordner „Zuletzt gelöscht“ dieses Albums – vollständig getrennt von „Zuletzt gelöscht“ in Apple Fotos. Beim Wiederherstellen landet das Element wieder in seinen ursprünglichen eigenen Alben; das endgültige manuelle Löschen oder Leeren von „Zuletzt gelöscht“ erfordert die Bestätigung Ihres aktuellen Albumpassworts."
+          ],
+          "bullets": [
+            "Notizen bis 500 Zeichen: Fügen Sie jedem Foto oder Video Hinweise hinzu, etwa Dokumentnummern, Termindaten, Belegdetails oder Geschenknotizen.",
+            "Sofortsuche im aktuellen Album: Suchen Sie nach Notizen, Dateinamen, Medientyp-Begriffen (Fotos, Videos, Live Photos, Screenshots) oder Daten (Jahr, Jahr und Monat oder genaues Datum).",
+            "Übersichtliche Ansicht und lokale Kartenprivatsphäre: Blättern Sie nach Jahr, Monat oder Tag, filtern Sie nach Favoriten oder Medientypen und erstellen, benennen oder fixieren Sie eigene Alben. In den Einstellungen lassen sich zudem Online-Kartenabfragen deaktivieren, sodass Fotodetails nur einen lokalen Platzhalter und reine Koordinaten anzeigen.",
+            "Zuschneiden, Drehen und Spiegeln im integrierten Editor: Schneiden Sie Bilder frei oder in voreingestellten Seitenverhältnissen zu, drehen Sie sie oder spiegeln Sie sie horizontal.",
+            "Sensible Bereiche abdecken: Verdecken Sie vertrauliche Stellen direkt im Tresor mit Mosaik, Weichzeichner oder einfarbigen Abdeckflächen.",
+            "Text, Emoji-Sticker und Filter: Ergänzen Sie Text, integrierte Emoji-Sticker und Filter – inklusive Rückgängig- und Wiederholen-Funktion während der Bearbeitung."
+          ]
+        },
+        {
+          "heading": "Optionale verschlüsselte Backups für neue Geräte und ein ruhiges Gefühl",
+          "paragraphs": [
+            "Private Fotos aus Apple Fotos herauszuhalten bedeutet nicht, sie bei Geräteverlust oder einem iPhone-Wechsel zu riskieren. In den Einstellungen konfigurieren Sie verschlüsselte Backups unabhängig für jedes einzelne Album: Aus, Lokales Ordner-Backup oder Automatisches iCloud-Backup.",
+            "Wenn Sie auf einem neuen iPhone oder iPad ein leeres Alltagsalbum oder Privates Album einrichten, stellen Sie Ihre Daten aus einem lokalen .pvb-Ordner-Backup oder aus Ihrem abgeschlossenen iCloud-Backup wieder her. Für die Wiederherstellung aus iCloud ist kein Pro erforderlich – Sie benötigen lediglich dasselbe Apple-iCloud-Konto, Ihren passenden Wiederherstellungscode, genügend freien Gerätespeicher und eine Internetverbindung, und sollten Freezon während des Vorgangs im Vordergrund lassen. Backup und Wiederherstellung sind für die Absicherung Ihrer Mediathek und den Umzug auf ein neues Gerät gedacht, nicht zum Zusammenführen mit einem bestehenden Album oder für Echtzeit-Synchronisierung über mehrere Geräte."
+          ],
+          "bullets": [
+            "Lokales verschlüsseltes Ordner-Backup (kostenlos): Wählen Sie über die iOS-Dateiauswahl einen beliebigen Ordner – direkt auf dem Gerät, auf einem externen Laufwerk oder bei Ihrem bevorzugten Dateianbieter –, um jedes Album als eigenständiges verschlüsseltes .pvb-Backup zu sichern. Unterstützt werden inkrementelle Aktualisierungen, Pausieren und Fortsetzen, der Wechsel des Speicherorts und das Bereinigen älterer Backups. Ob ein gewählter Ordner in die Cloud synchronisiert wird, hängt vom jeweiligen Dateianbieter ab; die Fortsetzung im Hintergrund gilt nur für verifizierte lokale Gerätespeicherorte und endet an der Sperrschutzgrenze des Geräts.",
+            "Ende-zu-Ende-verschlüsseltes iCloud-Backup (optional mit Pro): Mit Freezon Pro aktivieren Sie automatische verschlüsselte iCloud-Backups über Ihr eigenes Apple-iCloud-Konto und Ihren iCloud-Speicher. Ihr Backup wird bereits auf dem Gerät Ende-zu-Ende-verschlüsselt, bevor es in Ihrer privaten CloudKit-Datenbank abgelegt wird, sodass der Entwickler die Inhalte nicht lesen kann.",
+            "Alltagstaugliche automatische Sicherung in iCloud: Standardmäßig sichert das iCloud-Backup nur über WLAN (mit optionalem Schalter für Mobilfunk), aktualisiert sich nach Importen, gespeicherten Bearbeitungen oder dauerhaften Löschungen inkrementell und kann während der vom System gewährten Zeit im Hintergrund weiterlaufen – auch im gesperrten Zustand, sofern die Lesebedingungen des Systems dies zulassen. Ab iOS 26 können zudem Live-Aktivitäten den Sicherungsfortschritt anzeigen."
+          ]
+        },
+        {
+          "heading": "Apple Fotos „Ausgeblendet“ vs. Freezon bei Handykontrollen",
+          "paragraphs": [
+            "Der direkte Vergleich zeigt, wo das integrierte Album „Ausgeblendet“ von Apple Fotos im Alltag an Grenzen stößt und welche Unterschiede Freezon bei konkreten Situationen rund um Handykontrollen bietet."
+          ],
+          "bullets": [
+            "Partner kennt Ihren iPhone-Entsperrcode: Das Album „Ausgeblendet“ in Apple Fotos öffnet sich mit demselben Gerätecode. Freezon schützt Inhalte mit einem unabhängigen Passwort; das Private Album nutzt weder den Gerätecode noch Face ID oder Touch ID.",
+            "Ein Album bei einer Handykontrolle zeigen: Apple Fotos bietet nur ein einziges Album „Ausgeblendet“ für alles. Freezon bietet zwei getrennte Alben über einen Entsperrbildschirm, sodass das Alltagsalbum geöffnet werden kann, während das Private Album hinter seinem eigenen Passwort bleibt.",
+            "App wechseln oder iPhone ablegen: In Apple Fotos bleibt das Album im entsperrten Zustand weiter zugänglich. Freezon verdeckt den Inhalt sofort beim Verlassen des Vordergrunds, sperrt im Hintergrund automatisch und bietet eine Inaktivitätssperre von 30 Sekunden bis 10 Minuten.",
+            "Ein bestimmtes Foto schnell finden: Apple Fotos nutzt die reguläre Systemsuche. Freezon ergänzt Notizen bis 500 Zeichen sowie die Suche nach Notiz, Dateiname, Medientyp oder Datum.",
+            "Vor dem Teilen zuschneiden oder unkenntlich machen: In Apple Fotos erfolgen Bearbeitungen in der Hauptmediathek. Freezon bringt einen integrierten Editor mit Mosaik, Weichzeichner, Abdeckflächen, Zuschnitt, Text und Filtern direkt im verschlüsselten Tresor mit.",
+            "Konten, Werbung und Offline-Nutzung: Apple Fotos ist an die Apple-ID gebunden. Freezon benötigt kein Freezon-Konto, zeigt keine Werbung und ermöglicht das Offline-Ansehen und -Bearbeiten importierter Fotos.",
+            "Unabhängige verschlüsselte Backups: Bei Apple Fotos ist die Sicherung an iCloud-Fotos gekoppelt. Freezon bietet kostenlose lokale .pvb-Ordner-Backups je Album oder optionale Ende-zu-Ende-verschlüsselte iCloud-Backups mit Pro."
+          ]
+        },
+        {
+          "heading": "Kostenlos auf iPhone und iPad starten – ohne Abo",
+          "paragraphs": [
+            "Freezon unterstützt iPhone und iPad ab iOS beziehungsweise iPadOS 18. Sie können kostenlos mit bis zu 100 Elementen im Alltagsalbum und 10 Elementen im Privaten Album starten – inklusive aller wichtigen Datenschutzfunktionen: Verschlüsselung auf dem Gerät, zwei unabhängige Alben, automatische Sperre, Notizen und Suche, integrierter Fotoeditor, lokales .pvb-Ordner-Backup samt Wiederherstellung sowie iCloud-Wiederherstellung.",
+            "Wenn Sie mehr Platz brauchen, ist Freezon Pro ein einmaliger Kauf ohne wiederkehrendes Abo. Damit entfallen die Elementlimits der App – weiterhin gelten der Gerätespeicher, die Fotozugriffsrechte, das Auswahllimit von 1.000 Elementen pro Importdurchgang sowie Ihr persönlicher iCloud-Speicher –, und Sie schalten automatische verschlüsselte iCloud-Backups, weitere Album-Layouts und zusätzliche App-Symbole für den Home-Bildschirm frei.",
+            "Nicht jede Handykontrolle muss zu einem unangenehmen Moment werden, nur weil Sie einen kleinen Teil Ihrer Fotos für sich behalten möchten. Wenn Sie Alltagsbilder und wirklich persönliche Aufnahmen mit einem unabhängigen Passwort voneinander trennen, bleiben sowohl Ihre tägliche Fotomediathek als auch Ihr privater Bereich klar und übersichtlich."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "fr": {
+      "title": "Comment protéger vos photos privées sur iPhone quand votre partenaire vérifie votre téléphone",
+      "deck": "L’album Masquées d’Apple utilise le même code que votre iPhone. Découvrez comment séparer vos photos privées dans un coffre chiffré à deux albums avec Freezon.",
+      "download": "Télécharger Freezon sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Lorsque votre partenaire vous demande de vérifier votre téléphone — déverrouiller l’écran, saisir votre code d’accès ou lui tendre votre iPhone pour parcourir vos conversations et votre pellicule — la tension vient généralement moins d’un désir de secret que de l’absence totale de frontière entre les photos du quotidien et votre espace personnel. Même dans une relation stable, les couples connaissent souvent le code de verrouillage de l’autre ou acceptent de consulter régulièrement le téléphone de chacun, tout en ayant des photos qu’ils préfèrent ne pas laisser dans la galerie principale : documents personnels, captures d’écran sensibles, souvenirs privés ou éléments destinés uniquement à soi.",
+            "La réponse courte à la question la plus fréquente est simple : si votre partenaire connaît le code d’accès de votre écran verrouillé d’iPhone, l’album Masquées intégré à Photos d’Apple ne peut pas protéger vos photos privées avec un mot de passe distinct. Cet album repose exactement sur la même authentification système — Face ID, Touch ID ou le code d’accès de l’appareil — si bien qu’une fois le téléphone déverrouillé ou le code connu, il n’offre aucune barrière indépendante."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi l’album Masquées de Photos d’Apple ne suffit pas lors d’une vérification du téléphone",
+          "paragraphs": [
+            "L’album Masquées intégré d’Apple retire les photos sélectionnées du flux principal de votre pellicule, ce qui reste pratique pour un défilement occasionnel ou lorsque vous prêtez brièvement votre téléphone. En revanche, lors d’une véritable vérification du téléphone, sa limite apparaît immédiatement : il est impossible d’attribuer un mot de passe dédié uniquement aux photos privées.",
+            "Si votre partenaire connaît déjà le code de votre iPhone, il peut ouvrir l’album Masquées avec le même code que celui qui déverrouille l’écran d’accueil. Et si vous déverrouillez vous-même votre téléphone lorsqu’on vous demande de montrer votre galerie, l’album Masquées dépend toujours de la même authentification système. Pour séparer réellement vos photos privées de la pellicule système, vous avez besoin d’un coffre photo privé doté d’un mot de passe indépendant, totalement dissocié du code d’accès de votre iPhone."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Une frontière plus nette : séparer photos du quotidien et photos privées avec Freezon",
+          "paragraphs": [
+            "« Freezon » est un coffre photo privé conçu pour iPhone et iPad (iOS et iPadOS 18 ou version ultérieure) autour d’une frontière claire : déplacer les photos et vidéos que vous souhaitez protéger hors de Photos d’Apple vers un espace chiffré protégé par son propre mot de passe indépendant. Plutôt que d’imposer un choix tout ou rien — ou de vous demander de créer un compte, de regarder des publicités ou d’envoyer des photos non chiffrées sur un serveur tiers — l’app conserve votre bibliothèque chiffrée directement sur votre appareil.",
+            "Ce qui rend Freezon particulièrement adapté aux vérifications du téléphone en couple, c’est son architecture à deux albums. Au sein d’une seule app, vous gérez deux albums entièrement distincts : un Album quotidien et un Album privé. En pratique, cela élimine la gêne d’un coffre tout ou rien : vous pouvez ranger vos documents personnels ordinaires — reçus, scans de pièces d’identité, notes médicales, tableaux blancs professionnels ou idées de cadeaux — dans votre Album quotidien, et même l’ouvrir si on vous le demande, tandis que vos photos les plus personnelles restent isolées dans votre Album privé derrière un second mot de passe connu de vous seul.",
+            "Chaque photo et vidéo importée est chiffrée directement sur votre iPhone ou iPad — avec AES-256-GCM pour les fichiers multimédias et SQLCipher pour l’index chiffré. Les identifiants de déverrouillage sont protégés dans le Trousseau local de votre appareil et ne sont jamais synchronisés via le Trousseau iCloud."
+          ],
+          "bullets": [
+            "Album quotidien montrable, Album privé derrière son propre mot de passe : les deux albums partagent le même écran de déverrouillage, et Freezon n’ouvre que l’album correspondant au mot de passe saisi. Une fois dans un album, seuls les photos et vidéos appartenant à cet album apparaissent.",
+            "Stockage et identifiants totalement isolés : chaque album dispose de son propre mot de passe, de son propre code de récupération, de ses propres clés de chiffrement, ainsi que de son répertoire multimédia et de son index chiffré distincts.",
+            "Accès pratique au quotidien, accès strictement protégé en privé : votre Album quotidien peut utiliser en option Face ID ou Touch ID (liés aux données biométriques actuellement enregistrées sur votre appareil), tandis que votre Album privé repose strictement sur son propre mot de passe indépendant — jamais sur le code d’accès de l’iPhone ni sur Face ID ou Touch ID.",
+            "Aucun compte Freezon requis : pas d’inscription, pas de connexion par e-mail et aucun serveur du développeur conservant des copies de vos photos.",
+            "Consultation et gestion hors ligne : comme votre bibliothèque chiffrée réside localement, vous pouvez parcourir, organiser, rechercher et retoucher vos photos importées entièrement hors ligne — en avion, dans les transports ou avec le Wi-Fi désactivé.",
+            "Sans publicité : l’ouverture de l’app ou la consultation de votre bibliothèque n’est jamais interrompue par des fenêtres publicitaires ou des bannières."
+          ]
+        },
+        {
+          "heading": "Comment utiliser Freezon lorsque votre conjoint ou partenaire vérifie votre téléphone",
+          "paragraphs": [
+            "Un outil de confidentialité n’est vraiment efficace que s’il s’intègre à vos habitudes sans créer de friction inutile. Lorsque votre partenaire consulte régulièrement votre téléphone ou connaît votre code d’accès, vous pouvez adopter une méthode simple en trois volets : organiser votre photothèque sur trois niveaux, resserrer le verrouillage automatique pour les interruptions en cours de vérification et retoucher vos images directement dans le coffre avant de les partager."
+          ],
+          "bullets": [
+            "Photos d’Apple (pellicule système) : conservez ici vos souvenirs partagés du quotidien — voyages, repas, moments en famille et clichés de tous les jours — afin que votre galerie système reste toujours claire et ouverte à la consultation.",
+            "Album quotidien de Freezon : stockez-y les éléments personnels courants que vous préférez ne pas mélanger au flux principal, comme des reçus de dépenses, documents de santé, confirmations de voyage ou idées de cadeaux surprises. Si votre partenaire voit l’app et souhaite y jeter un œil, déverrouiller votre Album quotidien affiche un dossier personnel ordinaire et bien rangé sans rien exposer de plus sensible.",
+            "Album privé de Freezon : réservez cet espace strictement aux photos que vous souhaitez garder entièrement confidentielles, protégées par un second mot de passe indépendant sans raccourci biométrique.",
+            "Verrouillage instantané et courts délais d’inactivité : lorsque votre partenaire demande à voir une conversation ou que vous posez votre téléphone entre deux apps, laisser un album ouvert annule l’intérêt d’un mot de passe séparé. Touchez pour verrouiller immédiatement lorsque vous avez terminé, ou réglez le verrouillage automatique sur 30 secondes ou 1 minute pour une protection plus stricte (options disponibles : 30 secondes, 1 minute, 2 minutes par défaut, 5 minutes, 10 minutes ou Jamais pour désactiver le délai d’inactivité).",
+            "Masquage à la sortie et verrouillage en arrière-plan : dès que Freezon quitte le premier plan actif — par exemple lorsque vous passez sur Messages ou ouvrez le sélecteur d’apps — l’écran de l’album est masqué immédiatement, et dès le passage en arrière-plan, l’app se verrouille automatiquement afin d’exiger un nouveau déverrouillage au retour.",
+            "Protection contre la capture d’écran : si Freezon détecte un enregistrement d’écran, une recopie d’écran ou une notification de capture d’écran, l’app déclenche automatiquement un verrouillage (comme iOS envoie la notification après la prise d’une capture d’écran, la session se verrouille immédiatement après plutôt que de bloquer la capture système).",
+            "Retoucher et flouter dans le coffre avant de partager : si vous devez envoyer une capture d’écran ou un document personnel depuis votre coffre — en floutant d’abord une adresse, en masquant un numéro de compte ou en recadrant l’arrière-plan — réexporter l’original non modifié dans Photos d’Apple y laisse une copie exactement là où une vérification du téléphone la verrait. Retoucher directement dans Freezon évite de créer des copies inutiles dans votre pellicule système."
+          ]
+        },
+        {
+          "heading": "Configuration étape par étape : séparer vos photos privées de Photos d’Apple",
+          "paragraphs": [
+            "La mise en place de votre organisation à deux albums ne prend que quelques minutes. Suivez ces étapes pour configurer vos accès, importer vos fichiers et nettoyer proprement votre pellicule système."
+          ],
+          "bullets": [
+            "Étape 1 — Créer votre Album quotidien et ajouter votre Album privé : ouvrez Freezon et créez votre Album quotidien avec un mot de passe différent du code d’accès de votre iPhone, puis choisissez d’activer ou non Face ID ou Touch ID pour un accès rapide. Créez votre Album privé dès la configuration initiale — ou ajoutez-le plus tard à tout moment dans Réglages — avec un second mot de passe totalement séparé.",
+            "Sauvegarder vos deux codes de récupération : conservez en lieu sûr hors de l’app le code de récupération généré pour chaque album, en le notant puis en le saisissant à nouveau pour confirmer, ou en le copiant via un presse-papiers local à durée limitée avant de confirmer l’avoir enregistré. Comme Freezon n’utilise aucun compte, ce code est indispensable : si vous oubliez le mot de passe d’un album, le code correspondant permet de le réinitialiser en gardant toutes vos photos intactes, et il est requis pour restaurer une sauvegarde chiffrée sur un nouvel appareil. Vous pouvez aussi changer le mot de passe de l’album actif ou renouveler son code de récupération à tout moment dans Réglages après vérification du mot de passe actuel (une fois renouvelé, l’ancien code ne réinitialise plus le mot de passe actuel, mais les sauvegardes plus anciennes exigent toujours le code avec lequel elles ont été créées tant qu’elles ne sont pas remplacées ou supprimées).",
+            "Étape 2 — Importer vos photos et vidéos depuis Photos d’Apple : déverrouillez l’album de destination et importez des photos et vidéos individuelles (jusqu’à 1 000 éléments par lot) ou un album système entier à inspecter et importer. Si vous préférez ne pas accorder l’accès à toute votre photothèque, Freezon fonctionne sans accroc avec l’Accès limité de Photos sur iOS : autorisez uniquement les éléments voulus, faites glisser pour la sélection multiple et modifiez votre sélection autorisée à tout moment. L’importation préserve vos formats — photos, vidéos, Live Photos (avec lecture par appui prolongé et zoom), GIF, RAW/ProRAW, rafales et versions modifiées disponibles — avec une vérification préalable et une progression en temps réel annulable à tout moment.",
+            "Étape 3 — Nettoyer les originaux du système : l’importation enregistre des copies chiffrées dans Freezon sans rien effacer silencieusement de Photos d’Apple. Pour chaque lot, choisissez « Demander à supprimer les originaux après l’importation » (option par défaut : Freezon vérifie d’abord les copies chiffrées importées avec succès, puis invite iOS à afficher la confirmation standard de suppression) ou « Conserver les originaux pour l’instant » afin de lancer le nettoyage plus tard depuis le résumé d’importation ou Réglages, grâce à une liste En attente permettant de réessayer ou d’annuler les demandes de nettoyage à tout moment.",
+            "Vider l’album Supprimés récemment d’Apple : ne sautez pas cette étape iOS. Une fois que iOS supprime les originaux de Photos d’Apple, ils sont d’abord déplacés dans l’album Supprimés récemment d’Apple (et suivent les règles de Photos iCloud si la fonction est activée). Avant votre prochaine vérification du téléphone, ouvrez Photos d’Apple et videz également Supprimés récemment afin qu’aucune copie ne reste dans la galerie système.",
+            "Étape 4 — Organiser et déplacer des éléments entre les albums en toute sécurité : si vous décidez plus tard qu’une photo de votre Album quotidien a plutôt sa place dans votre Album privé — ou inversement — rendez-vous dans Réglages de l’Album privé pour déplacer les éléments sélectionnés dans un sens ou dans l’autre (avec leur historique). Avant tout déplacement, Freezon vérifie les limites de l’album cible ainsi que les doublons et exige de saisir successivement les mots de passe des deux albums ; Face ID ou Touch ID ne peut pas remplacer cette double vérification."
+          ]
+        },
+        {
+          "heading": "Des fonctionnalités quotidiennes pour un coffre rapide et pratique",
+          "paragraphs": [
+            "Un album privé ne doit pas devenir lourd à utiliser lorsque vous avez réellement besoin de retrouver, retoucher ou gérer une photo. Freezon rassemble des outils de recherche, d’édition et de suppression sécurisée pensés pour un usage quotidien."
+          ],
+          "bullets": [
+            "Notes jusqu’à 500 caractères : joignez une note à n’importe quelle photo ou vidéo — comme une référence de document, une date de rendez-vous, un détail de reçu ou une note de cadeau.",
+            "Recherche instantanée dans votre album actif : recherchez par notes, noms de fichiers, mots-clés de type de média (photos, vidéos, Live Photos, captures d’écran) ou dates (année, année et mois, ou jour exact).",
+            "Navigation structurée et confidentialité des cartes locales : parcourez par année, mois ou jour, filtrez par Favoris ou par type de média, et créez, renommez ou épinglez des albums personnalisés. Vous pouvez également désactiver la recherche de cartes en ligne dans Réglages afin que les détails d’une photo n’affichent qu’un espace réservé local et des coordonnées brutes.",
+            "Recadrage et orientation intégrés gratuitement : depuis le menu « … » de toute photo JPEG, HEIC ou PNG déverrouillée — ou de l’image fixe d’une Live Photo — recadrez librement ou selon des formats prédéfinis, faites pivoter et retournez horizontalement directement dans Freezon, sans mise à niveau Pro requise.",
+            "Masquage, annotations et filtres dans le coffre : masquez les zones sensibles avec une mosaïque, un flou ou des blocs de couleur unie, ajoutez du texte, des autocollants emoji intégrés et des filtres, avec annulation et rétablissement pendant toute la session.",
+            "Enregistrement flexible ou partage direct : une fois la retouche terminée, enregistrez le résultat en tant que nouvelle copie chiffrée, remplacez sur place une photo statique éligible (en conservant son emplacement dans les albums et sa note tout en laissant intact tout original système ; pour les Live Photos, Freezon garde la Live Photo d’origine intacte et vous permet d’enregistrer ou de partager l’image fixe retouchée), ou partagez directement via la feuille de partage iOS sans enregistrer de copie supplémentaire.",
+            "Dossier Supprimés récemment distinct sur 7 jours : la suppression d’un élément dans Freezon l’envoie dans le dossier Supprimés récemment propre à cet album pendant 7 jours, totalement indépendant de celui de Photos d’Apple. La restauration replace l’élément dans ses albums personnalisés d’origine, tandis que la suppression définitive manuelle ou le vidage de Supprimés récemment exige de confirmer le mot de passe de l’album actif."
+          ]
+        },
+        {
+          "heading": "Sauvegardes chiffrées en option pour changer d’appareil l’esprit tranquille",
+          "paragraphs": [
+            "Conserver vos photos privées hors de Photos d’Apple ne signifie pas prendre le risque de les perdre si vous égarez votre téléphone ou changez d’iPhone. Dans Réglages, vous pouvez configurer des sauvegardes chiffrées indépendamment pour chaque album : Désactivée, Sauvegarde dans un dossier local ou Sauvegarde automatique iCloud."
+          ],
+          "bullets": [
+            "Sauvegarde chiffrée dans un dossier local (gratuite) : choisissez n’importe quel dossier via le sélecteur Fichiers d’iOS — sur votre appareil, sur un disque externe ou dans un dossier géré par votre fournisseur de fichiers préféré — pour enregistrer chaque album sous la forme d’une sauvegarde chiffrée indépendante au format .pvb. Elle prend en charge les mises à jour incrémentielles, la mise en pause et la reprise, le changement d’emplacement de sauvegarde et le nettoyage des anciennes sauvegardes (la synchronisation éventuelle d’un dossier choisi vers le cloud dépend de votre fournisseur de fichiers ; la poursuite en arrière-plan ne s’applique qu’aux emplacements locaux vérifiés sur l’appareil et s’arrête à la limite de protection du verrouillage de l’appareil).",
+            "Sauvegarde iCloud chiffrée de bout en bout (en option avec Freezon Pro) : avec Freezon Pro, activez la sauvegarde automatique iCloud chiffrée en utilisant votre propre compte et espace de stockage iCloud d’Apple. Votre sauvegarde est chiffrée de bout en bout sur votre appareil avant d’être stockée dans votre base de données CloudKit privée, de sorte que le développeur ne peut pas en lire le contenu.",
+            "Conçue pour le quotidien (sauvegarde iCloud) : configurée par défaut sur Wi-Fi uniquement (avec une option pour les données cellulaires), elle se met à jour de façon incrémentielle après les importations, les retouches enregistrées ou les suppressions définitives, et peut se poursuivre en arrière-plan pendant le temps accordé par le système (y compris appareil verrouillé lorsque les conditions de lecture système le permettent ; sous iOS 26 et versions ultérieures, les Activités en direct peuvent afficher la progression de la sauvegarde).",
+            "Restauration sur un nouvel iPhone ou iPad : lors de la configuration d’un Album quotidien ou d’un Album privé vide sur un nouvel appareil, vous pouvez restaurer à partir d’une sauvegarde locale dans un dossier .pvb ou de votre sauvegarde iCloud terminée. La restauration depuis iCloud ne nécessite pas Pro : il vous suffit du même compte iCloud d’Apple, du code de récupération correspondant, d’un espace de stockage suffisant sur l’appareil et d’une connexion réseau (gardez Freezon au premier plan pendant la restauration). La sauvegarde et la restauration sont conçues pour protéger votre bibliothèque et migrer vers un nouvel appareil, plutôt que pour fusionner dans un album existant ou assurer une synchronisation multi-appareils en temps réel."
+          ]
+        },
+        {
+          "heading": "Album Masquées de Photos d’Apple ou Freezon lors d’une vérification du téléphone",
+          "paragraphs": [
+            "Voici comment l’album Masquées intégré à Photos d’Apple et Freezon se comparent face aux besoins concrets d’une vérification du téléphone."
+          ],
+          "bullets": [
+            "Votre partenaire connaît le code de votre iPhone : l’album Masquées de Photos d’Apple se déverrouille avec le même code d’accès système, tandis que Freezon est protégé par un mot de passe indépendant et son Album privé n’utilise jamais le code de l’appareil ni Face ID ou Touch ID.",
+            "Montrer un album pendant une vérification du téléphone : Photos d’Apple ne propose qu’un seul album Masquées pour tout, alors que Freezon offre deux albums distincts depuis un même écran de déverrouillage afin que l’Album quotidien puisse être ouvert pendant que l’Album privé reste derrière son propre mot de passe.",
+            "Changer d’app ou poser le téléphone : l’album Masquées reste accessible tant que le téléphone est déverrouillé, tandis que Freezon masque immédiatement l’écran dès la sortie du premier plan, se verrouille en arrière-plan et propose un verrouillage automatique entre 30 secondes et 10 minutes d’inactivité.",
+            "Retrouver rapidement une photo précise : Photos d’Apple s’appuie sur la recherche système standard, alors que Freezon permet d’ajouter des notes jusqu’à 500 caractères et de rechercher par note, nom de fichier, type de média ou date.",
+            "Flouter ou recadrer avant de partager : dans Photos d’Apple, la retouche s’effectue dans la photothèque principale, tandis que Freezon intègre un éditeur (mosaïque, flou, blocs unis, recadrage, texte et filtres) directement dans le coffre chiffré.",
+            "Comptes, publicités et accès hors ligne : Photos d’Apple est lié à votre identifiant Apple, tandis que Freezon fonctionne sans compte Freezon, sans publicité et permet de consulter et retoucher hors ligne les photos importées.",
+            "Sauvegardes chiffrées indépendantes : Photos d’Apple est lié à Photos iCloud, alors que Freezon propose pour chaque album une sauvegarde locale dans un dossier .pvb (gratuite) ou une sauvegarde iCloud chiffrée de bout en bout (avec Pro)."
+          ]
+        },
+        {
+          "heading": "Commencez gratuitement sur iPhone et iPad — sans abonnement",
+          "paragraphs": [
+            "Freezon est compatible avec l’iPhone et l’iPad sous iOS ou iPadOS 18 et versions ultérieures. Vous pouvez commencer gratuitement avec jusqu’à 100 éléments dans l’Album quotidien et 10 éléments dans l’Album privé, en bénéficiant de toutes les fonctionnalités essentielles de confidentialité : chiffrement sur l’appareil, deux albums indépendants, verrouillage automatique, notes et recherche, éditeur photo intégré, sauvegarde et restauration locales dans un dossier .pvb, ainsi que la restauration iCloud.",
+            "Si vous avez besoin de davantage d’espace, Freezon Pro est un achat unique à vie, sans abonnement récurrent. Il lève les limites d’éléments de l’app (l’espace de stockage de l’appareil, les autorisations d’accès aux photos, le plafond de 1 000 éléments par lot et les limites de votre stockage iCloud personnel continuent de s’appliquer) et débloque la sauvegarde iCloud chiffrée automatique, des dispositions d’album supplémentaires et des icônes d’app additionnelles pour l’écran d’accueil.",
+            "Vous n’avez pas à transformer chaque vérification du téléphone en moment gênant simplement pour garder une petite part de votre photothèque privée. Séparer vos photos du quotidien de vos clichés vraiment personnels grâce à un mot de passe indépendant permet de garder à la fois votre pellicule quotidienne et votre espace privé clairs et faciles à gérer."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "it": {
+      "title": "Come proteggere le foto private su iPhone quando il partner controlla il telefono",
+      "deck": "Se il tuo partner conosce il codice di sblocco dell'iPhone, l'album Nascosti di Foto di Apple non basta: scopri come separare le foto quotidiane da quelle private con una password indipendente.",
+      "download": "Scarica Freezon su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Quando il partner chiede di controllare il telefono — chiedendoti di sbloccare lo schermo, inserire il codice di sblocco o passargli l'iPhone per guardare chat e rullino fotografico — la tensione di solito riguarda meno la segretezza e più l'assenza di confini tra le foto di tutti i giorni e lo spazio personale. Anche nelle relazioni stabili le coppie spesso conoscono il codice di sblocco l'una dell'altra o accettano controlli periodici del telefono, pur avendo foto che preferiscono non lasciare nella galleria principale: documenti personali, screenshot sensibili, ricordi privati o contenuti destinati solo a sé.",
+            "La risposta breve alla domanda più frequente è chiara: se il tuo partner conosce il codice di sblocco dell'iPhone, l'album Nascosti integrato in Foto di Apple non può proteggere le tue foto private con una password separata. L'album Nascosti di Apple si basa esattamente sulla stessa autenticazione del dispositivo — Face ID, Touch ID o codice del dispositivo — quindi, una volta sbloccato il telefono o conosciuto il codice, non offre alcuna barriera autonoma."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché l'album Nascosti di Foto di Apple non basta per i controlli del telefono",
+          "paragraphs": [
+            "L'album Nascosti integrato di Apple sposta le foto selezionate fuori dal flusso principale del rullino, il che è utile quando si scorre velocemente o si presta il telefono per un momento. Durante un vero controllo del telefono, però, il suo limite emerge subito: non esiste alcun modo per assegnare una password dedicata solo alle foto private.",
+            "Se il tuo partner conosce già il codice dell'iPhone, può aprire l'album Nascosti con lo stesso codice che sblocca la schermata Home. E se sblocchi tu stesso il telefono quando ti viene chiesto di mostrare la galleria, l'album Nascosti resta comunque dietro la stessa autenticazione di sistema. Per separare davvero le foto private dal rullino di sistema serve una cassaforte fotografica privata con una password indipendente del tutto slegata dal codice dell'iPhone."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Un confine più chiaro: separa le foto quotidiane da quelle private con Freezon",
+          "paragraphs": [
+            "«Freezon» è una cassaforte privata per foto realizzata per iPhone e iPad (iOS e iPadOS 18 o versioni successive) progettata attorno a un confine netto: spostare le foto e i video che vuoi proteggere fuori da Foto di Apple, in uno spazio crittografato protetto da una password indipendente. Invece di imporre una scelta tutto o niente — o chiederti di creare un account, guardare annunci o caricare foto non crittografate su un server di terze parti — mantiene la tua libreria crittografata direttamente sul dispositivo.",
+            "Ciò che rende Freezon particolarmente pratico nei controlli del telefono di coppia è l'architettura a due album: dentro una sola app puoi mantenere due album completamente separati, un Album quotidiano e un Album privato. In pratica si risolve l'imbarazzo di una cassaforte tutto o niente: puoi conservare normali documenti personali — come ricevute, scansioni di documenti di identità, appunti medici, lavagne di lavoro o idee per regali — nell'Album quotidiano e persino aprirlo se ti viene chiesto, mentre le foto più personali restano isolate nell'Album privato dietro una seconda password nota solo a te.",
+            "Ogni foto e video importato viene crittografato direttamente sul tuo iPhone o iPad usando AES-256-GCM per i file multimediali e SQLCipher per l'indice crittografato. Le credenziali di sblocco sono protette nel Portachiavi locale del dispositivo e non vengono mai sincronizzate tramite Portachiavi iCloud."
+          ],
+          "bullets": [
+            "Album quotidiano mostrabile, Album privato protetto dalla propria password: entrambi gli album condividono la stessa schermata di sblocco e Freezon apre solo l'album corrispondente alla password inserita; una volta all'interno compaiono esclusivamente le foto e i video di quell'album.",
+            "Archiviazione e credenziali del tutto isolate: ciascun album ha la propria password, il proprio codice di recupero, chiavi di crittografia distinte e una directory multimediale e un indice crittografato separati.",
+            "Accesso quotidiano comodo, accesso privato rigoroso: l'Album quotidiano può usare facoltativamente Face ID o Touch ID (vincolati ai dati biometrici attualmente registrati sul dispositivo), mentre l'Album privato si affida esclusivamente alla propria password indipendente, mai al codice di sblocco dell'iPhone né a Face ID o Touch ID.",
+            "Nessun account Freezon richiesto: nessuna registrazione, nessun accesso tramite email e nessun server dello sviluppatore che conservi copie delle tue foto.",
+            "Consultazione e gestione offline: poiché la libreria crittografata risiede in locale, puoi sfogliare, organizzare, cercare e modificare le foto importate completamente offline, in aereo, durante gli spostamenti o con il Wi-Fi spento.",
+            "Nessuna pubblicità: l'apertura dell'app e la consultazione della libreria non vengono mai interrotte da banner o finestre pop-up pubblicitarie."
+          ]
+        },
+        {
+          "heading": "Come usare Freezon nei controlli del telefono di coppia",
+          "paragraphs": [
+            "Uno strumento per la privacy funziona bene solo se si adatta alle abitudini reali senza creare attriti inutili. Quando il partner controlla regolarmente il telefono o conosce il codice di sblocco, il metodo più pratico consiste nell'organizzare la libreria fotografica su tre livelli chiari e nel rafforzare il blocco automatico per gestire le interruzioni improvvise mentre passi da un'app all'altra o appoggi il telefono.",
+            "Inoltre, se devi inviare uno screenshot o un documento personale dalla tua cassaforte — e vuoi prima sfocare un indirizzo, coprire un numero di conto o ritagliare lo sfondo — esportare l'originale non modificato in Foto di Apple lascerebbe una copia proprio dove un controllo del telefono la troverebbe. Modificare direttamente dentro Freezon evita di creare copie superflue nel rullino di sistema."
+          ],
+          "bullets": [
+            "Foto di Apple (rullino di sistema): conserva qui i ricordi quotidiani condivisi, come viaggi, pasti, momenti in famiglia e scatti di tutti i giorni, così la galleria di sistema resta sempre pulita e aperta alla consultazione.",
+            "Album quotidiano di Freezon: archivia gli elementi personali di routine che preferisci non mescolare nel flusso principale, come ricevute di spesa, documenti sanitari, conferme di viaggio o idee per regali a sorpresa; se il partner vede l'app e vuole dare un'occhiata, sbloccando l'Album quotidiano vedrà una cartella personale ordinata senza esporre nulla di più sensibile.",
+            "Album privato di Freezon: riserva questo spazio esclusivamente alle foto che vuoi mantenere del tutto private, protette da una seconda password indipendente senza scorciatoie biometriche.",
+            "Blocco immediato e timer brevi di inattività: tocca per bloccare subito quando hai finito oppure imposta il blocco automatico per inattività su 30 secondi o 1 minuto per una protezione più stretta (opzioni disponibili: 30 secondi, 1 minuto, 2 minuti come impostazione predefinita, 5 minuti, 10 minuti oppure Mai per disattivare il timer).",
+            "Copertura all'uscita e blocco in background: nel momento in cui Freezon lascia il primo piano attivo — ad esempio quando passi a Messaggi o apri il selettore app — copre immediatamente la schermata dell'album e, una volta passato in background, si blocca automaticamente richiedendo un nuovo sblocco al rientro.",
+            "Protezione dalla cattura dello schermo: se Freezon rileva una registrazione dello schermo, il mirroring dello schermo o una notifica di screenshot, attiva automaticamente il blocco (poiché iOS invia la notifica di screenshot dopo lo scatto, questa funzione blocca la sessione subito dopo anziché impedire gli screenshot di sistema)."
+          ]
+        },
+        {
+          "heading": "Configurazione passo dopo passo: separare le foto private da Foto di Apple",
+          "paragraphs": [
+            "Configurare il flusso a due album richiede solo pochi minuti.",
+            "Passo 1: crea l'Album quotidiano, aggiungi l'Album privato e salva entrambi i codici di recupero. Apri Freezon e crea il tuo Album quotidiano usando una password diversa dal codice di sblocco dell'iPhone, decidendo se abilitare Face ID o Touch ID per un accesso rapido. Crea poi l'Album privato durante la configurazione iniziale — oppure aggiungilo in seguito in qualsiasi momento da Impostazioni — con una seconda password completamente separata. Salva il Codice di recupero generato per ciascun album in un luogo sicuro fuori dall'app: puoi scriverlo e reinserirlo per conferma oppure copiarlo tramite appunti locali a durata limitata e confermare di averlo salvato.",
+            "Poiché Freezon non utilizza account, il Codice di recupero è essenziale: se dimentichi la password di un album, il codice corrispondente ti consente di reimpostarla mantenendo intatte tutte le foto ed è indispensabile per ripristinare un backup crittografato su un nuovo dispositivo. Puoi anche modificare la password dell'album corrente o rigenerare il relativo Codice di recupero in qualsiasi momento da Impostazioni dopo aver verificato la password attuale; una volta rigenerato, il codice precedente non permette più di reimpostare la password corrente, anche se i backup precedenti continuano a richiedere il codice con cui sono stati creati finché non vengono sostituiti o ripuliti.",
+            "Passo 2: importa foto e video da Foto di Apple. Sblocca l'album in cui desideri trasferire le foto e tocca per importare da Foto di Apple: puoi scegliere singole foto e video (fino a 1.000 elementi per blocco) oppure selezionare un intero album di sistema da esaminare e importare. Se preferisci non concedere l'accesso all'intera libreria, Freezon funziona senza problemi con l'Accesso limitato alle foto di iOS: autorizza solo gli elementi specifici desiderati, scorri per la selezione multipla e aggiorna la selezione autorizzata in qualsiasi momento. L'importazione preserva foto, video, Live Photo (con riproduzione a pressione prolungata e zoom), GIF, RAW e ProRAW, sequenze e versioni modificate disponibili, mostrando un controllo pre-importazione e l'avanzamento in tempo reale annullabile in qualsiasi momento.",
+            "Passo 3: ripulisci gli originali di sistema e svuota Eliminati di recente di Apple. L'importazione salva copie crittografate dentro Freezon senza eliminare silenziosamente nulla da Foto di Apple. Per ogni blocco puoi scegliere tra chiedere di eliminare gli originali dopo l'importazione (impostazione predefinita, in cui Freezon verifica prima le copie crittografate importate correttamente e poi avvia la richiesta standard di conferma di eliminazione di iOS) oppure mantenere gli originali per il momento ed eseguire la pulizia più tardi dal riepilogo di importazione o da Impostazioni, grazie a un elenco In sospeso che permette di riprovare o annullare le richieste di pulizia in qualsiasi momento.",
+            "Non saltare questo passaggio di iOS: dopo che iOS elimina gli originali da Foto di Apple, questi vengono spostati prima nell'album Eliminati di recente di Apple (e seguono le regole di Foto di iCloud se attivo). Prima del prossimo controllo del telefono, apri Foto di Apple e svuota anche Eliminati di recente in modo che non rimangano copie nella galleria di sistema.",
+            "Passo 4: organizza e sposta elementi tra gli album in sicurezza. Se in seguito decidi che una foto nell'Album quotidiano deve stare nell'Album privato — o viceversa — vai in Impostazioni dell'Album privato per spostare gli elementi selezionati in entrambe le direzioni insieme alla loro cronologia. Prima di spostare qualsiasi elemento, Freezon controlla i limiti dell'album di destinazione ed eventuali duplicati e richiede l'inserimento di entrambe le password degli album in sequenza: Face ID e Touch ID non possono sostituire la verifica a doppia password."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Funzioni quotidiane per una cassaforte veloce e pratica",
+          "paragraphs": [
+            "Un album privato non dovrebbe risultare macchinoso quando hai davvero bisogno di trovare, modificare o gestire una foto.",
+            "L'editor fotografico integrato è incluso gratuitamente senza richiedere il passaggio a Pro: dal menu con i tre puntini (...) di qualsiasi foto JPEG, HEIC o PNG sbloccata, oppure dal fotogramma statico di una Live Photo, puoi modificare direttamente dentro Freezon. Al termine puoi salvare il risultato come nuova copia crittografata, sostituire sul posto una foto statica idonea (preservandone la posizione negli album e la nota senza toccare eventuali originali di sistema; per le Live Photo, Freezon mantiene intatta la Live Photo originale e permette di salvare o condividere il fotogramma statico modificato) oppure condividere direttamente tramite il foglio di condivisione di iOS senza salvare una copia aggiuntiva.",
+            "Eliminare un elemento dentro Freezon lo sposta nella cartella Eliminati di recente propria di quell'album per 7 giorni, del tutto separata da Eliminati di recente di Foto di Apple. Il ripristino lo riporta nei suoi album personalizzati originali, mentre l'eliminazione definitiva manuale o lo svuotamento di Eliminati di recente richiede la conferma della password dell'album corrente."
+          ],
+          "bullets": [
+            "Note fino a 500 caratteri: allega note a qualsiasi foto o video, come il riferimento di un documento, la data di un appuntamento, il dettaglio di una ricevuta o un appunto per un regalo.",
+            "Ricerca istantanea nell'album corrente: cerca per note, nomi dei file, parole chiave del tipo di media (foto, video, Live Photo, screenshot) oppure date (anno, anno e mese, o giorno esatto).",
+            "Navigazione strutturata e privacy della mappa locale: sfoglia per Anno, Mese o Giorno, filtra per Preferiti o tipi di media e crea, rinomina o fissa album personalizzati; puoi anche disattivare le ricerche mappa online in Impostazioni così i dettagli della foto mostrano solo un segnaposto locale e le coordinate grezze.",
+            "Ritaglio, rotazione e capovolgimento nell'editor integrato: ritaglia a mano libera o con proporzioni predefinite, ruota e capovolgi orizzontalmente.",
+            "Oscuramento delle aree sensibili: copri informazioni riservate con mosaico, sfocatura o blocchi di colore pieno.",
+            "Testo, adesivi e filtri con cronologia della sessione: aggiungi testo, adesivi emoji integrati e filtri, con annullamento e ripetizione disponibili durante la sessione."
+          ]
+        },
+        {
+          "heading": "Backup crittografati facoltativi per nuovi dispositivi e massima tranquillità",
+          "paragraphs": [
+            "Tenere le foto private fuori da Foto di Apple non significa rischiare di perderle se smarrisci il telefono o cambi iPhone. In Impostazioni puoi configurare i backup crittografati in modo indipendente per ciascun album: Disattivato, Backup locale in cartella oppure Backup automatico su iCloud.",
+            "Il backup locale crittografato in cartella è gratuito: scegli qualsiasi cartella tramite il selettore File di iOS — sul dispositivo, su un'unità esterna o in una cartella gestita dal tuo provider di file preferito — per salvare ciascun album come backup crittografato .pvb indipendente. Supporta aggiornamenti incrementali, pausa e ripresa, cambio della posizione di backup e pulizia dei backup precedenti; l'eventuale sincronizzazione nel cloud della cartella scelta dipende dal provider di file, mentre la prosecuzione in background vale solo per posizioni locali verificate sul dispositivo e si ferma al confine di protezione del blocco del dispositivo.",
+            "Con Freezon Pro puoi abilitare il backup automatico crittografato su iCloud utilizzando il tuo account Apple iCloud e il tuo spazio di archiviazione. Il backup viene crittografato end-to-end sul dispositivo prima di essere archiviato nel tuo database privato CloudKit, così lo sviluppatore non può leggerne il contenuto. È impostato in modo predefinito solo su Wi-Fi (con un'opzione per la rete cellulare), si aggiorna in modo incrementale dopo importazioni, modifiche salvate o eliminazioni definitive e può proseguire in background durante il tempo concesso dal sistema, anche a schermo bloccato quando le condizioni di lettura del sistema lo consentono; su iOS 26 e versioni successive, le Attività in tempo reale possono mostrare l'avanzamento del backup.",
+            "Quando configuri un Album quotidiano o un Album privato vuoto su un nuovo iPhone o iPad, puoi ripristinare da un backup locale in cartella .pvb o dal tuo backup iCloud completato. Il ripristino da iCloud non richiede Pro: servono solo lo stesso account Apple iCloud, il Codice di recupero corrispondente, spazio di archiviazione sufficiente sul dispositivo e una connessione di rete, mantenendo Freezon in primo piano durante il ripristino. Backup e ripristino sono pensati per salvaguardare la libreria e migrarla su un nuovo dispositivo, non per unire dati in un album esistente né per la sincronizzazione in tempo reale tra più dispositivi."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Album Nascosti di Foto di Apple e Freezon a confronto nei controlli del telefono",
+          "paragraphs": [
+            "Ecco il confronto diretto tra l'album Nascosti di Foto di Apple e Freezon rispetto alle esigenze reali che si presentano durante un controllo del telefono."
+          ],
+          "bullets": [
+            "Il partner conosce il codice di sblocco dell'iPhone: l'album Nascosti di Foto di Apple si sblocca con lo stesso codice del dispositivo, mentre Freezon utilizza una password indipendente e l'Album privato non usa mai il codice del dispositivo né Face ID o Touch ID.",
+            "Mostrare un album durante un controllo del telefono: Foto di Apple offre un unico album Nascosti per tutto, mentre Freezon gestisce due album separati dalla stessa schermata di sblocco, così l'Album quotidiano può essere aperto mentre l'Album privato resta dietro la propria password.",
+            "Cambiare app o appoggiare il telefono: l'album Nascosti resta accessibile finché il telefono è sbloccato, mentre Freezon copre subito lo schermo quando lascia il primo piano, si blocca in background e dispone di blocco automatico per inattività da 30 secondi a 10 minuti.",
+            "Trovare rapidamente una foto specifica: Foto di Apple usa la ricerca standard di sistema, mentre Freezon consente note fino a 500 caratteri e ricerca per nota, nome del file, tipo di media o data.",
+            "Sfocare o ritagliare prima di condividere: in Foto di Apple le modifiche avvengono nella libreria principale, mentre Freezon offre un editor integrato (mosaico, sfocatura, blocchi pieni, ritaglio, testo e filtri) dentro la cassaforte crittografata.",
+            "Account, pubblicità e accesso offline: Foto di Apple è legato all'ID Apple, mentre Freezon non richiede alcun account Freezon, non contiene pubblicità e consente di visualizzare e modificare offline le foto importate.",
+            "Backup crittografati indipendenti: l'album Nascosti è legato a Foto di iCloud, mentre Freezon offre backup locale in cartella .pvb per singolo album (gratuito) o backup su iCloud crittografato end-to-end (Pro)."
+          ]
+        },
+        {
+          "heading": "Inizia gratis su iPhone e iPad, senza abbonamento",
+          "paragraphs": [
+            "Freezon supporta iPhone e iPad con iOS o iPadOS 18 o versioni successive. Puoi iniziare gratuitamente con fino a 100 elementi nell'Album quotidiano e 10 elementi nell'Album privato, comprese tutte le funzioni fondamentali per la privacy: crittografia sul dispositivo, due album indipendenti, blocco automatico, note e ricerca, editor fotografico integrato, backup e ripristino locale in cartella .pvb e ripristino da iCloud.",
+            "Se hai bisogno di più spazio, Freezon Pro è un acquisto una tantum a vita senza abbonamento ricorrente. Rimuove i limiti di elementi dell'app (restano comunque applicabili lo spazio di archiviazione del dispositivo, i permessi per le foto, il limite di selezione di 1.000 elementi per blocco e i limiti personali di archiviazione iCloud) e sblocca il backup automatico crittografato su iCloud, layout aggiuntivi per gli album e icone extra dell'app per la schermata Home.",
+            "Non serve trasformare ogni controllo del telefono in un momento di imbarazzo solo per mantenere privato un piccolo angolo della tua libreria fotografica. Separare le foto quotidiane da quelle davvero personali con una password indipendente mantiene chiari e facili da gestire sia il rullino di tutti i giorni sia il tuo spazio privato."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    }
+  },
+  "screenSections": []
+}
