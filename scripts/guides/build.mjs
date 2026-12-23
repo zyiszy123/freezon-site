@@ -213,6 +213,8 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   <link rel="stylesheet" href="/assets/site.css?v=20261027-1">
   ${topic ? '<link rel="stylesheet" href="/assets/app-store-qr.css?v=20261120-3">' : ''}
   <link rel="stylesheet" href="/assets/guides.css?v=${guideStyleVersion}">${hasComparison ? '\n  <link rel="stylesheet" href="/assets/guide-comparison.css?v=20261127-4">' : ''}
+  <link rel="stylesheet" href="/assets/seasonal.css?v=20261216-christmas">
+  <script defer src="/assets/seasonal.js?v=20261216-christmas"></script>
 </head>
 <body class="guide-page">
   <a class="skip-link" href="#main-content">${html(skip)}</a>
