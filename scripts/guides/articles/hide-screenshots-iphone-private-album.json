@@ -1,0 +1,848 @@
+{
+  "slug": "hide-screenshots-iphone-private-album",
+  "product": "vault",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "screens": [],
+  "screenSections": [],
+  "content": {
+    "en": {
+      "title": "How to Hide Screenshots on iPhone Without Leaving Them in Photos",
+      "deck": "Import chat, order, and work screenshots into Freezon with on-device encryption, redact sensitive details, and clean up Photos originals.",
+      "download": "View on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "To hide screenshots on iPhone without leaving copies in Apple Photos, import them into a dedicated on-device photo vault like **Freezon**, confirm that the import succeeded, and then ask iOS to delete the originals from Apple Photos. Keeping sensitive captures in Apple Photos leaves them mixed into your main camera roll, where they can surface whenever you scroll through photos with someone nearby. With Freezon, imported screenshots are encrypted on your device with AES-256-GCM, locked behind a separate password for offline viewing, and kept completely free of ads or account sign-ups."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why Move Chat, Order, and Work Screenshots Out of Apple Photos",
+          "paragraphs": [
+            "Most screenshots are not memories you want sitting alongside vacation or family pictures. A chat screenshot saved for reference, an order confirmation with your address and order number, or a work capture with internal notes all drop straight into your iPhone photo stream.",
+            "Moving them out of Apple Photos solves two problems at once: it keeps private captures out of your everyday library, and it puts them in a local encrypted space built for quick notes, fast search, and on-device redaction."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Step-by-Step: How to Hide Screenshots on iPhone with Freezon",
+          "paragraphs": [
+            "Freezon runs on iPhone and iPad with no account required and no ads, so you can move private screenshots out of Apple Photos in four simple steps:"
+          ],
+          "bullets": [
+            "Set up your albums and passwords: Start by setting up your Everyday Album, then add your Private Album with a separate password (at least 6 characters using letters, numbers, or common symbols) and its own Recovery Code. Whichever password you enter on the unlock screen opens the matching album.",
+            "Import your screenshots: Select multiple screenshots at once or pick directly from a system album on your iPhone. Imported files are encrypted locally with AES-256-GCM.",
+            "Clean up the originals from Apple Photos: Importing into Freezon never deletes your Apple Photos files automatically. Once the import finishes and is verified, you can choose to ask iOS to remove the successfully imported originals from Apple Photos—either right away or later in Settings.",
+            "Add notes for quick retrieval: Attach a short note—such as a contact name, store, order number, or project keyword—so you can pull up the exact screenshot later in seconds."
+          ]
+        },
+        {
+          "heading": "Keep Private Screenshots Behind a Separate Password",
+          "paragraphs": [
+            "Not every screenshot needs the same level of separation. Freezon's dual-album design lets you keep everyday reference captures convenient while isolating sensitive ones:"
+          ],
+          "bullets": [
+            "Two independent spaces: Your Everyday Album and Private Album each have their own password and Recovery Code.",
+            "One unlock screen: Enter your Everyday Album password to open your Everyday Album, or enter your Private Album password on the same unlock screen to open your Private Album.",
+            "Flexible unlock options: Enable Face ID or Touch ID for your Everyday Album on supported devices, while keeping your Private Album locked behind its own independent password."
+          ]
+        },
+        {
+          "heading": "Organize and Find Hidden Screenshots with Notes and Search",
+          "paragraphs": [
+            "Screenshots rarely have descriptive filenames, so hiding them only works long-term if you can still retrieve a specific receipt, conversation, or work detail weeks later without endless scrolling.",
+            "In Freezon, you can attach notes to any imported screenshot and search within your current album by **file name, date, or note**, or filter by **media type** when an album holds both photos and videos:",
+            "Because everything stays on your device, your notes and search work completely offline."
+          ],
+          "bullets": [
+            "Chat screenshots: Add a contact name or topic in a note so you can jump straight to the right conversation instead of scrolling past dozens of similar captures.",
+            "Order and receipt screenshots: Record the store name or order number, then search by note or date whenever you need to check a delivery, return, or receipt detail.",
+            "Work screenshots: Tag captures with a project keyword and filter by media type or date to keep technical references organized."
+          ]
+        },
+        {
+          "heading": "Edit and Redact Private Screenshots Inside Freezon",
+          "paragraphs": [
+            "Sometimes you need to trim a chat capture, mask an order number, or block out sensitive details on a work screenshot before keeping or sharing it. Instead of exporting a private image to another app just to cover personal info, you can edit supported JPEG, HEIC, and PNG photos directly inside Freezon.",
+            "The built-in photo editor covers everyday screenshot cleanup and redaction:",
+            "When you finish editing, choose **Save as New Photo**, **Replace Current Photo** (available for qualifying static photos), or **Share Edited Photo** right away. Edits apply only inside Freezon and never modify any original copy left in Apple Photos."
+          ],
+          "bullets": [
+            "Framing and orientation: Crop out extra margins or status bars, Rotate, or Flip Horizontally as needed.",
+            "Privacy redaction: Cover names, phone numbers, addresses, or internal details with Mosaic (Grid, Honeycomb, or Sticker patterns), Black Out brush strokes, or Solid Cover blocks.",
+            "Annotations and visual adjustments: Add Text or built-in Stickers directly onto the image, or apply Filters for a cleaner look."
+          ]
+        },
+        {
+          "heading": "On-Device Encryption and Offline Viewing Without an Account",
+          "paragraphs": [
+            "Every screenshot you move into Freezon stays under your control on your iPhone or iPad:",
+            "Moving chat, order, and work screenshots into Freezon keeps them out of Apple Photos while keeping them encrypted on your device, separated behind an independent password, ready for quick redaction, and easy to find whenever you need them."
+          ],
+          "bullets": [
+            "On-device encryption: Imported media is protected locally with AES-256-GCM encryption.",
+            "Offline viewing: Browse, search, and redact your screenshots anytime without an internet connection.",
+            "No account and no ads: No sign-up walls, no cloud upload requirement, and no ads interrupting your workflow."
+          ]
+        }
+      ],
+      "captions": []
+    },
+    "zh-Hans": {
+      "title": "如何在 iPhone 上隐藏截图且不留在系统“照片”中",
+      "deck": "将聊天、订单和工作截图导入定格本机加密保存，支持内置打码、备注搜索与按需清理系统原图。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "想在 iPhone 上隐藏敏感截图、且不在系统“照片”中保留副本，可以先将截图导入本机加密相册应用 **定格（Freezon）**，确认导入无误后，再由 iOS 询问并删除系统“照片”中的原图。把截图留在系统相册里，它们依然会混在日常照片流中，和身边人一起翻看相册时随时可能露出来。导入定格后，截图会在本机使用 AES-256-GCM 加密保存，并由独立密码保护，支持离线查看，且无需注册账号、没有广告。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "为什么建议把聊天、订单和工作截图移出系统“照片”",
+          "paragraphs": [
+            "大多数截图并不是你想和旅行、家人照片混在一起的回忆。用来留底的聊天记录截图、包含收货地址与单号的订单确认页、带有内部信息的工作截图，都会直接落进 iPhone 的系统照片流。",
+            "把这些截图移出系统“照片”可以同时解决两个问题：既避免私密截图在日常翻看时意外暴露，又能把它们集中放进一个支持备注、快速搜索和本机打码编辑的加密空间里。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "四步在 iPhone 上用定格隐藏截图",
+          "paragraphs": [
+            "定格支持 iPhone 和 iPad，无需登录账号、也没有广告，四步就能把敏感截图从系统“照片”中整理出来："
+          ],
+          "bullets": [
+            "设置相册和密码： 先设置日常相册，再按需添加私密相册；两个相册各自拥有独立密码（至少 6 位，支持英文字母、数字和常用符号，不含空格）和对应的安全恢复码。在同一解锁界面输入哪个相册的密码，就进入哪个相册。",
+            "批量导入截图： 一次选择多张截图，或直接从 iPhone 的系统相册中挑选导入。导入后的媒体会在本机通过 AES-256-GCM 加密保存。",
+            "按需清理系统“照片”原图： 导入定格不会自动删除系统“照片”中的原文件。确认导入成功并校验无误后，你可以选择请求 iOS 删除已成功导入的原图——既可以在导入完成后直接处理，也可以稍后在设置中清理。",
+            "顺手添加备注方便查找： 给导入的截图加上简短备注（例如联系人姓名、店铺名、订单号或项目关键词），之后几秒就能精准搜出来。"
+          ]
+        },
+        {
+          "heading": "用独立密码隔离私密截图",
+          "paragraphs": [
+            "并不是所有截图都需要同等级别的隔离。定格的双相册结构让你把常用参考图和敏感截图清晰分开："
+          ],
+          "bullets": [
+            "两个独立空间： 日常相册和私密相册各自使用独立的密码和安全恢复码。",
+            "共用同一解锁界面： 在同一个解锁页面输入日常相册密码即进入日常相册，输入私密相册密码即进入私密相册。",
+            "灵活的解锁方式： 日常相册在支持的设备上可开启 Face ID 或 Touch ID 快速解锁，私密相册则始终由独立密码保护。"
+          ]
+        },
+        {
+          "heading": "用备注与搜索快速找回隐藏截图",
+          "paragraphs": [
+            "截图的文件名通常没有辨识度，如果藏起来以后几周找不到，反而成了负担。",
+            "在定格中，你可以为任意导入的截图添加备注，并在当前相册内按**文件名、日期或备注**搜索，同时在相册包含照片和视频时按**媒体类型**筛选：",
+            "所有数据都保存在本机，备注和搜索全程支持离线使用。"
+          ],
+          "bullets": [
+            "聊天截图： 备注联系人或话题关键词，不用在一堆相似截图里翻半天，直接定位目标对话。",
+            "订单与凭证截图： 记下店铺名或订单号，需要查物流、退换货或对账时按备注或日期一搜即达。",
+            "工作截图： 标上项目名称，再结合日期或媒体类型筛选，让工作参考图井井有条。"
+          ]
+        },
+        {
+          "heading": "在定格内直接编辑和打码敏感截图",
+          "paragraphs": [
+            "有时在保存或发送聊天截图、订单截图或工作截图前，你需要先裁掉状态栏或遮住隐私信息。不必先导出到第三方修图工具，定格内置的照片编辑器支持直接编辑 JPEG、HEIC 和 PNG 照片：",
+            "编辑完成后，你可以选择**另存为新照片**、**替换当前照片**（适用于符合条件的静态照片），或直接**分享编辑后的照片**。所有编辑只在定格内生效，不会自动修改系统“照片”中保留的原图。"
+          ],
+          "bullets": [
+            "构图与方向： 按需裁剪多余边缘或状态栏，支持旋转和水平翻转。",
+            "隐私打码与遮挡： 用马赛克（提供方格、蜂窝和贴纸样式）、涂黑画笔或实色遮挡块遮住姓名、手机号、地址或内部信息。",
+            "标注与画面调整： 直接在图片上添加文字或内置贴纸，也可以套用滤镜让画面更清爽。"
+          ]
+        },
+        {
+          "heading": "本机加密、离线查看，无账号无广告",
+          "paragraphs": [
+            "导入定格的每一张截图都由你自己在 iPhone 或 iPad 上掌控：",
+            "把聊天、订单和工作截图移入定格，既能让它们彻底离开系统“照片”的日常视野，又能在独立密码与本机加密保护下随时打码编辑、按备注秒速找回。"
+          ],
+          "bullets": [
+            "本机加密： 导入的媒体直接在本机以 AES-256-GCM 加密存储。",
+            "离线可用： 无需联网，随时浏览、搜索和打码编辑你的截图。",
+            "无账号、无广告： 无需注册登录，不强制上传云端，也没有广告打扰。"
+          ]
+        }
+      ],
+      "captions": []
+    },
+    "zh-Hant": {
+      "title": "如何在 iPhone 上隱藏截圖且不留在「照片」App 中",
+      "deck": "將聊天、訂單與工作截圖匯入定格本機加密保存，支援內建遮蔽、備註搜尋與清理系統原始檔。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "想在 iPhone 上隱藏敏感截圖、同時不在 Apple「照片」中留下副本，可以先將截圖匯入本機加密相簿 App **定格（Freezon）**，確認匯入成功後，再由 iOS 詢問並刪除「照片」中的原始檔。把敏感截圖留在系統「照片」裡，它們依然會混在日常相片流中，與他人一起瀏覽照片時隨時可能曝光。匯入定格後，截圖會直接在本機以 AES-256-GCM 加密保存，並由獨立密碼保護，支援離線檢視，且無須註冊帳號、也沒有廣告。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "為什麼建議將聊天、訂單與工作截圖移出 Apple「照片」",
+          "paragraphs": [
+            "多數截圖並不是你想與旅遊或家人照片混在一起的回憶。留存備查的聊天截圖、帶有地址與單號的訂單確認畫面，或包含內部資訊的工作截圖，都會直接掉進 iPhone 的系統相片流中。",
+            "把它們移出 Apple「照片」能一次解決兩個問題：既讓私密截圖遠離日常相簿，又將它們集中放進一個專為備註、快速搜尋與本機遮蔽編輯打造的加密空間。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "四步驟在 iPhone 上用定格隱藏截圖",
+          "paragraphs": [
+            "定格支援 iPhone 與 iPad，免帳號、無廣告，四個步驟就能將敏感截圖移出系統「照片」："
+          ],
+          "bullets": [
+            "設定相簿與密碼： 先建立日常相簿，再依需求新增私密相簿；兩個相簿各有獨立密碼（至少 6 個字元，支援英文字母、數字與常用符號，不含空格）與專屬安全復原碼。在同一個解鎖畫面輸入哪個相簿的密碼，就進入哪個相簿。",
+            "批次匯入截圖： 一次選取多張截圖，或直接從 iPhone 的系統相簿挑選匯入。匯入的媒體會直接在本機以 AES-256-GCM 加密。",
+            "依需求清理「照片」原始檔： 匯入定格不會自動刪除 Apple「照片」裡的原檔。確認匯入完成並檢查無誤後，你可以選擇請 iOS 刪除已成功匯入的原始檔——可在匯入後立即處理，或稍後至設定中清理。",
+            "加上備註方便日後查找： 為匯入的截圖加上簡短備註（例如聯絡人姓名、店家、訂單編號或專案關鍵字），日後幾秒內就能找到。"
+          ]
+        },
+        {
+          "heading": "用獨立密碼隔離私密截圖",
+          "paragraphs": [
+            "並非每張截圖都需要相同程度的隔離。定格的雙相簿設計能讓日常參考圖保持順手，同時把敏感截圖徹底隔開："
+          ],
+          "bullets": [
+            "兩個獨立空間： 日常相簿與私密相簿各自擁有獨立密碼與安全復原碼。",
+            "共用同一解鎖畫面： 輸入日常相簿密碼開啟日常相簿；在同一解鎖畫面輸入私密相簿密碼則開啟私密相簿。",
+            "彈性的解鎖方式： 在支援的裝置上可為日常相簿啟用 Face ID 或 Touch ID，而私密相簿則維持由獨立密碼保護。"
+          ]
+        },
+        {
+          "heading": "透過備註與搜尋快速找回隱藏截圖",
+          "paragraphs": [
+            "截圖的檔案名稱通常沒有辨識度，藏起來之後如果幾週後找不到，反而不方便。",
+            "在定格中，你可以為任何匯入的截圖加上備註，並在目前相簿中依**檔案名稱、日期或備註**搜尋，當相簿同時存有照片與影片時，也能依**媒體類型**篩選：",
+            "所有資料都儲存在本機，備註與搜尋完全支援離線使用。"
+          ],
+          "bullets": [
+            "聊天截圖： 在備註中記下聯絡人或主題，免去在數十張相似截圖裡翻找的麻煩。",
+            "訂單與收據截圖： 記下店家名稱或訂單編號，查詢物流、退貨或對帳時按備註或日期就能快速找到。",
+            "工作截圖： 加上專案關鍵字並搭配日期或媒體類型篩選，讓工作資料井然有序。"
+          ]
+        },
+        {
+          "heading": "在定格內直接編輯與遮蔽敏感截圖",
+          "paragraphs": [
+            "有時在留存或傳送聊天、訂單或工作截圖前，你需要先裁掉多餘畫面或遮蓋隱私資訊。無須把敏感圖片匯出到其他 App，定格內建的照片編輯器可直接編輯支援的 JPEG、HEIC 與 PNG 照片：",
+            "完成編輯後，你可以選擇**另存為新照片**、**取代目前照片**（適用於符合條件的靜態照片），或直接**分享編輯後的照片**。編輯僅套用於定格內部，不會自動更動 Apple「照片」中留存的原始檔。"
+          ],
+          "bullets": [
+            "構圖與方向： 依需要裁切多餘邊緣或狀態列，並進行旋轉或水平翻轉。",
+            "隱私遮蔽： 使用馬賽克（提供方格、蜂巢或貼圖樣式）、塗黑筆刷或純色遮蔽區塊，蓋住姓名、電話、地址或內部資訊。",
+            "標註與畫面調整： 直接在圖片上加入文字或內建貼圖，也可套用濾鏡讓畫面更乾淨。"
+          ]
+        },
+        {
+          "heading": "本機加密、離線檢視，免帳號無廣告",
+          "paragraphs": [
+            "移入定格的每一張截圖都掌握在你自己的 iPhone 或 iPad 上：",
+            "將聊天、訂單與工作截圖移入定格，既能讓它們遠離 Apple「照片」的日常相片流，又能在獨立密碼與本機加密保護下隨時編輯遮蔽、透過備註快速找回。"
+          ],
+          "bullets": [
+            "本機加密： 匯入的媒體直接於裝置本機採用 AES-256-GCM 加密保存。",
+            "離線檢視： 不必連網，隨時都能瀏覽、搜尋與遮蔽編輯截圖。",
+            "免帳號、無廣告： 無須註冊登入、不強制上傳雲端，也沒有廣告干擾。"
+          ]
+        }
+      ],
+      "captions": []
+    },
+    "ja": {
+      "title": "iPhoneのスクリーンショットを「写真」に残さず隠す方法",
+      "deck": "チャットや注文・仕事のスクショをFreezonで端末内暗号化し、アプリ内での隠蔽編集やメモ検索、元画像の整理まで完結。",
+      "download": "App Storeからダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "iPhoneのスクリーンショットをApple「写真」にコピーを残さず隠すには、**Freezon**のようなオンデバイス暗号化フォト保管アプリに読み込み、読み込み完了を確認したうえで、iOSに元のファイルの削除を依頼するのが確実です。機密性の高いスクリーンショットを「写真」に入れたままにすると、普段の写真と一緒に並んでしまい、誰かと画面を見ているときにうっかり表示される恐れがあります。Freezonなら、読み込んだメディアは端末内でAES-256-GCMによって暗号化され、独立したパスワードで保護。アカウント登録も広告もなく、オフラインで閲覧できます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "チャット・注文・仕事のスクリーンショットを「写真」から移すべき理由",
+          "paragraphs": [
+            "スクリーンショットの多くは、旅行や家族の思い出と一緒に並べておきたいものではありません。控えとして保存したチャット画面、住所や注文番号が写った注文確認画面、社内メモを含む仕事用の画面キャプチャも、すべてiPhoneのメインライブラリにそのまま保存されます。",
+            "これらをApple「写真」から移すことで、普段の写真一覧からプライベートな画面を隔離できるだけでなく、メモ・高速検索・アプリ内での隠蔽編集に対応したローカル暗号化スペースにまとめて管理できます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "FreezonでiPhoneのスクリーンショットを隠す4ステップ",
+          "paragraphs": [
+            "FreezonはiPhoneとiPadに対応しており、アカウント不要・広告なしで4ステップで整理できます。"
+          ],
+          "bullets": [
+            "アルバムとパスワードを設定する： まず日常用アルバムを作成し、必要に応じてプライベートアルバムを追加します。それぞれのアルバムに独立したパスワード（半角英数字・記号の6文字以上、スペース不可）と専用のリカバリーコードを設定します。ロック解除画面では、入力したパスワードに対応するアルバムが開きます。",
+            "スクリーンショットを読み込む： 複数のスクリーンショットをまとめて選択するか、iPhoneのシステムアルバムから選んで読み込みます。読み込んだデータは端末内でAES-256-GCM暗号化されます。",
+            "「写真」の元データを整理する： Freezonに読み込んでも、Apple「写真」内の元ファイルは自動では削除されません。読み込み結果を確認した後、取り込みに成功した元画像の削除をiOSに依頼するかどうかを選べます（読み込み直後でも、後から設定でも実行可能です）。",
+            "メモを付けて探しやすくする： 相手名、ショップ名、注文番号、プロジェクト名などの短いメモを残しておけば、後から数秒で見つけられます。"
+          ]
+        },
+        {
+          "heading": "独立したパスワードでプライベートなスクリーンショットを分離",
+          "paragraphs": [
+            "すべてのスクリーンショットに同じレベルの隔離が必要なわけではありません。Freezonの2アルバム構成なら、日常の控えと機密情報をすっきり分けられます。"
+          ],
+          "bullets": [
+            "2つの独立したスペース： 日常用アルバムとプライベートアルバムは、それぞれ別のパスワードとリカバリーコードを使用します。",
+            "1つのロック解除画面： 同じ解除画面で日常用アルバムのパスワードを入力すれば日常用アルバムが、プライベートアルバムのパスワードを入力すればプライベートアルバムが開きます。",
+            "柔軟なロック解除： 対応端末では日常用アルバムにFace IDやTouch IDを設定できる一方、プライベートアルバムは独立したパスワードのみで保護できます。"
+          ]
+        },
+        {
+          "heading": "メモと検索で隠したスクリーンショットをすぐに見つける",
+          "paragraphs": [
+            "スクリーンショットはファイル名から内容を判別しにくいため、隠した後に探せなくなると実用性が下がります。",
+            "Freezonでは、読み込んだスクリーンショットにメモを追加でき、現在のアルバム内を**ファイル名、日付、メモ**で検索できるほか、写真と動画が混在するアルバムでは**メディアタイプ**で絞り込むこともできます。",
+            "データはすべて端末内にあるため、メモの確認も検索も完全にオフラインで動作します。"
+          ],
+          "bullets": [
+            "チャット画面： 相手名や話題をメモしておけば、似た画面を延々とスクロールせずに目的の会話へすぐたどり着けます。",
+            "注文・領収書画面： ストア名や注文番号を記録しておけば、配送確認や返品時にメモや日付から即座に検索できます。",
+            "仕事用スクリーンショット： プロジェクトのキーワードを付けておけば、日付やメディアタイプと組み合わせて素早く探せます。"
+          ]
+        },
+        {
+          "heading": "Freezon内でそのままスクリーンショットを編集・プライバシー保護",
+          "paragraphs": [
+            "チャット画面の余白を切り抜いたり、注文番号や個人情報を隠してから保管・共有したい場面はよくあります。別のアプリへ書き出さなくても、Freezonは対応するJPEG・HEIC・PNG写真をアプリ内で直接編集できます。",
+            "内蔵フォトエディタでは、スクリーンショットの整理や個人情報保護に必要なツールがそろっています。",
+            "編集後は**新しい写真として保存**、**現在の写真を置き換える**（対象となる静止画のみ）、または**編集した写真を共有**からすぐに選べます。編集内容はFreezon内のみに反映され、Apple「写真」に残っている元画像が自動で変更されることはありません。"
+          ],
+          "bullets": [
+            "構図と向き： 不要な余白やステータスバーを切り取り、必要に応じて回転や左右反転ができます。",
+            "プライバシーの隠蔽： 氏名、電話番号、住所、社内情報などをモザイク（四角・ハニカム・ステッカー柄）、黒塗りブラシ、または単色で隠すブロックで隠せます。",
+            "注釈と仕上がり調整： 画像にテキストや内蔵ステッカーを追加したり、フィルタで見やすく整えたりできます。"
+          ]
+        },
+        {
+          "heading": "アカウント不要・オフライン対応の端末内暗号化",
+          "paragraphs": [
+            "Freezonに移したスクリーンショットは、すべて自分のiPhone・iPad上で完結して管理できます。",
+            "チャット・注文・仕事のスクリーンショットをFreezonへ移せば、Apple「写真」からすっきり分離しながら、端末内暗号化・独立パスワード・アプリ内隠蔽編集・メモ検索のすべてをひとつの環境でこなせます。"
+          ],
+          "bullets": [
+            "オンデバイス暗号化： 読み込んだメディアは端末内でAES-256-GCMにより暗号化されます。",
+            "オフライン閲覧： インターネット接続がなくても、いつでも閲覧・検索・編集が可能です。",
+            "アカウント不要・広告なし： 会員登録もクラウドアップロードの強制もなく、広告に邪魔されずに使えます。"
+          ]
+        }
+      ],
+      "captions": []
+    },
+    "ko": {
+      "title": "iPhone 스크린샷을 Apple 사진 앱에 남기지 않고 숨기는 방법",
+      "deck": "대화·주문·업무 스크린샷을 Freezon에 기기 내 암호화 보관하고, 앱 내 가리기 편집과 메모 검색, 원본 정리까지 한 번에 해결하세요.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "iPhone에서 민감한 스크린샷을 Apple 사진 앱에 복사본을 남기지 않고 숨기려면 **Freezon** 같은 온디바이스 암호화 사진 보관 앱으로 가져온 뒤, 가져오기가 정상적으로 완료되었는지 확인하고 iOS에 원본 삭제를 요청하면 됩니다. 스크린샷을 Apple 사진 앱에 그대로 두면 일반 사진과 섞여 있어 다른 사람과 사진을 볼 때 의도치 않게 노출될 수 있습니다. Freezon으로 가져온 미디어는 기기 내에서 AES-256-GCM으로 암호화되고 별도 비밀번호로 잠기며, 계정 가입이나 광고 없이 오프라인으로 볼 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "대화, 주문, 업무 스크린샷을 Apple 사진 앱에서 옮겨야 하는 이유",
+          "paragraphs": [
+            "대부분의 스크린샷은 여행이나 가족 사진과 함께 두고 싶은 추억이 아닙니다. 참고용으로 저장한 메신저 대화 캡처, 주소와 주문번호가 담긴 주문 내역, 내부 메모가 포함된 업무 스크린샷까지 모두 iPhone 기본 사진 스트림에 바로 쌓입니다.",
+            "이런 스크린샷을 Apple 사진 앱 밖으로 옮기면 두 가지 문제가 한 번에 해결됩니다. 민감한 캡처가 일상 사진 목록에 섞이지 않게 분리할 수 있고, 메모와 빠른 검색, 앱 내 가리기 편집을 지원하는 로컬 암호화 공간에서 체계적으로 관리할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Freezon으로 iPhone 스크린샷을 숨기는 4단계",
+          "paragraphs": [
+            "Freezon은 iPhone과 iPad를 지원하며 계정과 광고가 없어 네 단계만으로 스크린샷을 깔끔하게 옮길 수 있습니다."
+          ],
+          "bullets": [
+            "앨범과 비밀번호 설정: 먼저 일상 앨범을 설정한 뒤 필요에 따라 비공개 앨범을 추가합니다. 각 앨범은 고유한 비밀번호(공백 없는 영문, 숫자, 일반 기호 6자 이상)와 별도의 복구 코드를 사용합니다. 같은 잠금 해제 화면에서 입력한 비밀번호에 맞는 앨범이 열립니다.",
+            "스크린샷 가져오기: 여러 장의 스크린샷을 한 번에 선택하거나 iPhone의 시스템 앨범에서 직접 골라 가져옵니다. 가져온 파일은 기기에서 AES-256-GCM으로 암호화됩니다.",
+            "Apple 사진 원본 정리하기: Freezon으로 가져온다고 해서 Apple 사진의 원본이 자동으로 삭제되지는 않습니다. 가져오기가 완료되고 확인이 끝난 뒤, 성공적으로 가져온 원본을 Apple 사진에서 삭제하도록 iOS에 요청할지 직접 선택할 수 있습니다(가져오기 직후 또는 나중에 설정에서 진행 가능).",
+            "나중에 찾기 쉽게 메모 남기기: 연락처 이름, 쇼핑몰, 주문번호, 프로젝트 키워드 같은 짧은 메모를 남겨 두면 필요할 때 몇 초 만에 찾아낼 수 있습니다."
+          ]
+        },
+        {
+          "heading": "별도 비밀번호로 민감한 스크린샷 분리 보관",
+          "paragraphs": [
+            "모든 스크린샷에 같은 수준의 분리가 필요한 것은 아닙니다. Freezon의 듀얼 앨범 구조는 자주 보는 참고 캡처와 민감한 스크린샷을 깔끔하게 나눕니다."
+          ],
+          "bullets": [
+            "두 개의 독립 공간: 일상 앨범과 비공개 앨범은 각기 다른 비밀번호와 복구 코드를 사용합니다.",
+            "하나의 잠금 해제 화면: 같은 잠금 해제 화면에서 일상 앨범 비밀번호를 입력하면 일상 앨범이, 비공개 앨범 비밀번호를 입력하면 비공개 앨범이 열립니다.",
+            "유연한 잠금 해제 옵션: 지원 기기에서는 일상 앨범에 Face ID 또는 Touch ID를 켤 수 있으며, 비공개 앨범은 독립 비밀번호로만 안전하게 유지됩니다."
+          ]
+        },
+        {
+          "heading": "메모와 검색으로 숨긴 스크린샷 빠르게 찾기",
+          "paragraphs": [
+            "스크린샷은 파일 이름만 보고 내용을 구분하기 어렵기 때문에, 숨긴 뒤 몇 주가 지나도 바로 찾을 수 있어야 실용적입니다.",
+            "Freezon에서는 가져온 스크린샷에 메모를 추가하고 현재 앨범 안에서 **파일 이름, 날짜 또는 메모**로 검색할 수 있으며, 사진과 동영상이 함께 있는 앨범에서는 **미디어 유형**으로 필터링할 수도 있습니다.",
+            "모든 데이터가 기기에 저장되므로 메모 확인과 검색도 완전히 오프라인에서 작동합니다."
+          ],
+          "bullets": [
+            "대화 스크린샷: 상대방 이름이나 주제를 메모해 두면 비슷한 캡처 수십 장을 넘길 필요 없이 원하는 대화로 바로 이동할 수 있습니다.",
+            "주문 및 영수증 스크린샷: 상점 이름이나 주문번호를 적어 두면 배송 조회나 반품이 필요할 때 메모나 날짜로 즉시 찾을 수 있습니다.",
+            "업무 스크린샷: 프로젝트 키워드를 남겨 두고 날짜나 미디어 유형으로 필터링해 참고 자료를 정리할 수 있습니다."
+          ]
+        },
+        {
+          "heading": "Freezon 안에서 바로 스크린샷 편집 및 개인정보 가리기",
+          "paragraphs": [
+            "대화 캡처의 여백을 잘라내거나 주문번호, 연락처 같은 민감한 정보를 가린 뒤 보관하거나 공유해야 할 때가 많습니다. 개인정보를 가리기 위해 사진을 다른 앱으로 내보낼 필요 없이, Freezon 안에서 지원하는 JPEG, HEIC, PNG 사진을 바로 편집할 수 있습니다.",
+            "내장 사진 편집기는 일상적인 스크린샷 정리와 개인정보 가리기에 필요한 도구를 제공합니다.",
+            "편집이 끝나면 **새 사진으로 저장**, **현재 사진 대치**(지원되는 정지 사진에 한함), 또는 **편집한 사진 공유**를 바로 선택할 수 있습니다. 편집 내용은 Freezon 내부에만 적용되며 Apple 사진 앱에 남아 있는 원본은 자동으로 변경되지 않습니다."
+          ],
+          "bullets": [
+            "구도와 방향: 불필요한 여백이나 상태 표시줄을 자르기로 정리하고, 필요에 따라 회전하거나 좌우 반전할 수 있습니다.",
+            "개인정보 가리기: 이름, 전화번호, 주소, 내부 정보를 모자이크(격자, 벌집, 스티커 패턴), 검게 칠하기 브러시 또는 단색 가리기 블록으로 덮을 수 있습니다.",
+            "주석 및 보정: 이미지 위에 텍스트나 내장 스티커를 추가하거나 필터를 적용해 깔끔하게 정리할 수 있습니다."
+          ]
+        },
+        {
+          "heading": "계정 없이 기기 내 암호화 및 오프라인 보기",
+          "paragraphs": [
+            "Freezon으로 옮긴 모든 스크린샷은 사용자의 iPhone이나 iPad 안에서 직접 관리됩니다.",
+            "대화, 주문, 업무 스크린샷을 Freezon으로 옮겨 두면 Apple 사진 앱에서 안전하게 분리하면서도, 기기 내 암호화와 독립 비밀번호, 빠른 개인정보 가리기, 메모 검색까지 한곳에서 편리하게 활용할 수 있습니다."
+          ],
+          "bullets": [
+            "온디바이스 암호화: 가져온 미디어는 기기에서 AES-256-GCM으로 안전하게 암호화됩니다.",
+            "오프라인 보기: 인터넷 연결 없이도 언제든 스크린샷을 보고 검색하며 편집할 수 있습니다.",
+            "계정 없음, 광고 없음: 회원가입이나 클라우드 업로드 강요 없이 광고 없는 깔끔한 환경에서 사용할 수 있습니다."
+          ]
+        }
+      ],
+      "captions": []
+    },
+    "es-419": {
+      "title": "Cómo ocultar capturas de pantalla en iPhone sin dejarlas en Fotos",
+      "deck": "Importa capturas de chats, pedidos y trabajo a Freezon con cifrado local, censura datos sensibles y limpia los originales en Fotos.",
+      "download": "Descargar en App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Para ocultar capturas de pantalla en iPhone sin dejar copias en Fotos de Apple, impórtalas en una app de bóveda local como **Freezon**, confirma que la importación se completó correctamente y luego pide a iOS que elimine los originales de Fotos. Si dejas capturas sensibles en Fotos de Apple, siguen mezcladas con tu carrete principal y pueden aparecer en cualquier momento cuando muestras imágenes a alguien. Con Freezon, los archivos importados se cifran directamente en tu dispositivo con AES-256-GCM, quedan protegidos con una contraseña independiente para verlos sin conexión y sin cuentas ni anuncios."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué sacar las capturas de chats, pedidos y trabajo de Fotos de Apple",
+          "paragraphs": [
+            "La mayoría de las capturas de pantalla no son recuerdos que quieras mezclar con tus fotos de viajes o familiares. Una conversación guardada como referencia, una confirmación de pedido con tu dirección y número de orden o una captura laboral con notas internas terminan directamente en tu fototeca principal.",
+            "Sacarlas de Fotos de Apple resuelve dos problemas a la vez: mantiene las capturas privadas fuera de tu galería diaria y las reúne en un espacio local cifrado pensado para notas rápidas, búsqueda ágil y edición directa en el dispositivo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Paso a paso: cómo ocultar capturas de pantalla en iPhone con Freezon",
+          "paragraphs": [
+            "Freezon funciona en iPhone y iPad sin registro de cuenta ni anuncios, así que puedes mover tus capturas privadas en cuatro pasos sencillos:"
+          ],
+          "bullets": [
+            "Configura tus álbumes y contraseñas: Comienza configurando tu Álbum diario y luego agrega tu Álbum privado con una contraseña independiente (al menos 6 caracteres con letras, números o símbolos comunes, sin espacios) y su propio Código de recuperación. La contraseña que ingreses en la pantalla de desbloqueo abre el álbum correspondiente.",
+            "Importa tus capturas: Selecciona varias capturas a la vez o elígelas directamente desde un álbum del sistema en tu iPhone. Al importarlas, se cifran de forma local con AES-256-GCM.",
+            "Limpia los originales en Fotos de Apple: Importar a Freezon nunca borra automáticamente tus archivos de Fotos. Una vez finalizada y verificada la importación, tú decides si pedir a iOS que elimine los originales importados correctamente, ya sea al instante o más adelante desde Configuración.",
+            "Agrega notas para encontrarlas rápido: Añade una nota breve —como el nombre de un contacto, una tienda, un número de pedido o un proyecto— para ubicar la captura exacta en segundos."
+          ]
+        },
+        {
+          "heading": "Protege tus capturas privadas con una contraseña independiente",
+          "paragraphs": [
+            "No todas las capturas requieren el mismo nivel de separación. El diseño de doble álbum de Freezon te permite mantener a mano las capturas de consulta diaria y aislar las más sensibles:"
+          ],
+          "bullets": [
+            "Dos espacios independientes: El Álbum diario y el Álbum privado tienen cada uno su propia contraseña y Código de recuperación.",
+            "Una sola pantalla de desbloqueo: Ingresa la contraseña del Álbum diario para abrir ese espacio, o la del Álbum privado en la misma pantalla para entrar al Álbum privado.",
+            "Desbloqueo flexible: En dispositivos compatibles puedes activar Face ID o Touch ID para el Álbum diario, mientras mantienes el Álbum privado protegido únicamente con su contraseña independiente."
+          ]
+        },
+        {
+          "heading": "Organiza y encuentra capturas ocultas con notas y búsqueda",
+          "paragraphs": [
+            "Las capturas rara vez tienen nombres descriptivos, por lo que ocultarlas solo resulta práctico si semanas después puedes localizar un recibo, un chat o un dato laboral sin desplazarte por decenas de imágenes parecidas.",
+            "En Freezon puedes agregar notas a cualquier captura importada y buscar dentro del álbum actual por **nombre de archivo, fecha o nota**, además de filtrar por **tipo de medio** cuando el álbum incluye fotos y videos:",
+            "Como todo se guarda en tu dispositivo, tus notas y búsquedas funcionan totalmente sin conexión."
+          ],
+          "bullets": [
+            "Capturas de chats: Agrega el nombre del contacto o el tema en una nota para ir directo a la conversación que buscas.",
+            "Capturas de pedidos y recibos: Anota la tienda o el número de orden y busca por nota o fecha cuando necesites revisar un envío o una devolución.",
+            "Capturas de trabajo: Etiquétalas con una palabra clave del proyecto y filtra por fecha o tipo de medio para mantener tus referencias en orden."
+          ]
+        },
+        {
+          "heading": "Edita y censura capturas privadas dentro de Freezon",
+          "paragraphs": [
+            "A veces necesitas recortar una conversación, tapar un número de pedido u ocultar datos sensibles antes de guardar o compartir una captura. En lugar de exportar una imagen privada a otra app solo para cubrir información personal, puedes editar fotos compatibles (JPEG, HEIC y PNG) directamente en Freezon.",
+            "El editor integrado incluye herramientas prácticas para limpiar y censurar capturas:",
+            "Al terminar, elige **Guardar como foto nueva**, **Reemplazar foto actual** (disponible para fotos estáticas compatibles) o **Compartir foto editada** al instante. Los cambios se aplican solo dentro de Freezon y nunca alteran las copias originales que queden en Fotos de Apple."
+          ],
+          "bullets": [
+            "Encuadre y orientación: Usa Recortar para quitar bordes o barras de estado, y Girar o Voltear horizontalmente según necesites.",
+            "Censura de privacidad: Oculta nombres, teléfonos, direcciones o datos internos con Mosaico (estilos Cuadrícula, Panal o Stickers), trazos de Tapar en negro o bloques de Color sólido.",
+            "Anotaciones y ajustes: Agrega Texto o Stickers integrados sobre la imagen, o aplica Filtros para un acabado más limpio."
+          ]
+        },
+        {
+          "heading": "Cifrado en el dispositivo y visualización sin conexión sin cuentas",
+          "paragraphs": [
+            "Cada captura que guardas en Freezon permanece bajo tu control en tu iPhone o iPad:",
+            "Mover tus capturas de chats, pedidos y trabajo a Freezon las mantiene fuera de Fotos de Apple, cifradas en tu dispositivo, separadas con una contraseña independiente, listas para censurar y fáciles de encontrar cuando las necesites."
+          ],
+          "bullets": [
+            "Cifrado en el dispositivo: Los archivos importados se protegen localmente con cifrado AES-256-GCM.",
+            "Visualización sin conexión: Consulta, busca y edita tus capturas en cualquier momento sin internet.",
+            "Sin cuenta y sin anuncios: Sin registros obligatorios, sin subidas forzadas a la nube y sin anuncios que interrumpan tu flujo."
+          ]
+        }
+      ],
+      "captions": []
+    },
+    "pt-BR": {
+      "title": "Como ocultar capturas de tela no iPhone sem deixá-las no app Fotos",
+      "deck": "Importe prints de conversas, pedidos e trabalho para o Freezon com criptografia local, censure dados sensíveis e limpe os originais no Fotos.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Para ocultar capturas de tela no iPhone sem deixar cópias no Fotos da Apple, importe-as para um cofre local como o **Freezon**, confirme que a importação foi concluída com sucesso e peça ao iOS para apagar os originais do Fotos. Manter capturas sensíveis no Fotos da Apple deixa esses arquivos misturados ao rolo principal, onde podem aparecer quando você mostra imagens para alguém. No Freezon, a mídia importada é criptografada no próprio dispositivo com AES-256-GCM, protegida por uma senha independente para visualização offline, sem conta obrigatória e sem anúncios."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por que tirar capturas de conversas, pedidos e trabalho do Fotos da Apple",
+          "paragraphs": [
+            "A maioria das capturas de tela não faz parte das memórias que você quer misturar com fotos de viagem ou família. Um print de conversa salvo para consulta, uma confirmação de pedido com endereço e número ou uma captura de trabalho com anotações internas vão direto para a galeria principal do iPhone.",
+            "Mover essas imagens para fora do Fotos da Apple resolve dois problemas ao mesmo tempo: afasta capturas privadas da sua biblioteca do dia a dia e reúne tudo em um espaço local criptografado feito para notas rápidas, busca ágil e censura no próprio aparelho."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Passo a passo: como ocultar capturas de tela no iPhone com o Freezon",
+          "paragraphs": [
+            "O Freezon funciona no iPhone e no iPad, sem conta e sem anúncios, permitindo mover capturas privadas em quatro passos simples:"
+          ],
+          "bullets": [
+            "Configure seus álbuns e senhas: Comece configurando o Álbum do dia a dia e adicione o Álbum privado com uma senha separada (pelo menos 6 caracteres com letras, números ou símbolos comuns, sem espaços) e seu próprio Código de recuperação. A senha digitada na tela de desbloqueio abre o álbum correspondente.",
+            "Importe suas capturas: Selecione várias capturas de uma vez ou escolha direto de um álbum do sistema no iPhone. Os arquivos importados são criptografados localmente com AES-256-GCM.",
+            "Limpe os originais no Fotos da Apple: Importar para o Freezon nunca apaga seus arquivos do Fotos automaticamente. Depois de concluir e verificar a importação, você escolhe se quer pedir ao iOS para remover os originais importados com sucesso — logo após importar ou depois, em Ajustes.",
+            "Adicione notas para achar rápido: Inclua uma nota curta — como nome do contato, loja, número do pedido ou projeto — para encontrar a captura exata em segundos."
+          ]
+        },
+        {
+          "heading": "Proteja capturas privadas com uma senha independente",
+          "paragraphs": [
+            "Nem toda captura precisa do mesmo nível de separação. A estrutura de dois álbuns do Freezon mantém prints de consulta prática por perto enquanto isola os mais sensíveis:"
+          ],
+          "bullets": [
+            "Dois espaços independentes: O Álbum do dia a dia e o Álbum privado têm cada um sua própria senha e Código de recuperação.",
+            "Uma única tela de desbloqueio: Digite a senha do Álbum do dia a dia para abrir esse espaço ou a do Álbum privado na mesma tela para abrir o Álbum privado.",
+            "Desbloqueio flexível: Em aparelhos compatíveis, você pode ativar o Face ID ou Touch ID para o Álbum do dia a dia, mantendo o Álbum privado protegido apenas pela própria senha."
+          ]
+        },
+        {
+          "heading": "Organize e encontre capturas ocultas com notas e busca",
+          "paragraphs": [
+            "Capturas de tela raramente têm nomes descritivos, então escondê-las só funciona a longo prazo se você conseguir localizar um recibo, conversa ou dado de trabalho semanas depois sem rolar dezenas de imagens parecidas.",
+            "No Freezon, você pode adicionar notas a qualquer captura importada e pesquisar no álbum atual por **nome do arquivo, data ou nota**, além de filtrar por **tipo de mídia** quando o álbum reúne fotos e vídeos:",
+            "Como tudo fica no seu aparelho, suas notas e buscas funcionam 100% offline."
+          ],
+          "bullets": [
+            "Capturas de conversas: Anote o nome do contato ou o assunto para ir direto ao print certo.",
+            "Pedidos e comprovantes: Registre a loja ou o número do pedido e busque por nota ou data quando precisar conferir entrega ou devolução.",
+            "Capturas de trabalho: Marque com uma palavra-chave do projeto e filtre por data ou tipo de mídia para manter suas referências organizadas."
+          ]
+        },
+        {
+          "heading": "Edite e censure capturas privadas dentro do Freezon",
+          "paragraphs": [
+            "Às vezes você precisa cortar uma conversa, tampar um número de pedido ou ocultar dados sensíveis antes de guardar ou enviar um print. Em vez de exportar uma imagem privada para outro app só para esconder dados pessoais, você pode editar fotos compatíveis (JPEG, HEIC e PNG) direto no Freezon.",
+            "O editor integrado cobre a limpeza e a censura do dia a dia:",
+            "Ao finalizar, escolha **Salvar como nova foto**, **Substituir foto atual** (para fotos estáticas compatíveis) ou **Compartilhar foto editada** na hora. As edições valem apenas dentro do Freezon e não alteram originais que permaneçam no Fotos da Apple."
+          ],
+          "bullets": [
+            "Enquadramento e orientação: Use Recortar para remover bordas ou barras de status, além de Girar ou Espelhar na horizontal.",
+            "Censura de privacidade: Cubra nomes, telefones, endereços ou dados internos com Mosaico (estilos Grade, Colmeia ou Adesivos), pincel Cobrir de preto ou blocos de Cor sólida.",
+            "Anotações e ajustes: Adicione Texto ou Adesivos integrados sobre a imagem, ou aplique Filtros para um visual mais limpo."
+          ]
+        },
+        {
+          "heading": "Criptografia no dispositivo e visualização offline sem conta",
+          "paragraphs": [
+            "Cada captura enviada ao Freezon permanece sob seu controle no iPhone ou iPad:",
+            "Mover capturas de conversas, pedidos e trabalho para o Freezon mantém tudo fora do Fotos da Apple, criptografado no dispositivo, protegido por senha independente, pronto para censura rápida e fácil de encontrar sempre que você precisar."
+          ],
+          "bullets": [
+            "Criptografia no dispositivo: Mídias importadas ficam protegidas localmente com AES-256-GCM.",
+            "Visualização offline: Consulte, pesquise e censure suas capturas a qualquer momento sem conexão com a internet.",
+            "Sem conta e sem anúncios: Sem cadastro obrigatório, sem envio forçado para a nuvem e sem anúncios atrapalhando o uso."
+          ]
+        }
+      ],
+      "captions": []
+    },
+    "de": {
+      "title": "Screenshots auf dem iPhone verbergen, ohne sie in „Fotos“ zu belassen",
+      "deck": "Importiere Chat-, Bestell- und Arbeits-Screenshots lokal verschlüsselt in Freezon, schwärze sensible Details und bereinige Originale in Fotos.",
+      "download": "Im App Store ansehen",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Um Screenshots auf dem iPhone zu verbergen, ohne Kopien in Apple Fotos zurückzulassen, importierst du sie in einen lokalen Fototresor wie **Freezon**, prüfst den erfolgreichen Import und lässt iOS anschließend die Originale aus Apple Fotos löschen. Bleiben sensible Bildschirmfotos in Apple Fotos, liegen sie mitten in deiner regulären Mediathek und tauchen leicht auf, wenn du jemandem Bilder zeigst. In Freezon werden importierte Screenshots direkt auf dem Gerät mit AES-256-GCM verschlüsselt, durch ein eigenes Passwort geschützt und ganz ohne Konto oder Werbung offline nutzbar gehalten."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum Chat-, Bestell- und Arbeits-Screenshots nicht in Apple Fotos gehören",
+          "paragraphs": [
+            "Die meisten Screenshots sind keine Erinnerungen, die neben Urlaubs- oder Familienfotos liegen sollen. Ein gesicherter Chatverlauf, eine Bestellbestätigung mit Adresse und Bestellnummer oder ein Arbeits-Screenshot mit internen Notizen landen jedoch sofort im normalen Fotostream.",
+            "Sie aus Apple Fotos zu verschieben löst zwei Probleme gleichzeitig: Private Aufnahmen verschwinden aus deiner Alltagsmediathek und landen in einem lokal verschlüsselten Bereich mit Notizen, schneller Suche und direkter Schwärzung auf dem Gerät."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Schritt für Schritt: Screenshots auf dem iPhone mit Freezon verbergen",
+          "paragraphs": [
+            "Freezon läuft auf iPhone und iPad ohne Konto und ohne Werbung – in vier klaren Schritten räumst du sensible Screenshots aus Apple Fotos:"
+          ],
+          "bullets": [
+            "Alben und Passwörter einrichten: Richte zuerst dein Alltagsalbum ein und ergänze anschließend dein Privates Album mit einem eigenen Passwort (mindestens 6 Zeichen aus Buchstaben, Ziffern oder gängigen Symbolen, ohne Leerzeichen) sowie einem eigenen Wiederherstellungscode. Das auf dem Entsperrbildschirm eingegebene Passwort öffnet direkt das jeweilige Album.",
+            "Screenshots importieren: Wähle mehrere Screenshots gleichzeitig oder direkt aus einem Systemalbum auf dem iPhone aus. Alle importierten Dateien werden lokal mit AES-256-GCM verschlüsselt.",
+            "Originale in Apple Fotos bereinigen: Der Import in Freezon löscht keine Dateien automatisch aus Apple Fotos. Nach abgeschlossener Prüfung entscheidest du selbst, ob iOS die erfolgreich importierten Originale entfernen soll – direkt im Anschluss oder später in den Einstellungen.",
+            "Notizen für schnelles Wiederfinden ergänzen: Füge eine kurze Notiz hinzu – etwa Kontaktname, Shop, Bestellnummer oder Projektstichwort –, um den Screenshot später in Sekunden wiederzufinden."
+          ]
+        },
+        {
+          "heading": "Sensible Screenshots hinter einem eigenen Passwort trennen",
+          "paragraphs": [
+            "Nicht jeder Screenshot braucht das gleiche Maß an Trennung. Mit den zwei getrennten Bereichen in Freezon bleiben alltägliche Referenzbilder griffbereit, während Vertrauliches isoliert bleibt:"
+          ],
+          "bullets": [
+            "Zwei getrennte Bereiche: Alltagsalbum und Privates Album nutzen jeweils ein eigenes Passwort und einen eigenen Wiederherstellungscode.",
+            "Ein Entsperrbildschirm: Gibst du das Passwort für das Alltagsalbum ein, öffnet sich das Alltagsalbum; das Passwort für das Private Album öffnet auf demselben Bildschirm dein Privates Album.",
+            "Flexible Entsperrung: Für das Alltagsalbum kannst du auf unterstützten Geräten Face ID oder Touch ID aktivieren, während dein Privates Album ausschließlich über sein eigenes Passwort geschützt bleibt."
+          ]
+        },
+        {
+          "heading": "Verborgene Screenshots mit Notizen und Suche schnell wiederfinden",
+          "paragraphs": [
+            "Screenshots tragen selten aussagekräftige Dateinamen. Sie zu verbergen hilft langfristig nur, wenn du Belege, Chats oder Arbeitsdetails Wochen später ohne endloses Scrollen findest.",
+            "In Freezon kannst du jeden Screenshot mit Notizen versehen und im aktuellen Album nach **Dateiname, Datum oder Notiz** suchen sowie bei gemischten Alben nach **Medientyp** filtern:",
+            "Da alles lokal auf deinem Gerät bleibt, funktionieren Notizen und Suche vollständig offline."
+          ],
+          "bullets": [
+            "Chat-Screenshots: Notiere Kontaktname oder Thema, um direkt zur gewünschten Unterhaltung zu springen.",
+            "Bestellungen und Belege: Halte Shopnamen oder Bestellnummer fest und suche bei Lieferfragen oder Retouren nach Notiz oder Datum.",
+            "Arbeits-Screenshots: Vergib ein Projektstichwort und filtere nach Datum oder Medientyp, damit technische Referenzen übersichtlich bleiben."
+          ]
+        },
+        {
+          "heading": "Private Screenshots direkt in Freezon bearbeiten und unkenntlich machen",
+          "paragraphs": [
+            "Oft möchtest du einen Chat-Ausschnitt kürzen, eine Bestellnummer abdecken oder sensible Details verbergen, bevor du ein Bild aufbewahrst oder weitergibst. Statt ein vertrauliches Bild dafür in eine andere App zu exportieren, bearbeitest du unterstützte JPEG-, HEIC- und PNG-Fotos direkt in Freezon.",
+            "Der integrierte Fotoeditor deckt alle gängigen Schritte ab:",
+            "Danach wählst du **Als neues Foto sichern**, **Aktuelles Foto ersetzen** (für unterstützte Standbilder) oder direkt **Bearbeitetes Foto teilen**. Änderungen gelten nur innerhalb von Freezon und verändern keine Originale, die in Apple Fotos verbleiben."
+          ],
+          "bullets": [
+            "Zuschnitt und Ausrichtung: Mit Zuschneiden entfernst du Ränder oder Statusleisten und nutzt bei Bedarf Drehen oder Horizontal spiegeln.",
+            "Datenschutz-Schwärzung: Verdecke Namen, Telefonnummern, Adressen oder interne Angaben mit Mosaik (Raster, Waben oder Sticker), dem Pinsel Schwärzen oder einer Farbfläche.",
+            "Anmerkungen und Look: Füge Text oder integrierte Sticker direkt hinzu oder nutze Filter für ein ruhigeres Bild."
+          ]
+        },
+        {
+          "heading": "Lokale Verschlüsselung und Offline-Nutzung ohne Konto",
+          "paragraphs": [
+            "Jeder Screenshot in Freezon bleibt unter deiner Kontrolle auf deinem iPhone oder iPad:",
+            "Wenn du Chat-, Bestell- und Arbeits-Screenshots in Freezon verschiebst, verschwinden sie aus Apple Fotos und bleiben lokal verschlüsselt, hinter einem eigenen Passwort getrennt, sofort bearbeitbar und jederzeit schnell auffindbar."
+          ],
+          "bullets": [
+            "Verschlüsselung auf dem Gerät: Importierte Medien werden lokal mit AES-256-GCM geschützt.",
+            "Offline-Ansicht: Betrachte, durchsuche und schwärze Screenshots jederzeit ohne Internetverbindung.",
+            "Kein Konto, keine Werbung: Keine Registrierung, kein Cloud-Zwang und keine Werbung im Arbeitsablauf."
+          ]
+        }
+      ],
+      "captions": []
+    },
+    "fr": {
+      "title": "Comment masquer des captures d’écran sur iPhone sans les laisser dans Photos",
+      "deck": "Importez vos captures de discussions, commandes et travail dans Freezon avec chiffrement local, masquage intégré et nettoyage des originaux.",
+      "download": "Voir sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Pour masquer des captures d’écran sur iPhone sans en garder de copie dans Photos d’Apple, importez-les dans un coffre-fort local comme **Freezon**, vérifiez que l’importation a réussi, puis demandez à iOS de supprimer les originaux dans Photos. Laisser des captures sensibles dans Photos d’Apple les maintient dans votre pellicule principale, où elles peuvent apparaître dès que vous montrez des images à quelqu’un. Avec Freezon, vos captures sont chiffrées directement sur l’appareil en AES-256-GCM, protégées par un mot de passe indépendant, consultables hors ligne, sans compte et sans publicité."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi retirer vos captures de discussions, commandes et travail de Photos",
+          "paragraphs": [
+            "La plupart des captures d’écran ne sont pas des souvenirs que vous souhaitez mêler à vos photos de vacances ou de famille. Une conversation gardée en référence, une confirmation de commande contenant votre adresse ou une capture professionnelle avec des notes internes atterrissent pourtant directement dans votre photothèque principale.",
+            "Les déplacer hors de Photos d’Apple règle deux problèmes d’un coup : vos captures privées quittent votre galerie du quotidien et rejoignent un espace local chiffré conçu pour les notes rapides, la recherche instantanée et le masquage sur l’appareil."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Étape par étape : masquer des captures d’écran sur iPhone avec Freezon",
+          "paragraphs": [
+            "Freezon fonctionne sur iPhone et iPad sans inscription et sans publicité, en quatre étapes simples :"
+          ],
+          "bullets": [
+            "Configurez vos albums et mots de passe : Commencez par votre Album quotidien, puis ajoutez votre Album privé avec un mot de passe distinct (au moins 6 caractères parmi lettres, chiffres et symboles courants, sans espace) et son propre Code de récupération. Le mot de passe saisi sur l’écran de déverrouillage ouvre l’album correspondant.",
+            "Importez vos captures : Sélectionnez plusieurs captures à la fois ou choisissez directement depuis un album système sur votre iPhone. Les fichiers importés sont chiffrés localement en AES-256-GCM.",
+            "Nettoyez les originaux dans Photos d’Apple : L’importation dans Freezon ne supprime jamais automatiquement vos fichiers dans Photos. Une fois l’importation vérifiée, vous choisissez de demander à iOS de supprimer les originaux importés avec succès, immédiatement ou plus tard dans Réglages.",
+            "Ajoutez des notes pour les retrouver vite : Ajoutez une note courte — nom d’un contact, boutique, numéro de commande ou projet — pour retrouver la bonne capture en quelques secondes."
+          ]
+        },
+        {
+          "heading": "Protéger vos captures privées avec un mot de passe indépendant",
+          "paragraphs": [
+            "Toutes les captures ne demandent pas le même niveau d’isolement. Le double album de Freezon garde vos références courantes accessibles tout en isolant les éléments sensibles :"
+          ],
+          "bullets": [
+            "Deux espaces distincts : L’Album quotidien et l’Album privé disposent chacun de leur propre mot de passe et de leur Code de récupération.",
+            "Un seul écran de déverrouillage : Saisissez le mot de passe de l’Album quotidien pour ouvrir cet espace, ou celui de l’Album privé sur le même écran pour accéder à l’Album privé.",
+            "Déverrouillage souple : Sur les appareils compatibles, vous pouvez activer Face ID ou Touch ID pour l’Album quotidien, tandis que l’Album privé reste protégé uniquement par son mot de passe indépendant."
+          ]
+        },
+        {
+          "heading": "Organiser et retrouver vos captures masquées grâce aux notes et à la recherche",
+          "paragraphs": [
+            "Les captures d’écran portent rarement des noms explicites : les masquer n’est vraiment utile que si vous pouvez retrouver un reçu, une discussion ou une note de travail plusieurs semaines plus tard sans tout faire défiler.",
+            "Dans Freezon, vous pouvez ajouter des notes à chaque capture et rechercher dans l’album actif par **nom de fichier, date ou note**, ou filtrer par **type de média** lorsque l’album contient à la fois des photos et des vidéos :",
+            "Tout restant sur l’appareil, vos notes et vos recherches fonctionnent entièrement hors ligne."
+          ],
+          "bullets": [
+            "Captures de discussions : Notez le nom du contact ou le sujet pour accéder immédiatement au bon échange.",
+            "Commandes et reçus : Indiquez le nom du marchand ou le numéro de commande afin de retrouver facilement un suivi ou un retour par note ou par date.",
+            "Captures professionnelles : Ajoutez un mot-clé de projet et filtrez par date ou par type de média pour garder vos références en ordre."
+          ]
+        },
+        {
+          "heading": "Modifier et masquer les infos sensibles directement dans Freezon",
+          "paragraphs": [
+            "Il arrive souvent de devoir rogner une discussion, cacher un numéro de commande ou masquer des données confidentielles avant de conserver ou d’envoyer une capture. Inutile d’exporter l’image vers une autre application : Freezon permet d’éditer directement les photos JPEG, HEIC et PNG prises en charge.",
+            "L’éditeur intégré couvre l’essentiel du nettoyage et du masquage :",
+            "Une fois terminé, choisissez **Enregistrer comme nouvelle photo**, **Remplacer la photo actuelle** (pour les photos fixes compatibles) ou **Partager la photo modifiée**. Les modifications restent dans Freezon et ne touchent jamais aux originaux éventuellement conservés dans Photos d’Apple."
+          ],
+          "bullets": [
+            "Cadrage et orientation : Utilisez Recadrer pour retirer les bordures ou la barre d’état, ainsi que Faire pivoter ou Retourner horizontalement.",
+            "Masquage de confidentialité : Dissimulez noms, numéros de téléphone, adresses ou infos internes avec Mosaïque (Grille, Alvéoles ou Autocollants), l’outil Noircir ou des blocs Aplat.",
+            "Annotations et rendu : Ajoutez du Texte ou des Autocollants intégrés sur l’image, ou appliquez des Filtres pour un rendu plus net."
+          ]
+        },
+        {
+          "heading": "Chiffrement local et consultation hors ligne sans compte",
+          "paragraphs": [
+            "Chaque capture placée dans Freezon reste sous votre contrôle sur iPhone ou iPad :",
+            "Déplacer vos captures de discussions, commandes et travail dans Freezon les éloigne de Photos d’Apple tout en les gardant chiffrées sur votre appareil, isolées par un mot de passe indépendant, prêtes à être masquées et faciles à retrouver à tout moment."
+          ],
+          "bullets": [
+            "Chiffrement sur l’appareil : Vos médias importés sont protégés localement en AES-256-GCM.",
+            "Consultation hors ligne : Parcourez, recherchez et masquez vos captures à tout moment sans connexion internet.",
+            "Sans compte et sans publicité : Aucune inscription, aucun envoi imposé vers le cloud et aucune publicité."
+          ]
+        }
+      ],
+      "captions": []
+    },
+    "it": {
+      "title": "Come nascondere gli screenshot su iPhone senza lasciarli in Foto",
+      "deck": "Importa screenshot di chat, ordini e lavoro in Freezon con crittografia locale, oscuramento integrato e pulizia degli originali in Foto.",
+      "download": "Visualizza su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Per nascondere gli screenshot su iPhone senza lasciare copie in Foto di Apple, importali in un’app cassaforte locale come **Freezon**, verifica che l’importazione sia andata a buon fine e poi chiedi a iOS di eliminare gli originali da Foto. Lasciare schermate sensibili in Foto di Apple le mantiene mescolate al rullino principale, dove possono comparire mentre mostri immagini a qualcuno. Con Freezon i file importati vengono crittografati sul dispositivo con AES-256-GCM, protetti da una password indipendente, consultabili offline e senza account né pubblicità."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché spostare gli screenshot di chat, ordini e lavoro fuori da Foto di Apple",
+          "paragraphs": [
+            "Gran parte degli screenshot non sono ricordi da mescolare alle foto di vacanze o famiglia. Una chat salvata come promemoria, una conferma d’ordine con indirizzo e numero o una schermata di lavoro con appunti interni finiscono invece dritti nel rullino principale dell’iPhone.",
+            "Spostarli fuori da Foto di Apple risolve due problemi insieme: tiene le schermate riservate lontane dalla libreria quotidiana e le raccoglie in uno spazio locale crittografato pensato per note rapide, ricerca immediata e oscuramento direttamente sul dispositivo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Passo dopo passo: come nascondere gli screenshot su iPhone con Freezon",
+          "paragraphs": [
+            "Freezon funziona su iPhone e iPad senza account e senza pubblicità, in quattro semplici passaggi:"
+          ],
+          "bullets": [
+            "Configura album e password: Inizia configurando il tuo Album quotidiano, poi aggiungi l’Album privato con una password separata (almeno 6 caratteri tra lettere, numeri o simboli comuni, senza spazi) e il relativo Codice di recupero. La password inserita nella schermata di sblocco apre l’album corrispondente.",
+            "Importa gli screenshot: Seleziona più screenshot insieme o sceglili direttamente da un album di sistema su iPhone. I file importati vengono crittografati localmente con AES-256-GCM.",
+            "Elimina gli originali da Foto di Apple: Importare in Freezon non cancella mai automaticamente i file da Foto. Dopo aver verificato l’importazione, puoi scegliere se chiedere a iOS di rimuovere gli originali importati correttamente, subito o in seguito da Impostazioni.",
+            "Aggiungi note per ritrovarli subito: Inserisci una breve nota — nome del contatto, negozio, numero d’ordine o progetto — per trovare lo screenshot giusto in pochi secondi."
+          ]
+        },
+        {
+          "heading": "Proteggi gli screenshot riservati con una password separata",
+          "paragraphs": [
+            "Non tutti gli screenshot richiedono lo stesso livello di separazione. La struttura a doppio album di Freezon tiene a portata di mano gli appunti quotidiani e isola quelli più riservati:"
+          ],
+          "bullets": [
+            "Due spazi indipendenti: Album quotidiano e Album privato hanno ciascuno la propria password e il proprio Codice di recupero.",
+            "Una sola schermata di sblocco: Inserisci la password dell’Album quotidiano per aprire quello spazio, oppure la password dell’Album privato nella stessa schermata per accedere all’Album privato.",
+            "Sblocco flessibile: Sui dispositivi supportati puoi attivare Face ID o Touch ID per l’Album quotidiano, lasciando l’Album privato protetto solo dalla propria password indipendente."
+          ]
+        },
+        {
+          "heading": "Organizza e ritrova gli screenshot nascosti con note e ricerca",
+          "paragraphs": [
+            "Gli screenshot hanno raramente nomi file chiari: nasconderli funziona davvero solo se settimane dopo riesci a recuperare una ricevuta, una chat o un dettaglio di lavoro senza scorrere decine di immagini simili.",
+            "In Freezon puoi aggiungere note a qualsiasi screenshot importato e cercare nell’album corrente per **nome file, data o nota**, oltre a filtrare per **tipo di media** quando l’album contiene sia foto sia video:",
+            "Poiché tutto resta sul dispositivo, note e ricerca funzionano completamente offline."
+          ],
+          "bullets": [
+            "Screenshot di chat: Aggiungi il nome del contatto o l’argomento per tornare subito alla conversazione giusta.",
+            "Ordini e ricevute: Segna negozio o numero d’ordine e cerca per nota o data quando devi controllare una consegna o un reso.",
+            "Screenshot di lavoro: Aggiungi una parola chiave del progetto e filtra per data o tipo di media per tenere in ordine i riferimenti."
+          ]
+        },
+        {
+          "heading": "Modifica e oscura gli screenshot privati dentro Freezon",
+          "paragraphs": [
+            "Capita spesso di dover ritagliare una chat, coprire un numero d’ordine o oscurare dati sensibili prima di salvare o inviare uno screenshot. Invece di esportare un’immagine riservata in un’altra app solo per coprire informazioni personali, puoi modificare le foto JPEG, HEIC e PNG supportate direttamente in Freezon.",
+            "L’editor integrato copre tutte le esigenze quotidiane di pulizia e oscuramento:",
+            "Al termine puoi scegliere **Salva come nuova foto**, **Sostituisci la foto attuale** (per le foto statiche idonee) o **Condividi la foto modificata**. Le modifiche restano solo dentro Freezon e non toccano eventuali originali lasciati in Foto di Apple."
+          ],
+          "bullets": [
+            "Inquadratura e orientamento: Usa Ritaglia per eliminare margini o barre di stato, e Ruota o Capovolgi in orizzontale all’occorrenza.",
+            "Oscuramento privacy: Copri nomi, numeri di telefono, indirizzi o dettagli interni con Mosaico (stili Griglia, Alveoli o Adesivi), pennello Annerisci o blocchi Tinta unita.",
+            "Annotazioni e stile: Aggiungi Testo o Adesivi integrati direttamente sull’immagine, oppure applica Filtri per un risultato più pulito."
+          ]
+        },
+        {
+          "heading": "Crittografia sul dispositivo e consultazione offline senza account",
+          "paragraphs": [
+            "Ogni screenshot spostato in Freezon resta sotto il tuo controllo su iPhone o iPad:",
+            "Spostare gli screenshot di chat, ordini e lavoro in Freezon li tiene fuori da Foto di Apple e allo stesso tempo crittografati sul dispositivo, separati da una password indipendente, pronti per essere oscurati e facili da ritrovare ogni volta che servono."
+          ],
+          "bullets": [
+            "Crittografia locale: I file importati sono protetti direttamente sul dispositivo con AES-256-GCM.",
+            "Consultazione offline: Sfoglia, cerca e oscura i tuoi screenshot in qualsiasi momento senza connessione internet.",
+            "Senza account e senza pubblicità: Nessuna registrazione richiesta, nessun caricamento forzato sul cloud e nessuna pubblicità."
+          ]
+        }
+      ],
+      "captions": []
+    }
+  }
+}

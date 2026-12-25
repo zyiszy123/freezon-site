@@ -1,0 +1,830 @@
+{
+  "slug": "iphone-photo-widgets-private-photos",
+  "product": "vault",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "screens": [],
+  "screenSections": [],
+  "content": {
+    "en": {
+      "title": "How to Keep Private Photos Out of iPhone Photo Widgets",
+      "deck": "Keep everyday snapshots in your iPhone Photos widget while moving private pictures into Freezon behind a separate password.",
+      "download": "View on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Your iPhone is sitting face-up on your desk or kitchen counter when the Photos widget quietly rotates to a private picture—right as a coworker or family member glances over. To stop private photos from showing on an iPhone widget right away, tap the photo in Apple Photos and choose **Feature Less** or **Hide**, or switch the widget to a hand-picked album. If you want to keep enjoying everyday snapshots on your Home Screen without sensitive pictures sitting in your main library, import those selected photos into **Freezon**—where they stay encrypted on your device behind a separate password—verify the import, and ask iOS to delete the originals from Apple Photos so the widget can no longer pick them."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quick Ways to Stop Private Photos Showing on Your iPhone Widget",
+          "paragraphs": [
+            "When an awkward or private shot pops up in Featured Photos, start with Apple's built-in controls to pull it off your screen immediately.",
+            "**Remove a specific photo from the Featured Photos widget** If you only need to remove one photo from your iPhone photo widget:",
+            "Using **Hide** removes the photo from your main library grid as well as Featured Photos and Memories widgets, making it the faster stopgap when you do not want that image appearing anywhere in your normal feed.",
+            "**Switch your Photos widget to a curated album** By default, the **Featured** Photos widget picks automatically from your library. If you still want to see travel, pet, or family snapshots on your Home Screen, switch to an **Album** widget instead:",
+            "Now the widget only cycles through photos you explicitly placed in that album.",
+            "**Turn off Featured Content completely** If you would rather stop Apple Photos from surfacing automatic highlights across widgets and search altogether, open **Settings** → **Apps** → **Photos** (or **Settings** → **Photos** on earlier iOS versions) and turn off **Show Featured Content**. You can also remove the Photos widget from your Home Screen and Lock Screen entirely—though that means giving up the everyday snapshots you actually enjoy seeing."
+          ],
+          "bullets": [
+            "Tap the photo directly in the Photos widget (or find it in Apple Photos).",
+            "Tap the More (...) button in the top corner.",
+            "Choose Feature Less (or Remove from Featured Photos) to pull it out of widget rotation, or tap Hide to move it to Apple Photos' Hidden album.",
+            "Touch and hold an empty area of your Home Screen until apps jiggle, then tap Edit → Add Widget (or remove the Featured widget first).",
+            "Choose Photos, swipe to the Album widget style, and tap Add Widget.",
+            "Tap the new widget and pick a specific album you curate yourself."
+          ]
+        },
+        {
+          "heading": "Why Apple Photos' Hidden Album Is Only Half the Fix",
+          "paragraphs": [
+            "Hiding photos in Apple Photos keeps them out of the Featured Photos widget, but those pictures never actually leave your system photo library.",
+            "If you want a closer look at where Apple's built-in option stops, see our comparison of [Apple's Hidden album vs. a dedicated photo vault](https://freezonapp.com/guides/iphone-hidden-album-vs-photo-vault/)."
+          ],
+          "bullets": [
+            "Same app, same unlock: The Hidden album still lives inside Apple Photos. It relies on device authentication and has no separately chosen album password.",
+            "Easy to forget as your library grows: Relying on manual Feature Less taps works for the photo you just noticed, not for the private screenshots, personal moments, or documents buried three months back in your camera roll."
+          ]
+        },
+        {
+          "heading": "Keep Your Everyday Widgets On—and Move Private Photos Out",
+          "paragraphs": [
+            "You should not have to turn off your Home Screen photo widgets just to protect a handful of private pictures. The cleanest setup is to keep Apple Photos for everyday life and move only the photos you never want popping up on screen into **Freezon**.",
+            "Freezon is a local encrypted photo vault for iPhone and iPad with no account required and no ads:",
+            "Freezon does not control Apple Photos widget settings, does not alter how iCloud Photos works, and is not meant to replace your main photo library. Instead, once you verify your import and ask iOS to delete the originals from Apple Photos, those images are completely removed from the library that feeds your widgets."
+          ],
+          "bullets": [
+            "Encrypted on your device the moment you import: Selected photos, videos, and Live Photos are protected with on-device AES-256-GCM encryption and stay viewable offline anytime.",
+            "One unlock screen, two independent spaces: Freezon supports an Everyday Album and a Private Album, each with its own password and Recovery Code. The password you enter on the unlock screen decides which album opens, completely independent of your iPhone's lock screen passcode. (Read more about setting a separate password for private iPhone photos.)",
+            "Easy to find when you need them: Add short notes to imported items and search your current album by file name, date, or note—or filter by media type—instead of scrolling through an unlabeled Hidden folder.",
+            "Backups on your terms: Keep everything strictly on-device, create local encrypted backups through the Files app, or turn on automatic encrypted iCloud backups (Pro) when you want an extra encrypted copy in your personal iCloud."
+          ]
+        },
+        {
+          "heading": "How to Separate Private Photos from Widget Rotation with Freezon",
+          "paragraphs": [
+            "Moving a small set of sensitive photos out of Apple Photos takes just a few minutes:",
+            "For a full checklist on clearing originals cleanly across devices, follow our guide on [how to move photos out of Apple Photos](https://freezonapp.com/guides/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": [
+            "Import selected items into Freezon: Open Freezon on your iPhone or iPad, unlock your chosen album, and import the photos, videos, or Live Photos you want to keep off your widgets.",
+            "Verify everything inside your album: Open the imported items offline in Freezon to make sure every photo and video looks right.",
+            "Clean up the originals from Apple Photos: Importing into Freezon never deletes your originals automatically. Once verified, confirm the cleanup prompt—right after import or later in Settings—to ask iOS to delete those successfully imported originals from Apple Photos. Then empty Apple Photos' Recently Deleted album when you are ready so they are fully cleared from the system library.",
+            "Keep using your Photos widget: Leave your Home Screen and Lock Screen widgets running with the everyday memories still in your Photos library."
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "paragraphs": [
+            "**Does hiding a photo in Apple Photos remove it from the Featured Photos widget?** Yes. Moving a photo to the **Hidden** album removes it from your main library view and stops it from appearing in Featured Photos and Memories widgets. However, the photo stays inside Apple Photos, where it uses device authentication and has no separate album password.",
+            "**How can I hide private photos from iPhone widgets without deleting the widget?** For quick control, switch your Photos widget to an **Album** widget pointed at a curated album of everyday pictures. For lasting separation, import private photos into an encrypted vault like Freezon, verify the import, and ask iOS to delete the originals from Apple Photos so they are no longer in the library feeding the widget.",
+            "**Will importing photos into Freezon automatically delete them from Apple Photos?** No. Freezon leaves your originals untouched during import. After you verify that your photos, videos, or Live Photos are safely inside Freezon, you decide whether to ask iOS to remove the originals from Apple Photos.",
+            "**Do I need an account or internet connection to view photos in Freezon?** No account is required, there are no ads, and everything you import stays encrypted on your device so you can browse offline anytime. When you want backup protection, Freezon supports local encrypted backups as well as automatic encrypted iCloud backups (Pro)."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "zh-Hans": {
+      "title": "如何防止私密照片出现在 iPhone 照片小组件中",
+      "deck": "保留主屏幕日常照片小组件，把不想被看到的私密照片移入定格，以独立密码和本机加密隔离保护。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "iPhone 正面朝上放在办公桌或餐桌上，主屏幕的“照片”小组件却悄悄轮播到了一张私密照片——恰好同事或家人正从旁边瞥了一眼。想立刻阻止某张照片出现在 iPhone 小组件中，可以在 Apple“照片”里点开这张图，选择**减少精选推荐**或**隐藏**，或者把小组件切换成你手动挑选的相簿。如果你希望主屏幕继续展示日常回忆，同时不把敏感照片留在系统图库里，可以把这些照片导入本机加密相册应用 **定格（Freezon）**——以独立密码与本机加密保护——确认导入无误后，再请 iOS 删除系统“照片”中的原图，让小组件彻底选不到它们。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "立即阻止私密照片出现在 iPhone 小组件的快捷方法",
+          "paragraphs": [
+            "当“精选照片”小组件突然弹出不合时宜或私密的图片时，可以先用 Apple 自带的设置立刻把它撤下屏幕。",
+            "**从“精选照片”小组件中移除单张照片** 如果你只想把某一张照片移出小组件轮播：",
+            "使用**隐藏**会同时把照片移出主图库网格以及“精选照片”“回忆”小组件，是最快的临时止损办法。",
+            "**把“照片”小组件切换为自选相簿** 默认情况下，**精选**照片小组件会自动从整个图库抽图。如果你仍想在主屏幕欣赏旅行、宠物或家人照片，可以换成**相簿**样式的小组件：",
+            "此后小组件就只会轮播你主动放进这个相簿的照片。",
+            "**完全关闭“显示精选内容”** 如果你不想让系统“照片”在小组件和搜索里自动推送任何精选内容，可以打开**设置** → **App** → **照片**（旧版 iOS 为**设置** → **照片**），关闭**显示精选内容**。你也可以直接把照片小组件从主屏幕和锁屏移除——不过那样也就放弃了平时想看的日常回忆。"
+          ],
+          "bullets": [
+            "直接点击照片小组件里的这张图片（或在 Apple 照片 中找到它）。",
+            "点击右上角的更多（...）按钮。",
+            "选择减少精选推荐（或从精选照片中移除）将其移出轮播，或者点击隐藏将它移入系统“照片”的已隐藏相簿。",
+            "长按主屏幕空白处直到图标开始晃动，点击编辑 → 添加小组件（或先移除原来的精选小组件）。",
+            "选择照片，左右滑动找到相簿样式，点击添加小组件。",
+            "点击新添加的小组件，指定一个由你自己整理的相簿。"
+          ]
+        },
+        {
+          "heading": "为什么系统“已隐藏”相簿只解决了一半问题",
+          "paragraphs": [
+            "把照片移入系统“已隐藏”相簿确实能让它不再出现在“精选照片”小组件里，但这些照片并没有真正离开系统照片图库。",
+            "如果想进一步了解系统内置方案的边界，可以参考我们的对比文章：[Apple「已隐藏」相簿 vs. 独立加密相册](https://freezonapp.com/guides/zh-Hans/iphone-hidden-album-vs-photo-vault/)。"
+          ],
+          "bullets": [
+            "同一个 App、同一套解锁： “已隐藏”相簿依然在 Apple“照片”内，依赖设备本身的认证方式，没有可单独设置的相册密码。",
+            "照片一多很容易遗漏： 手动点减少精选推荐只管得了你刚刚撞见的那一张，管不了三个月前埋在相册深处的敏感截图、个人记录或私密瞬间。"
+          ]
+        },
+        {
+          "heading": "保留日常照片小组件，把私密照片单独移出去",
+          "paragraphs": [
+            "你完全不必为了保护少数私密照片，而把整个主屏幕的照片小组件关掉。最清爽的做法，是把 Apple“照片”留给日常回忆，只把绝对不想在屏幕上弹出的照片移入**定格（Freezon）**。",
+            "定格是一款面向 iPhone 和 iPad 的本机加密相册应用，无需注册账号，也没有广告：",
+            "定格不会接管系统照片小组件的设置，也不会改变 iCloud 照片的工作方式，更不是用来替代你的主力系统相册。你只需确认导入无误，再请 iOS 删除系统“照片”中的原图，这些图片就会从供小组件抽图的系统图库中彻底移出。"
+          ],
+          "bullets": [
+            "导入即本机加密： 选中的照片、视频和 Live Photo 在导入时即采用本机 AES-256-GCM 加密，随时离线查看。",
+            "同一解锁界面，两个独立空间： 定格支持日常相册与私密相册，各自拥有独立密码与安全恢复码。在同一个解锁页输入哪个密码，就打开哪个相册，与 iPhone 锁屏密码完全独立。（详见如何为 iPhone 私密照片设置独立密码。）",
+            "需要时秒速找回： 为导入的项目添加简短备注，在当前相册中按文件名、日期或备注搜索，或按媒体类型筛选，告别在未分类的“已隐藏”列表里翻找。",
+            "备份方式由你掌控： 可以只保存在本机，也可以通过系统“文件”创建本地加密备份，或按需开启 iCloud 自动加密备份（Pro），把加密副本存到你的个人 iCloud 中。"
+          ]
+        },
+        {
+          "heading": "用定格把私密照片与小组件轮播彻底分开",
+          "paragraphs": [
+            "把一小批敏感照片移出系统“照片”只需要几分钟：",
+            "如果你想了解多设备同步场景下如何彻底清理原图，可以查看这份完整指南：[如何将照片安全移出 Apple「照片」](https://freezonapp.com/guides/zh-Hans/move-photos-out-of-apple-photos/)。"
+          ],
+          "bullets": [
+            "导入所选项目到定格： 在 iPhone 或 iPad 上打开定格，解锁目标相册，导入你不想出现在小组件里的照片、视频或 Live Photo。",
+            "在相册内检查确认： 离线打开刚导入的照片和视频，确认画质和内容都完整无误。",
+            "清理系统“照片”原图： 导入定格绝不会自动删除原图。核对完成后，你可以直接确认清理提示——或稍后在设置中操作——请求 iOS 删除已成功导入的原图；准备好后清空 Apple“照片”的最近删除，确保它们彻底离开系统图库。",
+            "继续安心使用照片小组件： 主屏幕和锁屏小组件照常轮播你留在系统图库里的日常好照片。"
+          ]
+        },
+        {
+          "heading": "常见问题",
+          "paragraphs": [
+            "**在 Apple“照片”里隐藏照片，会把它从“精选照片”小组件移除吗？** 会的。把照片移入**已隐藏**相簿后，它会从主图库视图消失，也不再出现在“精选照片”和“回忆”小组件中。但照片本身仍留在系统“照片”里，使用的是设备解锁认证，没有独立相册密码。",
+            "**不删除照片小组件，怎么阻止私密照片出现在小组件上？** 短期可以把小组件换成指定相簿的**相簿**样式；想彻底隔离，则可以把私密照片导入定格这类本机加密相册，核对导入后再请 iOS 删除系统“照片”原图，让小组件无法再选中它们。",
+            "**把照片导入定格会自动删除 Apple“照片”里的原图吗？** 不会。导入过程中系统原图保持不变；确认照片、视频或 Live Photo 已安全存入定格后，再由你决定是否请求 iOS 删除原图。",
+            "**在定格里看照片需要注册账号或联网吗？** 无需注册账号，也没有广告。所有导入内容都在本机加密保存，随时可以离线浏览；需要额外备份时，支持本地加密备份以及 **iCloud 自动加密备份（Pro）**。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "zh-Hant": {
+      "title": "如何避免私密照片出現在 iPhone 照片小工具中",
+      "deck": "保留主畫面日常照片小工具，將不想曝光的私密照片移入定格，以獨立密碼與本機加密隔離保護。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "iPhone 正面朝上放在辦公桌或餐桌上，主畫面的「照片」小工具卻悄悄輪播到一張私密照片——偏偏同事或家人剛好撇過頭看了一眼。想立刻停止某張照片出現在 iPhone 小工具上，可以在 Apple「照片」中點開這張圖片並選擇**減少精選推薦**或**隱藏**，或是將小工具切換成你手動挑選的相簿。如果你想繼續在主畫面欣賞日常回憶，同時不讓敏感照片留在系統圖庫中，可以把這些照片匯入本機加密相簿 App **定格（Freezon）**——以獨立密碼與本機加密保護——確認匯入無誤後，再請 iOS 刪除 Apple「照片」中的原始檔，讓小工具再也選不到它們。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "立即防止私密照片出現在 iPhone 小工具的快速做法",
+          "paragraphs": [
+            "當「精選照片」小工具突然彈出尷尬或私密的畫面時，先用 Apple 內建控制項立即把它撤下螢幕。",
+            "**從「精選照片」小工具移除特定照片** 如果你只想將單張照片移出小工具輪播：",
+            "使用**隱藏**會同時將照片從主圖庫網格以及「精選照片」、「回憶」小工具中移除，是最快的臨時做法。",
+            "**將「照片」小工具切換成自選相簿** 預設的**精選**照片小工具會自動從整個圖庫挑圖。如果你仍想在主畫面看到旅遊、寵物或家人照片，建議改用**相簿**樣式的小工具：",
+            "如此一來，小工具只會輪播你主動放進該相簿的照片。",
+            "**完全關閉「顯示精選內容」** 如果你希望 Apple「照片」徹底停止在小工具和搜尋中自動顯示精選內容，請打開**設定** → **App** → **照片**（舊版 iOS 為**設定** → **照片**），關閉**顯示精選內容**。你也可以直接將照片小工具從主畫面與鎖定畫面移除——但這代表得放棄平時喜歡看的日常回憶。"
+          ],
+          "bullets": [
+            "直接點擊照片小工具中的這張照片（或在 Apple 照片 中找到它）。",
+            "點擊右上角的更多（...）按鈕。",
+            "選擇減少精選推薦（或從精選照片移除）將它移出輪播，或點擊隱藏將它移至系統「照片」的已隱藏相簿。",
+            "長按主畫面空白處直到圖示開始抖動，點擊編輯 → 加入小工具（或先移除原本的精選小工具）。",
+            "選擇照片，滑動切換到相簿小工具樣式，再點擊加入小工具。",
+            "點擊剛加入的小工具，選擇一個由你自己整理的相簿。"
+          ]
+        },
+        {
+          "heading": "為什麼 Apple「已隱藏」相簿只解決了一半問題",
+          "paragraphs": [
+            "在 Apple「照片」中隱藏照片確實能讓它們不出現在「精選照片」小工具，但這些照片始終沒有離開系統照片圖庫。",
+            "想更深入了解系統內建做法的限制，請參考我們的比較：[Apple「已隱藏」相簿 vs. 專屬加密相簿](https://freezonapp.com/guides/zh-Hant/iphone-hidden-album-vs-photo-vault/)。"
+          ],
+          "bullets": [
+            "同一個 App、同一套解鎖： 「已隱藏」相簿仍位於 Apple「照片」裡，使用裝置解鎖驗證，沒有可另外設定的相簿密碼。",
+            "圖庫變大後容易遺漏： 手動點減少精選推薦只顧得了眼前看到的那張，卻顧不了三個月前埋在相簿裡的私密截圖、個人文件或私人瞬間。"
+          ]
+        },
+        {
+          "heading": "保留日常小工具，將私密照片移出系統圖庫",
+          "paragraphs": [
+            "你不需要為了保護幾張私密照片而關掉主畫面的照片小工具。最乾淨的方式，是讓 Apple「照片」專心放日常照片，只把絕不想在螢幕上出現的圖片移進**定格（Freezon）**。",
+            "定格是專為 iPhone 與 iPad 打造的本機加密相簿，免帳號、無廣告：",
+            "定格不會介入 Apple「照片」小工具的設定，也不會更動 iCloud 照片的運作方式，也不是用來取代你的主要系統相簿。只要在確認匯入無誤後請 iOS 刪除系統「照片」原始檔，這些影像就會從供應小工具輪播的圖庫中徹底移出。"
+          ],
+          "bullets": [
+            "匯入即本機加密： 所選的照片、影片與原況照片會直接在本機以 AES-256-GCM 加密，隨時離線檢視。",
+            "單一解鎖畫面，兩個獨立空間： 定格支援日常相簿與私密相簿，各自擁有獨立密碼與安全復原碼。在同一解鎖畫面輸入哪組密碼，就開啟哪個相簿，與 iPhone 鎖定畫面密碼完全獨立。（進一步了解如何為 iPhone 私密照片設定獨立密碼。）",
+            "需要時快速找到： 為匯入的項目加上簡短備註，並在目前相簿中依檔案名稱、日期或備註搜尋，或依媒體類型篩選，不再需要盲翻未分類的「已隱藏」清單。",
+            "備份方式由你決定： 可以只留在裝置本機，透過「檔案」App 建立本機加密備份，或依需要啟用 iCloud 自動加密備份（Pro），在個人 iCloud 中保留一份加密副本。"
+          ]
+        },
+        {
+          "heading": "用定格將私密照片與小工具輪播分開",
+          "paragraphs": [
+            "把少量敏感照片移出 Apple「照片」只需幾分鐘：",
+            "如需跨裝置徹底清理原始檔的完整檢查清單，請參考指南：[如何將照片安全移出 Apple「照片」](https://freezonapp.com/guides/zh-Hant/move-photos-out-of-apple-photos/)。"
+          ],
+          "bullets": [
+            "將所選項目匯入定格： 在 iPhone 或 iPad 上開啟定格，解鎖目標相簿，匯入你不希望出現在小工具上的照片、影片或原況照片。",
+            "在相簿內檢查確認： 離線開啟匯入的項目，確認每張照片與影片都正常顯示。",
+            "清理 Apple「照片」原始檔： 匯入定格絕不會自動刪除原始檔。確認無誤後，立即或在稍後前往設定確認清理，請 iOS 刪除已成功匯入的原始檔；準備好時再清空 Apple「照片」的最近刪除，讓它們徹底離開系統圖庫。",
+            "繼續安心使用照片小工具： 讓主畫面與鎖定畫面的小工具照常輪播你留在系統圖庫中的日常回憶。"
+          ]
+        },
+        {
+          "heading": "常見問題",
+          "paragraphs": [
+            "**在 Apple「照片」中隱藏照片，會將它從「精選照片」小工具移除嗎？** 會。將照片移至**已隱藏**相簿後，它會從主圖庫檢視中消失，也不再出現在「精選照片」與「回憶」小工具中。不過照片仍留在 Apple「照片」內，仰賴裝置解鎖驗證，沒有獨立的相簿密碼。",
+            "**不刪除照片小工具，如何避免私密照片出現在小工具上？** 快速做法是將小工具改為指向自選相簿的**相簿**樣式。若要長期徹底隔離，可將私密照片匯入定格等本機加密相簿，驗證匯入後請 iOS 刪除 Apple「照片」中的原始檔，讓小工具無法再選到它們。",
+            "**將照片匯入定格會自動刪除 Apple「照片」中的原始檔嗎？** 不會。匯入期間原始檔會保持不動；待你確認照片、影片或原況照片已安全存放在定格內，再由你決定是否請 iOS 移除原始檔。",
+            "**在定格中檢視照片需要帳號或網路連線嗎？** 不需要帳號，也沒有廣告。所有匯入內容都在裝置本機加密保存，隨時可離線瀏覽；若需要額外備份保護，支援本機加密備份以及 **iCloud 自動加密備份（Pro）**。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "ja": {
+      "title": "iPhoneの写真ウィジェットにプライベートな写真を表示させない方法",
+      "deck": "ホーム画面の写真ウィジェットは楽しみつつ、見られたくない写真だけをFreezonへ移して独立パスワードで隔離できます。",
+      "download": "App Storeからダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "デスクやテーブルの上に置いたiPhoneのホーム画面で、「写真」ウィジェットがいつの間にかプライベートな写真に切り替わっていた——ちょうど同僚や家族が画面を見た瞬間に、そんなヒヤリとした経験はありませんか。今すぐ表示を止めたいなら、Apple「写真」で対象の写真を開いて**おすすめに表示しない**または**非表示**を選ぶか、ウィジェットを手動で選んだアルバムに切り替えます。日常の思い出をホーム画面で楽しみ続けながら、見られたくない写真だけをメインライブラリから切り離したい場合は、選んだ写真を**Freezon**へ読み込み（端末内で暗号化し独立パスワードで保護）、読み込みを確認したうえでiOSに元の写真の削除を依頼すれば、ウィジェットの選択対象から完全に外せます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "iPhoneの写真ウィジェットからプライベート写真を今すぐ外す方法",
+          "paragraphs": [
+            "「おすすめの写真」に気まずい写真が出たら、まずはApple標準の操作ですぐに画面から外しましょう。",
+            "**特定の1枚を「おすすめの写真」ウィジェットから外す** 1枚だけウィジェットの表示から外したい場合の手順です。",
+            "**非表示**を使えば、通常のライブラリ一覧だけでなく「おすすめの写真」や「メモリー」ウィジェットからも外れるため、応急処置としては最も手早い方法です。",
+            "**写真ウィジェットを自分で選んだアルバムに切り替える** 標準の**おすすめ**ウィジェットはライブラリ全体から自動で写真を選びます。旅行やペット、家族の写真をホーム画面で楽しみたいなら、**アルバム**ウィジェットに切り替えましょう。",
+            "これで、そのアルバムに入れた写真だけがウィジェットに表示されます。",
+            "**「おすすめコンテンツを表示」を完全にオフにする** ウィジェットや検索でおすすめ写真が自動表示されること自体を止めたい場合は、**設定** → **アプリ** → **写真**（旧バージョンのiOSでは**設定** → **写真**）を開き、**おすすめコンテンツを表示**をオフにします。ホーム画面やロック画面から写真ウィジェット自体を外すこともできますが、普段見たい思い出まで楽しめなくなってしまいます。"
+          ],
+          "bullets": [
+            "写真ウィジェット上の該当写真をタップ（またはApple写真アプリで開く）。",
+            "右上のその他（...）ボタンをタップ。",
+            "おすすめに表示しない（またはおすすめの写真から削除）を選んでローテーションから外すか、非表示を選んで「非表示」アルバムへ移動します。",
+            "ホーム画面の何もない場所を長押しし、編集 → ウィジェットを追加をタップ（先におすすめウィジェットを削除しておいても構いません）。",
+            "写真を選び、アルバムスタイルのウィジェットまでスワイプしてウィジェットを追加をタップ。",
+            "追加したウィジェットをタップし、自分で整理した特定のアルバムを選択します。"
+          ]
+        },
+        {
+          "heading": "Apple「写真」の「非表示」アルバムだけでは不十分な理由",
+          "paragraphs": [
+            "写真を「非表示」にすれば「おすすめの写真」ウィジェットには出なくなりますが、写真自体はシステムライブラリの中に残ったままです。",
+            "Apple標準機能の限界について詳しくは、[Apple「非表示」アルバムと専用フォト保管アプリの比較](https://freezonapp.com/guides/ja/iphone-hidden-album-vs-photo-vault/)をご覧ください。"
+          ],
+          "bullets": [
+            "同じアプリ、同じロック解除： 「非表示」アルバムはApple「写真」アプリの中にあり、端末の認証をそのまま使うため、アルバム専用の独立したパスワードを設定できません。",
+            "写真が増えるほど管理漏れが起きる： 手動のおすすめに表示しないは気づいた1枚には効きますが、数か月前に撮った機密スクリーンショットや個人記録が突然ウィジェットに現れるリスクまでは防ぎきれません。"
+          ]
+        },
+        {
+          "heading": "日常ウィジェットはそのままに、プライベート写真だけを外へ移す",
+          "paragraphs": [
+            "数枚のプライベート写真を守るために、ホーム画面の写真ウィジェットを諦める必要はありません。いちばんすっきりするのは、Apple「写真」は日常の思い出専用にし、画面に絶対出したくない写真だけを**Freezon**へ移す運用です。",
+            "Freezonはアカウント不要・広告なしのiPhone / iPad向けローカル暗号化フォト保管アプリです。",
+            "FreezonはApple「写真」のウィジェット設定を直接操作するものでも、iCloud写真の仕組みを変えるものでもありません。読み込みを確認した後にiOSへ元画像の削除を依頼することで、ウィジェットの候補となるシステムライブラリからその写真自体をきれいに取り除けます。"
+          ],
+          "bullets": [
+            "読み込みと同時に端末内で暗号化： 選んだ写真・動画・Live PhotosはオンデバイスでAES-256-GCM暗号化され、いつでもオフラインで閲覧できます。",
+            "1つの解除画面、2つの独立スペース： 日常用アルバムとプライベートアルバムの2つに対応し、それぞれに別々のパスワードとリカバリーコードを設定可能。ロック解除画面で入力したパスワードに応じて開くアルバムが決まり、iPhoneのパスコードとは完全に独立しています。（詳しくはiPhoneのプライベート写真に独立したパスワードを設定する方法をご覧ください。）",
+            "必要なときにすぐ見つかる： 読み込んだ項目に短いメモを添えて、現在のアルバム内をファイル名・日付・メモで検索したり、メディアタイプで絞り込んだりできます。ラベルのない「非表示」フォルダを延々と探す手間がありません。",
+            "バックアップも自分のペースで： 端末内だけで完結させることも、「ファイル」アプリ経由のローカル暗号化バックアップも、個人のiCloudへ保存するiCloudへの自動暗号化バックアップ（Pro）も選べます。"
+          ]
+        },
+        {
+          "heading": "Freezonでプライベート写真をウィジェット対象から分離する手順",
+          "paragraphs": [
+            "敏感な写真をApple「写真」から移すのは数分で完了します。",
+            "複数デバイス間での元データ整理チェックリストは、[Apple「写真」から写真を安全に移すガイド](https://freezonapp.com/guides/ja/move-photos-out-of-apple-photos/)も参考にしてください。"
+          ],
+          "bullets": [
+            "対象の写真や動画をFreezonに読み込む： iPhoneまたはiPadでFreezonを開き、保存先のアルバムを解除して、ウィジェットに出したくない写真・動画・Live Photosを読み込みます。",
+            "アルバム内で中身を確認する： 読み込んだ項目をFreezon内でオフライン再生・表示し、問題なく保存されていることを確かめます。",
+            "Apple「写真」の元データを整理する： Freezonへの読み込みで元画像が自動削除されることはありません。確認後に読み込み直後の案内または設定から整理を進め、取り込みに成功した元画像の削除をiOSに依頼します。準備ができたらApple「写真」の最近削除した項目も空にしてシステムライブラリから完全に外します。",
+            "写真ウィジェットをそのまま楽しむ： ホーム画面やロック画面のウィジェットは、メインライブラリに残った日常の思い出だけで安心して使い続けられます。"
+          ]
+        },
+        {
+          "heading": "よくある質問",
+          "paragraphs": [
+            "**Apple「写真」で写真を非表示にすると、「おすすめの写真」ウィジェットから消えますか？** はい。**非表示**アルバムへ移すとメインライブラリ一覧から外れ、「おすすめの写真」や「メモリー」ウィジェットにも表示されなくなります。ただし写真はApple「写真」内に残ったままで、端末認証を使うため独立したアルバムパスワードは設定できません。",
+            "**写真ウィジェットを削除せずにプライベート写真を隠すにはどうすればいいですか？** 手早い方法としては、写真ウィジェットを自分で選んだアルバム用の**アルバム**ウィジェットに切り替えます。より確実に分離したい場合は、プライベート写真をFreezonのような暗号化アプリへ読み込み、確認後にiOSへ元画像の削除を依頼してシステムライブラリから外すのが効果的です。",
+            "**Freezonに写真を読み込むと、Apple「写真」の元データは自動で削除されますか？** いいえ。読み込み時に元データが勝手に消えることはありません。写真・動画・Live PhotosがFreezonに安全に保存されたことを確認してから、iOSに元画像の削除を依頼するかどうかをご自身で選びます。",
+            "**Freezonで写真を見るのにアカウント登録やインターネット接続は必要ですか？** アカウントも広告も不要で、読み込んだデータは端末内で暗号化されるためいつでもオフラインで閲覧できます。バックアップが必要な場合は、ローカル暗号化バックアップおよび**iCloudへの自動暗号化バックアップ（Pro）**に対応しています。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "ko": {
+      "title": "iPhone 사진 위젯에 민감한 개인 사진이 뜨지 않게 하는 방법",
+      "deck": "홈 화면 사진 위젯은 그대로 즐기면서, 노출되면 안 되는 개인 사진만 Freezon으로 옮겨 별도 비밀번호로 분리하세요.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "책상이나 식탁 위에 올려둔 iPhone 홈 화면의 사진 위젯이 하필 동료나 가족이 지나가는 순간 민감한 사진으로 바뀐 적이 있나요? 당장 iPhone 위젯에서 개인 사진을 내리려면 Apple 사진 앱에서 해당 사진을 눌러 **추천 빈도 줄이기** 또는 **가리기**를 선택하거나, 위젯을 직접 고른 앨범으로 바꾸면 됩니다. 홈 화면에서 일상 사진은 계속 즐기면서도 민감한 사진만 기본 보관함에서 완전히 분리하고 싶다면, 해당 사진을 **Freezon**으로 가져와(기기 내 암호화 및 별도 비밀번호 보호) 정상 저장을 확인한 뒤 iOS에 원본 삭제를 요청해 위젯이 선택하는 보관함에서 깔끔하게 빼둘 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "iPhone 사진 위젯에서 개인 사진을 즉시 빼는 빠른 방법",
+          "paragraphs": [
+            "추천 사진 위젯에 민감하거나 어색한 사진이 떴다면 먼저 Apple 기본 설정으로 화면에서 바로 내리세요.",
+            "**추천 사진 위젯에서 특정 사진 하나만 빼기** 위젯에서 특정 사진 한 장만 제외하고 싶다면:",
+            "**가리기**를 쓰면 기본 보관함 그리드뿐 아니라 추천 사진과 추억 위젯에서도 빠지므로, 당장 화면에서 치우고 싶을 때 가장 빠른 임시 조치입니다.",
+            "**사진 위젯을 직접 고른 앨범으로 전환하기** 기본 **추천** 사진 위젯은 전체 보관함에서 자동으로 사진을 고릅니다. 여행, 반려동물, 가족 사진을 홈 화면에서 계속 보고 싶다면 **앨범** 위젯으로 바꿔 보세요.",
+            "이제 위젯은 그 앨범에 직접 넣어 둔 사진만 번갈아 보여줍니다.",
+            "**추천 콘텐츠 표시 완전히 끄기** Apple 사진이 위젯과 검색에서 자동으로 하이라이트를 띄우는 것 자체를 막고 싶다면 **설정** → **앱** → **사진**(이전 iOS 버전은 **설정** → **사진**)에서 **추천 콘텐츠 보기**를 끄세요. 홈 화면과 잠금 화면에서 사진 위젯을 아예 제거할 수도 있지만, 평소에 보고 싶은 일상 사진까지 포기해야 합니다."
+          ],
+          "bullets": [
+            "사진 위젯에서 해당 사진을 바로 탭하거나 Apple 사진 앱에서 엽니다.",
+            "오른쪽 상단의 더 보기(...) 버튼을 탭합니다.",
+            "추천 빈도 줄이기(또는 추천 사진에서 제거)를 눌러 위젯 순환에서 빼거나, 가리기를 눌러 Apple 사진의 가려진 항목 앨범으로 옮깁니다.",
+            "홈 화면 빈 공간을 길게 눌러 아이콘이 흔들리면 편집 → 위젯 추가를 탭합니다(기존 추천 위젯은 먼저 제거해도 됩니다).",
+            "사진을 선택한 뒤 앨범 스타일로 스와이프해 위젯 추가를 탭합니다.",
+            "새 위젯을 탭해 직접 골라 둔 앨범을 지정합니다."
+          ]
+        },
+        {
+          "heading": "Apple 사진의 ‘가려진 항목’ 앨범만으로는 부족한 이유",
+          "paragraphs": [
+            "Apple 사진에서 사진을 가리면 추천 사진 위젯에는 나오지 않지만, 사진 자체가 시스템 사진 보관함을 떠나는 것은 아닙니다.",
+            "Apple 기본 기능의 한계를 더 자세히 보려면 [Apple 가려진 항목 앨범 vs. 전용 암호화 사진 보관함 비교](https://freezonapp.com/guides/ko/iphone-hidden-album-vs-photo-vault/)를 참고하세요."
+          ],
+          "bullets": [
+            "같은 앱, 같은 잠금 해제: 가려진 항목 앨범은 여전히 Apple 사진 안에 있으며, 기기 인증을 그대로 사용해 별도의 앨범 비밀번호를 따로 설정할 수 없습니다.",
+            "사진이 쌓일수록 놓치기 쉬움: 수동으로 추천 빈도 줄이기를 누르는 방식은 방금 눈에 띈 사진에만 통할 뿐, 몇 달 전에 찍어 둔 민감한 스크린샷이나 개인 기록이 불쑥 뜨는 상황까지 막아주지 못합니다."
+          ]
+        },
+        {
+          "heading": "일상 위젯은 켜 두고, 민감한 사진만 따로 분리하세요",
+          "paragraphs": [
+            "몇 장의 개인 사진 때문에 홈 화면 사진 위젯을 끌 필요는 없습니다. 가장 깔끔한 방법은 Apple 사진은 일상 기록용으로 두고, 화면에 절대 뜨면 안 되는 사진만 **Freezon**으로 옮기는 것입니다.",
+            "Freezon은 계정 가입도 광고도 없는 iPhone·iPad용 로컬 암호화 사진 보관 앱입니다.",
+            "Freezon은 Apple 사진 위젯 설정을 제어하거나 iCloud 사진 동작을 바꾸지 않으며, 기본 사진 보관함을 대체하는 앱도 아닙니다. 가져오기를 확인한 뒤 iOS에 원본 삭제를 요청하면 해당 원본이 위젯이 참조하는 사진 보관함에서 완전히 제거됩니다."
+          ],
+          "bullets": [
+            "가져오는 즉시 기기 내 암호화: 선택한 사진, 동영상, Live Photo는 기기에서 AES-256-GCM으로 암호화되며 언제든 오프라인으로 볼 수 있습니다.",
+            "하나의 잠금 해제 화면, 두 개의 독립 공간: 일상 앨범과 비공개 앨범을 지원하며 각 앨범은 별도 비밀번호와 복구 코드를 가집니다. 잠금 해제 화면에서 입력한 비밀번호에 따라 해당 앨범이 열리며, iPhone 잠금 화면 암호와 완전히 독립되어 있습니다. (자세한 내용은 iPhone 개인 사진에 별도 비밀번호 설정하기를 확인하세요.)",
+            "필요할 때 빠르게 검색: 가져온 항목에 짧은 메모를 남기고 현재 앨범에서 파일 이름, 날짜 또는 메모로 검색하거나 미디어 유형으로 필터링할 수 있어 라벨 없는 가려진 항목 폴더를 헤맬 필요가 없습니다.",
+            "원하는 방식의 백업: 기기에만 보관하거나, 파일 앱을 통한 로컬 암호화 백업, 또는 개인 iCloud에 저장하는 iCloud 자동 암호화 백업(Pro)을 선택할 수 있습니다."
+          ]
+        },
+        {
+          "heading": "Freezon으로 민감한 사진을 위젯 순환에서 분리하는 방법",
+          "paragraphs": [
+            "소수의 민감한 사진을 Apple 사진에서 옮기는 데는 몇 분이면 충분합니다.",
+            "기기 전반에서 원본을 깔끔하게 정리하는 체크리스트는 [Apple 사진에서 사진 안전하게 옮기기 가이드](https://freezonapp.com/guides/ko/move-photos-out-of-apple-photos/)를 참고하세요."
+          ],
+          "bullets": [
+            "선택한 항목을 Freezon으로 가져오기: iPhone 또는 iPad에서 Freezon을 열고 원하는 앨범을 잠금 해제한 뒤, 위젯에서 빼고 싶은 사진·동영상·Live Photo를 가져옵니다.",
+            "앨범 안에서 정상 저장 확인: 가져온 항목을 Freezon에서 오프라인으로 열어 모든 사진과 동영상이 제대로 보이는지 확인합니다.",
+            "Apple 사진 원본 정리하기: Freezon으로 가져온다고 원본이 자동으로 삭제되지는 않습니다. 확인이 끝나면 가져오기 직후 안내 또는 나중에 설정에서 정리를 진행해 성공적으로 가져온 원본을 Apple 사진에서 삭제하도록 iOS에 요청하세요. 준비되면 Apple 사진의 최근 삭제된 항목도 비워 시스템 보관함에서 완전히 정리합니다.",
+            "사진 위젯 계속 사용하기: 홈 화면과 잠금 화면 위젯에는 기본 보관함에 남아 있는 일상 사진만 안전하게 표시됩니다."
+          ]
+        },
+        {
+          "heading": "자주 묻는 질문",
+          "paragraphs": [
+            "**Apple 사진에서 사진을 가리면 추천 사진 위젯에서도 사라지나요?** 네. **가려진 항목** 앨범으로 옮기면 기본 보관함 그리드에서 빠지고 추천 사진 및 추억 위젯에도 나오지 않습니다. 다만 사진은 여전히 Apple 사진 안에 남아 기기 인증을 사용하며 별도의 앨범 비밀번호는 설정할 수 없습니다.",
+            "**사진 위젯을 지우지 않고 개인 사진만 위젯에서 숨기려면 어떻게 하나요?** 간단하게는 사진 위젯을 직접 고른 앨범으로 연결한 **앨범** 위젯으로 바꾸면 됩니다. 확실하게 분리하려면 민감한 사진을 Freezon 같은 암호화 보관 앱으로 가져와 확인한 뒤 iOS에 원본 삭제를 요청해 위젯이 참조하는 사진 보관함에서 제거하세요.",
+            "**Freezon으로 사진을 가져오면 Apple 사진 원본이 자동으로 삭제되나요?** 아니요. 가져오기 중에는 원본이 그대로 유지됩니다. 사진, 동영상, Live Photo가 Freezon에 안전하게 들어온 것을 확인한 뒤, Apple 사진에서 원본 삭제를 iOS에 요청할지 직접 결정합니다.",
+            "**Freezon에서 사진을 보려면 계정이나 인터넷 연결이 필요한가요?** 계정과 광고가 모두 없으며, 가져온 모든 항목이 기기 내에 암호화되어 저장되므로 언제든 오프라인으로 볼 수 있습니다. 추가 백업이 필요할 때는 로컬 암호화 백업과 **iCloud 자동 암호화 백업(Pro)**을 지원합니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "es-419": {
+      "title": "Cómo evitar que aparezcan fotos privadas en los widgets de Fotos del iPhone",
+      "deck": "Mantén tus widgets diarios en el iPhone y mueve las fotos privadas a Freezon con cifrado local y contraseña independiente.",
+      "download": "Descargar en App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Tu iPhone está boca arriba sobre el escritorio o la mesa y el widget de Fotos cambia justo a una imagen privada cuando un compañero o un familiar mira de reojo. Para quitar fotos privadas del widget de inmediato, toca la imagen en Fotos de Apple y elige **Destacar menos** u **Ocultar**, o cambia el widget a un álbum elegido por ti. Si quieres seguir disfrutando de tus recuerdos cotidianos en la pantalla de inicio sin tener imágenes sensibles en tu fototeca principal, importa esas fotos en **Freezon** —donde quedan cifradas en tu dispositivo detrás de una contraseña independiente—, verifica la importación y pide a iOS que elimine los originales de Fotos para que el widget deje de seleccionarlos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Formas rápidas de quitar fotos privadas del widget de tu iPhone",
+          "paragraphs": [
+            "Cuando aparece una imagen incómoda o privada en Fotos destacadas, empieza usando los controles integrados de Apple para sacarla de pantalla al instante.",
+            "**Quitar una foto puntual del widget de Fotos destacadas** Si solo necesitas sacar una foto de la rotación del widget:",
+            "Usar **Ocultar** retira la foto tanto de tu fototeca principal como de los widgets de Fotos destacadas y Recuerdos, por lo que es la solución inmediata más rápida.",
+            "**Cambiar el widget de Fotos a un álbum seleccionado por ti** Por defecto, el widget de fotos **Destacadas** elige imágenes automáticamente de toda tu fototeca. Si aún quieres ver viajes, mascotas o momentos familiares en la pantalla de inicio, cambia al widget de **Álbum**:",
+            "Desde ese momento, el widget solo mostrará las fotos que hayas colocado en ese álbum.",
+            "**Desactivar por completo el contenido destacado** Si prefieres que Fotos de Apple deje de mostrar destacados automáticos en widgets y búsquedas, ve a **Configuración** → **Apps** → **Fotos** (o **Configuración** → **Fotos** en versiones anteriores de iOS) y desactiva **Mostrar contenido destacado**. También puedes quitar el widget de la pantalla de inicio y de bloqueo, aunque eso implica renunciar a ver tus fotos cotidianas."
+          ],
+          "bullets": [
+            "Toca la foto directamente en el widget de Fotos (o ábrela en Fotos de Apple).",
+            "Toca el botón Más (...) en la esquina superior.",
+            "Elige Destacar menos (o Eliminar de Fotos destacadas) para quitarla del widget, o toca Ocultar para moverla al álbum Ocultas de Fotos de Apple.",
+            "Mantén presionada un área vacía de la pantalla de inicio hasta que vibren los íconos y toca Editar → Agregar widget (o elimina primero el widget de Destacadas).",
+            "Elige Fotos, desliza hasta el estilo Álbum y toca Agregar widget.",
+            "Toca el nuevo widget y elige un álbum específico curado por ti."
+          ]
+        },
+        {
+          "heading": "Por qué el álbum Ocultas de Apple Fotos solo resuelve la mitad del problema",
+          "paragraphs": [
+            "Ocultar fotos en Fotos de Apple las saca del widget de Fotos destacadas, pero esas imágenes nunca salen realmente de tu fototeca del sistema.",
+            "Si quieres ver en detalle dónde se queda corta la opción integrada de Apple, consulta nuestra comparativa entre [el álbum Ocultas de Apple y una bóveda de fotos dedicada](https://freezonapp.com/guides/es-419/iphone-hidden-album-vs-photo-vault/)."
+          ],
+          "bullets": [
+            "La misma app, el mismo desbloqueo: El álbum Ocultas sigue viviendo dentro de Fotos de Apple, usa la autenticación del dispositivo y no tiene una contraseña de álbum independiente.",
+            "Fácil de olvidar cuando crece tu fototeca: Tocar Destacar menos funciona para la foto que acabas de ver, no para capturas privadas, documentos o momentos personales guardados meses atrás."
+          ]
+        },
+        {
+          "heading": "Mantén activos tus widgets diarios y saca las fotos privadas de la fototeca",
+          "paragraphs": [
+            "No tienes que apagar los widgets de la pantalla de inicio solo para proteger unas pocas fotos privadas. La solución más limpia es dejar Fotos de Apple para tu día a día y mover únicamente las imágenes que nunca quieres ver en pantalla a **Freezon**.",
+            "Freezon es una bóveda de fotos local y cifrada para iPhone y iPad, sin cuentas obligatorias y sin anuncios:",
+            "Freezon no controla la configuración de los widgets de Fotos de Apple, no modifica cómo funciona Fotos en iCloud ni busca reemplazar tu fototeca principal. Al verificar tu importación y pedir a iOS que borre los originales de Fotos, esas imágenes desaparecen de la fototeca que alimenta tus widgets."
+          ],
+          "bullets": [
+            "Cifrado en el dispositivo al importar: Las fotos, videos y Live Photos que selecciones se protegen localmente con cifrado AES-256-GCM y pueden verse sin conexión en cualquier momento.",
+            "Una sola pantalla de desbloqueo, dos espacios independientes: Freezon ofrece un Álbum diario y un Álbum privado, cada uno con su propia contraseña y Código de recuperación. La contraseña que ingresas decide qué álbum se abre, de forma totalmente independiente del código de bloqueo de tu iPhone. (Lee más sobre cómo poner una contraseña independiente a tus fotos privadas en iPhone.)",
+            "Fáciles de encontrar cuando las necesitas: Agrega notas breves a los elementos importados y busca en el álbum actual por nombre de archivo, fecha o nota —o filtra por tipo de medio— en lugar de desplazarte por una carpeta Ocultas sin etiquetas.",
+            "Respaldos a tu manera: Guarda todo solo en el dispositivo, crea respaldos locales cifrados desde la app Archivos o activa el Respaldo cifrado automático en iCloud (Pro) cuando quieras una copia cifrada extra en tu iCloud personal."
+          ]
+        },
+        {
+          "heading": "Cómo separar tus fotos privadas de los widgets con Freezon",
+          "paragraphs": [
+            "Sacar un grupo pequeño de fotos sensibles de Fotos de Apple toma solo unos minutos:",
+            "Para ver una lista completa de cómo limpiar originales en todos tus dispositivos, consulta nuestra guía sobre [cómo sacar fotos de Fotos de Apple](https://freezonapp.com/guides/es-419/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": [
+            "Importa los elementos elegidos en Freezon: Abre Freezon en tu iPhone o iPad, desbloquea el álbum que prefieras e importa las fotos, videos o Live Photos que no quieras ver en tus widgets.",
+            "Verifica todo dentro del álbum: Abre los archivos importados sin conexión en Freezon para confirmar que todo se ve correctamente.",
+            "Limpia los originales en Fotos de Apple: Importar a Freezon nunca borra tus originales automáticamente. Una vez verificados, confirma la limpieza —justo después de importar o más adelante en Configuración— para pedir a iOS que elimine esos originales de Fotos. Cuando estés listo, vacía Eliminadas en Fotos de Apple para retirarlos por completo de la fototeca del sistema.",
+            "Sigue usando tu widget de Fotos: Mantén tus widgets de pantalla de inicio y de bloqueo funcionando con los recuerdos cotidianos que dejaste en Fotos."
+          ]
+        },
+        {
+          "heading": "Preguntas frecuentes",
+          "paragraphs": [
+            "**¿Ocultar una foto en Fotos de Apple la quita del widget de Fotos destacadas?** Sí. Mover una foto al álbum **Ocultas** la retira de la vista principal y evita que aparezca en los widgets de Fotos destacadas y Recuerdos. Sin embargo, sigue dentro de Fotos de Apple usando la autenticación del dispositivo, sin una contraseña de álbum independiente.",
+            "**¿Cómo oculto fotos privadas de los widgets del iPhone sin eliminar el widget?** Para un ajuste rápido, cambia el widget de Fotos al estilo **Álbum** apuntando a un álbum curado por ti. Para una separación definitiva, importa las fotos privadas en una bóveda cifrada como Freezon, verifica la importación y pide a iOS que elimine los originales de Fotos de Apple para retirarlos de la fototeca que alimenta el widget.",
+            "**¿Importar fotos en Freezon las borra automáticamente de Fotos de Apple?** No. Freezon no toca tus originales durante la importación. Después de comprobar que tus fotos, videos o Live Photos están a salvo dentro de Freezon, tú decides si pedir a iOS que elimine los originales de Fotos de Apple.",
+            "**¿Necesito una cuenta o conexión a internet para ver mis fotos en Freezon?** No necesitas cuenta, no hay anuncios y todo lo que importas permanece cifrado en tu dispositivo para verlo sin conexión cuando quieras. Si más adelante deseas respaldo adicional, Freezon ofrece respaldos locales cifrados y **Respaldo cifrado automático en iCloud (Pro)**."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "pt-BR": {
+      "title": "Como evitar que fotos privadas apareçam nos widgets de Fotos do iPhone",
+      "deck": "Mantenha seus widgets do dia a dia no iPhone e mova as fotos privadas para o Freezon com criptografia local e senha independente.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Seu iPhone está virado para cima na mesa e o widget do Fotos troca discretamente para uma foto privada — bem na hora em que um colega ou familiar olha para a tela. Para tirar fotos privadas do widget na hora, toque na foto no Fotos da Apple e escolha **Destacar menos** ou **Ocultar**, ou mude o widget para um álbum escolhido por você. Se quiser continuar vendo lembranças do dia a dia na Tela de Início sem deixar fotos sensíveis na biblioteca principal, importe essas imagens para o **Freezon** — onde ficam criptografadas no aparelho atrás de uma senha independente —, confira a importação e peça ao iOS para apagar os originais do Fotos para que o widget não possa mais selecioná-los."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Formas rápidas de tirar fotos privadas do widget do iPhone",
+          "paragraphs": [
+            "Quando uma imagem privada ou inconveniente aparecer em Fotos em Destaque, comece pelos controles nativos da Apple para removê-la da tela imediatamente.",
+            "**Remover uma foto específica do widget de Fotos em Destaque** Se você precisa tirar apenas uma foto da rotação do widget:",
+            "Usar **Ocultar** remove a foto da grade principal e também dos widgets de Fotos em Destaque e Memórias, sendo a medida imediata mais rápida.",
+            "**Trocar o widget do Fotos por um álbum escolhido por você** Por padrão, o widget **Em Destaque** escolhe imagens automaticamente da biblioteca inteira. Se você ainda gosta de ver viagens, pets ou fotos de família na Tela de Início, troque para o widget **Álbum**:",
+            "A partir daí, o widget só vai alternar entre as fotos que você colocou naquele álbum.",
+            "**Desativar totalmente o Conteúdo em Destaque** Se preferir impedir que o Fotos da Apple mostre destaques automáticos em widgets e buscas, abra **Ajustes** → **Apps** → **Fotos** (ou **Ajustes** → **Fotos** em versões anteriores do iOS) e desative **Mostrar Conteúdo em Destaque**. Você também pode remover o widget do Fotos da Tela de Início e da Tela Bloqueada — mas isso significa abrir mão das fotos cotidianas que você gosta de ver."
+          ],
+          "bullets": [
+            "Toque na foto diretamente no widget do Fotos (ou abra-a no Fotos da Apple).",
+            "Toque no botão Mais (...) no canto superior.",
+            "Escolha Destacar menos (ou Remover de Fotos em Destaque) para tirá-la da rotação, ou toque em Ocultar para movê-la ao álbum Itens Ocultos do Fotos da Apple.",
+            "Mantenha pressionada uma área vazia da Tela de Início até os ícones tremerem e toque em Editar → Adicionar Widget (ou remova antes o widget Em Destaque).",
+            "Escolha Fotos, deslize até o estilo Álbum e toque em Adicionar Widget.",
+            "Toque no novo widget e selecione um álbum específico organizado por você."
+          ]
+        },
+        {
+          "heading": "Por que o álbum Itens Ocultos do Fotos da Apple resolve só metade do problema",
+          "paragraphs": [
+            "Ocultar fotos no Fotos da Apple evita que elas apareçam no widget de Fotos em Destaque, mas essas imagens nunca saem de fato da biblioteca do sistema.",
+            "Para ver onde termina a proteção nativa da Apple, confira nosso comparativo entre [o álbum Itens Ocultos da Apple e um cofre de fotos dedicado](https://freezonapp.com/guides/pt-BR/iphone-hidden-album-vs-photo-vault/)."
+          ],
+          "bullets": [
+            "Mesmo app, mesmo desbloqueio: O álbum Itens Ocultos continua dentro do Fotos da Apple, usa a autenticação do aparelho e não permite definir uma senha independente para o álbum.",
+            "Fácil de esquecer conforme a biblioteca cresce: Tocar em Destacar menos resolve a foto que você acabou de ver, mas não protege contra prints privados, documentos ou momentos pessoais guardados meses atrás."
+          ]
+        },
+        {
+          "heading": "Mantenha seus widgets do dia a dia ligados e tire as fotos privadas da biblioteca",
+          "paragraphs": [
+            "Você não precisa desativar os widgets da Tela de Início só para proteger algumas fotos privadas. A solução mais limpa é deixar o Fotos da Apple para o dia a dia e mover apenas o que nunca deve aparecer na tela para o **Freezon**.",
+            "O Freezon é um cofre local criptografado para iPhone e iPad, sem conta obrigatória e sem anúncios:",
+            "O Freezon não controla as configurações do widget do Fotos da Apple, não altera o funcionamento do Fotos do iCloud e não pretende substituir sua biblioteca principal. Depois de verificar a importação e pedir ao iOS para apagar os originais do Fotos, essas imagens deixam de existir na biblioteca que alimenta seus widgets."
+          ],
+          "bullets": [
+            "Criptografado no dispositivo ao importar: Fotos, vídeos e Live Photos selecionados são protegidos no aparelho com AES-256-GCM e ficam disponíveis offline a qualquer momento.",
+            "Uma tela de desbloqueio, dois espaços independentes: O Freezon oferece um Álbum do dia a dia e um Álbum privado, cada um com sua própria senha e Código de recuperação. A senha digitada na tela de desbloqueio define qual álbum abre, totalmente independente do código de bloqueio do iPhone. (Saiba mais sobre como definir uma senha independente para fotos privadas no iPhone.)",
+            "Fáceis de encontrar quando precisar: Adicione notas curtas aos itens importados e pesquise no álbum atual por nome do arquivo, data ou nota — ou filtre por tipo de mídia — sem precisar vasculhar uma pasta Itens Ocultos sem organização.",
+            "Backups do seu jeito: Mantenha tudo apenas no aparelho, crie backups locais criptografados pelo app Arquivos ou ative o Backup criptografado automático no iCloud (Pro) quando quiser uma cópia criptografada extra no seu iCloud pessoal."
+          ]
+        },
+        {
+          "heading": "Como separar fotos privadas dos widgets com o Freezon",
+          "paragraphs": [
+            "Tirar um pequeno grupo de fotos sensíveis do Fotos da Apple leva só alguns minutos:",
+            "Para um checklist completo de como limpar originais em todos os aparelhos, veja nosso guia sobre [como mover fotos para fora do Fotos da Apple](https://freezonapp.com/guides/pt-BR/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": [
+            "Importe os itens escolhidos para o Freezon: Abra o Freezon no iPhone ou iPad, desbloqueie o álbum desejado e importe as fotos, vídeos ou Live Photos que você não quer nos widgets.",
+            "Confira tudo dentro do álbum: Abra os itens importados offline no Freezon para confirmar que cada foto e vídeo está correto.",
+            "Limpe os originais do Fotos da Apple: Importar para o Freezon nunca apaga os originais automaticamente. Após conferir, confirme a limpeza — logo depois da importação ou mais tarde em Ajustes — para pedir ao iOS que apague esses originais do Fotos. Quando estiver pronto, esvazie Apagados no Fotos da Apple para removê-los de vez da biblioteca do sistema.",
+            "Continue usando o widget do Fotos: Deixe seus widgets na Tela de Início e na Tela Bloqueada mostrando tranquilamente as lembranças cotidianas mantidas no Fotos."
+          ]
+        },
+        {
+          "heading": "Perguntas frequentes",
+          "paragraphs": [
+            "**Ocultar uma foto no Fotos da Apple a remove do widget de Fotos em Destaque?** Sim. Mover uma foto para **Itens Ocultos** a retira da visualização principal e impede que apareça nos widgets de Fotos em Destaque e Memórias. Porém, a imagem permanece no Fotos da Apple, usando a autenticação do dispositivo e sem senha própria para o álbum.",
+            "**Como ocultar fotos privadas dos widgets do iPhone sem apagar o widget?** Para uma solução rápida, troque o widget do Fotos pelo estilo **Álbum** apontando para um álbum escolhido por você. Para separação duradoura, importe as fotos privadas para um cofre criptografado como o Freezon, confira a importação e peça ao iOS para apagar os originais do Fotos da Apple, retirando-os da biblioteca que alimenta o widget.",
+            "**Importar fotos para o Freezon apaga automaticamente os arquivos do Fotos da Apple?** Não. O Freezon mantém seus originais intactos durante a importação. Depois de verificar que suas fotos, vídeos ou Live Photos estão salvos com segurança no Freezon, você decide se quer pedir ao iOS para remover os originais do Fotos da Apple.",
+            "**Preciso de conta ou internet para ver minhas fotos no Freezon?** Não é preciso criar conta, não há anúncios e tudo o que você importa fica criptografado no aparelho para ver offline a qualquer hora. Quando quiser proteção extra de backup, o Freezon oferece backups locais criptografados e **Backup criptografado automático no iCloud (Pro)**."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "de": {
+      "title": "Private Fotos aus iPhone-Foto-Widgets heraushalten",
+      "deck": "Behalte deine Alltags-Widgets auf dem iPhone und lagere private Bilder lokal verschlüsselt mit eigenem Passwort in Freezon aus.",
+      "download": "Im App Store ansehen",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Dein iPhone liegt mit dem Display nach oben auf dem Schreibtisch oder Küchentisch, und das Fotos-Widget wechselt unbemerkt zu einem privaten Bild – genau in dem Moment, als ein Kollege oder ein Familienmitglied hinüberschaut. Um private Fotos sofort aus dem iPhone-Widget zu entfernen, tippe in Apple Fotos auf das Bild und wähle **Weniger vorschlagen** oder **Ausblenden**, oder stelle das Widget auf ein selbst kuratiertes Album um. Wenn du deine Alltagsfotos weiterhin auf dem Home-Bildschirm genießen möchtest, ohne sensible Bilder in deiner Hauptmediathek zu belassen, importiere die ausgewählten Aufnahmen in **Freezon** – dort werden sie lokal auf deinem Gerät mit eigenem Passwort verschlüsselt –, prüfe den Import und lass iOS die Originale aus Apple Fotos löschen, damit das Widget sie nicht mehr auswählen kann."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Schnelle Wege, private Fotos aus dem iPhone-Widget zu entfernen",
+          "paragraphs": [
+            "Taucht in den hervorgehobenen Fotos ein unangenehmes oder privates Bild auf, entferne es zuerst mit den integrierten Apple-Optionen sofort vom Bildschirm.",
+            "**Ein einzelnes Foto aus dem Widget „Empfohlene Fotos“ entfernen** Wenn du nur ein bestimmtes Foto aus der Widget-Rotation nehmen möchtest:",
+            "**Ausblenden** entfernt das Bild sowohl aus der Hauptmediathek als auch aus den Widgets „Empfohlene Fotos“ und „Rückblicke“ und ist damit die schnellste Sofortmaßnahme.",
+            "**Das Fotos-Widget auf ein kuratiertes Album umstellen** Standardmäßig wählt das Widget **Empfohlen** automatisch Bilder aus deiner gesamten Mediathek. Möchtest du weiterhin Reise-, Haustier- oder Familienfotos auf dem Home-Bildschirm sehen, wechsle zum Widget **Album**:",
+            "Ab sofort zeigt das Widget ausschließlich Fotos aus genau diesem Album.",
+            "**Empfohlene Inhalte vollständig deaktivieren** Wenn Apple Fotos gar keine automatischen Highlights mehr in Widgets und der Suche anzeigen soll, öffne **Einstellungen** → **Apps** → **Fotos** (bei älteren iOS-Versionen **Einstellungen** → **Fotos**) und deaktiviere **Empfohlene Inhalte anzeigen**. Du kannst das Fotos-Widget auch komplett vom Home- und Sperrbildschirm entfernen – verzichtest dann aber auch auf deine schönen Alltagserinnerungen."
+          ],
+          "bullets": [
+            "Tippe direkt im Fotos-Widget auf das Bild (oder öffne es in Apple Fotos).",
+            "Tippe oben auf die Taste Mehr (...).",
+            "Wähle Weniger vorschlagen (oder Aus empfohlenen Fotos entfernen), um es aus dem Widget zu nehmen, oder tippe auf Ausblenden, um es in das Album Ausgeblendet zu verschieben.",
+            "Halte eine freie Stelle auf dem Home-Bildschirm gedrückt, bis die Icons wackeln, und tippe auf Bearbeiten → Widget hinzufügen (oder entferne vorher das Empfohlen-Widget).",
+            "Wähle Fotos, streiche zum Stil Album und tippe auf Widget hinzufügen.",
+            "Tippe auf das neue Widget und wähle ein von dir zusammengestelltes Album aus."
+          ]
+        },
+        {
+          "heading": "Warum das Album „Ausgeblendet“ nur die halbe Lösung ist",
+          "paragraphs": [
+            "Ausgeblendete Fotos erscheinen zwar nicht mehr im Widget „Empfohlene Fotos“, verlassen deine Systemmediathek aber nie wirklich.",
+            "Wo Apples Bordmittel enden, zeigt unser Vergleich [Apple „Ausgeblendet“ vs. dedizierter Fototresor](https://freezonapp.com/guides/de/iphone-hidden-album-vs-photo-vault/)."
+          ],
+          "bullets": [
+            "Gleiche App, gleiche Entsperrung: Das Album „Ausgeblendet“ bleibt Teil von Apple Fotos, nutzt die Geräteauthentifizierung und bietet kein eigenes, frei gewähltes Albumpasswort.",
+            "Bei wachsender Mediathek schnell vergessen: Manuelles Tippen auf Weniger vorschlagen hilft bei dem Bild, das du gerade gesehen hast – nicht bei privaten Screenshots, Dokumenten oder persönlichen Aufnahmen von vor drei Monaten."
+          ]
+        },
+        {
+          "heading": "Alltags-Widgets behalten – und private Fotos sauber auslagern",
+          "paragraphs": [
+            "Du musst deine Foto-Widgets auf dem Home-Bildschirm nicht ausschalten, nur um eine Handvoll privater Bilder zu schützen. Die sauberste Lösung: Apple Fotos bleibt für deinen Alltag, und nur die Bilder, die niemals auf dem Bildschirm auftauchen sollen, wandern in **Freezon**.",
+            "Freezon ist ein lokal verschlüsselter Fototresor für iPhone und iPad – ohne Konto und ohne Werbung:",
+            "Freezon greift nicht in die Widget-Einstellungen von Apple Fotos ein, verändert iCloud-Fotos nicht und soll deine Hauptmediathek nicht ersetzen. Sobald du den Import geprüft und iOS die Originale aus Apple Fotos gelöscht hast, fehlen diese Bilder schlicht in der Mediathek, aus der das Widget schöpft."
+          ],
+          "bullets": [
+            "Direkt beim Import auf dem Gerät verschlüsselt: Ausgewählte Fotos, Videos und Live Photos werden lokal mit AES-256-GCM geschützt und bleiben jederzeit offline abrufbar.",
+            "Ein Entsperrbildschirm, zwei getrennte Bereiche: Freezon bietet ein Alltagsalbum und ein Privates Album, jeweils mit eigenem Passwort und Wiederherstellungscode. Das eingegebene Passwort entscheidet, welches Album sich öffnet – völlig unabhängig vom iPhone-Sperrcode. (Mehr dazu unter Separates Passwort für private iPhone-Fotos einrichten.)",
+            "Schnell wiedergefunden: Füge importierten Medien kurze Notizen hinzu und durchsuche das aktuelle Album nach Dateiname, Datum oder Notiz – oder filtere nach Medientyp –, statt endlos in einem unbeschrifteten „Ausgeblendet“-Ordner zu scrollen.",
+            "Backups nach deinen Regeln: Bewahre alles rein lokal auf, erstelle lokale verschlüsselte Backups über die Dateien-App oder nutze das Automatische verschlüsselte iCloud-Backup (Pro) für eine zusätzliche verschlüsselte Kopie in deiner persönlichen iCloud."
+          ]
+        },
+        {
+          "heading": "So trennst du private Fotos mit Freezon von der Widget-Rotation",
+          "paragraphs": [
+            "Ein kleines Set sensibler Fotos aus Apple Fotos herauszulösen dauert nur wenige Minuten:",
+            "Eine vollständige Checkliste zum sauberen Entfernen von Originalen über mehrere Geräte findest du im Leitfaden [Fotos sauber aus Apple Fotos verschieben](https://freezonapp.com/guides/de/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": [
+            "Ausgewählte Medien in Freezon importieren: Öffne Freezon auf deinem iPhone oder iPad, entsperre das gewünschte Album und importiere die Fotos, Videos oder Live Photos, die nicht in Widgets erscheinen sollen.",
+            "Alles im Album überprüfen: Öffne die importierten Dateien offline in Freezon, um sicherzugehen, dass alle Fotos und Videos vollständig sind.",
+            "Originale in Apple Fotos bereinigen: Der Import in Freezon löscht Originale niemals automatisch. Nach der Prüfung bestätigst du die Bereinigung – direkt im Anschluss oder später in den Einstellungen –, damit iOS die erfolgreich importierten Originale aus Apple Fotos löscht. Leere danach Zuletzt gelöscht in Apple Fotos, sobald du bereit bist, um sie vollständig aus der Systemmediathek zu entfernen.",
+            "Fotos-Widget weiter nutzen: Lass deine Widgets auf Home- und Sperrbildschirm entspannt mit den Alltagsfotos weiterlaufen."
+          ]
+        },
+        {
+          "heading": "Häufig gestellte Fragen",
+          "paragraphs": [
+            "**Entfernt das Ausblenden eines Fotos in Apple Fotos es aus dem Widget „Empfohlene Fotos“?** Ja. Verschiebst du ein Foto in **Ausgeblendet**, verschwindet es aus der Hauptansicht und erscheint nicht mehr in den Widgets „Empfohlene Fotos“ und „Rückblicke“. Es bleibt jedoch in Apple Fotos, nutzt die Geräteauthentifizierung und hat kein eigenes Albumpasswort.",
+            "**Wie verberge ich private Fotos vor iPhone-Widgets, ohne das Widget zu löschen?** Für schnelle Kontrolle stellst du das Fotos-Widget auf **Album** mit einem selbst gewählten Album um. Für eine dauerhafte Trennung importierst du private Bilder in einen verschlüsselten Tresor wie Freezon, prüfst den Import und lässt iOS die Originale aus Apple Fotos löschen, damit sie nicht mehr in der Widget-Mediathek liegen.",
+            "**Löscht Freezon beim Import automatisch die Originale aus Apple Fotos?** Nein. Während des Imports bleiben deine Originale unverändert. Erst nachdem du geprüft hast, dass deine Fotos, Videos oder Live Photos sicher in Freezon liegen, entscheidest du, ob iOS die Originale aus Apple Fotos entfernen soll.",
+            "**Brauche ich ein Konto oder eine Internetverbindung, um Fotos in Freezon anzusehen?** Nein. Es ist kein Konto nötig, es gibt keine Werbung, und alle importierten Medien bleiben auf deinem Gerät verschlüsselt und jederzeit offline verfügbar. Für zusätzliche Sicherheit unterstützt Freezon lokale verschlüsselte Backups sowie das **Automatische verschlüsselte iCloud-Backup (Pro)**."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "fr": {
+      "title": "Comment empêcher vos photos privées d’apparaître dans les widgets Photos sur iPhone",
+      "deck": "Gardez vos widgets du quotidien sur iPhone et déplacez vos photos privées dans Freezon avec chiffrement local et mot de passe séparé.",
+      "download": "Voir sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Votre iPhone est posé écran vers le haut sur votre bureau ou la table de la cuisine quand le widget Photos affiche soudainement une image privée — juste au moment où un collègue ou un proche jette un coup d’œil. Pour retirer immédiatement une photo privée du widget iPhone, ouvrez-la dans Photos d’Apple et choisissez **Moins mettre en avant** ou **Masquer**, ou remplacez le widget par un album choisi par vos soins. Si vous souhaitez continuer à profiter de vos souvenirs du quotidien sur l’écran d’accueil sans garder d’images sensibles dans votre photothèque principale, importez-les dans **Freezon** — où elles sont chiffrées sur l’appareil derrière un mot de passe indépendant —, vérifiez l’importation puis demandez à iOS de supprimer les originaux dans Photos afin que le widget ne puisse plus les sélectionner."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Méthodes rapides pour retirer des photos privées du widget iPhone",
+          "paragraphs": [
+            "Lorsqu’une photo gênante ou privée apparaît dans Photos mises en avant, utilisez d’abord les réglages intégrés d’Apple pour la faire disparaître immédiatement.",
+            "**Retirer une photo précise du widget Photos mises en avant** Si vous souhaitez simplement écarter une photo de la rotation du widget :",
+            "L’option **Masquer** retire la photo à la fois de la grille principale et des widgets Photos mises en avant et Souvenirs, ce qui en fait le réflexe le plus rapide sur le moment.",
+            "**Remplacer le widget Photos par un album sélectionné par vos soins** Par défaut, le widget **À la une** pioche automatiquement dans toute votre photothèque. Si vous aimez voir vos voyages, vos animaux ou vos proches sur l’écran d’accueil, passez au widget **Album** :",
+            "Le widget ne fera désormais défiler que les photos placées dans cet album.",
+            "**Désactiver totalement le contenu mis en avant** Si vous préférez empêcher Photos d’Apple de proposer automatiquement des souvenirs dans les widgets et la recherche, ouvrez **Réglages** → **Apps** → **Photos** (ou **Réglages** → **Photos** sur d’anciennes versions d’iOS) et désactivez **Afficher le contenu mis en avant**. Vous pouvez aussi supprimer complètement le widget Photos, au prix de renoncer à vos clichés du quotidien."
+          ],
+          "bullets": [
+            "Touchez la photo directement dans le widget Photos (ou retrouvez-la dans Photos d’Apple).",
+            "Touchez le bouton Plus (...) en haut.",
+            "Choisissez Moins mettre en avant (ou Retirer des photos mises en avant) pour l’écarter du widget, ou touchez Masquer pour la placer dans l’album Masquées de Photos.",
+            "Maintenez le doigt sur une zone vide de l’écran d’accueil jusqu’à ce que les icônes vibrent, puis touchez Modifier → Ajouter un widget (ou supprimez d’abord le widget À la une).",
+            "Choisissez Photos, faites glisser jusqu’au style Album et touchez Ajouter un widget.",
+            "Touchez le nouveau widget puis sélectionnez un album précis que vous gérez vous-même."
+          ]
+        },
+        {
+          "heading": "Pourquoi l’album Masquées d’Apple Photos ne règle que la moitié du problème",
+          "paragraphs": [
+            "Masquer des photos dans Photos d’Apple les empêche bien d’apparaître dans le widget Photos mises en avant, mais ces images ne quittent jamais vraiment votre photothèque système.",
+            "Pour voir précisément où s’arrête l’option intégrée d’Apple, consultez notre comparatif [Album Masquées d’Apple vs coffre-fort photo dédié](https://freezonapp.com/guides/fr/iphone-hidden-album-vs-photo-vault/)."
+          ],
+          "bullets": [
+            "Même app, même déverrouillage : L’album Masquées reste intégré à Photos d’Apple, utilise l’authentification de l’appareil et ne propose pas de mot de passe d’album distinct.",
+            "Facile d’en oublier quand la photothèque grandit : Cliquer sur Moins mettre en avant règle le cas de la photo que vous venez de voir, pas celui des captures privées, documents ou moments personnels enfouis trois mois plus tôt."
+          ]
+        },
+        {
+          "heading": "Gardez vos widgets du quotidien et sortez vos photos privées de la photothèque",
+          "paragraphs": [
+            "Vous n’avez pas à couper vos widgets photo juste pour protéger quelques images personnelles. L’organisation la plus propre consiste à garder Photos d’Apple pour le quotidien et à déplacer dans **Freezon** uniquement ce que vous ne voulez jamais voir apparaître à l’écran.",
+            "Freezon est un coffre-fort photo local et chiffré pour iPhone et iPad, sans compte et sans publicité :",
+            "Freezon ne contrôle pas les réglages des widgets Photos d’Apple, ne modifie pas le fonctionnement de Photos iCloud et ne vise pas à remplacer votre photothèque principale. Une fois l’importation vérifiée et les originaux supprimés par iOS dans Photos, ces images ne font simplement plus partie de la photothèque qui alimente vos widgets."
+          ],
+          "bullets": [
+            "Chiffrement local dès l’importation : Vos photos, vidéos et Live Photos sélectionnées sont protégées sur l’appareil en AES-256-GCM et restent consultables hors ligne à tout moment.",
+            "Un seul écran de déverrouillage, deux espaces indépendants : Freezon propose un Album quotidien et un Album privé, chacun doté de son propre mot de passe et de son Code de récupération. Le mot de passe saisi décide de l’album qui s’ouvre, totalement indépendant du code de verrouillage de votre iPhone. (En savoir plus sur comment définir un mot de passe séparé pour vos photos privées sur iPhone.)",
+            "Faciles à retrouver quand vous en avez besoin : Ajoutez de courtes notes aux éléments importés et recherchez dans l’album actif par nom de fichier, date ou note — ou filtrez par type de média — plutôt que de fouiller un dossier Masquées sans étiquettes.",
+            "Des sauvegardes selon vos choix : Gardez tout uniquement sur l’appareil, créez des sauvegardes locales chiffrées via l’app Fichiers ou activez la Sauvegarde iCloud automatique et chiffrée (Pro) pour conserver une copie chiffrée supplémentaire dans votre iCloud personnel."
+          ]
+        },
+        {
+          "heading": "Comment séparer vos photos privées des widgets avec Freezon",
+          "paragraphs": [
+            "Sortir quelques photos sensibles de Photos d’Apple ne prend que quelques minutes :",
+            "Pour une check-list complète de nettoyage sur plusieurs appareils, suivez notre guide [comment déplacer des photos hors de Photos d’Apple](https://freezonapp.com/guides/fr/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": [
+            "Importez les éléments choisis dans Freezon : Ouvrez Freezon sur iPhone ou iPad, déverrouillez l’album voulu et importez les photos, vidéos ou Live Photos que vous ne souhaitez plus voir dans les widgets.",
+            "Vérifiez vos fichiers dans l’album : Ouvrez les éléments importés hors ligne dans Freezon pour confirmer que tout s’affiche correctement.",
+            "Nettoyez les originaux dans Photos d’Apple : L’importation dans Freezon ne supprime jamais les originaux automatiquement. Après vérification, confirmez le nettoyage — immédiatement ou plus tard dans Réglages — pour demander à iOS de supprimer ces originaux dans Photos. Videz ensuite Supprimées récemment dans Photos d’Apple lorsque vous êtes prêt afin qu’ils quittent totalement la photothèque système.",
+            "Continuez à profiter de votre widget Photos : Laissez vos widgets d’écran d’accueil et d’écran verrouillé afficher sereinement vos souvenirs du quotidien."
+          ]
+        },
+        {
+          "heading": "Questions fréquentes",
+          "paragraphs": [
+            "**Masquer une photo dans Photos d’Apple la retire-t-elle du widget Photos mises en avant ?** Oui. Déplacer une photo vers **Masquées** la retire de la vue principale et l’empêche d’apparaître dans les widgets Photos mises en avant et Souvenirs. Elle reste toutefois dans Photos d’Apple, protégée par l’authentification de l’appareil sans mot de passe d’album distinct.",
+            "**Comment cacher des photos privées des widgets iPhone sans supprimer le widget ?** Pour un réglage rapide, remplacez le widget Photos par le style **Album** pointant vers un album choisi par vos soins. Pour une séparation durable, importez les photos privées dans un coffre-fort chiffré comme Freezon, vérifiez l’importation puis demandez à iOS de supprimer les originaux dans Photos afin qu’ils ne figurent plus dans la photothèque du widget.",
+            "**L’importation dans Freezon supprime-t-elle automatiquement les photos d’Apple Photos ?** Non. Freezon laisse vos originaux intacts pendant l’importation. Après avoir vérifié que vos photos, vidéos ou Live Photos sont bien en sécurité dans Freezon, vous décidez vous-même de demander ou non à iOS de supprimer les originaux dans Photos d’Apple.",
+            "**Ai-je besoin d’un compte ou d’une connexion internet pour voir mes photos dans Freezon ?** Aucun compte n’est requis, il n’y a aucune publicité et tout ce que vous importez reste chiffré sur votre appareil pour être consulté hors ligne à tout moment. Pour une sauvegarde supplémentaire, Freezon prend en charge les sauvegardes locales chiffrées ainsi que la **Sauvegarde iCloud automatique et chiffrée (Pro)**."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    },
+    "it": {
+      "title": "Come evitare che le foto private compaiano nei widget Foto dell’iPhone",
+      "deck": "Tieni attivi i widget quotidiani su iPhone e sposta le foto private in Freezon con crittografia locale e password indipendente.",
+      "download": "Visualizza su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Il tuo iPhone è appoggiato a schermo in su sulla scrivania o sul tavolo e il widget Foto passa proprio a uno scatto privato — nell’istante esatto in cui un collega o un familiare guarda lo schermo. Per togliere subito le foto private dal widget dell’iPhone, tocca l’immagine in Foto di Apple e scegli **Metti meno in evidenza** o **Nascondi**, oppure imposta il widget su un album scelto da te. Se vuoi continuare a goderti i ricordi quotidiani sulla schermata Home senza tenere foto riservate nella libreria principale, importale in **Freezon** — dove restano crittografate sul dispositivo dietro una password indipendente —, verifica l’importazione e chiedi a iOS di eliminare gli originali da Foto così che il widget non possa più selezionarli."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Modi rapidi per togliere le foto private dal widget dell’iPhone",
+          "paragraphs": [
+            "Quando in Foto in evidenza spunta uno scatto privato o imbarazzante, inizia dai controlli nativi di Apple per rimuoverlo subito dallo schermo.",
+            "**Rimuovere una singola foto dal widget Foto in evidenza** Se devi eliminare solo una foto dalla rotazione del widget:",
+            "Usare **Nascondi** rimuove l’immagine sia dalla griglia principale sia dai widget Foto in evidenza e Ricordi, rendendolo il rimedio immediato più rapido.",
+            "**Impostare il widget Foto su un album curato da te** Per impostazione predefinita, il widget **In evidenza** pesca automaticamente dall’intera libreria. Se vuoi comunque vedere viaggi, animali domestici o famiglia sulla schermata Home, passa al widget **Album**:",
+            "Da quel momento il widget mostrerà solo le foto inserite in quell’album.",
+            "**Disattivare del tutto i contenuti in evidenza** Se preferisci impedire a Foto di Apple di proporre contenuti automatici nei widget e nella ricerca, vai in **Impostazioni** → **App** → **Foto** (o **Impostazioni** → **Foto** su versioni precedenti di iOS) e disattiva **Mostra contenuti in evidenza**. Puoi anche rimuovere completamente il widget Foto, rinunciando però agli scatti quotidiani che ami rivedere."
+          ],
+          "bullets": [
+            "Tocca la foto direttamente nel widget Foto (oppure aprila in Foto di Apple).",
+            "Tocca il pulsante Altro (...) in alto.",
+            "Scegli Metti meno in evidenza (o Rimuovi da Foto in evidenza) per toglierla dal widget, oppure tocca Nascondi per spostarla nell’album Nascosti di Foto.",
+            "Tieni premuta un’area vuota della schermata Home finché le icone vibrano, poi tocca Modifica → Aggiungi widget (oppure rimuovi prima il widget In evidenza).",
+            "Scegli Foto, scorri fino allo stile Album e tocca Aggiungi widget.",
+            "Tocca il nuovo widget e seleziona un album specifico curato da te."
+          ]
+        },
+        {
+          "heading": "Perché l’album Nascosti di Foto di Apple risolve solo metà del problema",
+          "paragraphs": [
+            "Nascondere le foto in Foto di Apple le toglie dal widget Foto in evidenza, ma quelle immagini non lasciano mai davvero la libreria di sistema.",
+            "Per vedere nel dettaglio dove si ferma la soluzione nativa di Apple, leggi il confronto [Album Nascosti di Apple vs cassaforte foto dedicata](https://freezonapp.com/guides/it/iphone-hidden-album-vs-photo-vault/)."
+          ],
+          "bullets": [
+            "Stessa app, stesso sblocco: L’album Nascosti resta dentro Foto di Apple, usa l’autenticazione del dispositivo e non ha una password di album indipendente.",
+            "Facile dimenticarne qualcuna mentre la libreria cresce: Toccare manualmente Metti meno in evidenza funziona per la foto appena vista, non per screenshot privati, documenti o momenti personali salvati mesi prima."
+          ]
+        },
+        {
+          "heading": "Tieni attivi i widget quotidiani e sposta fuori le foto private",
+          "paragraphs": [
+            "Non devi spegnere i widget della schermata Home solo per proteggere poche immagini riservate. La scelta più pulita è lasciare Foto di Apple ai ricordi di ogni giorno e spostare in **Freezon** solo ciò che non vuoi mai veder comparire sullo schermo.",
+            "Freezon è una cassaforte foto locale e crittografata per iPhone e iPad, senza account e senza pubblicità:",
+            "Freezon non modifica le impostazioni dei widget di Foto di Apple, non cambia il funzionamento di Foto di iCloud e non vuole sostituire la tua libreria principale. Dopo aver verificato l’importazione e chiesto a iOS di eliminare gli originali da Foto, quelle immagini non sono più nella libreria da cui attingono i widget."
+          ],
+          "bullets": [
+            "Crittografia sul dispositivo al momento dell’importazione: Foto, video e Live Photo selezionati sono protetti localmente con AES-256-GCM e restano visibili offline in qualsiasi momento.",
+            "Una schermata di sblocco, due spazi indipendenti: Freezon include un Album quotidiano e un Album privato, ciascuno con la propria password e il proprio Codice di recupero. La password inserita decide quale album si apre, del tutto indipendente dal codice di blocco dell’iPhone. (Approfondisci come impostare una password separata per le foto private su iPhone.)",
+            "Facili da ritrovare quando servono: Aggiungi brevi note agli elementi importati e cerca nell’album corrente per nome file, data o nota — oppure filtra per tipo di media — invece di scorrere una cartella Nascosti senza etichette.",
+            "Backup alle tue condizioni: Tieni tutto solo sul dispositivo, crea backup locali crittografati tramite l’app File oppure attiva il Backup iCloud automatico e crittografato (Pro) per una copia crittografata extra nel tuo iCloud personale."
+          ]
+        },
+        {
+          "heading": "Come separare le foto private dai widget con Freezon",
+          "paragraphs": [
+            "Spostare un piccolo gruppo di foto sensibili fuori da Foto di Apple richiede solo pochi minuti:",
+            "Per una checklist completa su come ripulire gli originali su più dispositivi, segui la guida [come spostare le foto fuori da Foto di Apple](https://freezonapp.com/guides/it/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": [
+            "Importa gli elementi scelti in Freezon: Apri Freezon su iPhone o iPad, sblocca l’album desiderato e importa foto, video o Live Photo che vuoi tenere fuori dai widget.",
+            "Verifica tutto dentro l’album: Apri i file importati offline in Freezon per confermare che foto e video si vedano correttamente.",
+            "Elimina gli originali da Foto di Apple: Importare in Freezon non cancella mai gli originali automaticamente. Dopo la verifica, conferma la pulizia — subito dopo l’importazione o più tardi in Impostazioni — per chiedere a iOS di rimuovere gli originali importati con successo da Foto. Quando sei pronto, svuota Eliminati di recente in Foto di Apple per rimuoverli del tutto dalla libreria di sistema.",
+            "Continua a usare il widget Foto: Lascia i widget sulla schermata Home e sulla schermata di blocco liberi di mostrare i tuoi ricordi quotidiani."
+          ]
+        },
+        {
+          "heading": "Domande frequenti",
+          "paragraphs": [
+            "**Nascondere una foto in Foto di Apple la rimuove dal widget Foto in evidenza?** Sì. Spostare una foto nell’album **Nascosti** la toglie dalla vista principale e impedisce che compaia nei widget Foto in evidenza e Ricordi. Tuttavia resta dentro Foto di Apple, dove usa l’autenticazione del dispositivo e non dispone di una password di album separata.",
+            "**Come nascondere le foto private dai widget dell’iPhone senza eliminare il widget?** Per un intervento rapido, imposta il widget Foto sullo stile **Album** collegato a un album curato da te. Per una separazione duratura, importa le foto private in una cassaforte crittografata come Freezon, verifica l’importazione e chiedi a iOS di eliminare gli originali da Foto di Apple così che non siano più nella libreria del widget.",
+            "**Importare foto in Freezon le cancella automaticamente da Foto di Apple?** No. Durante l’importazione gli originali restano intatti. Dopo aver verificato che foto, video o Live Photo siano al sicuro in Freezon, scegli tu se chiedere a iOS di rimuovere gli originali da Foto di Apple.",
+            "**Serve un account o una connessione internet per vedere le foto in Freezon?** Non serve alcun account, non c’è pubblicità e tutto ciò che importi resta crittografato sul dispositivo per la visualizzazione offline in qualsiasi momento. Se desideri una copia di sicurezza, Freezon supporta sia i backup locali crittografati sia il **Backup iCloud automatico e crittografato (Pro)**."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": []
+    }
+  }
+}
