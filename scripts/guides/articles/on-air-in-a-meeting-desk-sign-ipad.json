@@ -1,0 +1,477 @@
+{
+  "slug": "on-air-in-a-meeting-desk-sign-ipad",
+  "product": "banner",
+  "screens": [
+    "on-air-fullscreen",
+    "desk-sign-editor"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    1,
+    2
+  ],
+  "content": {
+    "en": {
+      "title": "Turn an Old iPad or iPhone Into an \"On Air\" or \"In a Meeting\" Desk Sign",
+      "deck": "Use a spare iPad or iPhone (iOS/iPadOS 17+) as an offline ON AIR or IN A MEETING desk sign in Freezon Banner—no account, no ads, screen awake, lockable controls, and 5 free Favorites.",
+      "download": "Download on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "If family members walk in during video calls—or you want a crisp glowing **ON AIR** sign on your desk while streaming or recording—you do not need to buy a dedicated hardware light box. Any spare iPhone or iPad running iOS 17 or iPadOS 17 and later can become a clean, full-screen desk or door status sign in “Freezon Banner”, working completely offline with no account and no ads interrupting your display.",
+            "Unlike keeping a slideshow or notes app open, Freezon Banner hides every toolbar in full screen, keeps the screen awake while in the foreground, lets you lock on-screen controls against accidental taps, and stores your daily statuses so switching from **IN A MEETING** to **ON AIR** takes one tap."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Build a Clean Status Sign Anyone Can Spot",
+          "paragraphs": [
+            "Start with a short phrase people can read from the doorway or across your studio without stopping to squint. Two or three bold words work far better than a full sentence.",
+            "1. Open Freezon Banner, type a clear status such as ON AIR or IN A MEETING, and choose **Static** under **Mode**.",
+            "2. Keep **Text Size** on automatic so the words fill the screen cleanly, or adjust manual size if you want extra breathing room around the edges.",
+            "3. Pick a font and text effect that fits your desk setup. For free, you can use **System** (five weights), **Pixel**, or **Heavy Sans** with **Standard**, **Outline**, or **Dot Matrix** effects and preset **Recommended Pairs** on a **Solid** background—for example, bright coral red or yellow on black for a classic studio warning look.",
+            "4. Want a glowing tube look for a dark desk or live-stream backdrop? Preview **Neon**, **Breathing Neon**, **LED Grid** texture, or **Custom** colors right in the editor; unlocking them for full-screen display is included in the one-time Freezon Banner Pro purchase. You can also explore how [neon text signs on iPhone and iPad](https://freezonapp.com/guides/make-neon-text-on-iphone-ipad/) pair bright foregrounds with dark rooms.",
+            "Tap **Go Full Screen** and prop your iPad or iPhone on a stand at eye level beside your monitor, behind you on a shelf, or on a small table outside your home office door."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Save Your Daily Statuses for One-Tap Switching",
+          "paragraphs": [
+            "Nobody wants to retype a sign before every call. Set up a small rotation of everyday work-from-home or studio statuses once, then pull up whichever one you need.",
+            "New users can save up to **5 Favorites** for free in Freezon Banner—an exact fit for a five-status workday rotation. Once starred, open the library tab and tap **Show** on any sign, or tap **Previous** and **Next** right inside full screen to flip between your saved statuses without exiting back to the editor.",
+            "If you run a shared studio or want separate sets for streaming, meetings, and events, the one-time Freezon Banner Pro upgrade unlocks up to **100 Favorites**, custom **Groups**, and **Auto-play** looping across a group. (For front-desk check-in tables and event reception counters, see our dedicated guide on [turning an iPad into a full-screen reception LED sign](https://freezonapp.com/guides/ipad-full-screen-led-sign/).)"
+          ],
+          "bullets": [
+            "ON AIR (live streaming or podcast recording)",
+            "IN A MEETING (camera or mic live)",
+            "HEADS DOWN (deep focus, knock only if urgent)",
+            "BACK IN 5 MIN (quick break)",
+            "FREE TO CHAT (door open)"
+          ]
+        },
+        {
+          "heading": "Keep Your Desk Sign Awake, Comfortable, and Bump-Proof",
+          "paragraphs": [
+            "A desk sign sits unattended for an hour or more at a time, so three small settings make daily use much smoother:"
+          ],
+          "bullets": [
+            "Lock the display controls: Tap the screen once in full screen and tap Lock. Bumping the stand or wiping dust off the screen will not exit your sign; press Hold to Unlock for about one second whenever you want to switch statuses.",
+            "Dial down glare in dark rooms: Freezon Banner enables Use Maximum Brightness in Full Screen by default, which helps in sunlit rooms. If your iPad sits next to your monitor in a dim studio, turn that toggle off in Settings and set your iPad's brightness slider to a softer level that looks clean on camera.",
+            "Stay plugged in for long sessions: Full-screen presentation keeps the display awake in the foreground, so connect a charging cable if you plan to leave the sign running through back-to-back meetings or a multi-hour stream."
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "paragraphs": [
+            "**Will this work on any old iPad or iPhone?** Freezon Banner requires **iOS 17 or iPadOS 17 or later**. If your spare iPad or iPhone can run iOS/iPadOS 17+, it works offline right away without signing in.",
+            "**Do I need Pro to make an \"On Air\" or \"In a Meeting\" desk sign?** No. Static full-screen signs, **Standard**, **Outline**, and **Dot Matrix** effects, **System**, **Pixel**, and **Heavy Sans** fonts, preset high-contrast colors on a solid background, full-screen **Lock**, and up to **5 Favorites** for new users are all free. Pro is a one-time lifetime purchase if you want **Neon**, **Breathing Neon**, **LED Grid**, custom colors, up to 100 Favorites, custom **Groups**, or auto-play looping.",
+            "**Will the screen turn off during a long meeting?** No—while Freezon Banner stays in the foreground in full screen, it keeps the display awake automatically. If you switch apps or manually lock the device, playback pauses until you return."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Full-screen glowing red-orange ON AIR sign in Freezon Banner (previewing the Pro Neon text effect on a black background) with Previous, Next, and Lock controls.",
+        "The English Create editor with IN A MEETING in bold coral red on a black Solid background using the free Standard text effect, ready to save or display."
+      ]
+    },
+    "zh-Hans": {
+      "title": "闲置 iPad 改造指南：秒变“开会中”与“直播中 ON AIR”电子桌牌",
+      "deck": "用支持 iOS/iPadOS 17 及以上的闲置 iPad 或 iPhone 搭配「定格手持弹幕」，离线打造常亮防误触的开会中电子桌牌与直播中 ON AIR 灯牌，无需登录、无广告，新用户可免费收藏 5 条状态。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "居家办公视频会议时总担心家人推门打断，或者想在直播、录播客时给桌面加一块醒目的 **ON AIR** 灯牌？其实完全不必另买硬件灯箱。只要手边有一台可运行 iOS 17 或 iPadOS 17 及以上系统的旧设备，通过「定格手持弹幕」就能完成闲置 iPad 改造，把它变成一块干净的全屏开会中电子桌牌或门边状态牌——完全离线运行，无需注册账号，也没有弹窗广告打扰画面。",
+            "相比用幻灯片或备忘录硬撑全屏，「定格手持弹幕」在全屏展示时会自动隐藏所有工具栏，前台播放期间保持屏幕常亮，支持锁定屏幕控件防止误触退出，还能把常用工作状态保存起来，从 **IN A MEETING**（开会中）切到 **ON AIR**（直播中）只需轻点一下。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "做出门口一眼就能看清的状态桌牌",
+          "paragraphs": [
+            "先选一句在门口或工作室另一端不用眯眼就能读懂的短词。两三个醒目的大字，比一整句长说明清楚得多。",
+            "1. 打开应用，输入清晰的状态词（例如 **ON AIR**、**IN A MEETING** 或 **开会中**），在**模式**下选择**静止**。",
+            "2. 将**文字大小**保持为自动，让字号干净地撑满屏幕；如果希望四周留白更舒适，也可以手动微调字号。",
+            "3. 选择适合桌搭风格的字体与文字效果。免费版已包含**系统**字体（5 种字重）、**像素**和**粗黑**字体，以及**标准**、**描边**、**点阵**文字效果，并可在**纯色**背景上直接套用**推荐配色**——例如黑底配亮珊瑚红或亮黄色，很有录音棚警示牌的质感。",
+            "4. 如果桌面偏暗，想要更有氛围感的发光灯管效果来当直播中 ON AIR 灯牌，可以先在编辑器里免费预览**霓虹**、**呼吸霓虹**、**LED 网格**纹理和**自定义**配色；解锁后全屏展示包含在一次性买断的 Pro 版本中。你也可以参考这篇[在 iPhone 和 iPad 上制作霓虹发光字牌的教程](https://freezonapp.com/guides/zh-Hans/make-neon-text-on-iphone-ipad/)，了解深色环境下的高对比配色技巧。",
+            "点击**全屏展示**，把 iPad 或 iPhone 支在显示器旁、身后置物架上，或书房门外的小桌上即可使用。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "收藏日常工作状态，一键快速切换",
+          "paragraphs": [
+            "没人想在每次开会前重新打字调样式。把居家办公或工作室每天会用到的几条状态一次性配好，用时直接调出即可。",
+            "新用户在「定格手持弹幕」中可免费保存最多 **5 条收藏**，刚好覆盖一天的五种常见办公状态。点亮星标收藏后，打开收藏库轻点**展示**即可立刻上屏，也可以直接在全屏画面中点击**上一条**和**下一条**顺滑切换，无需退回编辑器。",
+            "如果你运营多人共享工作室，或者想把直播、会议和线下活动状态分开整理，一次性买断 Pro 可解锁最多 **100 条收藏**、自定义**分组**以及分组内**自动轮播**。（如果是用于活动签到台或公司前台的欢迎与指引牌，可以查看我们的[将 iPad 变成全屏接待 LED 标牌指南](https://freezonapp.com/guides/zh-Hans/ipad-full-screen-led-sign/)。）"
+          ],
+          "bullets": [
+            "ON AIR / 直播中（直播或录制播客）",
+            "IN A MEETING / 开会中（摄像头或麦克风已开启）",
+            "专注工作中（非紧急请勿敲门）",
+            "离开 5 分钟（短暂休息）",
+            "随时可聊（欢迎敲门）"
+          ]
+        },
+        {
+          "heading": "让电子桌牌常亮、护眼又防误触",
+          "paragraphs": [
+            "开会中电子桌牌往往会独自在桌上亮一两个小时，做好以下三个小设置，每天用起来更省心："
+          ],
+          "bullets": [
+            "锁定全屏控件：在全屏状态下轻点一次屏幕并选择「锁定」。之后不小心碰到支架或擦拭屏幕灰尘都不会退出展示；需要切换状态时，长按「长按解锁」约 1 秒即可。",
+            "暗光环境调低亮度：应用默认开启「全屏时使用最大亮度」，白天采光好时很清晰；如果 iPad 放在暗光工作室的显示器旁或镜头里，可以在「设置」中关闭该开关，再手动拉低系统亮度，画面更柔和也不刺眼。",
+            "长时间使用保持供电：全屏展示在前台运行时会持续保持屏幕常亮，连续开会或数小时直播时建议插上充电线。"
+          ]
+        },
+        {
+          "heading": "常见问题",
+          "paragraphs": [
+            "**所有旧款 iPad 或 iPhone 都能用吗？** 需要系统为 **iOS 17 或 iPadOS 17 及以上**。只要你的闲置 iPad 或 iPhone 能升级到 17 及以上版本，下载后无需登录即可离线使用。",
+            "**制作“开会中”或“ON AIR”桌牌必须购买 Pro 吗？** 不需要。全屏静止展示、**标准**／**描边**／**点阵**文字效果、**系统**／**像素**／**粗黑**字体、纯色背景预设高对比配色、全屏**锁定**以及新用户最多 **5 条收藏**全部免费。只有在需要全屏使用**霓虹**、**呼吸霓虹**、**LED 网格**、自定义颜色、最多 100 条收藏、自定义**分组**或自动轮播时，才需要一次性买断 Pro（这些效果都可先在编辑器里预览）。",
+            "**长时间开会时屏幕会自动熄屏吗？** 不会。只要「定格手持弹幕」保持在前台全屏播放，应用就会自动阻止熄屏；如果切换去其他应用或手动锁屏，展示会暂停，返回后即可继续。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "全屏展示中的红橙色发光 ON AIR 直播灯牌（黑色背景搭配 Pro 霓虹文字效果预览），底部带有上一条、下一条与锁定控件。",
+        "英文编辑界面示例：在纯黑背景上使用免费的「标准」文字效果与珊瑚红配色制作 IN A MEETING 开会中桌牌，可直接收藏或全屏展示。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "舊 iPad 活用指南：把閒置 iPad 或 iPhone 變成「會議中」與「直播中 ON AIR」告示牌",
+      "deck": "用支援 iOS/iPadOS 17 以上的舊 iPad 或 iPhone 搭配「定格手持彈幕」，離線打造常亮防誤觸的會議中告示牌與直播中 ON AIR 燈牌，免登入、無廣告，新用戶免費收藏 5 則狀態。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "在家視訊開會時常怕家人推門入鏡，或想在直播、錄製 Podcast 時在桌上放一塊醒目的 **ON AIR** 燈牌？其實不必另外添購專用燈箱。只要手邊有可執行 iOS 17 或 iPadOS 17 以上系統的備用裝置，透過「定格手持彈幕」就能輕鬆實現舊 iPad 活用，將螢幕變成簡潔的全螢幕會議中告示牌或門邊狀態牌——全程離線運作、免註冊帳號，也不會有廣告干擾顯示畫面。",
+            "比起開著簡報或備忘錄充數，「定格手持彈幕」在全螢幕播放時會隱藏所有工具列，前景執行期間自動保持螢幕常亮，還能鎖定畫面控制項避免誤觸跳出，並將日常狀態存成收藏，從 **IN A MEETING**（會議中）切到 **ON AIR**（直播中）只要輕點一下。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "設計門口一眼就能看清的狀態告示牌",
+          "paragraphs": [
+            "先挑一句在房門口或工作室另一端不用瞇眼就能看懂的短詞。兩三個醒目的大字，比一整段長句子有效得多。",
+            "1. 開啟應用程式，輸入清楚的狀態文字（例如 **ON AIR**、**IN A MEETING** 或 **會議中**），並在**模式**下選擇**靜止**。",
+            "2. 讓**文字大小**維持自動，使字體俐落填滿螢幕；若想在邊緣多留一點呼吸空間，也可以手動微調字級。",
+            "3. 挑選貼合桌面風格的字型與文字效果。免費功能即可使用**系統**（五種字重）、**像素**與**粗黑**字型，搭配**標準**、**描邊**或**點陣**效果，以及**純色**背景上的預設**推薦配色**——例如黑底配亮珊瑚紅或亮黃，就像經典的錄音室警示燈。",
+            "4. 若想在較暗的書桌或直播背景中呈現發光燈管質感，打造直播中 ON AIR 燈牌，可以先在編輯器裡免費預覽**霓虹**、**呼吸霓虹**、**LED 網格**紋理與**自訂**顏色；解鎖全螢幕顯示則包含於一次性買斷的 Pro 版本。你也可以參考這篇[在 iPhone 與 iPad 製作霓虹發光字牌教學](https://freezonapp.com/guides/zh-Hant/make-neon-text-on-iphone-ipad/)，掌握暗光環境的高對比配色。",
+            "點按**全螢幕展示**，把 iPad 或 iPhone 架在螢幕旁、身後層架上，或書房門外的小桌邊即可上線。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "儲存每日常用狀態，一鍵迅速切換",
+          "paragraphs": [
+            "沒有人想在每場會議前重打文字。把居家辦公或錄音室每天會用到的幾組狀態一次建好，需要時隨時叫出即可。",
+            "新用戶在「定格手持彈幕」中可免費儲存最多 **5 筆收藏**，正好對應五種工作日常見狀態。加入星號收藏後，打開收藏庫點擊**展示**即可立刻全螢幕顯示，也能直接在全螢幕畫面點按**上一則**與**下一則**快速輪換，不必退回編輯器。",
+            "若你是多人共用工作室，或需要將直播、會議與活動看板分開管理，一次性買斷 Pro 可解鎖最多 **100 筆收藏**、自訂**分組**，以及分組內**自動輪播**。（若你的需求是活動報到處或公司接待櫃檯的歡迎與動線看板，可參考另一篇[將 iPad 變成全螢幕接待 LED 看板指南](https://freezonapp.com/guides/zh-Hant/ipad-full-screen-led-sign/)。）"
+          ],
+          "bullets": [
+            "ON AIR / 直播中（直播或錄製 Podcast）",
+            "IN A MEETING / 會議中（鏡頭或麥克風開啟中）",
+            "專注工作中（非急事請勿打擾）",
+            "離開 5 分鐘（短暫休息）",
+            "歡迎找我聊（可敲門進入）"
+          ]
+        },
+        {
+          "heading": "讓桌邊告示牌常亮、不刺眼且防誤觸",
+          "paragraphs": [
+            "會議中告示牌常常會在桌邊或門外獨立顯示一小時以上，調整好這三個小設定會順手許多："
+          ],
+          "bullets": [
+            "鎖定螢幕控制項：在全螢幕下輕點畫面一次並選擇「鎖定」。就算碰到支架或擦拭螢幕灰塵也不會意外跳出；要切換狀態時，長按「長按解鎖」約一秒即可。",
+            "暗室調降反光與刺眼感：應用程式預設開啟「全螢幕時使用最大亮度」，在採光強的房間非常清晰；如果 iPad 擺在較暗的工作室螢幕旁或鏡頭畫面裡，可在「設定」中關閉該開關，再用系統亮度滑桿調到柔和舒服的亮度。",
+            "長時間開會接上電源：全螢幕播放於前景運作時會持續讓螢幕保持清醒，若是連續會議或多小時直播，建議接上充電線。"
+          ]
+        },
+        {
+          "heading": "常見問題",
+          "paragraphs": [
+            "**任何舊款 iPad 或 iPhone 都能使用嗎？** 需要系統為 **iOS 17 或 iPadOS 17 以上**。只要你的舊 iPad 或 iPhone 能安裝 17 以上版本，免登入即可立即離線使用。",
+            "**製作「會議中」或「ON AIR」桌面告示牌一定要買 Pro 嗎？** 不用。全螢幕靜止告示牌、**標準**／**描邊**／**點陣**文字效果、**系統**／**像素**／**粗黑**字型、純色背景預設高對比配色、全螢幕**鎖定**，以及新用戶最多 **5 筆收藏**皆為免費功能。只有需要全螢幕套用**霓虹**、**呼吸霓虹**、**LED 網格**、自訂顏色、最多 100 筆收藏、自訂**分組**或自動輪播時，才需一次性買斷 Pro（可先在編輯器中預覽）。",
+            "**開長會時螢幕會自動熄滅嗎？** 不會。只要「定格手持彈幕」維持在前景全螢幕播放，就會自動保持螢幕常亮；若切換到其他 App 或手動鎖定螢幕，播放才會暫停，返回後即可繼續。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "全螢幕顯示中的紅橘色發光 ON AIR 燈牌（黑色背景搭配 Pro 霓虹文字效果預覽），底部顯示上一則、下一則與鎖定按鈕。",
+        "英文編輯畫面範例：在純黑背景上使用免費的「標準」文字效果與珊瑚紅配色製作 IN A MEETING 會議中告示牌，隨時可收藏或全螢幕展示。"
+      ]
+    },
+    "ja": {
+      "title": "古いiPadを活用して「会議中」「ON AIR」卓上サインを作る方法",
+      "deck": "iOS/iPadOS 17以降対応の古いiPad・iPhoneを「Freezon Banner」でオフラインの会議中表示や配信中ON AIRサインに。ログイン・広告なし、常時点灯・誤操作ロック・無料お気に入り5件対応。",
+      "download": "App Store でダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "リモートワークのWeb会議中に家族が部屋に入ってきてしまったり、ライブ配信やポッドキャスト収録用にデスクへ鮮やかな **ON AIR** サインを置きたかったりしても、専用のLEDライトボックスを買い足す必要はありません。iOS 17またはiPadOS 17以降が動く手元の端末があれば、「Freezon Banner」で古いiPadを活用してすっきりとした全画面の会議中表示や配信中 ON AIR サインを作れます。アカウント登録や広告は一切なく、完全にオフラインで動作します。",
+            "スライドショーやメモアプリを開きっぱなしにするのとは違い、Freezon Bannerは全画面表示時にツールバーをすべて隠し、フォアグラウンド中は画面を自動で点灯したまま維持します。誤タップを防ぐロック機能やお気に入り保存も備えているため、**IN A MEETING**（会議中）から **ON AIR**（配信中）への切り替えもワンタップで完了します。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "ドア越しでもひと目でわかる卓上サインを作る",
+          "paragraphs": [
+            "まずは部屋の外やスタジオの反対側から目を細めずに読める短い言葉を選びましょう。長い文章よりも、太字の短いフレーズの方が圧倒的に視認性が高まります。",
+            "1. Freezon Bannerを開き、**ON AIR**・**IN A MEETING**・**会議中** などのわかりやすいステータスを入力して、**モード**で**静止**を選びます。",
+            "2. **文字サイズ**は自動のままにして画面いっぱいに見やすく収めるか、周囲に少し余白を作りたい場合は手動で調整します。",
+            "3. デスク環境に合ったフォントと文字効果を選びます。無料のままでも**システム**（5ウェイト）、**ピクセル**、**極太サンセリフ**のフォントと、**標準**・**アウトライン**・**ドットマトリクス**の文字効果、さらに**単色**背景向けのプリセット**おすすめ配色**が使えます。たとえば黒背景に鮮やかなコーラルレッドやイエローを合わせると、スタジオの警告灯らしい仕上がりになります。",
+            "4. 暗いデスクや配信画面の背景向けに光るネオン管のような演出を試したい場合は、エディタ内で**ネオン**、**ブリージングネオン**、**LEDグリッド**背景、**カスタム**カラーを事前にプレビューできます。全画面での適用は買い切り型のFreezon Banner Proに含まれています。暗い部屋で映える配色のコツは、[iPhone・iPadでネオン文字を作る方法](https://freezonapp.com/guides/ja/make-neon-text-on-iphone-ipad/)も参考にしてください。",
+            "**全画面表示**をタップしたら、モニター横のスタンドや背後の棚、あるいは書斎のドアの外の小さな台に目線の高さで設置しましょう。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "毎日のステータスを保存してワンタップで切り替える",
+          "paragraphs": [
+            "会議のたびに毎回文字を打ち直すのは手間がかかります。在宅勤務や配信でよく使う卓上サインのローテーションを最初に登録しておけば、必要な瞬間にすぐ呼び出せます。",
+            "新規ユーザーはFreezon Bannerに無料で最大 **5件のお気に入り**を保存でき、1日の代表的な5つのステータスをちょうど収められます。星印を付けておけば、ライブラリタブから**表示**をタップして即座に出せるほか、全画面表示のまま**前へ**・**次へ**をタップしてエディタに戻らず次のサインへ切り替えられます。",
+            "共用スタジオで使う場合や、配信用・会議用・イベント用でセットを分けたい場合は、買い切りのFreezon Banner Proで最大 **100件のお気に入り**、カスタム**グループ**、グループ内の**自動再生**ループを解放できます。（受付カウンターやイベントの案内ボードとして使いたい場合は、[iPadを全画面LEDサインにする方法](https://freezonapp.com/guides/ja/ipad-full-screen-led-sign/)をご覧ください。）"
+          ],
+          "bullets": [
+            "ON AIR / 配信中（ライブ配信やポッドキャスト収録）",
+            "IN A MEETING / 会議中（カメラ・マイク使用中）",
+            "集中作業中（急ぎの用件のみノック可）",
+            "5分後に戻ります（小休憩）",
+            "声かけOK（ドア開放中）"
+          ]
+        },
+        {
+          "heading": "長時間でもスリープせず、眩しさと誤操作を防ぐコツ",
+          "paragraphs": [
+            "卓上サインは1時間以上そのまま置いておくことも多いため、次の3つの設定を押さえておくと毎日快適に使えます。"
+          ],
+          "bullets": [
+            "画面コントロールをロックする：全画面表示中に画面を一度タップして「ロック」を選びます。スタンドに手が当たったり画面のホコリを拭いたりしても表示が終了せず、ステータスを変えたいときだけ「長押しでロック解除」を約1秒押せば解除できます。",
+            "暗い部屋では眩しさを抑える：Freezon Bannerは初期設定で「全画面時に最大輝度を使用」がオンになっており、明るい部屋で便利です。暗いスタジオやカメラに映り込む位置に置く場合は、「設定」でこのスイッチをオフにし、iPadの明るさスライダーを控えめに調整しましょう。",
+            "長時間の会議や配信では充電ケーブルを接続する：全画面表示がフォアグラウンドにある間は画面が自動点灯し続けるため、連続会議や長時間の配信では電源につないでおくと安心です。"
+          ]
+        },
+        {
+          "heading": "よくある質問",
+          "paragraphs": [
+            "**どんな古いiPadやiPhoneでも使えますか？** Freezon Bannerは **iOS 17またはiPadOS 17以降**に対応しています。手元のiPadやiPhoneがiOS/iPadOS 17以降で動作すれば、サインイン不要ですぐにオフラインで使えます。",
+            "**「ON AIR」や「会議中」の卓上サインを作るのにPro版は必要ですか？** いいえ、不要です。静止の全画面表示、**標準**・**アウトライン**・**ドットマトリクス**の文字効果、**システム**・**ピクセル**・**極太サンセリフ**フォント、単色背景のプリセット高コントラスト配色、全画面**ロック**、新規ユーザー向けの最大 **5件のお気に入り**はすべて無料です。**ネオン**、**ブリージングネオン**、**LEDグリッド**、カスタムカラー、最大100件のお気に入り、カスタム**グループ**、自動再生ループを使いたい場合のみ、買い切りのPro購入が必要です（エディタで事前プレビュー可能）。",
+            "**長時間の会議中に画面が自動スリープで消えてしまいますか？** いいえ。Freezon Bannerがフォアグラウンドで全画面表示されている間は、自動で画面の点灯を維持します。別のアプリに切り替えたり手動でロックしたりすると表示は一時停止し、戻ると再開できます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "暗い背景に赤オレンジ色で光るON AIRの全画面サイン（Proのネオン文字効果プレビュー）と、前へ・次へ・ロックの操作バー。",
+        "英語の作成画面で、無料の「標準」文字効果と黒の単色背景・コーラルレッドの文字で設定したIN A MEETINGの会議中サイン。"
+      ]
+    },
+    "ko": {
+      "title": "구형 아이패드 활용법: ‘회의중’·‘방송중 ON AIR’ 데스크 전광판 만들기",
+      "deck": "iOS/iPadOS 17 이상을 지원하는 구형 아이패드·아이폰을 ‘Freezon Banner’로 오프라인 회의중 표시와 방송중 ON AIR 전광판으로 활용해 보세요. 로그인·광고 없이 화면 유지, 터치 잠금, 무료 즐겨찾기 5개를 지원합니다.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "재택근무 화상회의 중에 가족이 문을 열고 들어오거나, 라이브 방송·팟캐스트 녹음 중 책상 위에 선명하게 빛나는 **ON AIR** 사인을 두고 싶을 때 별도 조명 박스를 살 필요는 없습니다. iOS 17 또는 iPadOS 17 이상을 실행할 수 있는 여분의 기기만 있으면 ‘Freezon Banner’로 구형 아이패드를 활용해 깔끔한 전체 화면 회의중 표시나 문 앞 상태 전광판으로 바꿀 수 있습니다. 계정 가입이나 광고 없이 완전히 오프라인으로 작동합니다.",
+            "슬라이드쇼나 메모 앱을 띄워 두는 방식과 달리 Freezon Banner는 전체 화면에서 모든 도구 모음을 숨기고, 포그라운드 실행 중 화면이 꺼지지 않도록 유지합니다. 실수로 화면을 건드려도 종료되지 않는 잠금 기능과 즐겨찾기 저장 기능 덕분에 **IN A MEETING**(회의중)에서 **ON AIR**(방송중)로 한 번의 탭으로 전환할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "문 앞에서도 한눈에 띄는 깔끔한 상태 전광판 만들기",
+          "paragraphs": [
+            "먼저 방문 앞이나 스튜디오 건너편에서도 눈을 찡그리지 않고 읽을 수 있는 짧은 문구를 정하세요. 긴 문장보다 굵은 단어 두세 개가 훨씬 또렷합니다.",
+            "1. Freezon Banner를 열고 **ON AIR**, **IN A MEETING**, **회의중**처럼 명확한 상태를 입력한 뒤 **모드**에서 **정적**을 선택합니다.",
+            "2. **텍스트 크기**는 자동으로 두어 글자가 화면을 깔끔하게 채우게 하거나, 가장자리 여백을 더 주고 싶다면 수동으로 조절합니다.",
+            "3. 책상 분위기에 어울리는 글꼴과 텍스트 효과를 고르세요. 무료 버전에서도 **시스템**(5가지 굵기), **픽셀**, **헤비 산스** 글꼴과 **표준**, **윤곽선**, **도트 매트릭스** 효과, 그리고 **단색** 배경의 프리셋 **추천 조합**을 바로 쓸 수 있습니다. 검은 배경에 밝은 코랄 레드나 노란색을 매치하면 스튜디오 경고등 느낌을 살릴 수 있습니다.",
+            "4. 어두운 책상이나 방송 배경에 어울리는 빛나는 네온관 스타일의 방송중 ON AIR 전광판이 필요하다면 편집기에서 **네온**, **숨쉬는 네온**, **LED 그리드** 텍스처, **사용자 지정** 색상을 미리 확인할 수 있습니다. 이를 전체 화면으로 잠금 해제하는 기능은 1회 평생 구매인 Freezon Banner Pro에 포함됩니다. 어두운 방에서 돋보이는 배색 팁은 [아이폰·아이패드 네온 글씨 만들기 가이드](https://freezonapp.com/guides/ko/make-neon-text-on-iphone-ipad/)에서도 볼 수 있습니다.",
+            "**전체 화면 표시**를 누른 뒤 모니터 옆 거치대, 뒤쪽 선반, 또는 서재 문 앞 작은 테이블 위에 눈높이로 세워 두세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "매일 쓰는 상태를 저장해 원탭으로 전환하기",
+          "paragraphs": [
+            "회의할 때마다 문구를 매번 다시 입력할 필요는 없습니다. 재택근무나 스튜디오에서 자주 쓰는 상태 몇 가지를 한 번만 만들어 두고 필요할 때마다 꺼내 쓰세요.",
+            "신규 사용자는 Freezon Banner에 최대 **5개의 즐겨찾기**를 무료로 저장할 수 있어 하루 다섯 가지 근무 상태 로테이션에 딱 맞습니다. 별표로 저장해 두면 보관함 탭에서 **표시**를 눌러 바로 띄우거나, 전체 화면 안에서 **이전**과 **다음** 버튼을 눌러 편집기로 나가지 않고도 저장된 상태를 넘길 수 있습니다.",
+            "공용 스튜디오를 운영하거나 방송·회의·행사별로 세트를 나누고 싶다면 1회 구매인 Freezon Banner Pro 업그레이드로 최대 **100개의 즐겨찾기**, 사용자 지정 **그룹**, 그룹 **자동 재생** 반복 기능을 열 수 있습니다. (행사 접수처나 리셉션 데스크 안내판 용도라면 [iPad를 전체 화면 LED 전광판으로 활용하는 방법](https://freezonapp.com/guides/ko/ipad-full-screen-led-sign/)을 참고하세요.)"
+          ],
+          "bullets": [
+            "ON AIR / 방송중 (라이브 스트리밍 또는 팟캐스트 녹음)",
+            "IN A MEETING / 회의중 (카메라 또는 마이크 켜짐)",
+            "집중 업무 중 (급한 용건만 노크)",
+            "5분 뒤 복귀 (잠시 자리 비움)",
+            "대화 가능 (편하게 들어오세요)"
+          ]
+        },
+        {
+          "heading": "화면 꺼짐·눈부심·오작동 없이 편하게 쓰는 3가지 설정",
+          "paragraphs": [
+            "데스크 전광판은 한 시간 이상 손대지 않고 켜 두는 경우가 많으므로 아래 세 가지를 챙겨 두면 매일 훨씬 편해집니다."
+          ],
+          "bullets": [
+            "화면 제어 잠그기: 전체 화면에서 화면을 한 번 탭한 뒤 잠금을 누르세요. 거치대를 건드리거나 먼지를 닦아도 전광판이 꺼지지 않으며, 상태를 바꿀 때만 ‘길게 눌러 잠금 해제’를 약 1초간 누르면 됩니다.",
+            "어두운 방에서 눈부심 줄이기: Freezon Banner는 기본으로 ‘전체 화면에서 최대 밝기 사용’이 켜져 있어 햇빛이 드는 방에서 유용합니다. 어두운 스튜디오나 카메라 앵글 안에 둘 때는 설정에서 이 옵션을 끄고 아이패드 밝기 슬라이더를 부드럽게 낮춰 주세요.",
+            "장시간 사용 시 전원 연결하기: 전체 화면 표시가 포그라운드에 있는 동안 화면이 계속 켜져 있으므로, 연달아 회의가 있거나 몇 시간씩 방송할 때는 충전 케이블을 연결해 두는 것이 좋습니다."
+          ]
+        },
+        {
+          "heading": "자주 묻는 질문",
+          "paragraphs": [
+            "**오래된 모든 아이패드나 아이폰에서 작동하나요?** Freezon Banner는 **iOS 17 또는 iPadOS 17 이상**이 필요합니다. 구형 아이패드나 아이폰이 iOS/iPadOS 17 이상을 지원한다면 로그인 없이 바로 오프라인으로 사용할 수 있습니다.",
+            "**‘ON AIR’나 ‘회의중’ 데스크 전광판을 만들려면 Pro가 필요한가요?** 아니요. 정적 전체 화면 표시, **표준**·**윤곽선**·**도트 매트릭스** 텍스트 효과, **시스템**·**픽셀**·**헤비 산스** 글꼴, 단색 배경의 기본 고대비 색상 조합, 전체 화면 **잠금**, 신규 사용자 최대 **5개 즐겨찾기**는 모두 무료입니다. **네온**, **숨쉬는 네온**, **LED 그리드**, 사용자 지정 색상, 최대 100개 즐겨찾기, 사용자 지정 **그룹**, 자동 재생 반복 기능이 필요할 때만 1회 평생 구매인 Pro를 선택하면 되며, 편집기에서 먼저 미리 볼 수 있습니다.",
+            "**긴 회의 중에 화면이 자동으로 꺼지나요?** 아니요. Freezon Banner가 포그라운드에서 전체 화면으로 실행되는 동안에는 화면이 자동으로 켜진 상태를 유지합니다. 다른 앱으로 전환하거나 기기를 직접 잠그면 표시가 일시 정지되며 돌아오면 다시 이어집니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "검은 배경 위에 붉은빛으로 빛나는 ON AIR 전체 화면 전광판(Pro 네온 텍스트 효과 미리보기)과 이전·다음·잠금 제어 바.",
+        "무료 ‘표준’ 텍스트 효과와 검은 단색 배경에 코랄 레드 글씨로 설정한 IN A MEETING 영어 편집 화면(즐겨찾기 저장 및 전체 화면 표시 가능)."
+      ]
+    },
+    "es-419": {
+      "title": "Convierte un iPad o iPhone viejo en un letrero de escritorio «ON AIR» o «En reunión»",
+      "deck": "Usa un iPad o iPhone extra (iOS/iPadOS 17+) como letrero de escritorio para iPad sin conexión con «Freezon Banner»: sin cuenta ni anuncios, pantalla siempre activa, controles bloqueables y 5 Favoritos gratis.",
+      "download": "Descargar en el App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Si alguien entra a tu oficina en casa en medio de una videollamada—o quieres un aviso luminoso de **ON AIR** en tu escritorio mientras haces streaming o grabas un pódcast—no necesitas comprar una caja de luz dedicada. Cualquier iPhone o iPad disponible con iOS 17 o iPadOS 17 o posterior puede convertirse en un letrero de escritorio para iPad limpio y a pantalla completa con «Freezon Banner», funcionando totalmente sin conexión, sin crear cuenta y sin anuncios que interrumpan la pantalla.",
+            "A diferencia de dejar abierta una presentación o la app de notas, Freezon Banner oculta todas las barras en pantalla completa, mantiene la pantalla encendida mientras está en primer plano, permite bloquear los controles contra toques accidentales y guarda tus estados diarios para pasar de **EN REUNIÓN** a **ON AIR** con un solo toque."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Crea un letrero de estado claro que todos vean al instante",
+          "paragraphs": [
+            "Empieza con una frase breve que cualquiera pueda leer desde la puerta o al otro lado del estudio sin entrecerrar los ojos. Dos o tres palabras en grande funcionan mucho mejor que una oración larga.",
+            "1. Abre Freezon Banner, escribe un estado directo como **ON AIR** o **EN REUNIÓN** y elige **Estático** en **Modo**.",
+            "2. Deja el **Tamaño de texto** en automático para que las palabras llenen la pantalla con claridad, o ajústalo manualmente si prefieres un poco más de margen alrededor.",
+            "3. Elige una fuente y un efecto que combinen con tu escritorio. Gratis tienes las fuentes **Sistema** (cinco grosores), **Pixel** y **Sans gruesa**, junto con los efectos **Estándar**, **Contorno** y **Matriz de puntos**, además de **Combinaciones recomendadas** sobre un fondo **Sólido**—por ejemplo, rojo coral brillante o amarillo sobre negro para un estilo clásico de cabina.",
+            "4. ¿Buscas un brillo tipo tubo luminoso para un escritorio oscuro o un fondo de transmisión en vivo? Puedes previsualizar **Neón**, **Neón pulsante**, textura **Cuadrícula LED** y colores **Personalizados** directamente en el editor; desbloquearlos para pantalla completa forma parte de la compra única de Freezon Banner Pro. También puedes ver cómo [hacer texto neón en iPhone o iPad](https://freezonapp.com/guides/es-419/make-neon-text-on-iphone-ipad/) aprovechando el contraste en habitaciones oscuras.",
+            "Toca **Pantalla completa** y apoya tu iPad o iPhone en un soporte a la altura de la vista junto al monitor, en una repisa detrás de ti o en una mesita fuera de la puerta de tu oficina en casa."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Guarda tus estados diarios y cambia con un toque",
+          "paragraphs": [
+            "Nadie quiere volver a escribir un aviso antes de cada llamada. Prepara una sola vez tu rotación diaria de estados para teletrabajo o estudio y ábrelos cuando los necesites.",
+            "Los usuarios nuevos pueden guardar hasta **5 Favoritos** gratis en Freezon Banner—la medida justa para cinco estados de la jornada laboral. Una vez marcados con estrella, abre la biblioteca y toca **Mostrar** en cualquier aviso, o usa **Anterior** y **Siguiente** directamente en pantalla completa para alternar entre tus letreros sin regresar al editor.",
+            "Si compartes estudio o quieres colecciones separadas para streaming, reuniones y eventos, la mejora única de Freezon Banner Pro desbloquea hasta **100 Favoritos**, **Grupos** personalizados y **Reproducción automática** en bucle dentro de un grupo. (Para mesas de registro y mostradores de recepción en eventos, consulta nuestra guía para [convertir un iPad en un letrero LED de pantalla completa](https://freezonapp.com/guides/es-419/ipad-full-screen-led-sign/).)"
+          ],
+          "bullets": [
+            "ON AIR (transmisión en vivo o grabación de pódcast)",
+            "EN REUNIÓN (cámara o micrófono activos)",
+            "CONCENTRADO (tocar solo si es urgente)",
+            "VUELVO EN 5 MIN (pausa breve)",
+            "DISPONIBLE (puerta abierta)"
+          ]
+        },
+        {
+          "heading": "Mantén tu letrero encendido, cómodo a la vista y a prueba de toques",
+          "paragraphs": [
+            "Como un letrero de escritorio permanece encendido sin supervisión durante una hora o más, estos tres pequeños ajustes hacen el uso diario mucho más práctico:"
+          ],
+          "bullets": [
+            "Bloquea los controles en pantalla: toca la pantalla una vez en modo pantalla completa y elige Bloquear. Así un golpe accidental al soporte o limpiar el polvo no cerrará el aviso; mantén presionado Mantener para desbloquear alrededor de un segundo cuando quieras cambiar de estado.",
+            "Reduce el brillo en cuartos oscuros: Freezon Banner activa Usar brillo máximo en pantalla completa de forma predeterminada, ideal para salas muy iluminadas. Si el iPad está junto a tu monitor o frente a la cámara en un estudio con poca luz, desactiva esa opción en Ajustes y regula el brillo del iPad a un nivel más suave.",
+            "Conéctalo a la corriente en sesiones largas: la pantalla completa mantiene el equipo despierto mientras está en primer plano, así que enchufa el cargador si lo vas a dejar funcionando durante reuniones seguidas o un directo de varias horas."
+          ]
+        },
+        {
+          "heading": "Preguntas frecuentes",
+          "paragraphs": [
+            "**¿Funciona en cualquier iPad o iPhone antiguo?** Freezon Banner requiere **iOS 17 o iPadOS 17 o posterior**. Si tu iPad o iPhone de repuesto puede ejecutar iOS/iPadOS 17+, funciona sin conexión de inmediato y sin iniciar sesión.",
+            "**¿Necesito Pro para hacer un letrero de escritorio «ON AIR» o «En reunión»?** No. Los avisos estáticos en pantalla completa, los efectos **Estándar**, **Contorno** y **Matriz de puntos**, las fuentes **Sistema**, **Pixel** y **Sans gruesa**, los colores de alto contraste preestablecidos sobre fondo sólido, el **Bloqueo** en pantalla completa y hasta **5 Favoritos** para usuarios nuevos son gratis. Pro es una compra única de por vida si deseas **Neón**, **Neón pulsante**, **Cuadrícula LED**, colores personalizados, hasta 100 Favoritos, **Grupos** personalizados o reproducción automática en bucle (puedes previsualizar los efectos en el editor primero).",
+            "**¿Se apagará la pantalla durante una reunión larga?** No: mientras Freezon Banner permanezca en primer plano en pantalla completa, mantiene la pantalla encendida automáticamente. Si cambias de app o bloqueas el dispositivo manualmente, la visualización se pausa hasta que regreses."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Letrero ON AIR rojo anaranjado brillante en pantalla completa con Freezon Banner (vista previa del efecto Neón de Pro sobre fondo negro) y controles Anterior, Siguiente y Bloquear.",
+        "Editor en inglés mostrando IN A MEETING en rojo coral sobre fondo sólido negro con el efecto gratuito Estándar, listo para guardar o mostrar en pantalla completa."
+      ]
+    },
+    "pt-BR": {
+      "title": "Transforme um iPad ou iPhone antigo em placa digital de mesa “NO AR / ON AIR” ou “Em reunião”",
+      "deck": "Use um iPad ou iPhone parado (iOS/iPadOS 17+) como placa digital de mesa no iPad offline com “Freezon Banner”: sem conta, sem anúncios, tela sempre acesa, bloqueio de toque e 5 Favoritos grátis.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Se alguém entra no quarto durante uma videochamada—ou se você quer um aviso luminoso de **NO AR / ON AIR** na mesa enquanto faz live ou grava podcast—não precisa comprar uma luminária dedicada. Qualquer iPhone ou iPad sobrando com iOS 17 ou iPadOS 17 ou posterior pode virar uma placa digital de mesa no iPad limpa e em tela cheia no “Freezon Banner”, funcionando totalmente offline, sem conta e sem anúncios interrompendo o visor.",
+            "Ao contrário de deixar uma apresentação ou o app Notas aberto, o Freezon Banner oculta todas as barras em tela cheia, mantém a tela acesa em primeiro plano, permite travar os controles contra toques acidentais e salva seus avisos do dia para alternar de **EM REUNIÃO** para **ON AIR** com um toque."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Monte uma placa de status clara e fácil de ver da porta",
+          "paragraphs": [
+            "Comece com uma frase curta que qualquer pessoa consiga ler da porta ou do outro lado do estúdio sem forçar a vista. Duas ou três palavras grandes funcionam muito melhor do que uma frase inteira.",
+            "1. Abra o Freezon Banner, digite um status direto como **ON AIR**, **NO AR** ou **EM REUNIÃO** e escolha **Estático** em **Modo**.",
+            "2. Deixe o **Tamanho do texto** no automático para que as letras preencham a tela de forma equilibrada, ou ajuste manualmente se preferir mais margem nas bordas.",
+            "3. Escolha uma fonte e um efeito de texto que combinem com a sua mesa. De graça, você conta com as fontes **Sistema** (cinco pesos), **Pixel** e **Sans pesada**, os efeitos **Padrão**, **Contorno** e **Matriz de pontos** e os **Pares recomendados** sobre fundo **Sólido**—por exemplo, vermelho coral vibrante ou amarelo sobre preto para um visual clássico de estúdio.",
+            "4. Quer um brilho de tubo luminoso para uma mesa escura ou cenário de live? Você pode testar **Neon**, **Neon pulsante**, textura **Grade LED** e cores **Personalizadas** na prévia do editor; o desbloqueio para tela cheia faz parte da compra única do Freezon Banner Pro. Veja também como [fazer letreiro neon no iPhone ou iPad](https://freezonapp.com/guides/pt-BR/make-neon-text-on-iphone-ipad/) combinando cores brilhantes em ambientes escuros.",
+            "Toque em **Tela cheia** e apoie o iPad ou iPhone em um suporte na altura dos olhos ao lado do monitor, em uma prateleira atrás de você ou em uma mesinha do lado de fora da porta do home office."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Salve seus status diários para alternar com um toque",
+          "paragraphs": [
+            "Ninguém merece redigitar um aviso antes de cada reunião. Configure uma vez sua pequena rotação de status de home office ou estúdio e abra o que precisar na hora.",
+            "Novos usuários podem salvar até **5 Favoritos** gratuitamente no Freezon Banner—o número exato para cinco status do dia de trabalho. Depois de favoritar, abra a biblioteca e toque em **Mostrar** em qualquer placa, ou toque em **Anterior** e **Próximo** dentro da própria tela cheia para trocar de aviso sem voltar ao editor.",
+            "Se você usa um estúdio compartilhado ou quer listas separadas para lives, reuniões e eventos, o upgrade único do Freezon Banner Pro libera até **100 Favoritos**, **Grupos** personalizados e **Reprodução automática** em loop dentro de um grupo. (Para balcões de check-in e mesas de recepção em eventos, confira nosso guia para [transformar um iPad em um letreiro LED em tela cheia](https://freezonapp.com/guides/pt-BR/ipad-full-screen-led-sign/).)"
+          ],
+          "bullets": [
+            "ON AIR / NO AR (transmissão ao vivo ou gravação de podcast)",
+            "EM REUNIÃO (câmera ou microfone ligados)",
+            "FOCO TOTAL (bata apenas se for urgente)",
+            "VOLTO EM 5 MIN (pausa rápida)",
+            "LIVRE PARA CONVERSAR (porta aberta)"
+          ]
+        },
+        {
+          "heading": "Deixe a placa sempre acesa, confortável e à prova de esbarrões",
+          "paragraphs": [
+            "Uma placa digital de mesa costuma ficar ligada sozinha por uma hora ou mais, então três pequenos ajustes deixam o uso diário bem mais tranquilo:"
+          ],
+          "bullets": [
+            "Trave os controles da tela: toque na tela uma vez em tela cheia e selecione Bloquear. Assim, esbarrar no suporte ou limpar a poeira não fecha o aviso; pressione Segure para desbloquear por cerca de um segundo quando quiser trocar o status.",
+            "Suavize o brilho em ambientes escuros: o Freezon Banner ativa Usar brilho máximo em tela cheia por padrão, o que ajuda em salas claras. Se o iPad ficar ao lado do monitor ou no enquadramento da câmera em um estúdio escuro, desative essa opção em Ajustes e regule o brilho do iPad para um nível mais suave.",
+            "Mantenha na tomada em sessões longas: a apresentação em tela cheia mantém a tela acesa em primeiro plano, então conecte o cabo de energia se for deixar o aviso ativo durante reuniões seguidas ou uma live de várias horas."
+          ]
+        },
+        {
+          "heading": "Perguntas frequentes",
+          "paragraphs": [
+            "**Funciona em qualquer iPad ou iPhone antigo?** O Freezon Banner exige **iOS 17 ou iPadOS 17 ou posterior**. Se o seu iPad ou iPhone reserva rodar iOS/iPadOS 17+, ele funciona offline na hora, sem login.",
+            "**Preciso do Pro para fazer uma placa de mesa “NO AR / ON AIR” ou “Em reunião”?** Não. Placas estáticas em tela cheia, os efeitos **Padrão**, **Contorno** e **Matriz de pontos**, as fontes **Sistema**, **Pixel** e **Sans pesada**, combinações predefinidas de alto contraste em fundo sólido, o **Bloqueio** em tela cheia e até **5 Favoritos** para novos usuários são gratuitos. O Pro é uma compra única vitalícia para quem quiser **Neon**, **Neon pulsante**, **Grade LED**, cores personalizadas, até 100 Favoritos, **Grupos** personalizados ou reprodução automática em loop (com prévia disponível no editor).",
+            "**A tela vai apagar durante uma reunião longa?** Não—enquanto o Freezon Banner permanecer em primeiro plano em tela cheia, a tela continua acesa automaticamente. Se você trocar de app ou bloquear o aparelho manualmente, a exibição pausa até você voltar."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Placa ON AIR em vermelho-alaranjado brilhante em tela cheia no Freezon Banner (prévia do efeito Neon do Pro sobre fundo preto) com controles Anterior, Próximo e Bloquear.",
+        "Editor em inglês exibindo IN A MEETING em vermelho coral sobre fundo sólido preto com o efeito gratuito Padrão, pronto para favoritar ou exibir em tela cheia."
+      ]
+    }
+  }
+}
