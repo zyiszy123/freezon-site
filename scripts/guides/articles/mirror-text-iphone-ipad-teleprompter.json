@@ -1,0 +1,498 @@
+{
+  "slug": "mirror-text-iphone-ipad-teleprompter",
+  "product": "banner",
+  "screens": [
+    "mirror-editor",
+    "mirror-fullscreen"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    2,
+    3
+  ],
+  "content": {
+    "en": {
+      "title": "How to Mirror Text on iPhone or iPad for Teleprompter Glass and Mirror Shots",
+      "deck": "Flip static, paged, or scrolling text horizontally on iPhone or iPad with a single Mirror toggle in Freezon Banner—free, offline, and ready for beam-splitter teleprompters or mirror shots.",
+      "download": "Download Freezon Banner",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "If you place an iPhone or iPad under a beam-splitter teleprompter glass—or hold a glowing cue up to a mirror or mirrored front camera—regular text reflects backward and becomes impossible to read. In “Freezon Banner”, you can flip any static, paged, or scrolling text horizontally with a single **Mirror** toggle, completely free and offline with no account or ads.",
+            "Most built-in iOS apps cannot mirror live scrolling text, and dedicated teleprompter apps often lock mirror mode behind recurring subscriptions. Freezon Banner gives you clean horizontal mirroring alongside upward vertical scrolling, adjustable speed, and touch-to-scrub playback on both iPhone and iPad (iOS 17 / iPadOS 17 or later)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "When You Actually Need Mirror Mode (and When You Do Not)",
+          "paragraphs": [
+            "Before flipping your text, check how the viewer will see your screen. A quick rule avoids upside-down surprises on set:",
+            "**Turn Mirror ON for reflections:** Whenever your script bounces off a 45-degree teleprompter beam-splitter glass, appears in a physical mirror while filming a mirror shot, or faces a live front-camera preview that flips your image horizontally.",
+            "**Keep Mirror OFF for direct viewing:** Whenever someone reads your screen straight on—even through a clear window, glass booth, or studio partition. Clear glass does not flip left and right; only reflection does.",
+            "If you are placing your phone or iPad right beside your lens without reflective glass, follow our standard [iPhone and iPad teleprompter setup](https://freezonapp.com/guides/use-iphone-ipad-as-a-teleprompter/) with normal text instead."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Turn On Mirror Mode in Three Steps",
+          "paragraphs": [
+            "Setting up mirrored text for a tabletop glass teleprompter or mirror shot takes under a minute in Freezon Banner.",
+            "1. Open Freezon Banner and paste or type your script (up to 500 characters per banner). Add line breaks where you naturally pause so each spoken beat sits on its own clean line.",
+            "2. Under **Mode**, choose **Scroll**, set **Path** to **Vertical**, and set **Direction** to **Up**. Vertical scrolling keeps every line break intact, unlike horizontal scrolling which joins lines into one strip. For short cue cards or mirror props, choose **Static** instead.",
+            "3. Toggle **Mirror** on. The live preview flips horizontally right away so you can confirm the layout before going full screen.",
+            "If you film with a teleprompter rig regularly, open **Settings → Default Settings** and turn **Mirror** on there as well. Every new banner or cleared draft will then start mirrored automatically without changing your existing saved signs."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fine-Tune Speed and Reading Comfort for Glass",
+          "paragraphs": [
+            "Reflective glass lowers brightness slightly, and reading through a lens leaves little room for squinting. A few quick adjustments make mirrored text much easier to follow in one take:",
+            "**High contrast first:** Stick to **White / Black** under **Recommended Pairs** on a **Solid** background. Pure black disappears on beam-splitter glass while crisp white letters float cleanly in front of the lens.",
+            "**Match scroll speed to your speaking pace:** Slide **Speed** toward **Slow** and preview a few lines aloud. Need a closer look at vertical vs. horizontal pacing? See our guide to [setting up scrolling text direction and speed](https://freezonapp.com/guides/set-up-scrolling-text-on-iphone/).",
+            "**Check screen orientation:** On iPhone, **Settings → Auto Landscape in Full Screen** is enabled by default, which works great for wide teleprompter trays. If your compact hood holds the phone upright in portrait, switch that toggle off so full screen stays vertical.",
+            "**Keep brightness high:** **Use Maximum Brightness in Full Screen** stays on by default so reflections remain readable even under studio key lights, and your original brightness restores automatically when you exit.",
+            "Once you tap **Go Full Screen**, Freezon Banner hides all editing toolbars and keeps your screen awake. If you stumble over a line mid-take, tap to **Pause** or drag your finger directly along the scroll direction to pull the text back a few lines without leaving full screen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quick Tips for Mirror Selfies and Camera Props",
+          "paragraphs": [
+            "Mirror mode is not only for teleprompters. Creators also use it for short, bold signs reflected in a bathroom, studio, or gym mirror—such as `DAY 1`, `BEHIND THE SCENES`, or a handle—so the reflected shot reads cleanly right out of the camera without flipping the entire video in post.",
+            "For those static shots, pick **Static** mode, turn **Mirror** on, choose a bold free font like **System** (Heavy) or **Heavy Sans**, and tap **Lock** in full screen so holding the edges of your phone never triggers on-screen controls."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "paragraphs": [
+            "**Is Mirror mode free in Freezon Banner?** Yes. Horizontal mirroring is free in Static, Split into pages, and Scroll modes, along with **System**, **Pixel**, and **Heavy Sans** fonts, preset color pairs, and full-screen display with no account or ads.",
+            "**Does Mirror mode flip text upside down or left to right?** It flips text horizontally (left to right), which is the reflection axis needed for mirror shots and beam-splitter teleprompter glass positioned correctly in the tray.",
+            "**Can I save a mirrored script to reuse across multiple takes?** Yes. Freezon Banner keeps up to 20 recent banners automatically, and new users can save up to 5 **Favorites** for free (or up to 100 Favorites and custom **Groups** with the one-time Pro upgrade). Every saved configuration remembers its **Mirror** state, speed, and colors."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "The Create editor with Scroll mode, Vertical path, Up direction, and Mirror toggled on, showing horizontally flipped script lines in the live preview.",
+        "Full-screen horizontally mirrored white script lines on a pure black background ready for beam-splitter teleprompter glass."
+      ]
+    },
+    "zh-Hans": {
+      "title": "iPhone 和 iPad 怎么显示镜像反字？提词器分光镜与对镜拍摄设置指南",
+      "deck": "用「定格手持弹幕」一键开启水平镜像，把静态大字、分页文案或向上滚动字幕变成清晰的镜像反字，免费、离线、无账号无广告，适配提词器分光镜与对镜拍摄。",
+      "download": "下载定格手持弹幕",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "把 iPhone 或 iPad 放进提词器分光镜下方，或者对着镜子、自带水平翻转的前置镜头举起屏幕标语时，正常文字经过反射后会左右颠倒，几乎没法读。在「定格手持弹幕」里，只需打开一次**镜像**开关，就能对静态、分页或滚动文字启用水平镜像，全程免费且可离线使用，无需账号，也没有广告。",
+            "iOS 自带应用大多不支持把实时滚动字幕翻成镜像反字，而专业提词器应用又常把镜像功能锁在按月续费的订阅里。「定格手持弹幕」支持 iPhone 和 iPad（iOS 17 / iPadOS 17 及以上系统），将清晰的水平镜像与向上滚动、自由调速以及全屏手势拖动进度结合在一起，开箱就能用。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "什么时候必须开镜像，什么时候不用开",
+          "paragraphs": [
+            "翻转文字前，先确认观众或拍摄者会怎么看到你的屏幕。记住这条判断原则，现场就不会闹出反字乌龙：",
+            "**只要经过反射，就打开镜像：** 无论是把台词投射到 45 度角的提词器分光镜上，还是对镜自拍、拍镜面道具镜头，或是对着会左右翻转画面的前置镜头实时预览，都需要开启水平镜像，反射后的文字才会变回正向。",
+            "**直接观看屏幕，保持镜像关闭：** 只要对方是正对着你的屏幕读字——哪怕隔着透明玻璃窗、演播室透明隔断或透明玻璃亭——都不用开镜像。透明玻璃直看不会造成左右颠倒，只有镜面反射才会翻转文字。",
+            "如果只是把手机或 iPad 紧挨镜头摆放、没有使用反射分光镜，直接看我们的[iPhone 和 iPad 提词器常规设置](https://freezonapp.com/guides/zh-Hans/use-iphone-ipad-as-a-teleprompter/)，用正向滚动字幕即可。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "三步开启水平镜像反字",
+          "paragraphs": [
+            "在「定格手持弹幕」中配置一套可用于桌面提词器分光镜或对镜拍摄的镜像文字，不到一分钟就能完成。",
+            "1. 打开「定格手持弹幕」，粘贴或输入台词（单条最多支持 500 字符）。在平时说话自然停顿的地方手动换行，让每一句口播节奏单独占一行。",
+            "2. 在**模式**中选择**滚动**，把**方式**设为**上下**，**方向**选**向上**。上下滚动会完整保留你打的每一处换行，而左右滚动会把多行接成一条单行字幕。如果是拍对镜短词牌或拍摄道具，直接选**静态**模式即可。",
+            "3. 打开**镜像**开关。实时预览会立刻左右翻转，进入全屏前就能先确认排版是否舒服。",
+            "如果经常用提词器支架拍摄，还可以前往**设置 → 默认设置**，把里面的**镜像**一并打开。之后每次新建灯牌或清空草稿都会自动以镜像反字开头，且不会改动你已经保存好的旧灯牌。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "针对分光镜微调速度与阅读舒适度",
+          "paragraphs": [
+            "反射玻璃会让屏幕亮度略有衰减，盯着镜头念词时也没余力眯眼辨认。做好下面几项小调整，更容易一遍过条：",
+            "**先把对比度拉满：** 在**精选组合**里直接选**白 / 黑**，背景保持**纯色**。在提词器分光镜上，纯黑底色会自然隐去，只留下利落的白字清晰浮现在镜头前。",
+            "**让滚动速度跟上语速：** 把**速度**滑块往**慢**的方向调，对着预览小声试读几行。想进一步了解上下滚动与左右滚动的节奏差异，可以参考[滚动字幕方向与速度设置指南](https://freezonapp.com/guides/zh-Hans/set-up-scrolling-text-on-iphone/)。",
+            "**核对屏幕方向：** iPhone 端默认开启**设置 → 全屏自动横屏**，很适合横向宽托盘提词器；如果你用的小巧提词罩需要把手机竖放，关掉这个开关即可让全屏保持竖屏显示。",
+            "**保持高亮度显示：** **全屏时使用最高亮度**默认开启，即使在棚拍主灯下，玻璃上的反射字也依然清晰可读；退出全屏后会自动恢复原来的屏幕亮度。",
+            "点击**全屏展示**后，界面会隐藏所有编辑工具栏并在前台保持屏幕常亮。拍摄中途一旦卡词，轻点屏幕**暂停**，或顺着滚动方向直接用手指拖动画面，就能在不退出全屏的情况下往回拉几行接着念。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "对镜自拍与拍摄道具的实用技巧",
+          "paragraphs": [
+            "水平镜像不只是提词器专用。很多创作者也会在浴室镜、工作室落地镜或健身房镜子前举起醒目的短词标语——例如「DAY 1」「BEHIND THE SCENES」或个人账号名——提前翻转成镜像反字后，镜子里拍出来的画面直接就是正向可读的，不用在后期把整段视频镜像翻转。",
+            "拍这类静止道具镜头时，建议选**静态**模式并打开**镜像**，搭配粗壮醒目的免费字体如**系统字体**（特粗）或**超粗黑体**，进入全屏后点一下**锁定**，手握手机边缘摆姿势时就不怕误触屏幕控件。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常见问题",
+          "paragraphs": [
+            "**在「定格手持弹幕」里使用镜像模式免费吗？** 免费。静态、分页显示和滚动模式下均可免费开启水平镜像，**系统字体**、**像素体**、**超粗黑体**、预设配色组合以及全屏展示也都免费，无需账号且无广告。",
+            "**镜像模式是上下颠倒，还是左右翻转？** 它是水平镜像（左右翻转），正好对应对镜拍摄以及正确放入托盘的提词器分光镜所需的反射方向。",
+            "**可以把调好的镜像台词保存下来反复拍摄吗？** 可以。应用会自动保留最近使用过的 20 条灯牌，新用户还可免费保存最多 5 条**收藏**（一次性升级 Pro 后可扩展至 100 条收藏及自定义**分组**）。每条保存的配置都会记住各自的**镜像**状态、滚动速度和配色。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "英文创作页中已选中滚动模式、上下方式、向上方向并开启镜像，实时预览区显示水平翻转后的台词。",
+        "纯黑底白字的水平镜像全屏台词画面，可直接放入提词器分光镜下方使用。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "iPhone 與 iPad 怎麼做鏡像文字？提詞機分光鏡與對鏡拍攝設定指南",
+      "deck": "用「定格手持彈幕」一鍵開啟水平翻轉，將靜態大字、分頁文字或向上捲動字幕轉成清晰鏡像文字，免費離線、免帳號無廣告，適合提詞機分光鏡與對鏡拍攝。",
+      "download": "下載定格手持彈幕",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "把 iPhone 或 iPad 放到提詞機分光鏡下方，或是對著鏡子、會左右鏡像的前置鏡頭舉起發光字卡時，一般文字反射後會左右相反，完全無法閱讀。在「定格手持彈幕」中，只要打開**鏡像**開關，就能把靜態、分頁或捲動文字一鍵水平翻轉，完全免費、可離線使用，免登入帳號也沒有廣告。",
+            "多數 iOS 內建 App 無法讓即時捲動字幕呈現鏡像文字，而專用提詞機 App 又常把鏡像功能鎖在付費訂閱裡。「定格手持彈幕」同時支援 iPhone 與 iPad（iOS 17 / iPadOS 17 以上版本），把俐落的水平翻轉、向上垂直捲動、速度調整與全螢幕手勢拖曳進度整合在一起，打開就能開拍。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "什麼時候該開鏡像，什麼時候不用開",
+          "paragraphs": [
+            "翻轉文字前，先確認觀看者或鏡頭會怎麼看到你的螢幕。掌握這條簡單原則，拍攝現場就不會臨時手忙腳亂：",
+            "**只要經過反射，就開啟鏡像：** 當講稿需要反射在 45 度提詞機分光鏡上、透過實體鏡子拍攝對鏡畫面，或面向會將畫面左右翻轉的前置鏡頭即時預覽時，都應開啟水平翻轉。",
+            "**直接閱讀螢幕，保持鏡像關閉：** 只要對方是正對著螢幕讀字——就算隔著透明玻璃窗、錄音室透明隔間或玻璃門——都不必開鏡像。透明玻璃直看不會造成左右反轉，只有鏡面反射才會翻轉文字。",
+            "如果你只是把手機或 iPad 直接架在鏡頭旁邊、沒有用到反射分光鏡，請改看我們的[iPhone 與 iPad 提詞機標準設定](https://freezonapp.com/guides/zh-Hant/use-iphone-ipad-as-a-teleprompter/)，使用正向捲動文字即可。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "三步驟開啟鏡像文字",
+          "paragraphs": [
+            "在「定格手持彈幕」裡設定好桌上型提詞機分光鏡或對鏡拍攝用的鏡像文字，不用一分鐘就能完成。",
+            "1. 打開「定格手持彈幕」，貼上或輸入講稿（每則燈牌最多支援 500 字元）。在平常說話會自然停頓的位置手動換行，讓每一拍口語節奏各自獨立成行。",
+            "2. 在**模式**中選擇**捲動**，將**方式**設為**上下**，**方向**選**向上**。上下捲動會完整保留你輸入的每一處換行，不像左右捲動會把多行接成一條單行字幕。若只是拍簡短提示卡或對鏡道具，改選**靜態**即可。",
+            "3. 開啟**鏡像**開關。即時預覽會立刻水平翻轉，進入全螢幕前就能先確認版面是否好讀。",
+            "如果你經常搭配提詞機支架拍攝，可以打開**設定 → 預設設定**，一併開啟裡面的**鏡像**。之後每次建立新燈牌或清空草稿，都會自動以鏡像文字開始，而且不會更動你原本已儲存的燈牌。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "針對提詞機分光鏡微調速度與閱讀舒適度",
+          "paragraphs": [
+            "分光鏡反射會稍微降低亮度，對著鏡頭唸稿時也不可能瞇眼硬看。做好以下幾個小調整，鏡像文字會輕鬆好讀許多：",
+            "**高對比優先：** 在**精選組合**裡選擇**白 / 黑**，背景保持**純色**。純黑底色在提詞機分光鏡上會自然隱形，只留下銳利的白字清楚浮現在鏡頭前。",
+            "**讓捲動速度配合語速：** 將**速度**滑桿往**慢**微調，對著預覽唸出幾行試試節奏。想更深入了解垂直與水平捲動的配速差異，可參考[設定捲動字幕方向與速度指南](https://freezonapp.com/guides/zh-Hant/set-up-scrolling-text-on-iphone/)。",
+            "**確認螢幕方向：** iPhone 預設開啟**設定 → 全螢幕自動橫向顯示**，非常適合寬版提詞機托盤；如果你的精巧提詞罩需要將手機直立擺放，關掉這個開關就能讓全螢幕維持直向。",
+            "**保持高亮度：** **全螢幕時使用最高亮度**預設為開啟，即使在棚燈照射下反射字樣依然清楚；離開全螢幕後就會自動恢復原本亮度。",
+            "點一下**全螢幕顯示**後，畫面會隱藏所有編輯工具列並在前景保持螢幕常亮。如果錄到一半卡詞，輕點螢幕即可**暫停**，或沿著捲動方向用手指直接拖曳文字往回拉幾行，完全不必跳出全螢幕。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "對鏡自拍與鏡頭道具的實用小技巧",
+          "paragraphs": [
+            "鏡像模式不只適合提詞機。許多創作者也會用來製作在浴室鏡、攝影棚大鏡或健身房鏡子中反射的粗體短字卡——例如「DAY 1」、「BEHIND THE SCENES」或社群帳號名稱——讓鏡中拍到的字樣原片直出就能正向閱讀，不必在後製把整支影片左右翻轉。",
+            "拍攝這類靜態畫面時，選擇**靜態**模式並開啟**鏡像**，搭配醒目的免費字體如**系統字體**（特粗）或**超粗黑體**，進入全螢幕後點一下**鎖定**，手握手機邊緣取景時就不會誤觸畫面控制列。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常見問題",
+          "paragraphs": [
+            "**在「定格手持彈幕」使用鏡像模式需要付費嗎？** 不需要。在靜態、分頁顯示與捲動模式下都能免費使用水平翻轉，**系統字體**、**像素體**、**超粗黑體**、預設配色組合與全螢幕顯示也皆為免費，免帳號且無廣告。",
+            "**鏡像模式是上下顛倒還是左右翻轉？** 它是水平翻轉（左右鏡像），正好符合對鏡拍攝以及正確置於托盤中的提詞機分光鏡反射方向。",
+            "**可以把設好的鏡像講稿儲存下來重複拍攝嗎？** 可以。App 會自動保留最近使用的 20 則燈牌，新用戶另可免費儲存最多 5 則**收藏**（一次性升級 Pro 可擴充至 100 則收藏與自訂**群組**）。每則已儲存的設定都會記住各自的**鏡像**狀態、速度與配色。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "英文編輯畫面已選取捲動模式、上下方式、向上方向並開啟鏡像，即時預覽顯示水平翻轉後的講稿文字。",
+        "純黑背景搭配白色水平鏡像台詞的全螢幕畫面，可直接用於提詞機分光鏡。"
+      ]
+    },
+    "ja": {
+      "title": "iPhone・iPadで鏡文字を表示する方法｜プロンプター反転と鏡越し撮影の設定",
+      "deck": "「Freezon Banner」なら、静止・ページ分割・スクロール文字をスイッチひとつで左右反転できます。プロンプター反転や鏡越し撮影に使える無料の鏡文字アプリ設定を解説。",
+      "download": "Freezon Banner をダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "iPhoneやiPadをハーフミラー式プロンプターのガラス下に置いたり、鏡や左右反転するインカメラに向けて文字を映したりすると、通常のテキストは裏返って読めなくなります。「Freezon Banner」を使えば、静止・ページ分割・スクロールのどの文字も**左右反転**スイッチひとつで手軽に鏡文字にでき、アカウント登録や広告なしの無料・オフラインでそのまま使えます。",
+            "iOS標準アプリにはスクロール文字をリアルタイムで鏡文字にする機能がなく、専用プロンプターアプリでは反転機能が月額課金になっていることも少なくありません。Freezon BannerはiPhoneとiPad（iOS 17 / iPadOS 17以降）に対応し、見やすい鏡文字アプリとしての左右反転に加え、上向き縦スクロール、速度調整、全画面での指ドラッグによる位置戻しまで備えています。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "左右反転が必要な場面と、不要な場面",
+          "paragraphs": [
+            "文字を反転させる前に、見る側やカメラから画面がどう映るかを確認しておくと、本番での表示ミスを防げます。",
+            "**反射して読むときは左右反転をオン：** 45度に傾いたプロンプターのハーフミラーガラスに台本を映すとき、実物の鏡越しに撮影するとき、あるいは画面が左右反転して映るインカメラのライブプレビューに向けるときはオンにします。",
+            "**直接画面を読むときは左右反転をオフ：** 透明な窓ガラスやスタジオの仕切り越しであっても、画面を真正面から直接読むだけなら反転は不要です。透明なガラスを通すだけでは左右は入れ替わらず、反転するのは反射したときだけです。",
+            "ハーフミラーを使わず、レンズのすぐ横に端末を置いてそのまま読む場合は、通常表示の[iPhone・iPadをプロンプターにする基本設定](https://freezonapp.com/guides/ja/use-iphone-ipad-as-a-teleprompter/)をご覧ください。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "3ステップでプロンプター反転をオンにする",
+          "paragraphs": [
+            "卓上ガラスプロンプターや鏡越し撮影向けの鏡文字は、Freezon Bannerなら1分足らずで準備できます。",
+            "1. Freezon Bannerを開き、台本を貼り付けるか入力します（1件あたり最大500文字）。息継ぎする位置で改行を入れておくと、ひとまとまりのフレーズごとに読みやすくなります。",
+            "2. **表示モード**で**スクロール**を選び、**方向**を**上下**・**上へ**に設定します。横スクロールは改行が1行につながりますが、縦スクロールなら入力した改行がそのまま保たれます。短いカンペや鏡越し撮影用の小道具なら**固定**を選びましょう。",
+            "3. **左右反転**をオンにします。ライブプレビューが即座に鏡文字へ切り替わるため、全画面にする前にレイアウトを確認できます。",
+            "プロンプター撮影を頻繁に行うなら、**設定 → デフォルト設定**でも**左右反転**をオンにしておくと便利です。保存済みのサインを変更せず、新規作成や下書きクリア時の初期状態だけを自動で左右反転にできます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "ガラス越しでも一発で読める速度と視認性のコツ",
+          "paragraphs": [
+            "ハーフミラーに反射させると画面の明るさがわずかに落ちるため、レンズを見ながらでも目を細めずに追える調整が大切です。",
+            "**まずは高コントラスト配色：** **おすすめの組み合わせ**から**白 / 黒**を選び、背景は**単色**にします。純黒の背景はハーフミラーガラス上でほとんど見えず、白い文字だけがレンズの前にくっきり浮かび上がります。",
+            "**話すペースに速度を合わせる：** **速度**スライダーを**遅い**側へ寄せ、数行声に出してプレビューで確認しましょう。縦横スクロールのペース調整を詳しく知りたい方は、[スクロール文字の向きと速さの設定ガイド](https://freezonapp.com/guides/ja/set-up-scrolling-text-on-iphone/)も参考にしてください。",
+            "**画面の向きを確認する：** iPhoneでは**設定 → フルスクリーンで横向き**がデフォルトでオンになっており、横長のプロンプタートレイにそのまま合います。小型フードでiPhoneを縦向きに固定する場合は、この設定をオフにして縦のまま全画面表示にしてください。",
+            "**明るさを最大に保つ：** **全画面表示で最大輝度にする**は標準でオンのため、スタジオ照明の下でも反射文字がはっきり見えます。全画面を閉じると元の画面輝度へ自動で戻ります。",
+            "**全画面で表示**をタップすると編集ツールバーがすべて隠れ、画面スリープも防げます。途中で言い間違えても、画面をタップして**一時停止**するか、スクロール方向へ指で直接ドラッグすれば、全画面のまま数行前へすぐ戻せます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "鏡越しセルフィーや撮影小道具に使うコツ",
+          "paragraphs": [
+            "左右反転はプロンプター専用ではありません。洗面台やスタジオ、ジムの鏡に映す短いボード（「DAY 1」「BEHIND THE SCENES」やアカウント名など）を鏡文字にしておけば、編集で動画全体を反転しなくても撮影時点で文字が正しく読めます。",
+            "こうした静止カットには**固定**モードで**左右反転**をオンにし、無料の太字フォントである**システムフォント**（極太）や**極太ゴシック**を選ぶのがおすすめです。全画面表示で**ロック**を押しておけば、スマホの端を持って構えても誤操作を防げます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "よくある質問",
+          "paragraphs": [
+            "**Freezon Bannerの左右反転モードは無料ですか？** はい。固定・ページ分割・スクロールのすべてで左右反転を無料で使え、**システムフォント**・**ピクセル**・**極太ゴシック**、おすすめの配色、全画面表示もアカウント登録や広告なしで利用できます。",
+            "**左右反転は上下さかさまになりますか？それとも左右だけですか？** 水平方向（左右）のみ反転します。鏡越し撮影や、トレイに正しくセットしたハーフミラー式プロンプターの反射軸にそのまま対応しています。",
+            "**鏡文字に設定した台本を保存して複数テイクで使い回せますか？** はい。最近使ったバナーは自動で最大20件保持され、新規ユーザーは無料で最大5件を**お気に入り**に保存できます（買い切りのProアップグレードでは最大100件のお気に入りとカスタム**グループ**に対応）。保存した設定ごとに**左右反転**・速度・配色が記憶されます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "英語の作成画面でスクロール・上下・上へ・左右反転をオンにし、プレビューで台本が左右反転表示されている様子。",
+        "ハーフミラー式プロンプター向けに、純黒の背景へ白い鏡文字を全画面表示した状態。"
+      ]
+    },
+    "ko": {
+      "title": "아이폰·아이패드 거울모드 글자 설정법: 프롬프터 반전과 거울 샷 활용 가이드",
+      "deck": "‘Freezon Banner’에서 좌우 반전 스위치 하나로 고정·페이지·스크롤 문구를 거울모드 글자로 뒤집으세요. 프롬프터 반전과 거울 촬영에 무료·오프라인으로 바로 쓸 수 있습니다.",
+      "download": "Freezon Banner 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "아이폰이나 아이패드를 빔스플리터 프롬프터 유리 아래에 두거나, 거울·좌우반전 전면 카메라 앞에 글자 화면을 비추면 일반 텍스트는 뒤집혀 읽을 수 없게 됩니다. ‘Freezon Banner’에서는 **좌우 반전** 스위치 한 번으로 고정, 페이지 나누기, 스크롤 텍스트를 모두 깔끔한 거울모드 글자로 바꿀 수 있으며 계정이나 광고 없이 무료로 오프라인 사용이 가능합니다.",
+            "대부분의 iOS 기본 앱은 실시간 스크롤 자막을 좌우반전하지 못하고, 전용 프롬프터 앱은 프롬프터 반전 기능을 정기 구독 뒤에 잠가 두는 경우가 많습니다. Freezon Banner는 아이폰과 아이패드(iOS 17 / iPadOS 17 이상)에서 선명한 좌우반전과 위로 흐르는 세로 스크롤, 속도 조절, 전체 화면 터치 드래그 되감기까지 한 번에 제공합니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "좌우반전이 꼭 필요한 경우와 필요 없는 경우",
+          "paragraphs": [
+            "글자를 뒤집기 전에 화면이 어떤 경로로 보이는지 먼저 확인하면 촬영 현장에서 당황할 일이 없습니다.",
+            "**반사되어 보일 때는 좌우 반전 켜기:** 대본이 45도 프롬프터 빔스플리터 유리에 반사될 때, 실제 거울에 비친 장면을 찍을 때, 화면을 좌우반전해 보여 주는 전면 카메라 라이브 미리보기 앞에 둘 때는 반드시 켜야 반사된 글자가 똑바로 읽힙니다.",
+            "**직접 화면을 볼 때는 좌우 반전 끄기:** 투명한 유리창, 유리 부스, 스튜디오 유리 칸막이 너머라도 화면을 정면으로 직접 읽는 상황이라면 끄는 것이 맞습니다. 투명한 유리를 통과하는 것만으로는 좌우가 바뀌지 않으며, 반사될 때만 글자가 뒤집힙니다.",
+            "반사 유리 없이 휴대폰이나 아이패드를 렌즈 바로 옆에 두고 직접 읽는 촬영이라면 일반 텍스트로 설정하는 [아이폰·아이패드 기본 프롬프터 설정 가이드](https://freezonapp.com/guides/ko/use-iphone-ipad-as-a-teleprompter/)를 참고하세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "3단계로 프롬프터 좌우반전 켜기",
+          "paragraphs": [
+            "탁상용 유리 프롬프터나 거울 샷을 위한 거울모드 글자는 Freezon Banner에서 1분 안에 준비할 수 있습니다.",
+            "1. Freezon Banner를 열고 대본을 붙여 넣거나 입력합니다(배너당 최대 500자). 말할 때 자연스럽게 숨을 고르는 지점마다 줄바꿈을 넣어 두면 한 호흡씩 깔끔하게 읽힙니다.",
+            "2. **모드**에서 **스크롤**을 선택하고 **이동 방식**을 **상하**, **방향**을 **위로**로 맞춥니다. 가로 스크롤은 줄바꿈을 한 줄로 이어 붙이지만, 세로 스크롤은 입력한 줄바꿈을 그대로 유지합니다. 짧은 큐카드나 거울 소품 문구라면 **고정**을 선택하세요.",
+            "3. **좌우 반전**을 켭니다. 실시간 미리보기에서 글자가 즉시 좌우로 뒤집히므로 전체 화면으로 들어가기 전에 배치를 바로 확인할 수 있습니다.",
+            "프롬프터 장비로 자주 촬영한다면 **설정 → 기본 설정**에서도 **좌우 반전**을 켜 두세요. 기존에 저장한 배너는 건드리지 않으면서, 새로 만들거나 비운 초안만 자동으로 반전 상태로 시작할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "프롬프터 유리에서도 편하게 읽는 속도와 화면 팁",
+          "paragraphs": [
+            "반사 유리를 거치면 밝기가 조금 줄어들고, 렌즈를 응시하면서 눈을 찡그릴 여유도 없습니다. 몇 가지만 다듬으면 한 번에 자연스럽게 읽기 훨씬 쉬워집니다.",
+            "**높은 대비부터 확보하기:** **추천 조합**에서 **흰색 / 검은색**을 고르고 배경은 **단색**으로 두세요. 순수 검은 배경은 빔스플리터 유리에서 자연스럽게 사라지고 또렷한 흰 글자만 렌즈 앞에 선명하게 떠 보입니다.",
+            "**말하는 속도에 스크롤 맞추기:** **속도** 슬라이더를 **느리게** 쪽으로 옮긴 뒤 몇 줄을 소리 내어 읽으며 맞춰 보세요. 세로·가로 스크롤 속도 조절이 더 궁금하다면 [아이폰 스크롤 텍스트 방향과 속도 설정 가이드](https://freezonapp.com/guides/ko/set-up-scrolling-text-on-iphone/)에서 자세히 확인할 수 있습니다.",
+            "**화면 방향 확인하기:** 아이폰은 **설정 → 전체 화면에서 자동으로 가로 전환**이 기본으로 켜져 있어 넓은 프롬프터 거치대에 잘 맞습니다. 소형 후드에 휴대폰을 세로로 끼워 쓴다면 이 옵션을 꺼서 세로 전체 화면을 유지하세요.",
+            "**최대 밝기 유지하기:** **전체 화면에서 최대 밝기 사용**이 기본으로 켜져 있어 스튜디오 조명 아래에서도 반사 글자가 또렷하게 보이며, 전체 화면을 닫으면 원래 밝기로 자동 복원됩니다.",
+            "**전체 화면으로 표시**를 누르면 편집 도구 모음이 모두 숨겨지고 화면이 꺼지지 않습니다. 촬영 중 대사가 꼬이면 화면을 탭해 **일시 정지**하거나, 스크롤 방향을 따라 손가락으로 직접 드래그해 전체 화면을 나가지 않고도 몇 줄 앞으로 바로 되돌릴 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "거울 셀카와 카메라 소품 활용 팁",
+          "paragraphs": [
+            "거울모드 글자는 프롬프터에만 쓰이지 않습니다. 욕실이나 스튜디오, 헬스장 거울에 ‘DAY 1’, ‘BEHIND THE SCENES’, 계정 아이디 같은 굵고 짧은 문구를 비춰 찍을 때 미리 좌우반전해 두면 편집에서 영상 전체를 뒤집지 않아도 거울 속 글자가 정방향으로 깔끔하게 담깁니다.",
+            "이런 정지 컷을 찍을 때는 **고정** 모드에서 **좌우 반전**을 켜고 **시스템**(헤비)이나 **두꺼운 고딕** 같은 굵은 무료 글꼴을 고른 뒤, 전체 화면에서 **잠금**을 눌러 두세요. 휴대폰 테두리를 잡고 포즈를 취해도 화면 컨트롤이 잘못 눌리지 않습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "자주 묻는 질문",
+          "paragraphs": [
+            "**Freezon Banner의 좌우 반전 모드는 무료인가요?** 네. 고정, 페이지 나누기, 스크롤 모드 모두에서 좌우반전을 무료로 쓸 수 있으며 **시스템**, **픽셀**, **두꺼운 고딕** 글꼴과 추천 색상 조합, 전체 화면 표시도 계정이나 광고 없이 무료입니다.",
+            "**좌우 반전 모드는 상하가 뒤집히나요, 좌우가 뒤집히나요?** 수평(좌우)으로만 뒤집힙니다. 거울 샷과 거치대에 올바르게 올린 빔스플리터 프롬프터 유리에 필요한 반사 축과 정확히 일치합니다.",
+            "**좌우반전해 둔 대본을 저장해 여러 테이크에서 다시 쓸 수 있나요?** 네. 최근 사용한 배너는 최대 20개까지 자동 보관되며, 신규 사용자는 무료로 최대 5개까지 **즐겨찾기**에 저장할 수 있습니다(일회성 Pro 업그레이드 시 최대 100개 즐겨찾기 및 사용자 지정 **그룹** 지원). 저장된 항목마다 **좌우 반전** 상태, 속도, 색상이 그대로 기억됩니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "영어 작성 화면에서 스크롤 모드, 상하 이동 방식, 위로 방향과 좌우 반전을 켜 미리보기 대본이 수평 반전된 모습.",
+        "빔스플리터 프롬프터 유리용으로 순수 검은 배경 위에 흰색 좌우반전 대본을 전체 화면으로 띄운 모습."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo poner texto en espejo en iPhone o iPad para teleprompter y fotos frente al espejo",
+      "deck": "Voltea horizontalmente texto estático, paginado o en movimiento en iPhone o iPad con un solo interruptor de modo espejo en Freezon Banner: gratis, sin conexión, sin cuenta y sin anuncios.",
+      "download": "Descargar Freezon Banner",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Si colocas un iPhone o iPad debajo del cristal divisor de un teleprompter —o sostienes un letrero luminoso frente a un espejo o una cámara frontal espejada—, el texto normal se refleja al revés y resulta imposible de leer. En «Freezon Banner», puedes voltear horizontalmente cualquier texto estático, por páginas o en movimiento activando un solo interruptor de **Mirror** (Espejo), completamente gratis, sin conexión, sin cuenta y sin anuncios.",
+            "La mayoría de las apps integradas de iOS no pueden mostrar texto en espejo con desplazamiento en vivo, y las apps dedicadas suelen encerrar el modo espejo para teleprompter detrás de suscripciones recurrentes. Freezon Banner te ofrece reflejo horizontal limpio junto con desplazamiento vertical hacia arriba, velocidad ajustable y arrastre táctil en pantalla completa, tanto en iPhone como en iPad (iOS 17 / iPadOS 17 o posterior)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cuándo necesitas activar el modo espejo (y cuándo no)",
+          "paragraphs": [
+            "Antes de voltear tu texto, comprueba cómo verá la pantalla quien la lee. Esta regla rápida evita sorpresas al revés en pleno rodaje:",
+            "**Activa el modo espejo para reflejos:** Siempre que tu guion rebote en el cristal divisor de haz a 45 grados de un teleprompter, aparezca en un espejo físico durante una toma o se coloque frente a una vista previa de cámara frontal que invierte la imagen horizontalmente.",
+            "**Deja el modo espejo apagado para lectura directa:** Siempre que alguien lea tu pantalla de frente, incluso a través de una ventana transparente, una cabina de vidrio o un panel divisor de estudio. El cristal transparente no invierte izquierda y derecha; solo el reflejo lo hace.",
+            "Si vas a colocar tu iPhone o iPad justo al lado del lente sin cristal reflectante, sigue nuestra guía estándar para [usar un iPhone o iPad como teleprompter](https://freezonapp.com/guides/es-419/use-iphone-ipad-as-a-teleprompter/) con texto normal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Activa el modo espejo en tres pasos",
+          "paragraphs": [
+            "Preparar texto en espejo para un teleprompter de escritorio con cristal o para una toma frente al espejo toma menos de un minuto en Freezon Banner.",
+            "1. Abre Freezon Banner y pega o escribe tu guion (hasta 500 caracteres por letrero). Agrega saltos de línea donde haces pausas naturales para que cada frase hablada ocupe su propia línea limpia.",
+            "2. En **Mode** (Modo), elige **Scroll** (Desplazamiento), ajusta **Path** (Trayectoria) en **Vertical** y **Direction** (Dirección) en **Up** (Hacia arriba). El desplazamiento vertical conserva cada salto de línea, a diferencia del horizontal que une todo en una sola tira. Para tarjetas breves o accesorios frente al espejo, elige **Static** (Estático).",
+            "3. Activa **Mirror** (Espejo). La vista previa en vivo se voltea horizontalmente al instante para que revises la composición antes de pasar a pantalla completa.",
+            "Si grabas seguido con un teleprompter, abre **Settings → Default Settings** y activa **Mirror** ahí también. Así cada letrero nuevo o borrador limpio empezará espejado automáticamente sin modificar los letreros que ya guardaste."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ajusta velocidad y legibilidad para leer sobre cristal",
+          "paragraphs": [
+            "El cristal reflectante reduce un poco el brillo, y leer a través del lente no deja margen para entrecerrar los ojos. Unos ajustes rápidos hacen mucho más cómodo grabar de una sola toma:",
+            "**Primero, alto contraste:** Usa **White / Black** dentro de **Recommended Pairs** con fondo **Solid**. El negro puro desaparece sobre el cristal divisor de haz mientras las letras blancas nítidas flotan con claridad frente al lente.",
+            "**Iguala la velocidad a tu ritmo al hablar:** Desliza **Speed** hacia **Slow** y ensaya unas líneas en voz alta en la vista previa. ¿Quieres afinar mejor el desplazamiento vertical frente al horizontal? Consulta nuestra guía sobre [cómo ajustar la dirección y velocidad del texto en movimiento](https://freezonapp.com/guides/es-419/set-up-scrolling-text-on-iphone/).",
+            "**Revisa la orientación de pantalla:** En iPhone, **Settings → Auto Landscape in Full Screen** viene activado de forma predeterminada, ideal para bandejas anchas de teleprompter. Si tu soporte compacto sostiene el teléfono en vertical, desactiva esa opción para que la pantalla completa se mantenga vertical.",
+            "**Mantén el brillo al máximo:** **Use Maximum Brightness in Full Screen** permanece activado por defecto para que el reflejo siga siendo legible incluso bajo luces de estudio, y al salir restaura automáticamente tu brillo original.",
+            "Al tocar **Go Full Screen**, Freezon Banner oculta todas las barras de edición y mantiene la pantalla encendida. Si te trabas con una frase en medio de la toma, toca para activar **Pause** o arrastra el dedo directamente a lo largo del desplazamiento para retroceder unas líneas sin salir de pantalla completa."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Consejos rápidos para selfies en el espejo y accesorios de cámara",
+          "paragraphs": [
+            "El modo espejo no sirve solo para teleprompters. Muchos creadores también lo usan para letreros cortos y llamativos reflejados en el espejo del baño, estudio o gimnasio —como «DAY 1», «BEHIND THE SCENES» o su usuario— para que el texto salga legible directo de cámara sin tener que voltear todo el video en edición.",
+            "Para esas tomas estáticas, elige el modo **Static**, activa **Mirror**, escoge una fuente gruesa gratuita como **System** (Heavy) o **Heavy Sans**, y toca **Lock** en pantalla completa para que sostener el teléfono por los bordes nunca active controles en pantalla."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Preguntas frecuentes",
+          "paragraphs": [
+            "**¿El modo espejo es gratis en Freezon Banner?** Sí. El reflejo horizontal es gratuito en los modos Static, Split into pages y Scroll, junto con las fuentes **System**, **Pixel** y **Heavy Sans**, las combinaciones de color predefinidas y la pantalla completa sin cuenta ni anuncios.",
+            "**¿El modo espejo voltea el texto boca abajo o de izquierda a derecha?** Voltea el texto horizontalmente (de izquierda a derecha), que es exactamente el eje de reflexión necesario para fotos en espejo y cristales divisores de teleprompter colocados correctamente en la bandeja.",
+            "**¿Puedo guardar un guion en espejo para reutilizarlo en varias tomas?** Sí. Freezon Banner guarda automáticamente hasta 20 letreros recientes y los usuarios nuevos pueden guardar hasta 5 **Favorites** gratis (o hasta 100 favoritos y **Groups** personalizados con la mejora Pro de pago único). Cada configuración guardada recuerda su estado de **Mirror**, velocidad y colores."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Editor en inglés con modo Scroll, trayectoria Vertical, dirección Up y Mirror activado, mostrando el guion volteado horizontalmente en la vista previa.",
+        "Líneas de guion blancas con texto en espejo sobre fondo negro puro en pantalla completa, listas para cristal de teleprompter."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como fazer texto espelhado no iPhone ou iPad para teleprompter e fotos no espelho",
+      "deck": "Inverta horizontalmente texto estático, em páginas ou rolante no iPhone ou iPad com um único botão de modo espelho no Freezon Banner: grátis, offline, sem conta e sem anúncios.",
+      "download": "Baixar Freezon Banner",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Se você coloca um iPhone ou iPad sob o vidro divisor de feixe de um teleprompter — ou segura um aviso iluminado diante de um espelho ou de uma câmera frontal espelhada — o texto normal reflete ao contrário e fica impossível de ler. No “Freezon Banner”, você inverte horizontalmente qualquer texto estático, dividido em páginas ou rolante com um único botão **Mirror** (Espelho), totalmente grátis, offline, sem conta e sem anúncios.",
+            "A maioria dos apps nativos do iOS não espelha texto rolante ao vivo, e apps dedicados costumam trancar o modo espelho para teleprompter em assinaturas recorrentes. O Freezon Banner entrega texto espelhado limpo junto com rolagem vertical para cima, velocidade ajustável e controle por arraste na tela cheia, tanto no iPhone quanto no iPad (iOS 17 / iPadOS 17 ou posterior)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quando você realmente precisa do modo espelho (e quando não precisa)",
+          "paragraphs": [
+            "Antes de inverter o texto, confira como o espectador ou a câmera vai enxergar a tela. Essa regra rápida evita surpresas invertidas na hora de gravar:",
+            "**Ative o modo espelho para reflexos:** Sempre que o roteiro for refletido em um vidro divisor de feixe a 45 graus de teleprompter, aparecer em um espelho físico durante a gravação ou ficar voltado para uma prévia ao vivo da câmera frontal que inverte a imagem na horizontal.",
+            "**Deixe o modo espelho desativado para leitura direta:** Sempre que alguém ler a tela diretamente de frente — mesmo através de uma janela transparente, cabine de vidro ou divisória de estúdio. Vidro transparente não inverte esquerda e direita; apenas o reflexo faz isso.",
+            "Se você posiciona o celular ou iPad logo ao lado da lente sem vidro refletor, siga nosso guia padrão para [usar o iPhone ou iPad como teleprompter](https://freezonapp.com/guides/pt-BR/use-iphone-ipad-as-a-teleprompter/) com texto normal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ative o modo espelho em três passos",
+          "paragraphs": [
+            "Configurar texto espelhado para um teleprompter de mesa com vidro ou para gravações no espelho leva menos de um minuto no Freezon Banner.",
+            "1. Abra o Freezon Banner e cole ou digite seu roteiro (até 500 caracteres por letreiro). Insira quebras de linha onde você faz pausas naturais para que cada trecho falado fique em sua própria linha limpa.",
+            "2. Em **Mode** (Modo), escolha **Scroll** (Rolagem), defina **Path** (Trajeto) como **Vertical** e **Direction** (Direção) como **Up** (Para cima). A rolagem vertical preserva cada quebra de linha, diferente da horizontal que junta tudo em uma única faixa. Para cartões curtos ou placas de espelho, escolha **Static** (Estático).",
+            "3. Ative **Mirror** (Espelho). A prévia ao vivo inverte na horizontal na mesma hora para você conferir o visual antes de ir para a tela cheia.",
+            "Se você grava com teleprompter com frequência, abra **Settings → Default Settings** e ative **Mirror** ali também. Assim, cada novo letreiro ou rascunho limpo já começa espelhado automaticamente, sem alterar seus letreiros salvos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ajuste velocidade e conforto visual para o vidro",
+          "paragraphs": [
+            "O vidro refletor reduz um pouco o brilho, e ler olhando para a lente não deixa margem para forçar a vista. Alguns ajustes rápidos facilitam gravar tudo de primeira:",
+            "**Alto contraste primeiro:** Fique com **White / Black** em **Recommended Pairs** sobre fundo **Solid**. O preto puro some no vidro divisor de feixe, enquanto as letras brancas nítidas flutuam com clareza na frente da lente.",
+            "**Acerte a velocidade ao seu ritmo de fala:** Arraste **Speed** em direção a **Slow** e teste lendo algumas linhas em voz alta na prévia. Quer ajustar melhor o ritmo vertical versus horizontal? Veja nosso guia de [como configurar direção e velocidade do texto rolante](https://freezonapp.com/guides/pt-BR/set-up-scrolling-text-on-iphone/).",
+            "**Confira a orientação da tela:** No iPhone, **Settings → Auto Landscape in Full Screen** vem ativado por padrão, o que funciona muito bem em bandejas largas de teleprompter. Se o seu suporte compacto segura o aparelho em pé, desative essa opção para manter a tela cheia na vertical.",
+            "**Mantenha o brilho alto:** **Use Maximum Brightness in Full Screen** fica ligado por padrão para que o reflexo continue legível mesmo sob luzes de estúdio, e o brilho original volta automaticamente quando você sai.",
+            "Ao tocar em **Go Full Screen**, o Freezon Banner oculta todas as barras de edição e mantém a tela acesa. Se tropeçar em uma frase no meio do take, toque para ativar **Pause** ou arraste o dedo diretamente na direção da rolagem para voltar algumas linhas sem sair da tela cheia."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Dicas rápidas para selfies no espelho e acessórios de cena",
+          "paragraphs": [
+            "O modo espelho não serve só para teleprompters. Criadores também usam o recurso para placas curtas e marcantes refletidas no espelho do banheiro, estúdio ou academia — como “DAY 1”, “BEHIND THE SCENES” ou o arroba do perfil — para que o texto apareça legível direto da câmera sem precisar inverter o vídeo inteiro na edição.",
+            "Para essas cenas estáticas, escolha o modo **Static**, ative **Mirror**, selecione uma fonte encorpada gratuita como **System** (Heavy) ou **Heavy Sans** e toque em **Lock** na tela cheia para segurar as bordas do celular sem acionar controles por acidente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perguntas frequentes",
+          "paragraphs": [
+            "**O modo espelho é grátis no Freezon Banner?** Sim. O espelhamento horizontal é gratuito nos modos Static, Split into pages e Scroll, junto com as fontes **System**, **Pixel** e **Heavy Sans**, combinações predefinidas de cores e exibição em tela cheia sem conta nem anúncios.",
+            "**O modo espelho vira o texto de cabeça para baixo ou da esquerda para a direita?** Ele inverte o texto horizontalmente (da esquerda para a direita), exatamente o eixo de reflexão necessário para fotos no espelho e vidros divisores de teleprompter posicionados corretamente na bandeja.",
+            "**Posso salvar um roteiro espelhado para reutilizar em vários takes?** Sim. O Freezon Banner mantém até 20 letreiros recentes automaticamente, e novos usuários podem salvar até 5 **Favorites** grátis (ou até 100 favoritos e **Groups** personalizados com o upgrade Pro de pagamento único). Cada configuração salva guarda o estado de **Mirror**, a velocidade e as cores."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Editor em inglês com modo Scroll, trajeto Vertical, direção Up e Mirror ativado, exibindo o roteiro invertido horizontalmente na prévia.",
+        "Linhas de roteiro em branco com texto espelhado sobre fundo preto puro em tela cheia, prontas para vidro de teleprompter."
+      ]
+    }
+  }
+}
