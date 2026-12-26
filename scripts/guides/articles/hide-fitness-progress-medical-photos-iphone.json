@@ -1,0 +1,695 @@
+{
+  "slug": "hide-fitness-progress-medical-photos-iphone",
+  "product": "vault",
+  "screens": [
+    "vault-albums",
+    "vault-search"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    1,
+    2
+  ],
+  "content": {
+    "en": {
+      "title": "How to Keep Fitness Progress Photos and Medical Pictures Private on iPhone",
+      "deck": "Store fitness check-in photos, skin logs, and medical records locally encrypted on iPhone—organize albums, add offline notes, and black out details before sharing.",
+      "download": "Download Freezon on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Fitness check-in photos, skin-recovery logs, prescriptions, and lab reports are pictures you genuinely need to compare over months—yet they are the last things you want mixed into your daily iPhone camera roll or uploaded to a third-party fitness server. With “Freezon”, you can store body progress and medical photos locally on your iPhone or iPad with per-file AES-256-GCM encryption, organize them into custom-cover albums, add searchable notes up to 500 characters, and redact sensitive details before sharing a copy with a coach or doctor.",
+            "Everything stays on your device offline with no account required, no ads, and no automatic upload to developer servers—so personal health and body images never leave your control."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Organize Progress and Medical Photos in Encrypted Albums",
+          "paragraphs": [
+            "Apple Photos' Hidden album dumps every hidden image into one flat list with no folders and shares your iPhone lock-screen passcode. When you are tracking a 12-week workout block alongside clinic records, a single unorganized bucket gets messy fast.",
+            "Inside Freezon (iOS 18 / iPadOS 18 or later), you can structure private records cleanly without mixing them into everyday memories:",
+            "1. Import your progress photos, clinic scans, or videos into Freezon—using either your **Everyday Album** (optionally unlocked with Face ID or Touch ID) or a separate **Private Album** locked strictly behind an independent password.",
+            "2. Create dedicated encrypted albums such as **Body Check-Ins**, **Skin Log**, or **Lab Results**, and pin the ones you open most often to the top.",
+            "3. Choose a neutral photo and tap **Set as Album Cover** so each album stays tidy and discreet at a glance.",
+            "4. Once you verify your files inside Freezon, optionally clean up the originals from Apple Photos (and empty Apple Photos' **Recently Deleted**) so progress photos stay completely out of your main camera roll.",
+            "If you also keep passports or travel IDs on your phone, you can apply a similar structure from our guide on [keeping passport and ID copies safely on iPhone](https://freezonapp.com/guides/store-passport-id-photos-iphone/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Track Dates and Notes Offline Without Third-Party Clouds",
+          "paragraphs": [
+            "Comparing change over time depends on context—weight, training week, dosage, or a doctor's follow-up note. Writing that context in a separate notes app splits your photos from your records, while cloud fitness apps often require accounts and subscriptions.",
+            "**Add searchable notes right on each photo:** Open any item in Freezon and save up to 500 characters of notes—like “Week 8, 68.4 kg, morning fasted” or “Dermatology follow-up, left arm”—without altering the original image file. See our full walkthrough on [adding searchable notes to iPhone photos](https://freezonapp.com/guides/add-notes-to-photos-iphone/).",
+            "**Browse by date timeline or search offline:** Flip through your progress by year, month, and day, or search your encrypted vault offline by keyword, date, filename, or media type.",
+            "**No developer cloud required:** Because Freezon works as an [offline photo vault on iPhone and iPad](https://freezonapp.com/guides/offline-photo-vault-iphone-ipad/), you can pull up clinic photos or progress comparisons in hospital basements or gyms with zero signal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Black Out Faces or Personal Details Before Sharing With a Coach or Doctor",
+          "paragraphs": [
+            "Sometimes you want to send a single physique update to a trainer or share a lab snippet with a specialist without exposing your face, home background, or full patient ID number.",
+            "Open the photo in Freezon, tap the “...” menu to launch the built-in editor (included free with no Pro gate), and use the opaque **Black Out** brush, solid cover blocks, mosaic, blur, or crop tools to cover sensitive regions cleanly. When you finish, share the edited copy directly through the iOS share sheet—your clean, unedited original stays safely encrypted inside Freezon untouched. For tips on choosing solid covers versus mosaic, read our guide on [blurring or pixelating parts of a photo on iPhone](https://freezonapp.com/guides/edit-private-photos-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Keep Long-Term Records Backed Up on Your Terms",
+          "paragraphs": [
+            "Because fitness and medical histories span years, protect them before upgrading phones:",
+            "Export an encrypted .pvb file backup to a folder you choose in Apple Files (free, unlocked only with your album's Recovery Code).",
+            "Or upgrade once to **Freezon Pro** (one-time lifetime purchase, no subscription) to remove the free item limits (100 items in Everyday Album, 10 in Private Album) and turn on optional **iCloud Encrypted Backup**, which encrypts your backup on device with your Recovery Code before storing it in your own personal iCloud space."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "paragraphs": [
+            "**Does Freezon upload my fitness or medical photos to your servers?** No. Freezon requires no account and never automatically uploads photos or videos to developer servers. Media is encrypted locally on your device, and any optional iCloud backup (Pro) is encrypted on your device before entering your personal iCloud storage.",
+            "**Can I crop or black out my face before sending a photo without overwriting my original?** Yes. Freezon's built-in photo editor (JPEG, HEIC, PNG, and Live Photo still frames) lets you use the **Black Out** brush, solid blocks, blur, mosaic, or crop and share the edited copy directly—keeping the encrypted original intact in your vault.",
+            "**Will my notes and custom albums survive when I get a new iPhone?** Yes. Searchable notes and album organization stay with your encrypted .pvb file backups (free) and encrypted iCloud backups (Pro) when you restore using your Recovery Code on a new device."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "The Albums screen in Freezon showing locally encrypted custom albums separated from Apple Photos.",
+        "The Search screen in Freezon searching encrypted photos offline by notes, dates, filenames, and media types."
+      ]
+    },
+    "zh-Hans": {
+      "title": "iPhone 上如何私密保存健身身材对比照和体检报告照片",
+      "deck": "用本机加密把健身打卡照、皮肤记录和病历体检报告私密保存在 iPhone 上：按自定义相册分类、离线添加备注，分享前还能一键涂黑敏感信息。",
+      "download": "在 App Store 下载「定格私密相册」",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "健身身材对比照、皮肤恢复记录、处方笺和体检报告照片，往往需要隔几个月反复对照查看——但它们也是你最不想混进日常 iPhone 相册，或上传到第三方健身服务器的内容。使用「定格私密相册」，你可以把身材记录和医疗影像按单文件 AES-256-GCM 加密保存在 iPhone 或 iPad 本机，分类放进可自定义封面的相册，为每张图添加最多 500 字符的可搜索备注，并在发给教练或医生前涂黑敏感区域。",
+            "所有文件都在本机离线保存，无需注册账号，没有广告，也不会自动上传到开发者服务器，让你的个人健康和身材照片始终掌握在自己手里。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "把健身对比照和医疗记录按加密相册分类整理",
+          "paragraphs": [
+            "苹果系统「照片」里的「已隐藏」相簿会把所有隐藏照片堆在同一张平面列表里，不能建文件夹，而且与 iPhone 锁屏密码共用同一把锁。当你同时记录 12 周训练周期和医院复诊资料时，混在一起很快就会乱作一团。",
+            "在定格私密相册（需 iOS 18 / iPadOS 18 或更高版本）中，你可以把私人记录整理得井井有条，不与日常回忆混杂：",
+            "1. 将健身对比照、检查报告扫描件或视频导入相册——既可以放进**日常相册**（可选启用面容 ID 或触控 ID 解锁），也可以放进仅凭独立密码打开的**私密相册**。",
+            "2. 建立专属加密相册，例如**身材打卡**、**皮肤记录**或**体检报告**，并把最常查看的相册置顶。",
+            "3. 挑选一张低调的图片，点击**设为相册封面**，让每个相册一眼看上去既整洁又不显眼。",
+            "4. 在定格私密相册里确认文件无误后，按需清理系统「照片」中的原图（并清空**最近删除**），让进度照片彻底移出主图库。",
+            "如果你手机里也存着护照或出行证件照，可以参考同样的方法，阅读[在 iPhone 上安全保存护照和身份证照片](https://freezonapp.com/guides/zh-Hans/store-passport-id-photos-iphone/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "不用第三方云端，离线记录日期与备注",
+          "paragraphs": [
+            "想看清几个月里的细微变化，离不开文字记录——体重、训练周数、用药剂量或医生复诊叮嘱。如果把文字写在另一个备忘录里，照片和记录就会分离；而云端健身软件往往要求注册账号并持续订阅。",
+            "**直接在每张照片上添加可搜索备注：** 在定格私密相册中打开任意项目，即可保存最多 500 个字符的备注——比如“第 8 周，68.4 kg，晨起空腹”或“皮肤科复诊，左臂”——且不会改动原图文件。完整用法见[在 iPhone 上为照片添加可搜索备注](https://freezonapp.com/guides/zh-Hans/add-notes-to-photos-iphone/)。",
+            "**按日期时间线浏览或离线搜索：** 你可以按年、月、日翻看进度变化，也可以在无网环境下按关键词、日期、文件名或媒体类型搜索加密相册。",
+            "**无需开发者云服务：** 由于它是一款[适用于 iPhone 和 iPad 的离线私密相册](https://freezonapp.com/guides/zh-Hans/offline-photo-vault-iphone-ipad/)，哪怕在医院地下室或没有信号的健身房，也能随时调出检查报告和身材对比照。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "发给教练或医生前，先涂黑人脸和个人隐私信息",
+          "paragraphs": [
+            "有时你只想给教练发一张体态反馈，或者把某一段化验结果发给专科医生，但不想露出正脸、家里背景或完整的就诊卡号与身份证号。",
+            "在定格私密相册中打开照片，点击“...”菜单启动内置编辑器（免费可用，无 Pro 限制），用不透明的**涂黑**画笔、实色遮挡块、马赛克、模糊或裁剪工具把敏感区域遮盖干净。完成后直接通过 iOS 共享菜单发送编辑后的副本，干净完整的原图会继续原封不动地加密留在相册里。关于实色遮挡与马赛克怎么选，可参考[iPhone 上怎么给照片打码](https://freezonapp.com/guides/zh-Hans/edit-private-photos-iphone-ipad/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "按自己的方式长期备份健康与训练档案",
+          "paragraphs": [
+            "健身记录和病历资料往往跨越多年，换机前记得先做好备份：",
+            "免费导出加密的 .pvb 文件备份到苹果「文件」中的指定文件夹（仅凭相册对应的恢复码才能解锁恢复）。",
+            "或者一次性升级 **Freezon Pro**（买断制，无订阅），解除免费版数量上限（日常相册 100 项、私密相册 10 项），并按需开启 **iCloud 加密备份**——备份会先在本机用你的恢复码加密，再存入你自己的个人 iCloud 空间。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常见问题",
+          "paragraphs": [
+            "**定格私密相册会把我的健身照或病历照片上传到开发者服务器吗？** 不会。无需注册账号，也不会自动将照片或视频上传到开发者服务器。媒体文件都在设备本机加密保存；即便是 Pro 版可选开启的 iCloud 加密备份，也会先在本机完成加密后再存入你的个人 iCloud 空间。",
+            "**发图前可以裁剪或涂黑人脸而不覆盖原图吗？** 可以。内置照片编辑器支持 JPEG、HEIC、PNG 以及实况照片静帧，可使用**涂黑**画笔、实色遮挡块、模糊、马赛克或裁剪，并直接分享编辑后的副本，加密原图仍完好保留在相册中。",
+            "**换新 iPhone 后，我写的备注和自定义相册还会保留吗？** 会。无论是免费的加密 .pvb 文件备份，还是 Pro 版的 iCloud 加密备份，在新设备上用恢复码恢复后，可搜索备注和自定义相册结构都会完整保留。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "定格私密相册的相册界面，显示与系统「照片」隔离的本机加密自定义相册。",
+        "定格私密相册的搜索界面，支持离线按备注、日期、文件名和媒体类型检索加密照片。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "在 iPhone 上私密保存健身對比照與健檢報告照片的方法",
+      "deck": "用本機加密將體態紀錄、皮膚追蹤照與健檢報告私密保存在 iPhone 上：建立專屬相簿、離線加上備註，分享給教練或醫師前可先塗黑敏感細節。",
+      "download": "在 App Store 下載「定格私密相簿」",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "健身對比照、皮膚修復紀錄、處方箋與健檢報告照片，往往需要跨越數個月反覆比對——卻也是你最不想混在日常 iPhone 相機膠卷裡，或上傳到第三方健身伺服器的圖片。透過「定格私密相簿」，你可以將體態紀錄與醫療照片以單檔 AES-256-GCM 加密保存在 iPhone 或 iPad 本機，分類收進可自訂封面的相簿，寫入最多 500 字元的可搜尋備註，並在傳給教練或醫師前先遮蔽敏感資訊。",
+            "所有檔案都留在裝置本機離線運作，不需要註冊帳號、沒有廣告，也不會自動上傳到開發者伺服器，讓個人健康與身材影像始終由你自己掌控。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "用加密相簿分類整理體態紀錄與醫療照片",
+          "paragraphs": [
+            "Apple「照片」的「已隱藏」相簿會把所有隱藏影像全部堆在同一份清單裡，既沒有資料夾分類，也共用 iPhone 鎖定畫面密碼。當你同時追蹤 12 週訓練進度與診所檢查資料時，全塞在一起很快就會變得雜亂難找。",
+            "在定格私密相簿（需 iOS 18 / iPadOS 18 或以上版本）中，你可以把私人紀錄整理得井然有序，不和日常回憶混在一起：",
+            "1. 將健身對比照、醫療掃描檔或影片匯入相簿——可選擇放入**日常相簿**（可選用 Face ID 或 Touch ID 解鎖），或放入嚴格以獨立密碼上鎖的**私密相簿**。",
+            "2. 建立專屬的加密相簿，例如**體態紀錄**、**皮膚日誌**或**健檢報告**，並把最常開啟的相簿釘選到頂端。",
+            "3. 挑選一張中性低調的照片，點選**設為相簿封面**，讓每個相簿一目了然又保持低調整齊。",
+            "4. 確認檔案已在定格私密相簿妥善保存後，可視需要清理 Apple「照片」裡的原圖（並清空**最近刪除**），讓健身照徹底移出日常相簿。",
+            "如果手機裡也會留存護照或旅遊證件照，可以套用相同的整理方式，參考我們的[在 iPhone 上安全保存護照與身分證照片](https://freezonapp.com/guides/zh-Hant/store-passport-id-photos-iphone/)指南。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "不靠第三方雲端，離線記錄日期與備註",
+          "paragraphs": [
+            "長期比對變化需要脈絡資訊——體重、訓練週數、用藥劑量或醫師回診備忘。把文字記在另一個備忘錄 App 會讓照片與紀錄拆開，而雲端健身 App 又常要求登入帳號與付費訂閱。",
+            "**直接在每張照片加上可搜尋備註：** 在定格私密相簿中打開任一項目，就能儲存最多 500 字元的備註——例如「第 8 週，68.4 kg，晨起空腹」或「皮膚科回診，左手臂」——完全不會更動原始圖片檔。完整步驟可看[在 iPhone 上為照片新增可搜尋備註](https://freezonapp.com/guides/zh-Hant/add-notes-to-photos-iphone/)。",
+            "**依日期時間軸瀏覽或離線搜尋：** 你可以按年、月、日回顧變化歷程，或離線依照關鍵字、日期、檔名與媒體類型搜尋加密相簿。",
+            "**不需開發者雲端：** 因為它是專為 iPhone 與 iPad 打造的[離線私密相簿](https://freezonapp.com/guides/zh-Hant/offline-photo-vault-iphone-ipad/)，就算在醫院地下室或沒有訊號的健身房，也能立即調出檢查紀錄與體態對比照。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "傳給教練或醫師前，先塗黑臉部或個資細節",
+          "paragraphs": [
+            "有時你只想傳一張體態進度給教練，或分享一段檢驗數據給專科醫師，卻不想露出臉部、居家背景或完整的病歷編號與身分字號。",
+            "在定格私密相簿中開啟照片，點一下「...」選單啟動內建編輯器（免費提供，不需 Pro），再使用不透明的**塗黑**筆刷、純色遮蔽色塊、馬賽克、模糊或裁切工具，把敏感區域完整遮住。完成後透過 iOS 分享選單直接傳送編輯後的副本，原本未動過的清晰原圖會繼續加密留在相簿裡。想了解純色遮蔽與馬賽克如何選擇，可參考[如何在 iPhone 上模糊照片局部或加上馬賽克](https://freezonapp.com/guides/zh-Hant/edit-private-photos-iphone-ipad/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "依照自己的節奏備份長期健康與體態紀錄",
+          "paragraphs": [
+            "健身與醫療紀錄往往累積好幾年，換新機前建議先做好備份保護：",
+            "免費匯出加密的 .pvb 檔案備份到 Apple「檔案」中你指定的資料夾（只有搭配該相簿的復原碼才能解鎖還原）。",
+            "或是一次性升級 **Freezon Pro**（終身買斷、無訂閱制），解除免費版項目數量上限（日常相簿 100 項、私密相簿 10 項），並開啟可選的 **iCloud 加密備份**——系統會先在裝置上用你的復原碼加密，再存進你個人的 iCloud 空間。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常見問題",
+          "paragraphs": [
+            "**定格私密相簿會把我的健身照或醫療照片上傳到開發者伺服器嗎？** 不會。不需要帳號，也絕不會自動上傳照片或影片到開發者伺服器。媒體都在本機加密儲存，即使是 Pro 版可選開啟的 iCloud 加密備份，也會先在你的裝置上加密後才進入個人 iCloud 空間。",
+            "**傳送照片前可以裁切或塗黑臉部，而不覆蓋原圖嗎？** 可以。定格私密相簿的內建照片編輯器支援 JPEG、HEIC、PNG 與原況照片靜態畫面，可使用**塗黑**筆刷、純色色塊、模糊、馬賽克或裁切，並直接分享編輯後的副本，讓加密原圖完整留在相簿中。",
+            "**換新 iPhone 時，我的備註和自訂相簿會保留下來嗎？** 會的。只要在新裝置上使用復原碼還原，免費的加密 .pvb 檔案備份與 Pro 版的加密 iCloud 備份都會完整保留你的可搜尋備註與自訂相簿分類。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "定格私密相簿的相簿畫面，顯示與 Apple「照片」分開的本機加密自訂相簿。",
+        "定格私密相簿的搜尋畫面，支援離線依備註、日期、檔名與媒體類型搜尋加密照片。"
+      ]
+    },
+    "ja": {
+      "title": "iPhoneで筋トレ経過写真や検査結果の写真を非公開で安全に管理する方法",
+      "deck": "筋トレの経過写真や体型記録、処方箋・検査結果をiPhone本体に暗号化保存。鍵付きアルバム整理やオフラインメモ、共有前の黒塗りまで完結します。",
+      "download": "App StoreでFreezonをダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "筋トレの経過写真や肌の回復記録、処方箋、検査結果の写真は、何カ月にもわたって見返したい大切な記録です。一方で、普段のiPhoneの写真ライブラリに混ざったり、外部のフィットネスサーバーにアップロードされたりするのは避けたいものです。「Freezon」を使えば、体型記録や医療関連の写真をファイル単位のAES-256-GCM暗号化でiPhoneやiPad本体に保存し、表紙をカスタムしたアルバムで整理して最大500文字の検索可能なメモを付け、トレーナーや医師へ送る前に個人情報や顔を隠すことができます。",
+            "すべて端末内でオフラインのまま完結し、アカウント登録も広告も不要。開発者サーバーへの自動アップロードも行われないため、健康や体型の写真を完全に手元で管理できます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "経過写真や検査結果を暗号化アルバムで整理する",
+          "paragraphs": [
+            "Apple「写真」の非表示アルバムはフォルダ分けができず、隠した写真がすべて一覧に混ざるうえ、iPhoneのロック画面パスコードを共有します。12週間のトレーニング記録と通院記録を同時に管理しようとすると、単一の一覧ではすぐに煩雑になります。",
+            "Freezon（iOS 18 / iPadOS 18以降）なら、普段の思い出と分けながら鍵付きで整然と整理できます。",
+            "1. 筋トレの経過写真や診察書類のスキャン、動画をFreezonへ読み込みます。**日常用アルバム**（Face ID・Touch IDでのロック解除に対応）か、独立したパスワードのみで開く**プライベートアルバム**を選べます。",
+            "2. **体型記録**、**肌ログ**、**検査結果**など専用の暗号化アルバムを作成し、よく開くアルバムを上部にピン留めします。",
+            "3. 目立たない写真を選んで**アルバムカバーに設定**をタップすれば、一覧で見てもすっきり落ち着いた見た目を保てます。",
+            "4. Freezon内でファイルを確認できたら、必要に応じてApple「写真」の元画像を削除し（**最近削除した項目**も空にして）、経過写真を通常のカメラロールから完全に外せます。",
+            "パスポートや本人確認書類の写しもスマホに保管している場合は、[iPhoneにパスポートや身分証の写真を安全に保存するガイド](https://freezonapp.com/guides/ja/store-passport-id-photos-iphone/)と同じ構成で管理できます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "外部クラウドなしで日付とメモをオフライン管理する",
+          "paragraphs": [
+            "変化を正しく見比べるには、体重やトレーニング週数、服薬量、医師の所見といった情報が欠かせません。別のメモアプリに書くと写真と情報が分断され、クラウド型フィットネスアプリはアカウント登録やサブスクリプションを求められがちです。",
+            "**写真ごとに検索できるメモを追加：** Freezonで項目を開き、「8週目、68.4kg、起床後空腹」や「皮膚科再診、左腕」のように最大500文字のメモを保存できます。元の画像ファイルは一切変更されません。詳しくは[iPhoneの写真に検索可能なメモを追加する方法](https://freezonapp.com/guides/ja/add-notes-to-photos-iphone/)をご覧ください。",
+            "**日付タイムライン表示とオフライン検索：** 年・月・日ごとのタイムラインで経過を振り返ったり、キーワード・日付・ファイル名・メディアタイプで暗号化アルバム内をオフライン検索したりできます。",
+            "**開発者クラウド不要：** Freezonは[iPhone・iPad向けオフライン写真保管庫](https://freezonapp.com/guides/ja/offline-photo-vault-iphone-ipad/)として動作するため、電波の届かない病院の地下やジムでも、診察用写真や経過比較をすぐ開けます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "トレーナーや医師に送る前に顔や個人情報を黒塗りする",
+          "paragraphs": [
+            "トレーナーに体型チェックの写真を1枚送りたいときや、専門医に検査結果の一部を共有したいとき、顔や部屋の背景、患者番号全体まで写したくない場面はよくあります。",
+            "Freezonで写真を開き、「...」メニューから内蔵エディタ（無料、Pro不要）を起動すれば、不透明な**黒塗り**ブラシや単色カバー、モザイク、ぼかし、トリミングで隠したい部分をきれいに覆えます。編集後はiOSの共有シートから編集後のコピーをそのまま送信でき、未編集の元画像は暗号化されたままFreezon内に安全に残ります。単色カバーとモザイクの使い分けは[iPhoneで写真の一部をぼかす・モザイクをかける方法](https://freezonapp.com/guides/ja/edit-private-photos-iphone-ipad/)を参考にしてください。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "長期の記録も自分の管理下でしっかりバックアップ",
+          "paragraphs": [
+            "トレーニング記録や医療履歴は年単位で積み上がるため、機種変更の前に備えておくと安心です。",
+            "暗号化された .pvb ファイルバックアップをApple「ファイル」の任意のフォルダへ書き出せます（無料。各アルバムのリカバリーコードでのみ復元可能）。",
+            "あるいは **Freezon Pro**（買い切り・サブスクリプションなし）へ一度アップグレードすると、無料版の件数制限（日常用アルバム100件、プライベートアルバム10件）が解除され、オプションの **iCloud暗号化バックアップ**を利用できます。バックアップは端末上でリカバリーコードにより暗号化されてから、ご自身の個人iCloud領域へ保存されます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "よくある質問",
+          "paragraphs": [
+            "**Freezonは筋トレ写真や医療写真を開発者サーバーにアップロードしますか？** いいえ。Freezonはアカウント不要で、写真や動画を開発者サーバーへ自動アップロードすることは一切ありません。メディアは端末内でローカル暗号化され、オプションのiCloudバックアップ（Pro）も端末上で暗号化してから個人のiCloudストレージに保存されます。",
+            "**元の写真を上書きせずに、顔を切り抜いたり黒塗りして送れますか？** はい。Freezonの内蔵写真エディタ（JPEG、HEIC、PNG、Live Photosの静止フレーム対応）で**黒塗り**ブラシ、単色カバー、ぼかし、モザイク、トリミングを使い、編集済みコピーを直接共有できます。暗号化された元画像はアルバムにそのまま残ります。",
+            "**新しいiPhoneに買い替えても、メモやカスタムアルバムは引き継げますか？** はい。検索可能なメモやアルバム構成は、無料の暗号化 .pvb ファイルバックアップおよびProの暗号化iCloudバックアップに含まれており、新しい端末でリカバリーコードを使って復元するとそのまま引き継がれます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Apple「写真」とは別に、端末内で暗号化したカスタムアルバムを整理できるFreezonのアルバム画面。",
+        "メモ・日付・ファイル名・メディアタイプで暗号化写真をオフライン検索できるFreezonの検索画面。"
+      ]
+    },
+    "ko": {
+      "title": "아이폰 눈바디·바디체크 사진과 병원 진료기록 사진 안전하게 숨기는 방법",
+      "deck": "눈바디 사진, 피부 경과 사진, 병원 진료기록과 검사 결과를 iPhone에 로컬 암호화 보관하세요. 앨범 정리, 오프라인 메모, 공유 전 검게 칠하기까지 한 번에 해결합니다.",
+      "download": "App Store에서 Freezon 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "눈바디 사진, 바디체크 기록, 피부 회복 사진, 처방전과 병원 진료기록 사진은 몇 달에 걸쳐 비교해야 하는 꼭 필요한 자료지만, 일상 iPhone 사진첩에 섞이거나 외부 피트니스 서버에 올라가는 것은 피하고 싶은 사진입니다. ‘Freezon’을 사용하면 파일별 AES-256-GCM 암호화로 바디체크와 의료 사진을 iPhone 또는 iPad 기기에 로컬 저장하고, 맞춤 표지 앨범으로 정리하며, 최대 500자의 검색 가능한 메모를 남기고, 트레이너나 의사에게 보내기 전에 민감한 부분을 깔끔하게 가릴 수 있습니다.",
+            "계정 가입이나 광고 없이 기기 안에서 완전히 오프라인으로 동작하며 개발자 서버로 자동 업로드되지 않으므로 개인 건강과 체형 사진의 통제권을 온전히 지킬 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "눈바디 사진과 병원 진료기록을 암호화 앨범으로 정리하기",
+          "paragraphs": [
+            "Apple 사진 앱의 가려진 항목은 폴더 구분 없이 숨긴 사진을 한 목록에 전부 모아 두고 iPhone 잠금 화면 암호를 그대로 공유합니다. 12주 운동 기록과 병원 진료기록을 함께 관리하다 보면 한곳에 뒤섞여 금세 정리가 어려워집니다.",
+            "Freezon(iOS 18 / iPadOS 18 이상)에서는 일상 사진과 분리해 바디체크 사진 잠금과 의료 기록 보관을 깔끔하게 구성할 수 있습니다.",
+            "1. 눈바디 사진, 진료 서류 스캔본, 동영상을 Freezon으로 가져옵니다. 선택적으로 Face ID 또는 Touch ID로 여는 **일상 앨범**이나 독립된 비밀번호로만 잠기는 **비공개 앨범**을 사용할 수 있습니다.",
+            "2. **바디체크**, **피부 기록**, **검사 결과**처럼 전용 암호화 앨범을 만들고 자주 여는 앨범을 상단에 고정하세요.",
+            "3. 부담 없는 중립 사진을 골라 **앨범 표지로 설정**을 누르면 목록에서 봐도 깔끔하고 눈에 띄지 않게 유지할 수 있습니다.",
+            "4. Freezon 안에 파일이 안전하게 들어간 것을 확인했다면, 필요에 따라 Apple 사진 앱의 원본을 정리하고 **최근 삭제된 항목**까지 비워 메인 사진첩에서 완전히 분리하세요.",
+            "휴대폰에 여권이나 신분증 사본도 함께 보관하고 있다면 [아이폰에 여권·신분증 사본을 안전하게 보관하는 가이드](https://freezonapp.com/guides/ko/store-passport-id-photos-iphone/)의 정리 방식을 그대로 적용할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "외부 클라우드 없이 오프라인으로 날짜와 메모 기록하기",
+          "paragraphs": [
+            "시간에 따른 변화를 비교하려면 체중, 운동 주차, 복용량, 의사 소견 같은 맥락이 필요합니다. 별도 메모 앱에 적으면 사진과 기록이 따로 놀게 되고, 클라우드 피트니스 앱은 계정 생성과 정기 구독을 요구하는 경우가 많습니다.",
+            "**각 사진에 바로 검색 가능한 메모 추가:** Freezon에서 항목을 열고 “8주차, 68.4kg, 아침 공복”이나 “피부과 재진, 왼팔”처럼 최대 500자의 메모를 저장하세요. 원본 이미지 파일은 전혀 손대지 않습니다. 자세한 방법은 [아이폰 사진에 검색 가능한 메모 추가하기](https://freezonapp.com/guides/ko/add-notes-to-photos-iphone/)를 참고하세요.",
+            "**날짜 타임라인 탐색 및 오프라인 검색:** 연·월·일 타임라인으로 변화를 훑어보거나 키워드, 날짜, 파일 이름, 미디어 유형으로 암호화 보관함을 오프라인 검색할 수 있습니다.",
+            "**개발자 클라우드 불필요:** Freezon은 [아이폰·아이패드 오프라인 사진 금고](https://freezonapp.com/guides/ko/offline-photo-vault-iphone-ipad/)로 작동하므로 신호가 약한 병원 지하나 헬스장에서도 진료 사진과 눈바디 비교를 바로 열 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "트레이너나 의사에게 보내기 전에 얼굴과 개인정보 검게 칠하기",
+          "paragraphs": [
+            "트레이너에게 바디체크 사진 한 장을 보내거나 전문의에게 검사지 일부를 공유할 때 얼굴, 집 배경, 전체 환자 등록번호까지 노출하고 싶지 않을 때가 있습니다.",
+            "Freezon에서 사진을 열고 “...” 메뉴를 눌러 내장 편집기(무료 포함, Pro 제한 없음)를 실행한 뒤, 불투명한 **검게 칠하기** 브러시, 단색 가리기 블록, 모자이크, 흐림 또는 자르기 도구로 민감한 영역을 깔끔하게 가리세요. 편집을 마치면 iOS 공유 시트로 편집본을 바로 보낼 수 있으며, 수정되지 않은 원본은 Freezon 안에 안전하게 암호화된 채 그대로 남습니다. 단색 가리기와 모자이크 선택 요령은 [아이폰에서 사진 일부를 흐리게 하거나 모자이크 처리하는 방법](https://freezonapp.com/guides/ko/edit-private-photos-iphone-ipad/)에서 확인하세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "장기 건강·운동 기록도 내 방식대로 백업하기",
+          "paragraphs": [
+            "운동 경과와 진료 기록은 몇 년씩 쌓이므로 기기를 바꾸기 전에 미리 보호해 두세요.",
+            "암호화된 .pvb 파일 백업을 Apple 파일 앱의 원하는 폴더로 내보낼 수 있습니다(무료, 해당 앨범의 복구 코드로만 잠금 해제 가능).",
+            "또는 **Freezon Pro**(구독 없는 일회성 평생 구매)로 한 번만 업그레이드하면 무료 항목 제한(일상 앨범 100개, 비공개 앨범 10개)을 해제하고 선택형 **iCloud 암호화 백업**을 켤 수 있습니다. 백업은 기기에서 복구 코드로 먼저 암호화된 뒤 본인 개인 iCloud 공간에 저장됩니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "자주 묻는 질문",
+          "paragraphs": [
+            "**Freezon이 제 눈바디 사진이나 병원 사진을 개발자 서버에 업로드하나요?** 아니요. Freezon은 계정이 필요 없으며 사진이나 동영상을 개발자 서버로 자동 업로드하지 않습니다. 미디어는 기기 내부에 로컬 암호화되며, 선택형 iCloud 백업(Pro)도 개인 iCloud 저장소로 올라가기 전에 기기에서 먼저 암호화됩니다.",
+            "**원본을 덮어쓰지 않고 얼굴을 자르거나 검게 칠해서 보낼 수 있나요?** 네. Freezon 내장 사진 편집기(JPEG, HEIC, PNG 및 Live Photo 정지 프레임 지원)에서 **검게 칠하기** 브러시, 단색 블록, 흐림, 모자이크, 자르기를 적용한 뒤 편집본만 바로 공유할 수 있으며 암호화된 원본은 보관함에 그대로 유지됩니다.",
+            "**새 iPhone으로 바꾸면 메모와 맞춤 앨범도 함께 복원되나요?** 네. 무료 암호화 .pvb 파일 백업과 Pro 암호화 iCloud 백업 모두 검색 가능한 메모와 앨범 구성을 포함하므로 새 기기에서 복구 코드로 복원하면 그대로 이어서 사용할 수 있습니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Apple 사진 앱과 분리된 로컬 암호화 맞춤 앨범을 보여 주는 Freezon 앨범 화면.",
+        "메모, 날짜, 파일 이름, 미디어 유형으로 암호화 사진을 오프라인 검색하는 Freezon 검색 화면."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo ocultar fotos de progreso físico y fotos médicas privadas en iPhone",
+      "deck": "Guarda fotos de evolución física, registros de piel y estudios médicos cifrados en tu iPhone: organiza álbumes, añade notas sin conexión y tapa datos antes de compartir.",
+      "download": "Descargar Freezon en App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Las fotos de progreso físico, los registros de recuperación de la piel, las recetas y los resultados de laboratorio son imágenes que realmente necesitas comparar durante meses, pero son lo último que quieres mezclado en tu carrete diario del iPhone o subido a un servidor de fitness de terceros. Con «Freezon», puedes guardar fotos corporales y médicas localmente en tu iPhone o iPad con cifrado AES-256-GCM por archivo, organizarlas en álbumes con portada personalizada, agregar notas con búsqueda de hasta 500 caracteres y ocultar datos confidenciales antes de compartir una copia con tu entrenador o médico.",
+            "Todo permanece sin conexión en tu dispositivo, sin cuenta obligatoria, sin anuncios y sin cargas automáticas a servidores del desarrollador, para que tus fotos personales de salud y progreso físico nunca salgan de tu control."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Organiza fotos de progreso físico y médicas en álbumes cifrados",
+          "paragraphs": [
+            "El álbum Oculto de Fotos de Apple reúne todas las imágenes ocultas en una sola lista plana sin carpetas y comparte el mismo código de bloqueo de tu iPhone. Cuando llevas un bloque de entrenamiento de 12 semanas junto con estudios clínicos, una sola lista desordenada se vuelve confusa muy rápido.",
+            "Dentro de Freezon (iOS 18 / iPadOS 18 o posterior), puedes estructurar tus registros privados con orden sin mezclarlos con tus recuerdos cotidianos:",
+            "1. Importa tus fotos de progreso físico, escaneos médicos o videos en Freezon, ya sea en tu **Álbum diario** (con desbloqueo opcional por Face ID o Touch ID) o en un **Álbum privado** independiente protegido estrictamente con su propia contraseña.",
+            "2. Crea álbumes cifrados dedicados como **Control físico**, **Registro de piel** o **Resultados de laboratorio**, y fija arriba los que abres con más frecuencia.",
+            "3. Elige una foto discreta y toca **Establecer como portada del álbum** para que cada álbum se vea limpio y reservado a simple vista.",
+            "4. Cuando compruebes que tus archivos están en Freezon, elimina de forma opcional los originales de Fotos de Apple (y vacía **Eliminado**) para que las fotos de progreso queden completamente fuera de tu carrete principal.",
+            "Si también guardas pasaportes o documentos de viaje en el teléfono, puedes aplicar una organización similar siguiendo nuestra guía sobre [guardar copias del pasaporte e identificación de forma segura en iPhone](https://freezonapp.com/guides/es-419/store-passport-id-photos-iphone/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Lleva fechas y notas sin conexión y sin nubes de terceros",
+          "paragraphs": [
+            "Comparar cambios con el tiempo depende del contexto: peso, semana de entrenamiento, dosis o una indicación de seguimiento del médico. Escribir eso en otra app de notas separa tus fotos de tus datos, mientras que muchas apps de fitness en la nube exigen cuenta y suscripción.",
+            "**Agrega notas con búsqueda en cada foto:** Abre cualquier elemento en Freezon y guarda hasta 500 caracteres de notas —como «Semana 8, 68.4 kg, en ayunas» o «Control dermatología, brazo izquierdo»— sin alterar el archivo original. Consulta la guía completa sobre [agregar notas buscables a fotos en iPhone](https://freezonapp.com/guides/es-419/add-notes-to-photos-iphone/).",
+            "**Explora por línea de tiempo o busca sin conexión:** Recorre tu progreso por año, mes y día, o busca en tu bóveda cifrada sin conexión por palabra clave, fecha, nombre de archivo o tipo de medio.",
+            "**Sin nube del desarrollador:** Como Freezon funciona como una [bóveda de fotos sin conexión para iPhone y iPad](https://freezonapp.com/guides/es-419/offline-photo-vault-iphone-ipad/), puedes abrir estudios médicos o comparaciones físicas en sótanos de hospitales o gimnasios sin señal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tapa rostros o datos personales antes de compartir con tu entrenador o médico",
+          "paragraphs": [
+            "A veces quieres enviar una sola foto de avance físico a tu entrenador o compartir un fragmento de análisis con un especialista sin mostrar tu rostro, el fondo de tu casa ni tu número completo de paciente.",
+            "Abre la foto en Freezon, toca el menú «...» para abrir el editor integrado (incluido gratis, sin requisito de Pro) y usa el pincel opaco **Tapar en negro**, bloques de color sólido, mosaico, desenfoque o recorte para cubrir limpiamente las zonas sensibles. Al terminar, comparte la copia editada directamente desde la hoja de compartir de iOS; tu original intacto sigue cifrado y a salvo dentro de Freezon. Para elegir entre color sólido y mosaico, lee nuestra guía sobre [difuminar o pixelar parte de una foto en iPhone](https://freezonapp.com/guides/es-419/edit-private-photos-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Respalda tus registros a largo plazo bajo tus propias reglas",
+          "paragraphs": [
+            "Como los historiales físicos y médicos abarcan años, protégelos antes de cambiar de teléfono:",
+            "Exporta un respaldo cifrado en archivo .pvb a la carpeta que elijas en Archivos de Apple (gratis, desbloqueable solo con el Código de recuperación de tu álbum).",
+            "O actualiza una sola vez a **Freezon Pro** (compra única de por vida, sin suscripción) para eliminar los límites gratuitos (100 elementos en el Álbum diario, 10 en el Álbum privado) y activar el **Respaldo cifrado en iCloud** opcional, que cifra tu respaldo en el dispositivo con tu Código de recuperación antes de guardarlo en tu propio espacio personal de iCloud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Preguntas frecuentes",
+          "paragraphs": [
+            "**¿Freezon sube mis fotos de progreso físico o médicas a sus servidores?** No. Freezon no requiere cuenta y nunca sube automáticamente fotos ni videos a servidores del desarrollador. Tus archivos se cifran localmente en tu dispositivo, y cualquier respaldo opcional en iCloud (Pro) se cifra en tu dispositivo antes de guardarse en tu almacenamiento personal de iCloud.",
+            "**¿Puedo recortar o tapar mi rostro antes de enviar una foto sin sobrescribir la original?** Sí. El editor integrado de Freezon (JPEG, HEIC, PNG y fotogramas fijos de Live Photos) te permite usar el pincel **Tapar en negro**, bloques sólidos, desenfoque, mosaico o recorte y compartir directamente la copia editada mientras el original cifrado permanece intacto en tu bóveda.",
+            "**¿Se conservan mis notas y álbumes personalizados cuando cambio de iPhone?** Sí. Las notas buscables y la organización de álbumes se conservan tanto en los respaldos cifrados en archivo .pvb (gratis) como en los respaldos cifrados en iCloud (Pro) al restaurar con tu Código de recuperación en un dispositivo nuevo."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Pantalla de Álbumes de Freezon con álbumes personalizados cifrados localmente y separados de Fotos de Apple.",
+        "Pantalla de Búsqueda de Freezon buscando fotos cifradas sin conexión por notas, fechas, nombres de archivo y tipos de medio."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como esconder fotos de evolução física e exames médicos privados no iPhone",
+      "deck": "Guarde fotos de evolução corporal, registros de pele e exames médicos criptografados no iPhone: crie álbuns, adicione notas offline e cubra dados antes de compartilhar.",
+      "download": "Baixar Freezon na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Fotos de evolução física, registros de pele, receitas e exames médicos são imagens que você realmente precisa comparar ao longo dos meses — mas são a última coisa que você quer misturada no rolo de câmera diário do iPhone ou enviada para um servidor de fitness de terceiros. Com o “Freezon”, você guarda fotos corporais e exames médicos privados no iPhone ou iPad com criptografia AES-256-GCM por arquivo, organiza tudo em álbuns com capa personalizada, adiciona notas pesquisáveis de até 500 caracteres e oculta detalhes sensíveis antes de enviar uma cópia ao treinador ou médico.",
+            "Tudo fica offline no seu aparelho, sem exigir conta, sem anúncios e sem envio automático para servidores do desenvolvedor — assim suas imagens pessoais de saúde e treino nunca saem do seu controle."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Organize fotos de evolução física e exames em álbuns criptografados",
+          "paragraphs": [
+            "O álbum Oculto do Fotos da Apple joga todas as imagens escondidas em uma única lista sem pastas e usa o mesmo código da tela bloqueada do iPhone. Quando você acompanha um ciclo de 12 semanas de treino junto com exames clínicos, uma lista única vira bagunça rapidamente.",
+            "No Freezon (iOS 18 / iPadOS 18 ou posterior), você organiza seus registros privados sem misturá-los às fotos do dia a dia:",
+            "1. Importe suas fotos de evolução, digitalizações de exames ou vídeos para o Freezon — usando o **Álbum do dia a dia** (com desbloqueio opcional por Face ID ou Touch ID) ou um **Álbum privado** separado, protegido estritamente por uma senha independente.",
+            "2. Crie álbuns criptografados dedicados, como **Evolução física**, **Registro de pele** ou **Exames médicos**, e fixe no topo os que você abre com mais frequência.",
+            "3. Escolha uma foto neutra e toque em **Definir como capa do álbum** para manter cada álbum organizado e discreto à primeira vista.",
+            "4. Depois de confirmar que os arquivos estão no Freezon, apague opcionalmente os originais no Fotos da Apple (e esvazie **Apagados**) para tirar as fotos de progresso completamente da sua galeria principal.",
+            "Se você também guarda passaporte ou documentos de viagem no celular, pode usar a mesma organização do nosso guia sobre [guardar cópias do passaporte e identidade com segurança no iPhone](https://freezonapp.com/guides/pt-BR/store-passport-id-photos-iphone/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Acompanhe datas e notas offline sem nuvens de terceiros",
+          "paragraphs": [
+            "Comparar mudanças ao longo do tempo depende de contexto — peso, semana de treino, dosagem ou uma observação de retorno médico. Anotar isso em outro app separa as fotos dos dados, enquanto apps de fitness na nuvem costumam exigir conta e assinatura.",
+            "**Adicione notas pesquisáveis em cada foto:** Abra qualquer item no Freezon e salve até 500 caracteres de anotações — como “Semana 8, 68,4 kg, em jejum” ou “Retorno dermatologia, braço esquerdo” — sem alterar o arquivo original. Veja o passo a passo completo em [adicionar notas pesquisáveis a fotos no iPhone](https://freezonapp.com/guides/pt-BR/add-notes-to-photos-iphone/).",
+            "**Navegue pela linha do tempo ou busque offline:** Percorra sua evolução por ano, mês e dia, ou pesquise seu cofre criptografado offline por palavra-chave, data, nome do arquivo ou tipo de mídia.",
+            "**Sem nuvem do desenvolvedor:** Como o Freezon funciona como um [cofre de fotos offline no iPhone e iPad](https://freezonapp.com/guides/pt-BR/offline-photo-vault-iphone-ipad/), você abre exames ou comparações de treino em subsolos de hospitais ou academias sem sinal."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Cubra o rosto ou dados pessoais antes de compartilhar com o treinador ou médico",
+          "paragraphs": [
+            "Às vezes você quer mandar uma atualização física para o personal ou compartilhar um trecho de exame com um especialista sem expor seu rosto, o ambiente da sua casa ou seu número completo de paciente.",
+            "Abra a foto no Freezon, toque no menu “...” para abrir o editor integrado (gratuito, sem exigir Pro) e use o pincel opaco **Cobrir de preto**, blocos de cor sólida, mosaico, desfoque ou recorte para esconder áreas sensíveis com precisão. Ao terminar, compartilhe a cópia editada direto pela folha de compartilhamento do iOS — o original intacto continua criptografado e intocado dentro do Freezon. Para saber quando escolher cor sólida ou mosaico, leia nosso guia sobre [desfocar ou pixelizar parte de uma foto no iPhone](https://freezonapp.com/guides/pt-BR/edit-private-photos-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mantenha backups de longo prazo sob seu controle",
+          "paragraphs": [
+            "Como históricos físicos e médicos atravessam anos, proteja tudo antes de trocar de aparelho:",
+            "Exporte um backup criptografado em arquivo .pvb para uma pasta de sua escolha no app Arquivos da Apple (gratuito, desbloqueado apenas com o Código de recuperação do seu álbum).",
+            "Ou faça um único upgrade para o **Freezon Pro** (compra vitalícia única, sem assinatura) para remover os limites gratuitos (100 itens no Álbum do dia a dia, 10 no Álbum privado) e ativar o **Backup criptografado no iCloud** opcional, que criptografa o backup no aparelho com seu Código de recuperação antes de enviá-lo ao seu próprio espaço pessoal no iCloud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perguntas frequentes",
+          "paragraphs": [
+            "**O Freezon envia minhas fotos de treino ou exames médicos para servidores do desenvolvedor?** Não. O Freezon dispensa conta e nunca faz upload automático de fotos ou vídeos para servidores do desenvolvedor. A mídia é criptografada localmente no seu dispositivo, e qualquer backup opcional no iCloud (Pro) é criptografado no aparelho antes de ir para o seu iCloud pessoal.",
+            "**Posso recortar ou cobrir meu rosto antes de enviar uma foto sem sobrescrever a original?** Sim. O editor integrado do Freezon (JPEG, HEIC, PNG e quadros estáticos de Live Photos) permite usar o pincel **Cobrir de preto**, blocos sólidos, desfoque, mosaico ou recorte e compartilhar a cópia editada diretamente — mantendo o original criptografado intacto no cofre.",
+            "**Minhas notas e álbuns personalizados continuam salvos quando eu trocar de iPhone?** Sim. As notas pesquisáveis e a organização de álbuns acompanham seus backups criptografados em arquivo .pvb (grátis) e backups criptografados no iCloud (Pro) ao restaurar com seu Código de recuperação em um novo aparelho."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Tela de Álbuns do Freezon exibindo álbuns personalizados criptografados localmente e separados do Fotos da Apple.",
+        "Tela de Busca do Freezon pesquisando fotos criptografadas offline por notas, datas, nomes de arquivo e tipos de mídia."
+      ]
+    },
+    "de": {
+      "title": "Fortschrittsfotos und Arztbefunde auf dem iPhone privat speichern",
+      "deck": "Speichere Trainings-Fortschrittsfotos, Hautverläufe und Arztbefunde lokal verschlüsselt auf dem iPhone – mit Alben, Offline-Notizen und Schwärzen vor dem Teilen.",
+      "download": "Freezon im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Trainings-Fortschrittsfotos, Hautverläufe, Rezepte und Laborbefunde sind Bilder, die du über Monate hinweg vergleichen willst – aber genau die Dateien, die nicht zwischen alltäglichen Aufnahmen in deiner iPhone-Mediathek landen oder auf fremde Fitness-Server hochgeladen werden sollen. Mit „Freezon“ kannst du Fortschrittsfotos privat speichern und Arztbefunde auf iPhone oder iPad lokal mit dateibasierter AES-256-GCM-Verschlüsselung schützen, in Alben mit eigenem Cover ordnen, durchsuchbare Notizen bis 500 Zeichen hinzufügen und sensible Details vor dem Teilen mit Coach oder Ärztin schwärzen.",
+            "Alles bleibt offline auf deinem Gerät, ohne Konto, ohne Werbung und ohne automatischen Upload auf Entwickler-Server – persönliche Gesundheits- und Körperaufnahmen bleiben jederzeit unter deiner Kontrolle."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fortschrittsfotos und Arztbefunde in verschlüsselten Alben ordnen",
+          "paragraphs": [
+            "Das ausgeblendete Album in Apple Fotos wirft alle versteckten Bilder ohne Ordner in eine einzige flache Liste und nutzt denselben Code wie dein iPhone-Sperrbildschirm. Wenn du gleichzeitig einen 12-Wochen-Trainingsblock und Klinikbefunde dokumentierst, verlierst du in einer unsortierten Liste schnell den Überblick.",
+            "In Freezon (iOS 18 / iPadOS 18 oder neuer) strukturierst du private Aufnahmen sauber getrennt von deinen Alltagserinnerungen:",
+            "1. Importiere Fortschrittsfotos, gescannte Befunde oder Videos in Freezon – entweder in dein **Alltagsalbum** (optional per Face ID oder Touch ID entsperrbar) oder in ein separates **Privates Album**, das strikt durch ein eigenes Passwort geschützt ist.",
+            "2. Erstelle eigene verschlüsselte Alben wie **Körper-Check-ins**, **Hautverlauf** oder **Laborbefunde** und hefte die wichtigsten oben an.",
+            "3. Wähle ein neutrales Foto und tippe auf **Als Albumcover festlegen**, damit jedes Album auf den ersten Blick ruhig und diskret wirkt.",
+            "4. Sobald du deine Dateien in Freezon geprüft hast, kannst du die Originale optional aus Apple Fotos löschen (und **Zuletzt gelöscht** leeren), damit keine Fortschrittsfotos mehr in der normalen Mediathek auftauchen.",
+            "Wenn du auch Reisepass- oder Ausweiskopien auf dem Smartphone aufbewahrst, lässt sich dieselbe Struktur aus unserem Ratgeber zum [sicheren Speichern von Reisepass- und Ausweiskopien auf dem iPhone](https://freezonapp.com/guides/de/store-passport-id-photos-iphone/) nutzen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Daten und Notizen offline verfolgen – ohne fremde Clouds",
+          "paragraphs": [
+            "Veränderungen über Monate zu vergleichen klappt nur mit Kontext: Gewicht, Trainingswoche, Dosierung oder ein Hinweis aus der Praxis. Steht das in einer separaten Notizen-App, werden Bild und Info getrennt; Cloud-Fitness-Apps verlangen dagegen oft Konto und Abo.",
+            "**Durchsuchbare Notizen direkt am Foto speichern:** Öffne ein Element in Freezon und speichere bis zu 500 Zeichen – etwa „Woche 8, 68,4 kg, morgens nüchtern“ oder „Dermatologie-Kontrolle, linker Arm“ –, ohne die Originalbilddatei zu verändern. Mehr dazu in unserer Anleitung zum [Hinzufügen durchsuchbarer Notizen zu iPhone-Fotos](https://freezonapp.com/guides/de/add-notes-to-photos-iphone/).",
+            "**Nach Datums-Zeitachse blättern oder offline suchen:** Gehe deinen Verlauf nach Jahr, Monat und Tag durch oder durchsuche deinen verschlüsselten Tresor offline nach Stichwort, Datum, Dateiname oder Medientyp.",
+            "**Keine Entwickler-Cloud nötig:** Da Freezon als [Offline-Fototresor auf iPhone und iPad](https://freezonapp.com/guides/de/offline-photo-vault-iphone-ipad/) arbeitet, öffnest du Befunde oder Vergleichsfotos auch im Krankenhaus-Untergeschoss oder im Fitnessstudio ohne Empfang."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Gesicht oder persönliche Daten vor dem Teilen schwärzen",
+          "paragraphs": [
+            "Manchmal möchtest du deinem Trainer ein einzelnes Form-Update oder einer Fachärztin einen Ausschnitt eines Laborberichts senden, ohne dein Gesicht, deine Wohnung im Hintergrund oder deine vollständige Patientennummer preiszugeben.",
+            "Öffne das Foto in Freezon, tippe auf das Menü „...“ für den integrierten Editor (kostenlos enthalten, ohne Pro-Schranke) und nutze den deckenden Pinsel **Schwärzen**, deckende Farbflächen, Mosaik, Weichzeichnen oder Zuschneiden, um sensible Stellen sauber abzudecken. Danach teilst du die bearbeitete Kopie direkt über das iOS-Teilen-Menü – dein unbearbeitetes Original bleibt sicher verschlüsselt in Freezon unberührt. Tipps zur Wahl zwischen Farbfläche und Mosaik findest du im Ratgeber zum [Verpixeln oder Unschärfen von Fotobereichen auf dem iPhone](https://freezonapp.com/guides/de/edit-private-photos-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Langfristige Verläufe selbstbestimmt sichern",
+          "paragraphs": [
+            "Da Trainings- und Gesundheitsverläufe oft über Jahre wachsen, solltest du sie vor einem Gerätewechsel absichern:",
+            "Exportiere ein verschlüsseltes .pvb-Dateibackup in einen Ordner deiner Wahl in Apple Dateien (kostenlos, nur mit dem Wiederherstellungscode deines Albums entschlüsselbar).",
+            "Oder wechsle einmalig zu **Freezon Pro** (einmaliger Kauf auf Lebenszeit, kein Abo), um die Gratis-Limits (100 Einträge im Alltagsalbum, 10 im Privaten Album) aufzuheben und das optionale **verschlüsselte iCloud-Backup** zu aktivieren, das dein Backup mit deinem Wiederherstellungscode auf dem Gerät verschlüsselt, bevor es in deinem persönlichen iCloud-Speicher landet."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Häufige Fragen",
+          "paragraphs": [
+            "**Lädt Freezon meine Fortschrittsfotos oder Arztbefunde auf Entwickler-Server hoch?** Nein. Freezon benötigt kein Konto und lädt niemals automatisch Fotos oder Videos auf Entwickler-Server hoch. Medien werden lokal auf deinem Gerät verschlüsselt, und ein optionales iCloud-Backup (Pro) wird vor dem Speichern in deiner persönlichen iCloud direkt auf deinem Gerät verschlüsselt.",
+            "**Kann ich mein Gesicht zuschneiden oder schwärzen, ohne das Original zu überschreiben?** Ja. Mit dem integrierten Fotoeditor von Freezon (für JPEG, HEIC, PNG und Live-Photo-Standbilder) kannst du **Schwärzen**, Farbflächen, Weichzeichnen, Mosaik oder Zuschneiden nutzen und die bearbeitete Kopie direkt teilen – das verschlüsselte Original bleibt unverändert im Tresor.",
+            "**Bleiben meine Notizen und eigenen Alben bei einem neuen iPhone erhalten?** Ja. Durchsuchbare Notizen und deine Albenstruktur bleiben sowohl in kostenlosen verschlüsselten .pvb-Dateibackups als auch in verschlüsselten iCloud-Backups (Pro) erhalten, wenn du sie mit deinem Wiederherstellungscode auf einem neuen Gerät wiederherstellst."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Der Alben-Bildschirm in Freezon mit lokal verschlüsselten eigenen Alben getrennt von Apple Fotos.",
+        "Die Suche in Freezon zum Offline-Durchsuchen verschlüsselter Fotos nach Notizen, Datum, Dateiname und Medientyp."
+      ]
+    },
+    "fr": {
+      "title": "Comment cacher ses photos de progression sportive et photos médicales privées sur iPhone",
+      "deck": "Conservez vos photos de progression sportive, suivis cutanés et documents médicaux chiffrés sur iPhone : albums dédiés, notes hors ligne et outil Noircir avant partage.",
+      "download": "Télécharger Freezon sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Les photos de progression sportive, suivis dermatologiques, ordonnances et bilans de laboratoire sont des images que vous devez comparer au fil des mois — mais ce sont les dernières choses que vous souhaitez voir mêlées à votre photothèque iPhone quotidienne ou envoyées sur un serveur de fitness tiers. Avec « Freezon », vous pouvez enregistrer vos photos corporelles et photos médicales privées sur iPhone ou iPad avec un chiffrement local AES-256-GCM par fichier, les classer dans des albums à couverture personnalisée, ajouter des notes consultables jusqu’à 500 caractères et masquer les détails sensibles avant d’en partager une copie avec un coach ou un médecin.",
+            "Tout reste hors ligne sur votre appareil, sans compte requis, sans publicité et sans envoi automatique vers les serveurs du développeur : vos images personnelles de santé et de progression restent entièrement sous votre contrôle."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Classer photos de progression et documents médicaux dans des albums chiffrés",
+          "paragraphs": [
+            "L’album Masqués de Photos d’Apple regroupe toutes les images cachées dans une seule liste sans dossiers et partage le code de verrouillage de votre iPhone. Quand vous suivez un cycle d’entraînement de 12 semaines en parallèle de comptes rendus médicaux, un seul dossier fourre-tout devient vite illisible.",
+            "Dans Freezon (iOS 18 / iPadOS 18 ou ultérieur), vous organisez vos archives privées proprement sans les mélanger à vos souvenirs du quotidien :",
+            "1. Importez vos photos de progression, scans médicaux ou vidéos dans Freezon — soit dans votre **Album du quotidien** (déverrouillable en option avec Face ID ou Touch ID), soit dans un **Album privé** distinct verrouillé strictement par un mot de passe indépendant.",
+            "2. Créez des albums chiffrés dédiés tels que **Progression sport**, **Suivi peau** ou **Résultats labo**, et épinglez en haut ceux que vous ouvrez le plus souvent.",
+            "3. Choisissez une photo neutre puis touchez **Définir comme couverture de l’album** afin que chaque album reste sobre et discret au premier coup d’œil.",
+            "4. Une fois vos fichiers vérifiés dans Freezon, vous pouvez supprimer les originaux de Photos d’Apple (et vider **Supprimés récemment**) pour retirer complètement ces clichés de votre pellicule principale.",
+            "Si vous conservez aussi des copies de passeport ou de pièce d’identité sur votre téléphone, vous pouvez appliquer la même méthode que dans notre guide pour [garder une copie de son passeport et de sa pièce d’identité en sécurité sur iPhone](https://freezonapp.com/guides/fr/store-passport-id-photos-iphone/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Suivre dates et notes hors ligne sans cloud tiers",
+          "paragraphs": [
+            "Mesurer une évolution dans le temps exige du contexte : poids, semaine d’entraînement, dosage ou consigne de suivi médical. Noter ces informations dans une autre application sépare vos photos de vos données, tandis que les applis de sport dans le cloud imposent souvent un compte et un abonnement.",
+            "**Ajoutez des notes recherchables sur chaque photo :** Ouvrez un élément dans Freezon et enregistrez jusqu’à 500 caractères — par exemple « Semaine 8, 68,4 kg, à jeun » ou « Suivi dermatologie, bras gauche » — sans modifier le fichier image original. Consultez notre guide complet pour [ajouter des notes consultables aux photos sur iPhone](https://freezonapp.com/guides/fr/add-notes-to-photos-iphone/).",
+            "**Parcourez la chronologie par date ou cherchez hors ligne :** Feuilletez votre évolution par année, mois et jour, ou recherchez dans votre coffre-fort chiffré hors ligne par mot-clé, date, nom de fichier ou type de média.",
+            "**Aucun cloud du développeur requis :** Comme Freezon fonctionne comme un [coffre-fort photo hors ligne sur iPhone et iPad](https://freezonapp.com/guides/fr/offline-photo-vault-iphone-ipad/), vous accédez à vos bilans médicaux ou comparaisons physiques même au sous-sol d’un hôpital ou dans une salle de sport sans réseau."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Noircir un visage ou des informations personnelles avant de partager",
+          "paragraphs": [
+            "Vous souhaitez parfois envoyer une seule photo d’évolution à un coach ou transmettre un extrait d’analyse à un spécialiste sans montrer votre visage, votre intérieur ou votre numéro de patient complet.",
+            "Ouvrez la photo dans Freezon, appuyez sur le menu « ... » pour lancer l’éditeur intégré (inclus gratuitement, sans blocage Pro) et utilisez le pinceau opaque **Noircir**, les blocs de couleur unie, la mosaïque, le flou ou le recadrage pour masquer proprement les zones sensibles. Une fois terminé, partagez la copie modifiée directement via la feuille de partage iOS : votre original intact reste chiffré en sécurité dans Freezon. Pour choisir entre aplat et mosaïque, consultez notre guide pour [flouter ou pixelliser une partie d’une photo sur iPhone](https://freezonapp.com/guides/fr/edit-private-photos-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sauvegarder vos archives à long terme selon vos conditions",
+          "paragraphs": [
+            "Parce que les suivis sportifs et médicaux s’étendent sur plusieurs années, protégez-les avant de changer de téléphone :",
+            "Exportez une sauvegarde chiffrée en fichier .pvb vers le dossier de votre choix dans Fichiers d’Apple (gratuite, déverrouillée uniquement avec le code de récupération de votre album).",
+            "Ou passez une seule fois à **Freezon Pro** (achat unique à vie, sans abonnement) pour lever les limites gratuites (100 éléments dans l’Album du quotidien, 10 dans l’Album privé) et activer la **Sauvegarde iCloud chiffrée** optionnelle, qui chiffre votre sauvegarde sur l’appareil avec votre code de récupération avant de la stocker dans votre espace iCloud personnel."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Questions fréquentes",
+          "paragraphs": [
+            "**Freezon envoie-t-il mes photos de sport ou mes photos médicales sur vos serveurs ?** Non. Freezon ne demande aucun compte et ne téléverse jamais automatiquement vos photos ou vidéos sur les serveurs du développeur. Les médias sont chiffrés localement sur votre appareil, et toute sauvegarde iCloud optionnelle (Pro) est chiffrée sur votre appareil avant d’être enregistrée dans votre espace iCloud personnel.",
+            "**Puis-je recadrer ou noircir mon visage avant d’envoyer une photo sans écraser l’original ?** Oui. L’éditeur intégré de Freezon (JPEG, HEIC, PNG et images fixes de Live Photos) vous permet d’utiliser le pinceau **Noircir**, des blocs unis, le flou, la mosaïque ou le recadrage puis de partager directement la copie modifiée tout en gardant l’original chiffré intact dans votre coffre-fort.",
+            "**Mes notes et mes albums personnalisés sont-ils conservés quand je change d’iPhone ?** Oui. Les notes recherchables et l’organisation des albums sont conservées avec vos sauvegardes chiffrées en fichier .pvb (gratuit) et vos sauvegardes iCloud chiffrées (Pro) lors de la restauration avec votre code de récupération sur un nouvel appareil."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "L’écran Albums de Freezon présentant des albums personnalisés chiffrés localement et séparés de Photos d’Apple.",
+        "L’écran Recherche de Freezon permettant de rechercher des photos chiffrées hors ligne par notes, dates, noms de fichier et types de média."
+      ]
+    },
+    "it": {
+      "title": "Come nascondere foto dei progressi in palestra e referti medici privati su iPhone",
+      "deck": "Conserva foto di allenamento, diari della pelle e referti medici privati crittografati su iPhone: organizza album, aggiungi note offline e oscura i dettagli prima di condividere.",
+      "download": "Scarica Freezon su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Le foto dei progressi in palestra, i diari di guarigione della pelle, le ricette e i referti di laboratorio sono immagini che devi davvero confrontare nei mesi — ma sono l’ultima cosa che vorresti mescolata al rullino quotidiano dell’iPhone o caricata su un server fitness di terze parti. Con «Freezon» puoi archiviare foto fisiche e referti medici privati su iPhone o iPad con crittografia locale AES-256-GCM per singolo file, organizzarli in album con copertina personalizzata, aggiungere note ricercabili fino a 500 caratteri e oscurare i dati sensibili prima di inviare una copia a un allenatore o a un medico.",
+            "Tutto resta offline sul dispositivo, senza account obbligatorio, senza pubblicità e senza caricamenti automatici sui server dello sviluppatore: le tue immagini personali di salute e allenamento non escono mai dal tuo controllo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Organizza progressi fisici e referti medici in album crittografati",
+          "paragraphs": [
+            "L’album Nascosti di Foto di Apple raccoglie tutte le immagini nascoste in un unico elenco senza cartelle e condivide il codice di sblocco dell’iPhone. Quando segui un blocco di allenamento di 12 settimane insieme a documenti clinici, un unico contenitore diventa subito disordinato.",
+            "Con Freezon (iOS 18 / iPadOS 18 o successivo) puoi strutturare i tuoi archivi privati con ordine, senza mescolarli ai ricordi di tutti i giorni:",
+            "1. Importa foto dei progressi, scansioni cliniche o video in Freezon — scegliendo tra **Album quotidiano** (sbloccabile facoltativamente con Face ID o Touch ID) oppure un **Album privato** separato, protetto esclusivamente da una password indipendente.",
+            "2. Crea album crittografati dedicati come **Progressi palestra**, **Diario pelle** o **Referti medici**, e fissa in alto quelli che apri più spesso.",
+            "3. Scegli una foto neutra e tocca **Imposta come copertina dell’album** così ogni album resta ordinato e discreto a prima vista.",
+            "4. Una volta verificati i file dentro Freezon, puoi eliminare facoltativamente gli originali da Foto di Apple (e svuotare **Eliminati di recente**) per tenere le foto dei progressi completamente fuori dal rullino principale.",
+            "Se conservi sul telefono anche passaporto o documenti di viaggio, puoi applicare la stessa struttura descritta nella guida su [come conservare copie di passaporto e documenti in modo sicuro su iPhone](https://freezonapp.com/guides/it/store-passport-id-photos-iphone/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tieni traccia di date e note offline senza cloud di terze parti",
+          "paragraphs": [
+            "Confrontare i cambiamenti nel tempo richiede contesto: peso, settimana di allenamento, dosaggio o un appunto di controllo del medico. Scrivere tutto in un’altra app di note separa le foto dai dati, mentre molte app fitness su cloud richiedono account e abbonamento.",
+            "**Aggiungi note ricercabili direttamente su ogni foto:** Apri qualsiasi elemento in Freezon e salva fino a 500 caratteri di note — come «Settimana 8, 68,4 kg, a digiuno» o «Controllo dermatologia, braccio sinistro» — senza modificare il file immagine originale. Leggi la guida completa su [come aggiungere note ricercabili alle foto su iPhone](https://freezonapp.com/guides/it/add-notes-to-photos-iphone/).",
+            "**Sfoglia la cronologia per data o cerca offline:** Scorri i progressi per anno, mese e giorno oppure cerca nella cassaforte crittografata offline per parola chiave, data, nome file o tipo di contenuto.",
+            "**Nessun cloud dello sviluppatore:** Poiché Freezon funziona come una [cassaforte per foto offline su iPhone e iPad](https://freezonapp.com/guides/it/offline-photo-vault-iphone-ipad/), puoi aprire referti o confronti fisici anche nei piani interrati di un ospedale o in palestra senza segnale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Oscura il volto o i dati personali prima di condividere con coach o medico",
+          "paragraphs": [
+            "A volte vuoi mandare un singolo aggiornamento fisico al preparatore o condividere un estratto di analisi con uno specialista senza mostrare il volto, la casa sullo sfondo o il codice paziente completo.",
+            "Apri la foto in Freezon, tocca il menu «...» per aprire l’editor integrato (incluso gratuitamente, senza limiti Pro) e usa il pennello coprente **Annerisci**, blocchi a tinta unita, mosaico, sfocatura o ritaglio per coprire con precisione le aree sensibili. Al termine, condividi subito la copia modificata tramite il menu di condivisione di iOS: l’originale integro rimane al sicuro e crittografato dentro Freezon. Per capire quando preferire tinta unita o mosaico, leggi la guida su [come sfocare o pixelare parte di una foto su iPhone](https://freezonapp.com/guides/it/edit-private-photos-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Proteggi gli archivi di lungo periodo alle tue condizioni",
+          "paragraphs": [
+            "Poiché i percorsi fitness e la storia clinica coprono diversi anni, metti al sicuro i file prima di cambiare telefono:",
+            "Esporta un backup crittografato in file .pvb in una cartella a tua scelta in File di Apple (gratuito, sbloccabile solo con il Codice di recupero dell’album).",
+            "Oppure passa una sola volta a **Freezon Pro** (acquisto unico a vita, nessun abbonamento) per rimuovere i limiti gratuiti (100 elementi nell’Album quotidiano, 10 nell’Album privato) e attivare il **Backup crittografato su iCloud** opzionale, che crittografa il backup sul dispositivo con il tuo Codice di recupero prima di salvarlo nel tuo spazio iCloud personale."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Domande frequenti",
+          "paragraphs": [
+            "**Freezon carica le mie foto dei progressi o i referti medici sui vostri server?** No. Freezon non richiede alcun account e non carica mai automaticamente foto o video sui server dello sviluppatore. I contenuti sono crittografati localmente sul dispositivo e l’eventuale backup opzionale su iCloud (Pro) viene crittografato sul dispositivo prima di arrivare nel tuo spazio iCloud personale.",
+            "**Posso ritagliare o annerire il mio volto prima di inviare una foto senza sovrascrivere l’originale?** Sì. L’editor integrato di Freezon (JPEG, HEIC, PNG e fotogrammi fissi delle Live Photo) ti consente di usare il pennello **Annerisci**, blocchi a tinta unita, sfocatura, mosaico o ritaglio e condividere direttamente la copia modificata, mantenendo intatto l’originale crittografato nella cassaforte.",
+            "**Le mie note e gli album personalizzati restano quando passo a un nuovo iPhone?** Sì. Le note ricercabili e la struttura degli album vengono conservate sia nei backup crittografati in file .pvb (gratuiti) sia nei backup crittografati su iCloud (Pro) quando esegui il ripristino con il Codice di recupero su un nuovo dispositivo."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "La schermata Album di Freezon con album personalizzati crittografati localmente e separati da Foto di Apple.",
+        "La schermata Cerca di Freezon per cercare foto crittografate offline tramite note, date, nomi file e tipi di contenuto."
+      ]
+    }
+  }
+}

@@ -1,0 +1,625 @@
+{
+  "slug": "hide-private-photos-screen-sharing-airplay-iphone",
+  "product": "vault",
+  "screens": [
+    "import-source-choice",
+    "privacy-shield"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    2,
+    3
+  ],
+  "content": {
+    "en": {
+      "title": "How to Keep Private Photos From Showing Up During iPhone Screen Sharing, AirPlay, or Presentations",
+      "deck": "Move sensitive photos out of Apple Photos into Freezon with on-device encryption, independent passwords, and a privacy shield during screen capture or AirPlay.",
+      "download": "View on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Sharing your iPhone screen in a Zoom or Teams call—or casting vacation photos to a living-room TV over AirPlay—only takes one accidental swipe to expose personal photos, chat screenshots, or medical records sitting in your camera roll. The cleanest way to eliminate that risk permanently is moving sensitive media out of Apple Photos into “Freezon”, where each file is encrypted on your device behind an independent password and stays completely invisible to Apple Photos and system photo pickers.",
+            "Even if you open Freezon by mistake while casting or recording, Freezon hides album contents behind a privacy shield and triggers lock protection when it detects screen capture, mirroring, or a switch to the background—giving you a real safety net without any account or cloud upload."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quick Checks Before You Start Casting or Screen Sharing",
+          "paragraphs": [
+            "Before you tap Share Screen or AirPlay, two built-in iOS habits cut down immediate surprises:",
+            "**Turn on Do Not Disturb or a Presentation Focus** so incoming message previews and photo notifications do not drop down across your shared screen.",
+            "**Avoid opening your main Recents grid while live:** Use Apple's share sheet or select a single dedicated album before mirroring—though remember that standard third-party app photo pickers still pull from your main Apple Photos library if those items remain there.",
+            "For everyday convenience, keeping work, family, and casual photos in Apple Photos makes sense. The real fix is making sure truly private pictures are never sitting inside the same library in the first place."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Move Sensitive Photos Out of Apple Photos and System Pickers",
+          "paragraphs": [
+            "Apple Photos' Hidden album hides pictures from your main grid, yet those files still live inside Apple Photos under the same device passcode and can feel one slip away during a live screen share. Moving selected items into Freezon separates them completely from your system camera roll.",
+            "1. Open Freezon on your iPhone or iPad (iOS 18 / iPadOS 18 or later) and set up your **Everyday Album**—and optionally a **Private Album** with its own separate password.",
+            "2. Import the photos, videos, Live Photos, GIFs, or screenshots you never want near a presentation or AirPlay session. Each item is encrypted individually on your device with AES-256-GCM encryption and works offline after import.",
+            "3. Verify your imported items inside Freezon, then choose whether to keep system originals or clean them up after import (confirmed by iOS). To remove them completely from Apple Photos, clear Apple Photos' **Recently Deleted** album as well.",
+            "Once originals are cleaned up from Apple Photos, they cannot surface in AirPlay slideshows, messaging photo pickers, or accidental recents scrolling. If you want a step-by-step walkthrough of that transfer, see our guide on [moving private photos out of Apple Photos](https://freezonapp.com/guides/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Automatic Lock and Privacy Shield During Screen Capture",
+          "paragraphs": [
+            "Even careful presenters sometimes switch apps quickly during a meeting. Freezon is built to stay quiet when your screen is being watched:",
+            "**Privacy shield and screen-capture lock:** When Freezon leaves the active foreground or detects screen capture, screen recording, or mirroring, it covers sensitive album contents and triggers lock protection automatically.",
+            "**Dual-album separation:** Because Everyday and Private albums use independent passwords on the same unlock screen, unlocking your Everyday Album for work reference photos never reveals your Private Album. See how [setting a separate password for private photos](https://freezonapp.com/guides/separate-password-for-iphone-photos/) keeps boundaries clean on shared or presented devices.",
+            "**Customizable Auto-Lock:** Set idle Auto-Lock to 30 seconds or 1 minute in Settings—or tap to lock immediately—so a forgotten open vault never stays exposed.",
+            "Note that Freezon does not modify Zoom, Teams, or AirPlay controls directly, and iOS screenshot notifications occur after a screenshot is taken rather than blocking the system button. Keeping private files out of Apple Photos and inside a screen-capture-aware vault removes the exposure at the source.",
+            "If you also want to stop private snapshots from popping up on your Home Screen between meetings, check our guide on [keeping private photos out of iPhone photo widgets](https://freezonapp.com/guides/iphone-photo-widgets-private-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "paragraphs": [
+            "**Will photos stored in Freezon show up in Zoom, Slack, or WhatsApp photo pickers?** No. Once you import photos into Freezon and confirm removal of the system originals (including clearing Apple Photos' Recently Deleted), standard iOS photo pickers only read Apple Photos and cannot see your encrypted Freezon albums.",
+            "**Does Freezon automatically lock if I accidentally open it while AirPlay mirroring or recording my screen?** Yes. When Freezon detects screen capture, screen recording, or mirroring—or when the app moves out of the active foreground—it hides sensitive album contents with a privacy shield and triggers lock protection.",
+            "**How much can I store for free, and is there a subscription?** Freezon has no subscription and requires no account. You can store up to 100 items in the Everyday Album and 10 items in the Private Album for free, with local .pvb encrypted file backup included. Freezon Pro is a one-time lifetime purchase that removes app item limits and unlocks extra layouts, Pro app icons, and optional end-to-end encrypted iCloud backup."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Choose whether to keep originals in Apple Photos or clean them up after a verified encrypted import in Freezon.",
+        "Freezon covers album contents behind a privacy shield and triggers lock protection when leaving the foreground or during screen capture."
+      ]
+    },
+    "zh-Hans": {
+      "title": "iPhone 共享屏幕、AirPlay 投屏或演示时，如何防止私密照片曝光",
+      "deck": "将敏感照片移出系统“照片”并导入「定格私密相册」本机加密保存，独立密码隔离，并在录屏或投屏时自动遮挡与上锁。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "在 Zoom 或 Teams 会议里用 iPhone 共享屏幕，或者通过 AirPlay 把旅行照片投屏到客厅电视时，只要不小心多滑了一下，相册里的个人照片、聊天截图或体检报告就可能当场曝光。想从根源上消除 iPhone 投屏和共享屏幕时隐藏照片的顾虑，最彻底的做法是把敏感媒体移出 Apple“照片”，存进「定格私密相册」——每张照片与视频都会在本机独立加密并由独立密码保护，对系统“照片”和第三方照片选择器完全不可见。",
+            "即使在投屏或录屏过程中不小心误点开了「定格私密相册」，App 在检测到屏幕录制、镜像投屏或切到后台时，也会立刻用隐私遮罩隐藏相册内容并触发锁屏保护——无需注册账号，也不必上传云端，就能多一层可靠防线。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "开始投屏或共享屏幕前的快速检查",
+          "paragraphs": [
+            "在点击“共享屏幕”或“隔空播放（AirPlay）”之前，先做好两个 iOS 自带习惯，就能减少大部分临时尴尬：",
+            "**开启“勿扰模式”或演示专用“专注模式”**：避免共享屏幕期间，新收到的消息预览和照片提醒突然从顶部弹出来。",
+            "**演示时尽量不要直接打开“最近项目”网格**：投屏前先通过系统分享菜单或提前选好单个专用相簿——但要记住，只要敏感照片还留在 Apple“照片”里，第三方 App 的标准照片选择器依然会从系统图库里把它们拉出来。",
+            "平时把工作照、家庭照和随手拍留在 Apple“照片”里很顺手；真正治本的办法，是让确实不想被看到的私密照片一开始就不待在同一个系统图库里。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "将敏感照片移出 Apple“照片”与系统选择器",
+          "paragraphs": [
+            "Apple“照片”自带的“已隐藏”相簿虽然能把图片从主网格藏起来，但这些文件依然保存在系统“照片”中且沿用同一套设备密码，在现场共享屏幕时总觉得离曝光只差一步误操作。把选定项目移入「定格私密相册」，才能把它们与系统相机胶卷彻底分开。",
+            "1. 在 iPhone 或 iPad（需 iOS 18 / iPadOS 18 及以上）打开「定格私密相册」，先设置**日常相册**，再按需为**私密相册**单独设置独立密码。",
+            "2. 导入你绝不想在演示或 AirPlay 投屏中出现的照片、视频、实况照片、GIF 或截图。每项媒体都会在设备本机以 AES-256-GCM 逐文件加密保存，导入后支持完全离线查看。",
+            "3. 在「定格私密相册」中确认导入无误后，选择保留系统原图或在导入后清理系统原图（由 iOS 弹出确认）。如需彻底从 Apple“照片”中移除，也请顺手清空系统“照片”里的**最近删除**相簿。",
+            "系统原图清理完毕后，这些内容就不会再出现在 AirPlay 幻灯片、聊天软件的照片选择器或误滑的最近项目里。如果想看完整迁移步骤，可参考我们的[将私密照片移出 Apple“照片”指南](https://freezonapp.com/guides/zh-Hans/move-photos-out-of-apple-photos/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "录屏与投屏时的自动锁定与隐私遮罩",
+          "paragraphs": [
+            "哪怕再谨慎的演示者，开会时也难免快速切换 App。「定格私密相册」专为屏幕可能被他人看到的场景做了防护设计：",
+            "**隐私遮罩与录屏触发锁定**：当 App 离开当前前台，或检测到截屏、屏幕录制、屏幕镜像时，会自动用隐私遮罩遮盖敏感相册内容并触发锁定保护。",
+            "**双相册独立隔离**：日常相册与私密相册共用同一个解锁界面、但使用彼此独立的密码；开会时解锁日常相册查看工作参考图，绝不会暴露私密相册。你可以查看[为私密照片设置独立密码](https://freezonapp.com/guides/zh-Hans/separate-password-for-iphone-photos/)，了解如何在共享或演示设备上划清边界。",
+            "**可自定义自动锁定**：在设置中将空闲自动锁定设为 30 秒或 1 分钟，或随时轻点立即锁定，避免忘记关闭相册而持续暴露。",
+            "需要说明的是，「定格私密相册」不会直接修改 Zoom、Teams 或 AirPlay 的系统控制项，且 iOS 的截屏通知发生在截屏完成后，无法直接屏蔽系统截屏按键。把私密文件移出 Apple“照片”并放进支持录屏感知的加密相册，才是从源头消除曝光风险的方法。",
+            "如果你还想避免开会间隙在主屏幕上弹出私密照片，也可以看看[防止私密照片出现在 iPhone 照片小组件](https://freezonapp.com/guides/zh-Hans/iphone-photo-widgets-private-photos/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常见问题",
+          "paragraphs": [
+            "**存在「定格私密相册」里的照片，会出现在 Zoom、Slack 或 WhatsApp 的照片选择器里吗？** 不会。将照片导入并确认删除系统原图（同时清空 Apple“照片”的“最近删除”）后，标准 iOS 照片选择器只会读取 Apple“照片”，看不到「定格私密相册」中的加密内容。",
+            "**AirPlay 投屏或录屏时不小心点开了「定格私密相册」，会自动锁定吗？** 会。当检测到截屏、屏幕录制、镜像投屏，或者 App 切出前台时，会自动启用隐私遮罩隐藏敏感相册内容并触发锁定保护。",
+            "**免费版能存多少内容？需要按月订阅吗？** 没有订阅制，也无需注册账号。免费版支持在日常相册存放最多 100 项、私密相册存放最多 10 项，并包含本地 .pvb 加密文件备份。升级「定格私密相册」Pro 为一次性买断，可解除 App 数量限制，并解锁更多排版布局、Pro 应用图标以及可选的端到端加密 iCloud 备份。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "导入并校验无误后，可在「定格私密相册」中选择保留 Apple“照片”原图或清理系统原图。",
+        "离开前台或检测到屏幕录制与镜像时，「定格私密相册」会自动用隐私遮罩覆盖相册内容并触发锁定保护。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "iPhone 畫面分享、AirPlay 投屏或簡報時，如何隱藏私人照片避免曝光",
+      "deck": "將敏感照片移出 Apple「照片」並匯入「定格私密相簿」本機加密保存，以獨立密碼隔離，並在錄影或投屏時自動遮蔽上鎖。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "在 Zoom 或 Teams 會議中進行 iPhone 畫面分享，或透過 AirPlay 把旅遊照片投屏到客廳電視時，只要一時手滑，相片圖庫裡的個人照、聊天截圖或就醫紀錄就可能瞬間曝光。想要徹底做到 iPhone 投屏隱藏私人照片、在畫面分享時避免私密相簿曝光，最乾淨的做法是把敏感媒體移出 Apple「照片」，存入「定格私密相簿」——每個檔案都在本機獨立加密並以獨立密碼保護，對系統「照片」與各 App 照片選擇器完全不可見。",
+            "即使在投屏或錄製螢幕時不小心誤開「定格私密相簿」，App 偵測到螢幕擷取、鏡像輸出或切換至背景時，也會立刻以隱私遮罩覆蓋相簿內容並觸發鎖定保護——免帳號、免上傳雲端，為重要場合多留一道安全網。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "開始投屏或畫面分享前的快速檢查",
+          "paragraphs": [
+            "按下「共享螢幕」或「AirPlay」前，先養成兩個 iOS 內建習慣，能避開多數突發狀況：",
+            "**開啟「勿擾模式」或簡報專用的「專注模式」**：避免畫面分享過程中，新訊息預覽或照片通知突然從螢幕上方跳出。",
+            "**直播或投影時避免直接打開「最近項目」格狀畫面**：投屏前先透過 Apple 分享選單或預先選好單一專用相簿——但別忘了，只要敏感照片仍留在 Apple「照片」裡，第三方 App 的標準照片選擇器依然會讀取系統圖庫中的這些項目。",
+            "日常把工作、家庭與隨手拍留在 Apple「照片」確實方便；真正治本的做法，是讓私密照片從一開始就不放在同一個系統圖庫裡。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "將敏感照片移出 Apple「照片」與系統選擇器",
+          "paragraphs": [
+            "Apple「照片」的「已隱藏」相簿雖能把相片從主畫面藏起來，但檔案仍留在系統「照片」內並共用同一組裝置密碼，在現場畫面分享時總覺得只差一個誤觸。將指定項目移入「定格私密相簿」，就能與系統相機膠卷徹底隔離。",
+            "1. 在 iPhone 或 iPad（iOS 18 / iPadOS 18 或以上）開啟「定格私密相簿」，先設定**日常相簿**，再依需求為**私密相簿**建立另一組獨立密碼。",
+            "2. 匯入你不希望出現在簡報或 AirPlay 投影中的照片、影片、原況照片、GIF 或截圖。每個項目都會在本機以 AES-256-GCM 逐檔加密，匯入後即可離線檢視。",
+            "3. 在「定格私密相簿」內確認匯入無誤後，選擇保留系統原檔或在匯入後清理系統原檔（由 iOS 彈窗確認）。若要徹底從 Apple「照片」移除，也請一併清空「照片」中的**最近刪除**相簿。",
+            "系統原檔清理完成後，這些內容就不會再出現在 AirPlay 幻燈片、通訊軟體照片選擇器或手滑翻到的最近項目中。想看完整移轉步驟，可參考[將私密照片移出 Apple「照片」指南](https://freezonapp.com/guides/zh-Hant/move-photos-out-of-apple-photos/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "螢幕擷取時的自動鎖定與隱私遮罩",
+          "paragraphs": [
+            "再細心的簡報者，開會時也可能快速切換 App。「定格私密相簿」專為螢幕可能被旁人看到的情境打造防護：",
+            "**隱私遮罩與螢幕擷取鎖定**：當 App 離開作用中的前景，或偵測到螢幕截圖、螢幕錄影、螢幕鏡像時，會自動覆蓋敏感相簿內容並觸發鎖定保護。",
+            "**雙相簿獨立區隔**：日常相簿與私密相簿在同一解鎖畫面使用彼此獨立的密碼，開會時解鎖日常相簿查看工作參考圖，絕不會顯示私密相簿。看看[為私密照片設定獨立密碼](https://freezonapp.com/guides/zh-Hant/separate-password-for-iphone-photos/)如何讓共用或簡報裝置保持清楚界線。",
+            "**可自訂自動鎖定**：在設定中將閒置自動鎖定設為 30 秒或 1 分鐘，或隨時點一下立即鎖定，避免忘記關掉相簿而持續暴露。",
+            "請注意，「定格私密相簿」不會直接更動 Zoom、Teams 或 AirPlay 的系統控制項，且 iOS 截圖通知是在截圖完成後觸發，而非阻擋系統截圖鍵。把私密檔案移出 Apple「照片」並放進具備螢幕擷取偵測的加密相簿，才能從源頭避免曝光。",
+            "若你也想防止會議空檔時私人照片出現在主畫面上，可接著參考[避免私密照片顯示在 iPhone 照片小工具](https://freezonapp.com/guides/zh-Hant/iphone-photo-widgets-private-photos/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常見問題",
+          "paragraphs": [
+            "**存在「定格私密相簿」裡的照片，會出現在 Zoom、Slack 或 WhatsApp 的照片選擇器嗎？** 不會。將照片匯入並確認刪除系統原檔（包含清空 Apple「照片」的「最近刪除」）後，標準 iOS 照片選擇器只會讀取 Apple「照片」，看不到加密的「定格私密相簿」。",
+            "**在 AirPlay 鏡像或螢幕錄影時不小心點開「定格私密相簿」，會自動鎖定嗎？** 會。當偵測到螢幕擷取、螢幕錄影或鏡像輸出，或 App 離開前景時，系統會立即以隱私遮罩隱藏敏感相簿內容並觸發鎖定保護。",
+            "**免費版能存多少項目？需要訂閱嗎？** 不必訂閱，也不需要帳號。免費版可在日常相簿存放最多 100 個項目、私密相簿存放最多 10 個項目，並內含本機 .pvb 加密檔案備份。「定格私密相簿」Pro 為一次性買斷，可解除 App 數量上限，並解鎖更多版面配置、Pro App 圖示與選用的端對端加密 iCloud 備份。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "在「定格私密相簿」完成加密匯入並確認後，可選擇保留 Apple「照片」原檔或清理系統原檔。",
+        "離開前景或偵測到螢幕擷取時，「定格私密相簿」會以隱私遮罩覆蓋相簿內容並觸發鎖定保護。"
+      ]
+    },
+    "ja": {
+      "title": "iPhoneの画面共有・AirPlayミラーリングやプレゼン中に見られたくない写真を隠す方法",
+      "deck": "プライベート写真をApple「写真」からFreezonへ移し、端末内暗号化と独立パスワード、画面収録時のプライバシーシールドで保護します。",
+      "download": "App Storeからダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "ZoomやTeamsの会議でiPhoneの画面共有をしているときや、AirPlayミラーリングで旅行写真をリビングのテレビに映しているとき、うっかり一度スワイプしただけでカメラロール内のプライベート写真やチャット画面のスクリーンショット、診察記録まで見えてしまうことがあります。iPhoneの画面共有で写真を確実に隠す最もスマートな方法は、見られたくない写真や動画をApple「写真」から「Freezon」へ移すことです。ファイルは1点ずつ端末内で暗号化され、独立パスワードで保護されるため、Apple「写真」からもシステムの画像ピッカーからも一切見えなくなります。",
+            "万が一キャスト中や画面収録中にうっかりFreezonを開いてしまっても、画面キャプチャやミラーリング、バックグラウンドへの切り替えを検知すると、プライバシーシールドでアルバムの中身を覆い、ロック保護が作動します。アカウント登録もクラウドアップロードも不要で安心です。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "画面共有やAirPlayを始める前のクイックチェック",
+          "paragraphs": [
+            "画面共有やAirPlayをタップする前に、iOS標準の2つの習慣を取り入れるだけで不意のトラブルをぐっと減らせます。",
+            "**おやすみモードやプレゼン用の集中モードをオンにする**：画面共有中に新着メッセージのプレビューや写真の通知が画面上部に降りてくるのを防げます。",
+            "**ライブ表示中に「最近の項目」全体を開かない**：ミラーリングを始める前にAppleの共有シートを使うか、表示専用のアルバムを1つ選んでおきましょう。ただし、写真がApple「写真」に残っている限り、サードパーティ製アプリの標準フォトピッカーには引き続き表示される点に注意が必要です。",
+            "仕事や家族、普段の写真をApple「写真」で管理するのは便利です。だからこそ、本当に見られたくない写真だけは最初から同じライブラリに置かないことが根本的な対策になります。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "見られたくない写真をApple「写真」とシステムピッカーから移す",
+          "paragraphs": [
+            "Apple「写真」の「非表示」アルバムはメインの一覧から写真を隠せますが、データ自体はApple「写真」内に残っており、端末と同じパスコードで開けるため、画面共有中は少しの操作ミスでも気が抜けません。選んだ項目をFreezonへ移せば、システムのカメラロールから完全に切り離せます。",
+            "1. iPhoneまたはiPad（iOS 18 / iPadOS 18以降）でFreezonを開き、**日常用アルバム**を設定します。必要に応じて別パスワードの**プライベートアルバム**も作成できます。",
+            "2. プレゼンやAirPlayミラーリングの場に近づけたくない写真、動画、Live Photos、GIF、スクリーンショットを読み込みます。各ファイルは端末内でAES-256-GCMにより個別暗号化され、読み込み後はオフラインで閲覧できます。",
+            "3. Freezon内で読み込み内容を確認したら、システムのオリジナルを残すか、読み込み後に整理するかを選びます（削除時はiOSの確認画面が表示されます）。Apple「写真」から完全に消すには、Apple「写真」の**最近削除した項目**も空にしてください。",
+            "オリジナルをApple「写真」から整理してしまえば、AirPlayのスライドショーやチャットアプリのフォトピッカー、うっかりスクロールした最近の項目に出てくることはありません。移行手順の詳細は[プライベート写真をApple「写真」から移すガイド](https://freezonapp.com/guides/ja/move-photos-out-of-apple-photos/)をご覧ください。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "画面キャプチャ時の自動ロックとプライバシーシールド",
+          "paragraphs": [
+            "どれだけ気をつけていても、会議中にすばやくアプリを切り替えることはあります。Freezonは画面が見られている状況でも静かに守る設計です。",
+            "**プライバシーシールドと画面キャプチャ時ロック**：Freezonがアクティブなフォアグラウンドから離れたときや、画面キャプチャ・画面収録・ミラーリングを検知したときに、機密性の高いアルバム内容を覆い、自動でロック保護を作動させます。",
+            "**2つのアルバムによる分離**：日常用アルバムとプライベートアルバムは同じロック解除画面で別々のパスワードを使うため、仕事用の参考写真を見せるために日常用アルバムを開いても、プライベートアルバムは一切見えません。共有やプレゼン用端末での使い分けは[プライベート写真に独立パスワードを設定する方法](https://freezonapp.com/guides/ja/separate-password-for-iphone-photos/)で詳しく解説しています。",
+            "**カスタマイズできる自動ロック**：設定で無操作時の自動ロックを30秒や1分にしておくか、タップで即座にロックすれば、開きっぱなしによる露出を防げます。",
+            "なお、FreezonはZoomやTeams、AirPlay自体の操作を変更するものではなく、iOSのスクリーンショット通知は撮影後に届く仕組みのため、システムボタン自体を無効化するものではありません。見られたくないファイルをApple「写真」から出し、画面キャプチャに対応した暗号化アルバムで管理することで、露出の原因そのものを取り除けます。",
+            "会議の合間にホーム画面へプライベート写真が表示されるのも防ぎたい場合は、[iPhoneの写真ウィジェットからプライベート写真を除外する方法](https://freezonapp.com/guides/ja/iphone-photo-widgets-private-photos/)もあわせて確認してみてください。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "よくある質問",
+          "paragraphs": [
+            "**Freezonに保存した写真はZoomやSlack、WhatsAppのフォトピッカーに表示されますか？** いいえ。Freezonへ読み込んだあとにシステム側のオリジナル削除を確認し、Apple「写真」の「最近削除した項目」も空にしておけば、標準のiOSフォトピッカーはApple「写真」だけを参照するため、暗号化されたFreezonのアルバムは見えません。",
+            "**AirPlayミラーリング中や画面収録中にうっかりFreezonを開いた場合、自動でロックされますか？** はい。画面キャプチャ・画面収録・ミラーリングを検知したときや、アプリがアクティブなフォアグラウンドから外れたときに、プライバシーシールドでアルバム内容を隠し、ロック保護が作動します。",
+            "**無料でどのくらい保存できますか？サブスクリプションはありますか？** サブスクリプションはなく、アカウント登録も不要です。無料プランでは日常用アルバムに最大100件、プライベートアルバムに最大10件まで保存でき、ローカルの .pvb 暗号化ファイルバックアップも含まれます。Freezon Proは買い切り型で、アプリ内の保存上限を解除し、追加レイアウトやProアプリアイコン、任意のエンドツーエンド暗号化iCloudバックアップを利用できます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Freezonで暗号化読み込みを確認したあと、Apple「写真」のオリジナルを残すか整理するかを選べます。",
+        "フォアグラウンドから離れたときや画面キャプチャを検知したとき、Freezonはプライバシーシールドで内容を覆いロック保護を作動させます。"
+      ]
+    },
+    "ko": {
+      "title": "아이폰 화면공유·AirPlay 미러링·발표 중 개인 사진 숨기기",
+      "deck": "민감한 사진을 Apple 사진에서 Freezon으로 옮겨 기기 내 암호화, 독립 비밀번호, 화면 캡처 시 프라이버시 쉴드로 보호하세요.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Zoom이나 Teams 회의에서 아이폰 화면공유를 하거나 AirPlay로 거실 TV에 여행 사진을 띄울 때, 실수로 화면을 한 번만 넘겨도 카메라 롤에 있던 개인 사진, 채팅 캡처, 병원 기록이 그대로 드러날 수 있습니다. 이런 미러링 사생활 보호 위험을 근본적으로 없애는 가장 깔끔한 방법은 민감한 미디어를 Apple 사진 앱에서 ‘Freezon’으로 옮기는 것입니다. 각 파일은 기기 안에서 독립 비밀번호 뒤에 암호화되어 저장되며 Apple 사진과 시스템 사진 선택기에서 완전히 보이지 않게 됩니다.",
+            "미러링이나 화면 녹화 중 실수로 Freezon을 열더라도, 화면 캡처·미러링 또는 백그라운드 전환을 감지하면 프라이버시 쉴드로 앨범 내용을 가리고 잠금 보호를 작동시켜 계정이나 클라우드 업로드 없이도 든든한 안전망을 제공합니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "미러링이나 화면공유 전 빠르게 확인할 점",
+          "paragraphs": [
+            "화면공유나 AirPlay를 누르기 전에 iOS 기본 습관 두 가지만 챙겨도 당황스러운 상황을 크게 줄일 수 있습니다.",
+            "**방해금지 모드 또는 발표용 집중 모드 켜기**: 화면을 공유하는 동안 새 메시지 미리보기나 사진 알림이 화면 위로 내려오지 않도록 막아줍니다.",
+            "**공유 중에는 ‘최근 항목’ 전체 그리드 열지 않기**: 미러링을 시작하기 전에 Apple 공유 시트를 쓰거나 보여줄 전용 앨범 하나만 미리 선택하세요. 다만 민감한 사진이 Apple 사진 보관함에 그대로 남아 있다면 다른 앱의 기본 사진 선택기에서는 여전히 불러와진다는 점을 기억해야 합니다.",
+            "업무, 가족, 일상 사진을 Apple 사진에 두는 것은 편리합니다. 진짜 해결책은 노출되면 안 되는 사적인 사진이 애초에 같은 보관함에 섞여 있지 않게 만드는 것입니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "민감한 사진을 Apple 사진과 시스템 선택기에서 옮기기",
+          "paragraphs": [
+            "Apple 사진의 ‘가려진 항목’ 앨범은 기본 그리드에서 사진을 숨겨주지만, 파일 자체는 여전히 Apple 사진 안에 같은 기기 암호 아래 보관되어 있어 실시간 화면공유 중에는 작은 실수에도 불안합니다. 선택한 항목을 Freezon으로 옮기면 시스템 카메라 롤과 완전히 분리됩니다.",
+            "1. iPhone 또는 iPad(iOS 18 / iPadOS 18 이상)에서 Freezon을 열고 **일상 앨범**을 설정합니다. 원하면 별도 비밀번호를 쓰는 **비공개 앨범**도 함께 만들 수 있습니다.",
+            "2. 발표나 AirPlay 미러링 중에 보이면 안 되는 사진, 동영상, Live Photo, GIF, 스크린샷을 가져옵니다. 각 항목은 기기 내에서 AES-256-GCM 암호화로 개별 보호되며 가져온 뒤에는 오프라인에서도 열람할 수 있습니다.",
+            "3. Freezon 안에서 가져온 항목을 확인한 뒤, 시스템 원본을 유지할지 가져오기 후 정리할지 선택합니다(iOS 확인 팝업 표시). Apple 사진에서 완전히 없애려면 Apple 사진의 **최근 삭제된 항목** 앨범도 함께 비워주세요.",
+            "Apple 사진에서 원본을 정리하고 나면 AirPlay 슬라이드쇼, 메신저 사진 선택기, 실수로 넘긴 최근 항목에 더 이상 나타나지 않습니다. 단계별 이동 방법은 [Apple 사진에서 개인 사진 옮기기 가이드](https://freezonapp.com/guides/ko/move-photos-out-of-apple-photos/)를 참고하세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "화면 캡처 시 자동 잠금과 프라이버시 쉴드",
+          "paragraphs": [
+            "아무리 조심하는 발표자라도 회의 중에 앱을 빠르게 전환할 때가 있습니다. Freezon은 누군가 화면을 보고 있을 때도 조용히 보호하도록 설계되었습니다.",
+            "**프라이버시 쉴드 및 화면 캡처 잠금**: Freezon이 활성 포그라운드를 벗어나거나 화면 캡처, 화면 녹화, 미러링을 감지하면 민감한 앨범 내용을 가리고 자동으로 잠금 보호를 작동시킵니다.",
+            "**듀얼 앨범 분리**: 일상 앨범과 비공개 앨범은 같은 잠금 해제 화면에서 서로 다른 독립 비밀번호를 사용하므로, 업무 참고용 사진을 보려고 일상 앨범을 열어도 비공개 앨범은 절대 드러나지 않습니다. 공유하거나 발표에 쓰는 기기에서 경계를 지키는 방법은 [개인 사진에 별도 비밀번호 설정하기](https://freezonapp.com/guides/ko/separate-password-for-iphone-photos/)에서 확인해 보세요.",
+            "**맞춤형 자동 잠금**: 설정에서 유휴 자동 잠금을 30초 또는 1분으로 맞추거나 필요할 때 탭 한 번으로 즉시 잠가, 열어 둔 앨범이 그대로 노출되지 않게 할 수 있습니다.",
+            "참고로 Freezon은 Zoom, Teams, AirPlay 제어 기능을 직접 수정하지 않으며, iOS 스크린샷 알림은 시스템 버튼을 차단하는 방식이 아니라 캡처가 완료된 뒤 전달됩니다. 개인 파일을 Apple 사진 밖으로 빼고 화면 캡처를 감지하는 암호화 앨범에 보관하는 것이 노출을 원천적으로 막는 방법입니다.",
+            "회의 사이사이에 홈 화면 위젯에 개인 사진이 뜨는 것도 막고 싶다면 [iPhone 사진 위젯에서 개인 사진 제외하기 가이드](https://freezonapp.com/guides/ko/iphone-photo-widgets-private-photos/)도 함께 살펴보세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "자주 묻는 질문",
+          "paragraphs": [
+            "**Freezon에 저장한 사진이 Zoom, Slack, WhatsApp 사진 선택기에 나타나나요?** 아니요. Freezon으로 사진을 가져오고 시스템 원본 삭제를 확인한 뒤(Apple 사진의 ‘최근 삭제된 항목’ 비우기 포함), 기본 iOS 사진 선택기는 Apple 사진만 읽으므로 암호화된 Freezon 앨범은 보이지 않습니다.",
+            "**AirPlay 미러링이나 화면 녹화 중 실수로 Freezon을 열면 자동으로 잠기나요?** 네. Freezon이 화면 캡처, 화면 녹화, 미러링을 감지하거나 앱이 활성 포그라운드를 벗어나면 프라이버시 쉴드로 민감한 앨범 내용을 숨기고 잠금 보호를 작동시킵니다.",
+            "**무료로 얼마나 저장할 수 있고 구독이 필요한가요?** 구독도 없고 계정도 필요하지 않습니다. 무료로 일상 앨범 최대 100개, 비공개 앨범 최대 10개 항목을 저장할 수 있으며 로컬 .pvb 암호화 파일 백업도 포함됩니다. Freezon Pro는 일회성 평생 구매로 앱 항목 수 제한을 해제하고 추가 레이아웃, Pro 앱 아이콘, 선택형 종단간 암호화 iCloud 백업을 제공합니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Freezon에서 암호화 가져오기를 확인한 뒤 Apple 사진 원본을 유지할지 정리할지 선택할 수 있습니다.",
+        "포그라운드를 벗어나거나 화면 캡처가 감지되면 Freezon이 프라이버시 쉴드로 앨범 내용을 가리고 잠금 보호를 작동시킵니다."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo ocultar fotos privadas al compartir pantalla en iPhone, usar AirPlay o presentar",
+      "deck": "Saca las fotos sensibles de Fotos de Apple con Freezon: cifrado local, contraseñas independientes y escudo de privacidad ante captura o AirPlay.",
+      "download": "Descargar en App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Cuando compartes la pantalla de tu iPhone en una llamada de Zoom o Teams —o proyectas fotos de vacaciones en la tele por AirPlay— basta un deslizamiento accidental para exponer fotos personales, capturas de chats o estudios médicos guardados en tu carrete. La forma más limpia de eliminar ese riesgo de raíz y ocultar fotos privadas al compartir pantalla en iPhone es mover ese material fuera de Fotos de Apple hacia «Freezon», donde cada archivo queda cifrado en tu dispositivo detrás de una contraseña independiente y resulta invisible para Fotos de Apple y los selectores de fotos del sistema.",
+            "Incluso si abres Freezon por error mientras proyectas o grabas la pantalla, la app oculta el contenido del álbum detrás de un escudo de privacidad y activa el bloqueo al detectar captura de pantalla, duplicación o un cambio a segundo plano, sin cuentas ni subidas a la nube."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comprobaciones rápidas antes de proyectar o compartir pantalla",
+          "paragraphs": [
+            "Antes de tocar Compartir pantalla o AirPlay, dos hábitos integrados en iOS reducen de inmediato las sorpresas:",
+            "**Activa No molestar o un modo Enfoque para presentaciones** para que las vistas previas de mensajes y notificaciones de fotos no aparezcan sobre la pantalla compartida.",
+            "**Evita abrir la cuadrícula principal de Recientes en vivo:** Usa la hoja para compartir de Apple o elige un único álbum dedicado antes de duplicar la pantalla —aunque recuerda que los selectores de fotos de apps de terceros siguen leyendo tu fototeca principal de Fotos de Apple si esos elementos permanecen ahí.",
+            "Para el día a día, mantener fotos de trabajo, familia y momentos casuales en Fotos de Apple tiene todo el sentido. La solución real es asegurarte de que las imágenes verdaderamente privadas nunca estén dentro de esa misma fototeca."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mueve las fotos sensibles fuera de Fotos de Apple y los selectores del sistema",
+          "paragraphs": [
+            "El álbum Ocultas de Fotos de Apple retira las imágenes de la cuadrícula principal, pero esos archivos siguen viviendo dentro de Fotos de Apple bajo el mismo código del dispositivo y pueden quedar a un descuido durante una pantalla compartida en vivo. Mover los elementos elegidos a Freezon los separa por completo de tu carrete del sistema.",
+            "1. Abre Freezon en tu iPhone o iPad (iOS 18 / iPadOS 18 o posterior) y configura tu **Álbum diario** —y, si quieres, un **Álbum privado** con su propia contraseña independiente.",
+            "2. Importa las fotos, videos, Live Photos, GIF o capturas de pantalla que nunca quieres ver cerca de una presentación o sesión de AirPlay. Cada elemento se cifra individualmente en tu dispositivo con cifrado AES-256-GCM y funciona sin conexión tras importarlo.",
+            "3. Verifica los elementos importados dentro de Freezon y luego elige si quieres conservar los originales del sistema o limpiarlos después de importar (confirmado por iOS). Para quitarlos por completo de Fotos de Apple, vacía también el álbum **Eliminados** de Fotos de Apple.",
+            "Una vez que limpias los originales de Fotos de Apple, ya no pueden aparecer en presentaciones por AirPlay, selectores de apps de mensajería ni al desplazarte por error en Recientes. Si buscas un recorrido paso a paso de ese traslado, consulta nuestra guía sobre [cómo mover fotos privadas fuera de Fotos de Apple](https://freezonapp.com/guides/es-419/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bloqueo automático y escudo de privacidad ante captura de pantalla",
+          "paragraphs": [
+            "Incluso quien presenta con cuidado a veces cambia rápido de app durante una reunión. Freezon está pensado para mantenerse discreto cuando alguien mira tu pantalla:",
+            "**Escudo de privacidad y bloqueo ante captura de pantalla:** Cuando Freezon sale del primer plano activo o detecta captura de pantalla, grabación o duplicación, cubre el contenido sensible del álbum y activa el bloqueo de forma automática.",
+            "**Separación con doble álbum:** Como el Álbum diario y el Álbum privado usan contraseñas independientes en la misma pantalla de desbloqueo, abrir tu Álbum diario para mostrar fotos de trabajo nunca revela tu Álbum privado. Mira cómo [poner una contraseña independiente para fotos privadas](https://freezonapp.com/guides/es-419/separate-password-for-iphone-photos/) mantiene límites claros en dispositivos compartidos o usados en presentaciones.",
+            "**Bloqueo automático personalizable:** Ajusta el bloqueo automático por inactividad a 30 segundos o 1 minuto en Configuración —o toca para bloquear al instante— para que una bóveda abierta por descuido nunca quede expuesta.",
+            "Ten en cuenta que Freezon no modifica directamente los controles de Zoom, Teams ni AirPlay, y las notificaciones de captura en iOS ocurren después de tomar la captura en lugar de bloquear el botón del sistema. Sacar los archivos privados de Fotos de Apple y guardarlos en una bóveda sensible a la captura de pantalla elimina la exposición desde el origen.",
+            "Si además quieres evitar que fotos privadas aparezcan en tu pantalla de inicio entre reuniones, revisa nuestra guía para [evitar fotos privadas en los widgets de fotos del iPhone](https://freezonapp.com/guides/es-419/iphone-photo-widgets-private-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Preguntas frecuentes",
+          "paragraphs": [
+            "**¿Las fotos guardadas en Freezon aparecen en los selectores de fotos de Zoom, Slack o WhatsApp?** No. Una vez que importas las fotos a Freezon y confirmas la eliminación de los originales del sistema (incluyendo vaciar el álbum Eliminados de Fotos de Apple), los selectores estándar de iOS solo leen Fotos de Apple y no pueden ver tus álbumes cifrados de Freezon.",
+            "**¿Freezon se bloquea automáticamente si lo abro por accidente mientras duplico por AirPlay o grabo la pantalla?** Sí. Cuando Freezon detecta captura de pantalla, grabación o duplicación —o cuando la app sale del primer plano activo— oculta el contenido sensible con un escudo de privacidad y activa el bloqueo.",
+            "**¿Cuánto puedo guardar gratis y hay suscripción?** Freezon no tiene suscripción y no requiere cuenta. Puedes guardar gratis hasta 100 elementos en el Álbum diario y 10 en el Álbum privado, con respaldo local en archivo cifrado .pvb incluido. Freezon Pro es una compra única de por vida que elimina los límites de elementos de la app y desbloquea diseños adicionales, íconos Pro y respaldo opcional en iCloud con cifrado de extremo a extremo."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Elige si conservas los originales en Fotos de Apple o los limpias tras verificar la importación cifrada en Freezon.",
+        "Freezon cubre el contenido del álbum con un escudo de privacidad y activa el bloqueo al salir del primer plano o detectar captura de pantalla."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como esconder fotos privadas ao compartilhar tela no iPhone, usar AirPlay ou apresentar",
+      "deck": "Tire fotos sensíveis do Fotos da Apple com o Freezon: criptografia local, senhas independentes e escudo de privacidade ao espelhar ou gravar a tela.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Ao compartilhar a tela do iPhone em uma chamada do Zoom ou Teams — ou espelhar fotos de viagem na TV da sala via AirPlay — basta um deslize acidental para expor fotos pessoais, prints de conversas ou exames médicos guardados no rolo da câmera. A maneira mais limpa de eliminar esse risco de vez e esconder fotos privadas ao compartilhar tela no iPhone é mover a mídia sensível do Fotos da Apple para o “Freezon”, onde cada arquivo é criptografado no dispositivo atrás de uma senha independente e fica totalmente invisível para o Fotos da Apple e os seletores de fotos do sistema.",
+            "Mesmo que você abra o Freezon sem querer durante um espelhamento ou gravação, o app oculta o conteúdo do álbum atrás de um escudo de privacidade e aciona o bloqueio ao detectar captura de tela, espelhamento ou ida para segundo plano — oferecendo uma proteção real sem conta nem envio à nuvem."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checagens rápidas antes de espelhar ou compartilhar a tela",
+          "paragraphs": [
+            "Antes de tocar em Compartilhar Tela ou AirPlay, dois hábitos nativos do iOS reduzem surpresas imediatas:",
+            "**Ative o Não Perturbe ou um Foco de Apresentação** para evitar que prévias de mensagens e notificações de fotos apareçam na tela compartilhada.",
+            "**Evite abrir a grade principal de Recentes ao vivo:** Use o menu de compartilhamento da Apple ou abra um álbum dedicado antes de espelhar — mas lembre-se de que seletores de fotos de apps de terceiros continuam lendo sua biblioteca principal do Fotos da Apple se esses itens permanecerem lá.",
+            "Para o uso diário, faz sentido manter fotos de trabalho, família e registros casuais no Fotos da Apple. A solução definitiva é garantir que imagens realmente privadas nunca fiquem na mesma biblioteca."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mova fotos sensíveis para fora do Fotos da Apple e dos seletores do sistema",
+          "paragraphs": [
+            "O álbum Itens Ocultos do Fotos da Apple tira imagens da grade principal, mas esses arquivos continuam dentro do Fotos da Apple sob o mesmo código do aparelho e podem ficar a um descuido durante um compartilhamento de tela ao vivo. Mover os itens selecionados para o Freezon separa tudo completamente do rolo da câmera do sistema.",
+            "1. Abra o Freezon no iPhone ou iPad (iOS 18 / iPadOS 18 ou posterior) e configure o **Álbum do dia a dia** — e, se desejar, um **Álbum privado** com sua própria senha separada.",
+            "2. Importe as fotos, vídeos, Live Photos, GIFs ou capturas de tela que você nunca quer por perto em uma apresentação ou sessão de AirPlay. Cada item é criptografado individualmente no dispositivo com criptografia AES-256-GCM e funciona offline após a importação.",
+            "3. Confira os itens importados no Freezon e escolha se prefere manter os originais do sistema ou removê-los após a importação (com confirmação do iOS). Para apagá-los de vez do Fotos da Apple, limpe também o álbum **Apagados** do Fotos da Apple.",
+            "Depois que os originais são removidos do Fotos da Apple, eles não podem mais surgir em apresentações via AirPlay, seletores de mensageiros ou rolagens acidentais em Recentes. Para um passo a passo completo dessa migração, veja nosso guia sobre [mover fotos privadas para fora do Fotos da Apple](https://freezonapp.com/guides/pt-BR/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Bloqueio automático e escudo de privacidade durante captura de tela",
+          "paragraphs": [
+            "Mesmo quem apresenta com cuidado às vezes alterna rapidamente entre apps durante uma reunião. O Freezon foi feito para permanecer discreto quando alguém está olhando para sua tela:",
+            "**Escudo de privacidade e bloqueio em captura de tela:** Quando o Freezon sai do primeiro plano ativo ou detecta captura de tela, gravação de tela ou espelhamento, ele cobre o conteúdo sensível do álbum e aciona o bloqueio automaticamente.",
+            "**Separação com dois álbuns:** Como o Álbum do dia a dia e o Álbum privado usam senhas independentes na mesma tela de desbloqueio, abrir o Álbum do dia a dia para fotos de trabalho nunca revela o Álbum privado. Veja como [definir uma senha separada para fotos privadas](https://freezonapp.com/guides/pt-BR/separate-password-for-iphone-photos/) mantém limites claros em aparelhos compartilhados ou usados em apresentações.",
+            "**Bloqueio automático personalizável:** Defina o bloqueio automático por inatividade para 30 segundos ou 1 minuto nos Ajustes — ou toque para bloquear na hora — para que um cofre esquecido aberto nunca fique exposto.",
+            "Vale notar que o Freezon não altera diretamente os controles do Zoom, Teams ou AirPlay, e os avisos de captura do iOS ocorrem depois que a captura é feita, sem bloquear o botão do sistema. Tirar arquivos privados do Fotos da Apple e guardá-los em um cofre que reage à captura de tela elimina a exposição na origem.",
+            "Se você também quer impedir que fotos privadas apareçam na Tela de Início entre uma reunião e outra, confira nosso guia sobre [manter fotos privadas fora dos widgets de fotos do iPhone](https://freezonapp.com/guides/pt-BR/iphone-photo-widgets-private-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perguntas frequentes",
+          "paragraphs": [
+            "**As fotos guardadas no Freezon aparecem nos seletores de fotos do Zoom, Slack ou WhatsApp?** Não. Depois de importar as fotos para o Freezon e confirmar a remoção dos originais do sistema (incluindo esvaziar o álbum Apagados do Fotos da Apple), os seletores padrão do iOS leem apenas o Fotos da Apple e não conseguem ver seus álbuns criptografados no Freezon.",
+            "**O Freezon bloqueia automaticamente se eu abri-lo sem querer durante o espelhamento por AirPlay ou gravação de tela?** Sim. Quando o Freezon detecta captura de tela, gravação ou espelhamento — ou quando o app sai do primeiro plano ativo — ele oculta o conteúdo sensível com um escudo de privacidade e aciona o bloqueio.",
+            "**Quanto posso guardar de graça e existe assinatura?** O Freezon não tem assinatura e não exige conta. Você pode guardar gratuitamente até 100 itens no Álbum do dia a dia e 10 itens no Álbum privado, com backup local em arquivo criptografado .pvb incluso. O Freezon Pro é uma compra única vitalícia que remove os limites de itens do app e libera layouts extras, ícones Pro do app e backup opcional no iCloud com criptografia de ponta a ponta."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Escolha manter os originais no Fotos da Apple ou removê-los após confirmar a importação criptografada no Freezon.",
+        "O Freezon cobre o conteúdo do álbum com um escudo de privacidade e aciona o bloqueio ao sair do primeiro plano ou durante captura de tela."
+      ]
+    },
+    "de": {
+      "title": "Private Fotos beim Bildschirm teilen auf dem iPhone, per AirPlay oder bei Präsentationen verbergen",
+      "deck": "Verschiebe sensible Bilder aus Apple Fotos in Freezon – mit lokaler Verschlüsselung, eigenen Passwörtern und Sichtschutz bei AirPlay oder Bildschirmaufnahme.",
+      "download": "Im App Store ansehen",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Wer seinen iPhone-Bildschirm in Zoom oder Teams teilt – oder Urlaubsbilder per AirPlay auf den Wohnzimmer-Fernseher überträgt –, braucht nur eine falsche Wischgeste, und schon tauchen private Aufnahmen, Chat-Screenshots oder Arztunterlagen aus der Fotomediathek auf. Die sauberste Lösung, um private Fotos beim Bildschirm teilen auf dem iPhone dauerhaft zu verbergen, ist das Auslagern aus Apple Fotos in „Freezon“: Dort wird jede Datei lokal auf dem Gerät hinter einem eigenen Passwort verschlüsselt und bleibt für Apple Fotos sowie System-Fotoauswahlen völlig unsichtbar.",
+            "Selbst wenn du Freezon beim Übertragen oder Aufzeichnen versehentlich öffnest, verdeckt die App den Albuminhalt mit einem Sichtschutz und löst die Sperre aus, sobald Bildschirmaufnahme, Spiegelung oder ein Wechsel in den Hintergrund erkannt wird – ganz ohne Konto oder Cloud-Upload."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Kurze Checks vor dem Übertragen oder Bildschirm teilen",
+          "paragraphs": [
+            "Bevor du auf Bildschirm teilen oder AirPlay tippst, reduzieren zwei integrierte iOS-Gewohnheiten sofort unangenehme Überraschungen:",
+            "**Nicht stören oder einen Präsentations-Fokus aktivieren**, damit eingehende Nachrichtenvorschauen und Fotomitteilungen nicht über den geteilten Bildschirm eingeblendet werden.",
+            "**Live nicht die Hauptansicht „Zuletzt“ öffnen:** Nutze das Apple-Teilen-Menü oder wähle vor dem Spiegeln ein eigenes Album aus – denke jedoch daran, dass Standard-Fotoauswahlen von Drittanbieter-Apps weiterhin auf deine Apple-Fotos-Mediathek zugreifen, solange die Bilder dort liegen.",
+            "Für den Alltag ist es sinnvoll, Arbeits-, Familien- und Schnappschuss-Fotos in Apple Fotos zu belassen. Die eigentliche Lösung besteht darin, wirklich private Bilder gar nicht erst in derselben Mediathek liegen zu lassen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sensible Fotos aus Apple Fotos und System-Auswahlen herauslösen",
+          "paragraphs": [
+            "Das Album „Ausgeblendet“ in Apple Fotos versteckt Bilder zwar aus dem Hauptbereich, doch die Dateien bleiben unter demselben Gerätecode in Apple Fotos und fühlen sich bei einer Live-Bildschirmfreigabe nur einen Fehlgriff entfernt an. Wenn du ausgewählte Elemente in Freezon verschiebst, trennst du sie vollständig von der System-Mediathek.",
+            "1. Öffne Freezon auf deinem iPhone oder iPad (iOS 18 / iPadOS 18 oder neuer) und richte dein **Alltagsalbum** ein – sowie optional ein **Privates Album** mit eigenem Passwort.",
+            "2. Importiere die Fotos, Videos, Live Photos, GIFs oder Screenshots, die bei keiner Präsentation oder AirPlay-Wiedergabe auftauchen sollen. Jede Datei wird lokal auf dem Gerät mit AES-256-GCM einzeln verschlüsselt und ist nach dem Import offline verfügbar.",
+            "3. Prüfe die importierten Elemente in Freezon und entscheide danach, ob die Originale im System bleiben oder nach dem Import bereinigt werden sollen (von iOS bestätigt). Um sie vollständig aus Apple Fotos zu entfernen, leere zusätzlich das Album **Zuletzt gelöscht** in Apple Fotos.",
+            "Sobald die Originale aus Apple Fotos bereinigt sind, können sie weder in AirPlay-Diashows noch in Messenger-Fotoauswahlen oder beim versehentlichen Scrollen in „Zuletzt“ erscheinen. Eine Schritt-für-Schritt-Anleitung findest du in unserem Ratgeber zum [Verschieben privater Fotos aus Apple Fotos](https://freezonapp.com/guides/de/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Automatische Sperre und Sichtschutz bei Bildschirmaufnahme",
+          "paragraphs": [
+            "Selbst geübte Vortragende wechseln in Meetings manchmal blitzschnell zwischen Apps. Freezon ist darauf ausgelegt, unauffällig zu bleiben, sobald jemand mitschaut:",
+            "**Sichtschutz und Sperre bei Bildschirmaufnahme:** Sobald Freezon den aktiven Vordergrund verlässt oder Bildschirmaufnahme, -aufzeichnung oder Spiegelung erkennt, werden sensible Albuminhalte automatisch verdeckt und der Sperrschutz ausgelöst.",
+            "**Trennung mit zwei Alben:** Da Alltagsalbum und Privates Album auf demselben Entsperrbildschirm unabhängige Passwörter nutzen, legt das Entsperren deines Alltagsalbums für Arbeitsbilder niemals dein Privates Album offen. Lies, wie [ein eigenes Passwort für private Fotos](https://freezonapp.com/guides/de/separate-password-for-iphone-photos/) auf geteilten oder präsentierten Geräten klare Grenzen zieht.",
+            "**Anpassbare automatische Sperre:** Stelle die automatische Sperre in den Einstellungen auf 30 Sekunden oder 1 Minute – oder tippe zum sofortigen Sperren –, damit ein vergessener geöffneter Tresor nicht offenbleibt.",
+            "Hinweis: Freezon greift nicht direkt in Zoom-, Teams- oder AirPlay-Steuerungen ein, und iOS-Screenshot-Hinweise erfolgen erst nach der Aufnahme, statt die Systemtaste zu blockieren. Wer private Dateien aus Apple Fotos entfernt und in einem Tresor mit Bildschirmaufnahme-Erkennung speichert, beseitigt das Risiko direkt an der Quelle.",
+            "Wenn private Schnappschüsse auch zwischen Meetings nicht auf deinem Home-Bildschirm auftauchen sollen, sieh dir unseren Ratgeber an, wie du [private Fotos aus iPhone-Foto-Widgets heraushältst](https://freezonapp.com/guides/de/iphone-photo-widgets-private-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Häufige Fragen",
+          "paragraphs": [
+            "**Tauchen in Freezon gespeicherte Fotos in Fotoauswahlen von Zoom, Slack oder WhatsApp auf?** Nein. Sobald du Fotos in Freezon importiert und das Entfernen der Systemoriginale bestätigt hast (einschließlich Leeren von „Zuletzt gelöscht“ in Apple Fotos), lesen Standard-iOS-Fotoauswahlen nur Apple Fotos und sehen deine verschlüsselten Freezon-Alben nicht.",
+            "**Sperrt sich Freezon automatisch, wenn ich die App während AirPlay-Spiegelung oder Bildschirmaufnahme versehentlich öffne?** Ja. Erkennt Freezon eine Bildschirmaufnahme, -aufzeichnung oder Spiegelung – oder verlässt die App den aktiven Vordergrund –, werden sensible Albuminhalte hinter einem Sichtschutz verborgen und die Sperre ausgelöst.",
+            "**Wie viel kann ich kostenlos speichern und gibt es ein Abo?** Freezon hat kein Abo und erfordert kein Konto. Kostenlos kannst du bis zu 100 Elemente im Alltagsalbum und 10 Elemente im Privaten Album speichern, inklusive lokalem verschlüsseltem .pvb-Dateibackup. Freezon Pro ist ein einmaliger Kauf ohne Abo, der die App-Elementlimits aufhebt und zusätzliche Layouts, Pro-App-Icons sowie optionales Ende-zu-Ende-verschlüsseltes iCloud-Backup freischaltet."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Wähle nach dem geprüften, verschlüsselten Import in Freezon, ob die Originale in Apple Fotos bleiben oder bereinigt werden sollen.",
+        "Freezon verdeckt Albuminhalte mit einem Sichtschutz und löst beim Verlassen des Vordergrunds oder bei Bildschirmaufnahme die Sperre aus."
+      ]
+    },
+    "fr": {
+      "title": "Comment masquer des photos privées lors d’un partage d’écran iPhone, d’AirPlay ou d’une présentation",
+      "deck": "Sortez vos photos sensibles de Photos d’Apple avec Freezon : chiffrement local, mots de passe indépendants et écran de confidentialité lors d’AirPlay ou d’une capture.",
+      "download": "Voir sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Lors d’un partage d’écran iPhone sur Zoom ou Teams — ou en diffusant des photos de vacances sur la télévision via AirPlay — un seul geste maladroit suffit à exposer des photos personnelles, des captures de conversations ou des documents médicaux présents dans votre pellicule. La méthode la plus propre pour supprimer ce risque durablement et masquer des photos privées lors d’un partage d’écran iPhone consiste à déplacer ces médias hors de Photos d’Apple vers « Freezon », où chaque fichier est chiffré sur l’appareil derrière un mot de passe indépendant et reste totalement invisible pour Photos d’Apple et les sélecteurs photo du système.",
+            "Même si vous ouvrez Freezon par inadvertance pendant une recopie vidéo ou un enregistrement, l’app masque le contenu de l’album derrière un écran de confidentialité et déclenche le verrouillage dès qu’elle détecte une capture d’écran, une recopie ou un passage en arrière-plan — sans compte ni envoi dans le cloud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Vérifications rapides avant de lancer AirPlay ou un partage d’écran",
+          "paragraphs": [
+            "Avant d’appuyer sur Partager l’écran ou AirPlay, deux réflexes intégrés à iOS évitent la plupart des imprévus :",
+            "**Activez Ne pas déranger ou un mode Concentration Présentation** afin que les aperçus de messages et notifications photo n’apparaissent pas sur l’écran partagé.",
+            "**Évitez d’ouvrir la grille Récents en direct :** Utilisez la feuille de partage d’Apple ou sélectionnez un album dédié avant de lancer la recopie vidéo — tout en gardant à l’esprit que les sélecteurs photo standard d’apps tierces continuent d’accéder à votre photothèque Photos d’Apple si ces éléments y restent.",
+            "Au quotidien, garder les photos professionnelles, familiales et ordinaires dans Photos d’Apple est pratique. La vraie solution est de veiller à ce que les clichés vraiment privés ne se trouvent jamais dans cette même photothèque."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Déplacer les photos sensibles hors de Photos d’Apple et des sélecteurs système",
+          "paragraphs": [
+            "L’album Masquées de Photos d’Apple retire bien les clichés de la grille principale, mais ces fichiers restent dans Photos d’Apple sous le même code d’accès de l’appareil et restent trop proches d’une fausse manipulation en direct. Déplacer les éléments choisis dans Freezon les sépare complètement de votre pellicule système.",
+            "1. Ouvrez Freezon sur votre iPhone ou iPad (iOS 18 / iPadOS 18 ou ultérieur) et configurez votre **Album quotidien** — puis, si vous le souhaitez, un **Album privé** doté de son propre mot de passe.",
+            "2. Importez les photos, vidéos, Live Photos, GIF ou captures d’écran que vous ne voulez jamais voir apparaître près d’une présentation ou d’une session AirPlay. Chaque fichier est chiffré individuellement sur l’appareil en AES-256-GCM et reste consultable hors ligne après import.",
+            "3. Vérifiez les éléments importés dans Freezon, puis choisissez de conserver les originaux du système ou de les nettoyer après l’import (avec confirmation d’iOS). Pour les retirer totalement de Photos d’Apple, videz aussi l’album **Supprimées récemment** de Photos d’Apple.",
+            "Une fois les originaux nettoyés de Photos d’Apple, ils ne peuvent plus apparaître dans un diaporama AirPlay, un sélecteur de messagerie ou un défilement accidentel dans Récents. Pour le détail étape par étape, consultez notre guide pour [sortir vos photos privées de Photos d’Apple](https://freezonapp.com/guides/fr/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Verrouillage automatique et écran de confidentialité lors d’une capture",
+          "paragraphs": [
+            "Même en présentant avec précaution, il arrive de changer rapidement d’app en réunion. Freezon est conçu pour rester discret dès que votre écran est observé :",
+            "**Écran de confidentialité et verrouillage en cas de capture :** Lorsque Freezon quitte le premier plan actif ou détecte une capture d’écran, un enregistrement ou une recopie vidéo, l’app couvre le contenu sensible de l’album et déclenche automatiquement le verrouillage.",
+            "**Séparation par double album :** Comme l’Album quotidien et l’Album privé utilisent des mots de passe indépendants sur le même écran de déverrouillage, ouvrir votre Album quotidien pour montrer des images professionnelles ne dévoile jamais votre Album privé. Découvrez comment [définir un mot de passe séparé pour vos photos privées](https://freezonapp.com/guides/fr/separate-password-for-iphone-photos/) garde des frontières nettes sur un appareil partagé ou utilisé en présentation.",
+            "**Verrouillage automatique personnalisable :** Réglez le verrouillage automatique après inactivité sur 30 secondes ou 1 minute dans Réglages — ou touchez pour verrouiller immédiatement — afin qu’un coffre oublié ouvert ne reste jamais exposé.",
+            "Notez que Freezon ne modifie pas directement les commandes de Zoom, Teams ou AirPlay, et que les notifications de capture d’écran d’iOS interviennent après la prise de capture sans bloquer le bouton système. Retirer les fichiers privés de Photos d’Apple pour les placer dans un coffre sensible à la capture d’écran supprime le risque d’exposition à la source.",
+            "Si vous souhaitez aussi empêcher des clichés privés d’apparaître sur l’écran d’accueil entre deux réunions, consultez notre guide pour [exclure vos photos privées des widgets Photos sur iPhone](https://freezonapp.com/guides/fr/iphone-photo-widgets-private-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Questions fréquentes",
+          "paragraphs": [
+            "**Les photos stockées dans Freezon apparaissent-elles dans les sélecteurs photo de Zoom, Slack ou WhatsApp ?** Non. Une fois les photos importées dans Freezon et la suppression des originaux système confirmée (y compris en vidant Supprimées récemment dans Photos d’Apple), les sélecteurs iOS standard ne lisent que Photos d’Apple et ne voient pas vos albums chiffrés Freezon.",
+            "**Freezon se verrouille-t-il automatiquement si je l’ouvre par erreur pendant une recopie AirPlay ou un enregistrement d’écran ?** Oui. Lorsque Freezon détecte une capture d’écran, un enregistrement ou une recopie vidéo — ou lorsque l’app quitte le premier plan actif — il masque le contenu sensible derrière un écran de confidentialité et déclenche le verrouillage.",
+            "**Combien d’éléments puis-je stocker gratuitement et y a-t-il un abonnement ?** Freezon est sans abonnement et ne nécessite aucun compte. Vous pouvez stocker gratuitement jusqu’à 100 éléments dans l’Album quotidien et 10 éléments dans l’Album privé, avec sauvegarde locale par fichier chiffré .pvb incluse. Freezon Pro est un achat unique à vie qui lève les limites d’éléments de l’app et débloque des mises en page supplémentaires, des icônes Pro et la sauvegarde iCloud chiffrée de bout en bout en option."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Choisissez de conserver les originaux dans Photos d’Apple ou de les nettoyer après vérification de l’import chiffré dans Freezon.",
+        "Freezon couvre le contenu de l’album derrière un écran de confidentialité et déclenche le verrouillage hors premier plan ou lors d’une capture."
+      ]
+    },
+    "it": {
+      "title": "Come nascondere foto private durante la condivisione schermo su iPhone, AirPlay o presentazioni",
+      "deck": "Sposta le foto sensibili fuori da Foto di Apple in Freezon con crittografia sul dispositivo, password indipendenti e schermo privacy durante AirPlay o acquisizione.",
+      "download": "Visualizza su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Quando avvii la condivisione schermo su iPhone in una chiamata Zoom o Teams — oppure trasmetti le foto delle vacanze alla TV del salotto con AirPlay — basta uno scorrimento involontario per mostrare scatti personali, screenshot di chat o referti medici presenti nel rullino. Il modo più pulito per eliminare definitivamente questo rischio e nascondere foto private nella condivisione schermo su iPhone è spostare i file sensibili fuori da Foto di Apple dentro «Freezon», dove ogni elemento è crittografato sul dispositivo dietro una password indipendente e resta invisibile a Foto di Apple e ai selettori di sistema.",
+            "Anche se apri Freezon per errore mentre stai duplicando o registrando lo schermo, l’app copre il contenuto dell’album con uno schermo privacy e attiva il blocco quando rileva acquisizione schermo, duplicazione o passaggio in background, senza account né caricamenti sul cloud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Controlli rapidi prima di avviare AirPlay o la condivisione schermo",
+          "paragraphs": [
+            "Prima di toccare Condividi schermo o AirPlay, due abitudini integrate in iOS riducono subito le sorprese:",
+            "**Attiva Non disturbare o una Full immersion per presentazioni** così le anteprime dei messaggi e le notifiche fotografiche non scendono sullo schermo condiviso.",
+            "**Evita di aprire la griglia principale Recenti dal vivo:** Usa il foglio di condivisione di Apple oppure scegli un album dedicato prima della duplicazione — ricordando però che i selettori foto standard delle app di terze parti continuano a leggere la libreria principale di Foto di Apple finché quegli elementi restano lì.",
+            "Nell’uso quotidiano ha senso tenere foto di lavoro, famiglia e scatti comuni in Foto di Apple. La vera soluzione è fare in modo che le immagini davvero private non si trovino mai nella stessa libreria."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sposta le foto sensibili fuori da Foto di Apple e dai selettori di sistema",
+          "paragraphs": [
+            "L’album Nascosti di Foto di Apple toglie le immagini dalla griglia principale, ma quei file restano comunque dentro Foto di Apple sotto lo stesso codice del dispositivo e durante una condivisione dal vivo possono sembrare a un passo da un errore. Spostare gli elementi scelti in Freezon li separa del tutto dal rullino di sistema.",
+            "1. Apri Freezon su iPhone o iPad (iOS 18 / iPadOS 18 o successivo) e configura il tuo **Album quotidiano** — e, se vuoi, un **Album privato** con una password separata.",
+            "2. Importa foto, video, Live Photo, GIF o screenshot che non vuoi mai vicino a una presentazione o a una sessione AirPlay. Ogni elemento viene crittografato singolarmente sul dispositivo con crittografia AES-256-GCM e funziona offline dopo l’importazione.",
+            "3. Controlla gli elementi importati dentro Freezon, poi scegli se tenere gli originali di sistema o ripulirli dopo l’importazione (con conferma di iOS). Per rimuoverli del tutto da Foto di Apple, svuota anche l’album **Eliminati di recente** in Foto di Apple.",
+            "Una volta ripuliti gli originali da Foto di Apple, non possono più comparire nelle presentazioni AirPlay, nei selettori delle app di messaggistica o scorrendo per sbaglio Recenti. Per una guida passo passo al trasferimento, leggi come [spostare le foto private fuori da Foto di Apple](https://freezonapp.com/guides/it/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Blocco automatico e schermo privacy durante l’acquisizione schermo",
+          "paragraphs": [
+            "Anche chi presenta con attenzione a volte passa rapidamente da un’app all’altra durante una riunione. Freezon è progettato per restare discreto quando qualcuno guarda il tuo schermo:",
+            "**Schermo privacy e blocco su acquisizione schermo:** Quando Freezon esce dal primo piano attivo o rileva acquisizione schermo, registrazione o duplicazione, copre i contenuti sensibili dell’album e attiva automaticamente la protezione di blocco.",
+            "**Separazione con doppio album:** Poiché Album quotidiano e Album privato usano password indipendenti sulla stessa schermata di sblocco, aprire l’Album quotidiano per foto di lavoro non rivela mai l’Album privato. Scopri come [impostare una password separata per le foto private](https://freezonapp.com/guides/it/separate-password-for-iphone-photos/) mantiene confini chiari sui dispositivi condivisi o usati in presentazione.",
+            "**Blocco automatico personalizzabile:** Imposta il blocco automatico per inattività a 30 secondi o 1 minuto nelle Impostazioni — oppure tocca per bloccare subito — così una cassaforte dimenticata aperta non resta mai esposta.",
+            "Nota che Freezon non modifica direttamente i controlli di Zoom, Teams o AirPlay, e le notifiche di screenshot di iOS avvengono dopo lo scatto anziché bloccare il tasto di sistema. Spostare i file privati fuori da Foto di Apple dentro una cassaforte sensibile all’acquisizione schermo elimina l’esposizione alla radice.",
+            "Se vuoi anche impedire che scatti privati compaiano sulla schermata Home tra una riunione e l’altra, leggi la nostra guida per [tenere le foto private fuori dai widget Foto di iPhone](https://freezonapp.com/guides/it/iphone-photo-widgets-private-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Domande frequenti",
+          "paragraphs": [
+            "**Le foto salvate in Freezon compaiono nei selettori foto di Zoom, Slack o WhatsApp?** No. Dopo aver importato le foto in Freezon e confermato la rimozione degli originali di sistema (svuotando anche Eliminati di recente in Foto di Apple), i selettori standard di iOS leggono solo Foto di Apple e non possono vedere i tuoi album crittografati in Freezon.",
+            "**Freezon si blocca automaticamente se lo apro per errore durante la duplicazione AirPlay o la registrazione schermo?** Sì. Quando Freezon rileva acquisizione schermo, registrazione o duplicazione — o quando l’app lascia il primo piano attivo — nasconde i contenuti sensibili con uno schermo privacy e attiva il blocco.",
+            "**Quanto posso salvare gratis ed esiste un abbonamento?** Freezon non ha abbonamenti e non richiede alcun account. Puoi salvare gratis fino a 100 elementi nell’Album quotidiano e 10 elementi nell’Album privato, con backup locale su file crittografato .pvb incluso. Freezon Pro è un acquisto unico a vita che rimuove i limiti di elementi dell’app e sblocca layout extra, icone Pro e backup opzionale su iCloud con crittografia end-to-end."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Scegli se mantenere gli originali in Foto di Apple o ripulirli dopo aver verificato l’importazione crittografata in Freezon.",
+        "Freezon copre il contenuto dell’album con uno schermo privacy e attiva il blocco quando lasci il primo piano o durante l’acquisizione schermo."
+      ]
+    }
+  }
+}

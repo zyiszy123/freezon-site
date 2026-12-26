@@ -1,0 +1,615 @@
+{
+  "slug": "stop-private-photos-iphone-memories-lock-screen-shuffle",
+  "product": "vault",
+  "screens": [
+    "unlock-passcode",
+    "settings-autolock"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    2,
+    3
+  ],
+  "content": {
+    "en": {
+      "title": "How to Stop Private Photos From Appearing in iPhone Memories, Featured Photos, and Lock Screen Shuffle",
+      "deck": "Keep everyday Lock Screen Photo Shuffle, StandBy, and Apple Photos Memories running while isolating private photos in Freezon behind an independent password.",
+      "download": "View on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Nothing kills the joy of iPhone's Lock Screen Photo Shuffle, StandBy mode, or Apple Photos Memories faster than an awkward selfie, an ex's photo, or a private snapshot suddenly lighting up your screen on a café table or office desk. While iOS lets you turn off Featured Content or exclude specific people, the only way to keep everyday highlights running while guaranteeing selected photos never resurface is moving those private items out of Apple Photos into “Freezon”—an on-device encrypted photo vault locked behind its own password.",
+            "Freezon does not change Apple Photos settings or lock-screen wallpapers directly. Instead, once you import private photos and clean up the system originals, Apple Photos simply has no access to them—so your Lock Screen Shuffle, StandBy clock, and Memories stay fun and stress-free."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Quick iOS Fixes to Stop Awkward Surprises Right Away",
+          "paragraphs": [
+            "If you want to adjust Apple's built-in curation settings first, start here:",
+            "**Turn off Featured Content globally:** Open **Settings → Apps → Photos** and switch off **Show Featured Content** to stop Memories and Featured Photos from auto-generating across Photos and widgets.",
+            "**Feature a person less (or never):** In Apple Photos, open a photo of someone you do not want resurfaced, tap the ... button, and choose **Feature [Name] Less** (either less frequently or never).",
+            "**Limit Lock Screen Photo Shuffle to a manual album:** Long-press your Lock Screen, tap **Customize**, pick **Photo Shuffle**, and choose **Album** instead of People or Nature so your wallpaper only pulls from photos you hand-picked.",
+            "These toggles help, yet shutting off Featured Content turns off all the happy memories too—and forgetting to exclude just one new photo still leaves it eligible for auto-curation."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why Apple Photos' Hidden Album Leaves Gaps—and How Separate Storage Fixes Them",
+          "paragraphs": [
+            "Moving a picture to Apple Photos' Hidden album excludes it from Memories, Featured Photos, and Lock Screen Shuffle. However, Hidden still lives inside Apple Photos, unlocks with your exact iPhone passcode or Face ID, offers no folder organization, and still syncs across every device signed into iCloud Photos. For a deeper side-by-side comparison, read [iPhone Hidden Album vs. Photo Vault](https://freezonapp.com/guides/iphone-hidden-album-vs-photo-vault/).",
+            "When you want genuine separation without giving up your Lock Screen wallpapers:",
+            "1. Open Freezon on your iPhone or iPad (iOS 18 / iPadOS 18 or later) and create your **Everyday Album**, plus an optional **Private Album** behind a completely independent password.",
+            "2. Import the private photos, videos, GIFs, or Live Photos you never want near Memories, StandBy, or Lock Screen Shuffle. Freezon preserves original quality and encrypts every file locally with AES-256-GCM encryption.",
+            "3. Open Freezon and confirm your imported items look right, then choose to clean up the originals from Apple Photos (confirmed by iOS) and empty Apple Photos' **Recently Deleted**. See our full checklist for [moving private photos out of Apple Photos](https://freezonapp.com/guides/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Keep Everyday Lock Screen Rotation On While Isolating Private Photos",
+          "paragraphs": [
+            "Once private items live strictly inside Freezon, you can leave Lock Screen Photo Shuffle, StandBy, and Apple Photos Memories turned on for travel shots, pets, and friends—knowing private moments are completely outside Apple's curation pipeline.",
+            "**Independent password boundary:** Your Private Album always requires its own password (never your lock-screen passcode or Face ID), and idle Auto-Lock plus a background privacy shield keep the vault closed whenever you set your phone down.",
+            "**No accidental Home Screen leaks either:** If you also use Home Screen photo widgets, see how this same separation works in our guide on [keeping private photos out of iPhone photo widgets](https://freezonapp.com/guides/iphone-photo-widgets-private-photos/).",
+            "**Offline access with optional encrypted backups:** Browse your private library offline with no account or ads. Back up anytime to a local encrypted .pvb file in Apple Files for free, or unlock Freezon Pro (one-time lifetime purchase, no subscription) to lift the free limits (100 items in Everyday Album, 10 in Private Album) and enable optional end-to-end encrypted iCloud backup."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "paragraphs": [
+            "**Can Freezon directly turn off Apple Photos Memories or edit my Lock Screen wallpaper?** No. Freezon never modifies system iOS settings or Apple Photos preferences. It prevents leaks cleanly by storing selected private media in separate, locally encrypted storage outside Apple Photos once you confirm removal of the system originals.",
+            "**If I move photos to Freezon and delete the Apple Photos originals, do I lose photo quality or Live Photo motion?** No. Freezon imports and exports supported photos, videos, GIFs, and Live Photos as original resources without recompressing them. Always check your imported items inside Freezon before clearing Apple Photos' **Recently Deleted**.",
+            "**Can I use Face ID for my everyday vault while keeping my private vault password-only?** Yes. In Freezon's dual-album setup, the Everyday Album supports optional Face ID or Touch ID on compatible devices, while the Private Album always unlocks with its own independent password."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "The Freezon unlock screen in English, where an independent password opens the matching encrypted album separately from your iPhone passcode.",
+        "The Freezon Settings screen in English showing Password & Security options, including Change Password, Update Recovery Code, and Auto-Lock."
+      ]
+    },
+    "zh-Hans": {
+      "title": "如何防止私密照片出现在 iPhone 回忆、精选照片和锁屏照片随机显示中",
+      "deck": "保留日常锁屏照片随机显示、待机显示与回忆功能，同时把私密照片移入「定格私密相册」，用独立密码与本机加密彻底隔离。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "手机放在咖啡馆桌面或办公桌上，iPhone 的锁屏照片随机显示、待机显示或 Apple“照片”的回忆却突然弹出一张尴尬自拍、前任合影或私密快照——没有什么比这更扫兴的了。虽然 iOS 允许关闭“显示精选内容”或减少推荐特定人物，但如果想保留日常精彩回放、又确保指定私密照片绝对不会再次冒出来，最彻底的做法是把这些照片移出 Apple“照片”，存进「定格私密相册」——一款使用独立密码保护的本机加密私密相册。",
+            "定格私密相册不会直接修改 Apple“照片”设置或锁屏墙纸。你只需将私密照片导入相册并按系统提示清理原图，Apple“照片”自然就再也读取不到它们，让你的锁屏照片随机显示、待机显示时钟和回忆始终安心好用。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "立刻止损：先用 iOS 自带设置避免尴尬弹窗",
+          "paragraphs": [
+            "如果你想先调整 Apple“照片”的自带推荐开关，可以从以下三步入手：",
+            "**全局关闭精选内容：** 打开 **设置 → App → 照片**，关闭 **显示精选内容**，即可停止“照片”App 和小组件自动生成回忆与精选照片。",
+            "**减少（或永不）推荐特定人物：** 在 Apple“照片”中打开不想再被推荐的某人照片，轻点右上角 ... 按钮，选择 **减少推荐[姓名]**（可选择减少频率或永不推荐）。",
+            "**将锁屏照片随机显示限定为自选相簿：** 长按锁定屏幕，轻点 **自定**，选择 **照片随机显示**，并将来源设为 **相簿** 而非“人物”或“自然”，确保墙纸只轮播你手动挑好的照片。",
+            "这些开关能解燃眉之急，但一刀切关闭“显示精选内容”会连开心回忆一并停掉；而且只要漏掉一张新拍的照片没手动排除，它依然可能被系统自动抽中。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "为什么 Apple“照片”的“已隐藏”仍有漏洞，以及独立存储如何解决",
+          "paragraphs": [
+            "把照片移入 Apple“照片”的“已隐藏”相簿确实能让它避开回忆、精选照片和锁屏照片随机显示。但“已隐藏”依然留在系统“照片”内部，直接用你的 iPhone 锁屏密码或面容 ID 解锁，不支持文件夹分类，而且还会同步到登录同一 iCloud 照片的所有设备。如果想深入了解两者的差别，可查看 [iPhone 已隐藏相簿与私密相册对比](https://freezonapp.com/guides/zh-Hans/iphone-hidden-album-vs-photo-vault/)。",
+            "若希望既不放弃锁屏轮播墙纸，又能实现真正的隔离存放：",
+            "1. 在 iPhone 或 iPad（iOS 18 / iPadOS 18 及以上）打开定格私密相册，创建你的 **日常相册**，还可按需设置使用完全独立密码的 **私密相册**。",
+            "2. 导入你绝不想出现在回忆、待机显示或锁屏照片随机显示里的私密照片、视频、GIF 或实况照片。定格私密相册会保留原片画质，并在本机使用 AES-256-GCM 逐一加密存储。",
+            "3. 在定格私密相册中打开核对导入内容无误后，选择清理 Apple“照片”里的原图（需经 iOS 系统弹窗确认），再清空 Apple“照片”的 **最近删除**。完整操作清单请参考 [如何将私密照片安全移出 Apple 照片](https://freezonapp.com/guides/zh-Hans/move-photos-out-of-apple-photos/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "把私密照片单独隔离，放心开启日常锁屏轮播",
+          "paragraphs": [
+            "当私密内容只保存在定格私密相册里之后，你就可以安心打开锁屏照片随机显示、待机显示和 Apple“照片”回忆，让旅行、宠物和好友照片正常轮播，完全不用担心私密画面进入系统推荐流程。",
+            "**独立密码边界：** 私密相册始终必须输入专属密码解锁（不使用锁屏密码或面容 ID），配合闲置自动锁定与后台隐私遮罩，放下手机即自动合上相册。",
+            "**主屏幕照片小组件同样不泄密：** 如果你还使用了主屏幕照片小组件，可以参阅 [如何防止私密照片出现在 iPhone 照片小组件中](https://freezonapp.com/guides/zh-Hans/iphone-photo-widgets-private-photos/)，了解同样的隔离思路。",
+            "**离线浏览与可选加密备份：** 无需注册账号、无广告，随时离线查看私密图库。你可以免费在 Apple“文件”中随时导出本地加密 .pvb 备份文件；如需解除免费容量上限（日常相册 100 项、私密相册 10 项）并启用可选的端到端加密 iCloud 备份，可一次性买断定格私密相册 Pro（终身版，无订阅）。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常见问题",
+          "paragraphs": [
+            "**定格私密相册能直接关闭 Apple“照片”的回忆，或修改锁屏墙纸吗？** 不能。定格私密相册不会修改任何 iOS 系统设置或 Apple“照片”偏好。它通过把选定私密媒体单独加密保存在系统“照片”之外，并在你确认删除系统原图后彻底切断来源，从而干净地避免误曝光。",
+            "**把照片移入定格私密相册并删掉 Apple“照片”原图后，会损失画质或实况照片动态吗？** 不会。定格私密相册按原始资源导入和导出受支持的照片、视频、GIF 与实况照片，不进行二次压缩。清空 Apple“照片”的 **最近删除** 前，请务必先在定格私密相册中检查确认导入内容完整。",
+            "**我可以给日常相册开启面容 ID，同时让私密相册只用密码解锁吗？** 可以。在定格私密相册的双层相册结构中，日常相册可在受支持设备上按需开启面容 ID 或触控 ID，而私密相册始终只通过独立密码解锁。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "定格私密相册的英文解锁界面：输入独立密码即可打开对应的加密相册，与 iPhone 锁屏密码完全分开。",
+        "定格私密相册的英文“设置”界面，展示“密码与安全”相关选项，包括更改密码、更新恢复码和自动锁定。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "如何避免私密照片出現在 iPhone 回憶、精選照片與鎖定畫面照片隨機顯示中",
+      "deck": "保留日常鎖定畫面照片隨機顯示、待機模式與回憶功能，同時將私密照片移入「定格私密相簿」，以獨立密碼與本機加密徹底隔離。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "手機擺在咖啡廳或辦公桌上，iPhone 的鎖定畫面照片隨機顯示、待機模式或 Apple「照片」的回憶卻突然跳出尷尬自拍、前任合照或私密畫面，瞬間令人坐立難安。雖然 iOS 可以關閉「顯示精選內容」或減少精選特定人物，但若想繼續享受日常精彩回顧，同時確保指定私密照片絕不會再次浮現，最穩妥的做法是將這些項目移出 Apple「照片」，存進「定格私密相簿」——一款以獨立密碼上鎖的本機加密私密相簿。",
+            "定格私密相簿不會直接變更 Apple「照片」設定或鎖定畫面背景圖片。只要將私密照片匯入並依系統提示清理原檔，Apple「照片」就再也存取不到它們，讓你的鎖定畫面照片隨機顯示、待機模式時鐘與回憶都能輕鬆無壓力地運作。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "立即止血：先用 iOS 內建設定擋下尷尬畫面",
+          "paragraphs": [
+            "如果你想先調整 Apple 內建的自動精選設定，可以從以下步驟開始：",
+            "**全域關閉精選內容：** 開啟 **設定 → App → 照片**，關閉 **顯示精選內容**，即可停止「照片」與小工具自動產生回憶與精選照片。",
+            "**減少（或永不）精選特定人物：** 在 Apple「照片」中打開不想再被推播的人物照片，點一下 ... 按鈕，選擇 **減少精選「[姓名]」**（可設為減少頻率或永不精選）。",
+            "**將鎖定畫面照片隨機顯示限定於手動相簿：** 長按鎖定畫面，點一下 **自訂**，選取 **照片隨機顯示**，並改選 **相簿** 而非「人物」或「自然」，讓背景圖片只輪播你親手挑選的照片。",
+            "這些開關能暫時幫上忙，但關閉「顯示精選內容」也會把開心的回憶一併關掉；而且只要忘記排除任何一張新照片，它依然可能被系統自動挑中。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "為什麼 Apple「照片」的「已隱藏」仍有破口，以及獨立空間如何補強",
+          "paragraphs": [
+            "把照片移到 Apple「照片」的「已隱藏」相簿確實能將它排除在回憶、精選照片和鎖定畫面照片隨機顯示之外。不過「已隱藏」仍留在系統「照片」裡，使用與你 iPhone 相同的解鎖密碼或 Face ID，缺乏資料夾分類，且仍會同步到所有登入 iCloud 照片的裝置。想看更完整的比較，請參考 [iPhone 已隱藏相簿與私密相簿比較](https://freezonapp.com/guides/zh-Hant/iphone-hidden-album-vs-photo-vault/)。",
+            "當你想要真正隔離私密照片，又不必放棄鎖定畫面背景圖片：",
+            "1. 在 iPhone 或 iPad（iOS 18 / iPadOS 18 或以上版本）開啟定格私密相簿，建立你的 **日常相簿**，並可選配使用完全獨立密碼的 **私密相簿**。",
+            "2. 匯入絕不想出現在回憶、待機模式或鎖定畫面照片隨機顯示中的私密照片、影片、GIF 或原況照片。定格私密相簿會完整保留原始畫質，並於本機以 AES-256-GCM 逐檔加密。",
+            "3. 在定格私密相簿內確認匯入的檔案都正常顯示，接著選擇清理 Apple「照片」原檔（須經 iOS 系統確認），再清空 Apple「照片」的 **最近刪除**。完整步驟可參閱 [將私密照片移出 Apple 照片完整清單](https://freezonapp.com/guides/zh-Hant/move-photos-out-of-apple-photos/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "隔離私密照片，安心保持日常鎖定畫面輪播",
+          "paragraphs": [
+            "私密檔案只留在定格私密相簿後，你就能放心讓鎖定畫面照片隨機顯示、待機模式與 Apple「照片」回憶繼續展示旅遊、寵物與好友畫面，確信私密時刻完全置身 Apple 自動推薦流程之外。",
+            "**獨立密碼界線：** 私密相簿一律必須輸入專屬密碼解鎖（不會沿用鎖定畫面密碼或 Face ID），搭配閒置自動鎖定與背景隱私遮罩，放下手機時即自動關上相簿。",
+            "**主畫面照片小工具也不怕外洩：** 如果你同時使用主畫面照片小工具，可參考 [如何避免私密照片出現在 iPhone 照片小工具中](https://freezonapp.com/guides/zh-Hant/iphone-photo-widgets-private-photos/)，套用相同的隔離方式。",
+            "**離線瀏覽搭配可選加密備份：** 無須帳號、無廣告，隨時離線檢視私密圖庫。你可免費透過 Apple「檔案」隨時建立本機加密 .pvb 備份檔，或一次買斷定格私密相簿 Pro（終身授權、無訂閱制），解除免費額度限制（日常相簿 100 項、私密相簿 10 項）並啟用可選的端對端加密 iCloud 備份。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常見問題",
+          "paragraphs": [
+            "**定格私密相簿可以直接關閉 Apple「照片」的回憶或編輯鎖定畫面背景圖片嗎？** 不行。定格私密相簿不會修改任何 iOS 系統設定或 Apple「照片」偏好設定。它是在你確認移除系統原檔後，將選定的私密媒體獨立加密保存在 Apple「照片」之外，從源頭防止意外曝光。",
+            "**將照片移入定格私密相簿並刪除 Apple「照片」原檔，會損失畫質或原況照片動態嗎？** 不會。定格私密相簿會以原始資源匯入與匯出支援的照片、影片、GIF 與原況照片，不經重新壓縮。清空 Apple「照片」的 **最近刪除** 前，請務必先在定格私密相簿中確認匯入檔案都完好無缺。",
+            "**日常相簿可以啟用 Face ID，同時讓私密相簿維持純密碼解鎖嗎？** 可以。在定格私密相簿的雙相簿架構中，日常相簿於支援裝置上可選用 Face ID 或 Touch ID，而私密相簿始終僅以獨立密碼解鎖。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "定格私密相簿的英文解鎖畫面：輸入獨立密碼即可開啟對應的加密相簿，與 iPhone 鎖定畫面密碼分開運作。",
+        "定格私密相簿的英文「設定」畫面，顯示「密碼與安全性」選項，包含更改密碼、更新復原碼與自動鎖定。"
+      ]
+    },
+    "ja": {
+      "title": "iPhoneのメモリー・おすすめの写真・ロック画面の写真シャッフルにプライベートな写真を表示させない方法",
+      "deck": "日常のロック画面の写真シャッフルやスタンバイ、メモリーは楽しんだまま、見られたくない写真だけを独立パスワード保護のFreezonへ隔離する方法を解説します。",
+      "download": "App Storeからダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "カフェのテーブルやオフィスのデスクに置いたiPhoneで、ロック画面の写真シャッフルやスタンバイ、Appleの「写真」アプリのメモリーに、気まずい自撮りや元恋人の写真、プライベートな一枚が突然映し出されるほど冷や汗をかく瞬間はありません。iOSには「おすすめのコンテンツを表示」をオフにしたり特定の人物を除外したりする機能がありますが、日常の思い出は楽しんだまま選んだ写真だけを二度と表示させない確実な方法は、その写真をAppleの「写真」から「Freezon」へ移すことです。Freezonは端末内で暗号化し、独立したパスワードで施錠できるプライベートアルバムです。",
+            "FreezonがAppleの「写真」の設定やロック画面の壁紙を直接書き換えることはありません。見られたくない写真を取り込み、システムの原本を整理してしまえば、Appleの「写真」からは参照できなくなるため、ロック画面の写真シャッフルもスタンバイ時計もメモリーも安心して使い続けられます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "まずは今すぐできるiOS標準設定での対策",
+          "paragraphs": [
+            "最初にApple標準のおすすめ表示設定を見直したい場合は、次の手順から始めてください。",
+            "**おすすめのコンテンツをまとめてオフにする：** **設定 → アプリ → 写真** を開き、**おすすめのコンテンツを表示** をオフにすると、「写真」アプリやウィジェット全体でメモリーやおすすめの写真が自動生成されなくなります。",
+            "**特定の人物の表示を減らす（または表示しない）：** Appleの「写真」で表示したくない人物の写真を開き、... ボタンをタップして **[名前]のおすすめを減らす** を選びます（頻度を減らす、または一切表示しない設定が可能です）。",
+            "**ロック画面の写真シャッフルを手動アルバムに限定する：** ロック画面を長押しして **カスタマイズ** をタップし、**写真シャッフル** で「ピープル」や「自然」ではなく **アルバム** を選ぶと、自分で選んだ写真だけが表示されるようになります。",
+            "これらの設定は役立ちますが、「おすすめのコンテンツを表示」をオフにすると楽しい思い出まで消えてしまいます。また、新しく撮った1枚を除外し忘れただけで、再び自動表示の対象になってしまいます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Apple「写真」の「非表示」アルバムの限界と、保管場所を分ける解決策",
+          "paragraphs": [
+            "写真をAppleの「写真」の「非表示」アルバムに移すと、メモリーやおすすめの写真、ロック画面の写真シャッフルには表示されなくなります。しかし「非表示」は依然としてAppleの「写真」の中にあり、iPhone本体のパスコードやFace IDでそのまま開け、フォルダ整理もできず、iCloud写真にサインインしているすべての端末に同期されます。詳しい違いは [iPhoneの「非表示」アルバムと写真保管アプリの比較](https://freezonapp.com/guides/ja/iphone-hidden-album-vs-photo-vault/) をご覧ください。",
+            "ロック画面の壁紙を楽しみつつ、プライベートな写真をきちんと分離したい場合の手順は次の通りです。",
+            "1. iPhoneまたはiPad（iOS 18 / iPadOS 18以降）でFreezonを開き、**Everyday Album（日常アルバム）** と、必要に応じて完全に独立したパスワードで開く **Private Album（プライベートアルバム）** を作成します。",
+            "2. メモリーやスタンバイ、ロック画面の写真シャッフルに出したくない写真・動画・GIF・Live Photosを取り込みます。Freezonは元の画質を保ったまま、すべてのファイルを端末内でAES-256-GCM暗号化します。",
+            "3. Freezon内で取り込んだ項目が正しく表示されることを確認してから、Appleの「写真」の原本整理を選び（iOSの確認ダイアログで承認）、Appleの「写真」の **最近削除した項目** を空にします。詳しい手順は [Appleの「写真」からプライベートな写真を移すチェックリスト](https://freezonapp.com/guides/ja/move-photos-out-of-apple-photos/) を参照してください。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "プライベートな写真を隔離したまま、日常のロック画面表示を楽しむ",
+          "paragraphs": [
+            "見られたくない項目をFreezon内だけに収めておけば、旅行やペット、友人との写真のためにロック画面の写真シャッフル・スタンバイ・メモリーをオンのままにしても、プライベートな一枚がAppleの自動選定に紛れ込むことはありません。",
+            "**独立したパスワード境界：** Private Albumは常に専用パスワードでのみ解錠でき（iPhoneのパスコードやFace IDは使いません）、無操作時のオートロックとバックグラウンド時のプライバシーシールドにより、端末を置いた瞬間も中身を守ります。",
+            "**ホーム画面の写真ウィジェットからのうっかり表示も防止：** ホーム画面に写真ウィジェットを置いている場合は、[iPhoneの写真ウィジェットにプライベートな写真を表示させない方法](https://freezonapp.com/guides/ja/iphone-photo-widgets-private-photos/) もあわせてご確認ください。",
+            "**オフライン閲覧と選べる暗号化バックアップ：** アカウント不要・広告なしでオフライン閲覧できます。Appleの「ファイル」アプリへ無料のローカル暗号化.pvbバックアップを作成できるほか、買い切りのFreezon Pro（サブスクリプションなし）をアンロックすると無料上限（Everyday Album 100件・Private Album 10件）が解除され、オプションのエンドツーエンド暗号化iCloudバックアップも利用できます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "よくある質問",
+          "paragraphs": [
+            "**FreezonからAppleの「写真」のメモリーを直接オフにしたり、ロック画面の壁紙を編集したりできますか？** いいえ。FreezonはiOSのシステム設定やAppleの「写真」の設定を一切変更しません。選んだプライベートメディアをAppleの「写真」の外にあるローカル暗号化ストレージへ保管し、原本の削除を確認していただくことで、安全に自動表示を防ぎます。",
+            "**Freezonへ写真を移してAppleの「写真」の原本を削除すると、画質やLive Photosの動きは劣化しますか？** いいえ。Freezonは対応する写真・動画・GIF・Live Photosを再圧縮せずオリジナルのリソースのまま取り込み・書き出しできます。Appleの「写真」の **最近削除した項目** を空にする前に、必ずFreezon内で表示を確認してください。",
+            "**Everyday AlbumではFace IDを使いつつ、Private Albumはパスワードのみにできますか？** はい。Freezonの二層アルバム構成では、Everyday Albumは対応端末でオプションのFace IDまたはTouch IDに対応しつつ、Private Albumは常に独立した専用パスワードでのみ解錠されます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Freezonの英語ロック解除画面。iPhoneのパスコードとは独立したパスワードを入力すると、対応する暗号化アルバムが開きます。",
+        "Freezonの英語「Settings」画面。Change Password、Update Recovery Code、Auto-Lockなど「Password & Security」の各項目を表示しています。"
+      ]
+    },
+    "ko": {
+      "title": "iPhone 추억, 추천 사진, 잠금 화면 사진 셔플에 사적인 사진이 뜨지 않게 하는 방법",
+      "deck": "잠금 화면 사진 셔플, 스탠바이, Apple 사진 추억은 그대로 즐기면서 사적인 사진만 독립 비밀번호로 잠긴 Freezon에 안전하게 분리하세요.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "카페 테이블이나 사무실 책상 위에 올려둔 iPhone에서 잠금 화면 사진 셔플, 스탠바이, Apple 사진의 추억 기능이 갑자기 민망한 셀카나 전 연인의 사진, 사적인 스냅샷을 띄우는 순간만큼 당황스러운 일도 없습니다. iOS에서 추천 콘텐츠 보기를 끄거나 특정 인물을 제외할 수는 있지만, 일상 하이라이트는 그대로 유지하면서 선택한 사진이 절대 다시 뜨지 않게 보장하는 유일한 방법은 해당 항목을 Apple 사진에서 ‘Freezon’으로 옮기는 것입니다. Freezon은 별도 비밀번호로 잠기는 기기 내 암호화 사진 금고입니다.",
+            "Freezon은 Apple 사진 설정이나 잠금 화면 배경화면을 직접 바꾸지 않습니다. 대신 사적인 사진을 가져온 뒤 시스템 원본을 정리하면 Apple 사진이 더 이상 그 사진에 접근할 수 없으므로, 잠금 화면 사진 셔플과 스탠바이 시계, 추억을 마음 편히 계속 즐길 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "당황스러운 노출을 바로 막는 iOS 기본 설정 방법",
+          "paragraphs": [
+            "먼저 Apple 사진의 기본 큐레이션 설정을 조정하고 싶다면 아래 방법부터 시작해 보세요.",
+            "**추천 콘텐츠 전체 끄기:** **설정 → 앱 → 사진**으로 이동해 **추천 콘텐츠 보기**를 끄면 사진 앱과 위젯 전반에서 추억 및 추천 사진 자동 생성이 중단됩니다.",
+            "**특정 인물 덜 추천하기(또는 추천 안 함):** Apple 사진에서 다시 보고 싶지 않은 사람의 사진을 열고 ... 버튼을 탭한 뒤 **[이름] 덜 추천하기**(덜 자주 표시 또는 절대 표시 안 함)를 선택하세요.",
+            "**잠금 화면 사진 셔플을 수동 앨범으로 제한하기:** 잠금 화면을 길게 눌러 **사용자화**를 탭하고 **사진 셔플**에서 사람이나 자연 대신 **앨범**을 고르면 직접 선택한 사진만 배경화면으로 순환됩니다.",
+            "이런 설정도 도움이 되지만 추천 콘텐츠 보기를 끄면 즐거운 추억까지 모두 사라지며, 새로 찍은 사진 단 한 장만 제외를 깜빡해도 다시 자동 추천 대상이 될 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Apple 사진 ‘가려진 항목’의 빈틈과 별도 저장 공간이 필요한 이유",
+          "paragraphs": [
+            "사진을 Apple 사진의 가려진 항목 앨범으로 옮기면 추억, 추천 사진, 잠금 화면 사진 셔플에서 제외됩니다. 하지만 가려진 항목은 여전히 Apple 사진 안에 있으며, iPhone 잠금 비밀번호나 Face ID로 그대로 열리고 폴더 정리도 지원하지 않으며 iCloud 사진에 로그인된 모든 기기에 동기화됩니다. 자세한 비교는 [iPhone 가려진 항목 vs 사진 금고 비교](https://freezonapp.com/guides/ko/iphone-hidden-album-vs-photo-vault/)에서 확인하세요.",
+            "잠금 화면 배경화면을 포기하지 않으면서 확실하게 분리하고 싶다면 다음 순서대로 진행하세요.",
+            "1. iPhone 또는 iPad(iOS 18 / iPadOS 18 이상)에서 Freezon을 열고 **일상 앨범**을 만든 뒤, 필요에 따라 완전히 독립된 비밀번호를 쓰는 **프라이빗 앨범**을 추가합니다.",
+            "2. 추억, 스탠바이, 잠금 화면 사진 셔플 근처에도 가길 원치 않는 사적인 사진, 동영상, GIF, Live Photo를 가져옵니다. Freezon은 원본 화질을 유지하며 모든 파일을 기기 내에서 AES-256-GCM으로 암호화합니다.",
+            "3. Freezon 안에서 가져온 항목이 정상적으로 보이는지 확인한 다음 Apple 사진의 원본 정리(iOS 확인 팝업 승인)를 진행하고 Apple 사진의 **최근 삭제된 항목**을 비웁니다. 전체 단계는 [Apple 사진에서 사적인 사진 안전하게 옮기기 체크리스트](https://freezonapp.com/guides/ko/move-photos-out-of-apple-photos/)를 참고하세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "사적인 사진은 격리하고 일상 잠금 화면 순환은 그대로 유지하기",
+          "paragraphs": [
+            "사적인 항목이 오직 Freezon 안에만 보관되면, 여행·반려동물·친구 사진을 위해 잠금 화면 사진 셔플, 스탠바이, Apple 사진 추억을 켜 둔 상태에서도 사적인 순간이 Apple 자동 추천 파이프라인에 들어갈 걱정이 사라집니다.",
+            "**독립된 비밀번호 경계:** 프라이빗 앨범은 언제나 전용 비밀번호로만 열리며(잠금 화면 비밀번호나 Face ID 미사용), 유휴 자동 잠금과 백그라운드 개인정보 보호 화면이 휴대폰을 내려놓을 때마다 금고를 닫아 줍니다.",
+            "**홈 화면 사진 위젯 노출까지 함께 예방:** 홈 화면 사진 위젯도 사용 중이라면 [iPhone 사진 위젯에 사적인 사진이 뜨지 않게 하는 방법](https://freezonapp.com/guides/ko/iphone-photo-widgets-private-photos/)에서 같은 분리 방식을 확인해 보세요.",
+            "**오프라인 열람 및 선택형 암호화 백업:** 계정이나 광고 없이 오프라인으로 사적인 라이브러리를 탐색할 수 있습니다. Apple 파일 앱에 로컬 암호화 .pvb 백업을 무료로 언제든 만들 수 있으며, 구독 없는 1회성 평생 구매인 Freezon Pro를 잠금 해제하면 무료 한도(일상 앨범 100개, 프라이빗 앨범 10개)가 해제되고 선택형 종단간 암호화 iCloud 백업도 사용할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "자주 묻는 질문",
+          "paragraphs": [
+            "**Freezon이 Apple 사진 추억을 직접 끄거나 잠금 화면 배경화면을 바꿀 수 있나요?** 아니요. Freezon은 iOS 시스템 설정이나 Apple 사진 환경설정을 수정하지 않습니다. 선택한 사적 미디어를 Apple 사진 외부의 로컬 암호화 저장소에 따로 보관하고 시스템 원본 삭제를 확인함으로써 깔끔하게 노출을 방지합니다.",
+            "**Freezon으로 사진을 옮기고 Apple 사진 원본을 지우면 화질이나 Live Photo 움직임이 손실되나요?** 아니요. Freezon은 지원하는 사진, 동영상, GIF, Live Photo를 재압축 없이 원본 리소스 그대로 가져오고 내보냅니다. Apple 사진의 **최근 삭제된 항목**을 비우기 전에 반드시 Freezon에서 가져온 항목을 먼저 확인하세요.",
+            "**일상 앨범은 Face ID로 열고 프라이빗 앨범은 비밀번호만 쓰게 할 수 있나요?** 네. Freezon의 이중 앨범 구조에서는 호환 기기에서 일상 앨범에 선택적으로 Face ID 또는 Touch ID를 사용할 수 있으며, 프라이빗 앨범은 항상 독립된 전용 비밀번호로만 잠금 해제됩니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Freezon 영문 잠금 해제 화면. iPhone 잠금 비밀번호와 별개인 독립 비밀번호를 입력하면 해당하는 암호화 앨범이 열립니다.",
+        "Freezon 영문 설정(Settings) 화면. Change Password, Update Recovery Code, Auto-Lock 등 Password & Security 옵션을 확인할 수 있습니다."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo evitar que tus fotos privadas aparezcan en Recuerdos, Fotos destacadas y Fotos aleatorias en la pantalla bloqueada del iPhone",
+      "deck": "Mantén activas las Fotos aleatorias en la pantalla bloqueada, En espera y Recuerdos de Fotos de Apple mientras aíslas tus fotos privadas en Freezon con una contraseña independiente.",
+      "download": "Descargar en App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Nada arruina más la experiencia de Fotos aleatorias en la pantalla bloqueada del iPhone, el modo En espera o los Recuerdos de Fotos de Apple que una selfie incómoda, una foto de tu ex o una imagen privada apareciendo de repente sobre la mesa de un café o tu escritorio. Aunque iOS permite desactivar el contenido destacado o excluir a ciertas personas, la única manera de seguir disfrutando tus momentos cotidianos y garantizar que fotos concretas jamás vuelvan a aparecer es sacarlas de Fotos de Apple y moverlas a «Freezon», una bóveda cifrada en el dispositivo protegida con su propia contraseña.",
+            "Freezon no modifica los ajustes de Fotos de Apple ni los fondos de tu pantalla bloqueada directamente. En su lugar, una vez que importas tus fotos privadas y limpias los originales del sistema, Fotos de Apple simplemente deja de tener acceso a ellas, así que Fotos aleatorias, el reloj de En espera y Recuerdos siguen funcionando sin sobresaltos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ajustes rápidos de iOS para detener sorpresas incómodas de inmediato",
+          "paragraphs": [
+            "Si primero quieres ajustar las opciones integradas de selección automática de Apple, empieza por aquí:",
+            "**Desactiva el contenido destacado en todo el sistema:** Abre **Configuración → Apps → Fotos** y desactiva **Mostrar contenido destacado** para impedir que se generen Recuerdos y Fotos destacadas automáticamente en Fotos y en los widgets.",
+            "**Destaca menos (o nunca) a una persona:** En Fotos de Apple, abre una foto de alguien que no quieres volver a ver, toca el botón ... y elige **Destacar menos a [Nombre]** (con menor frecuencia o nunca).",
+            "**Limita Fotos aleatorias en la pantalla bloqueada a un álbum manual:** Mantén presionada la pantalla bloqueada, toca **Personalizar**, elige **Fotos aleatorias** y selecciona **Álbum** en lugar de Personas o Naturaleza para que el fondo solo muestre fotos elegidas por ti.",
+            "Estos ajustes ayudan, pero apagar el contenido destacado también apaga todos los recuerdos felices; además, basta olvidar excluir una sola foto nueva para que vuelva a ser elegible en la selección automática."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué el álbum Oculto de Fotos de Apple deja vacíos y cómo lo resuelve el almacenamiento separado",
+          "paragraphs": [
+            "Mover una imagen al álbum Oculto de Fotos de Apple la excluye de Recuerdos, Fotos destacadas y Fotos aleatorias en la pantalla bloqueada. Sin embargo, Oculto sigue viviendo dentro de Fotos de Apple, se desbloquea exactamente con el código de tu iPhone o Face ID, no ofrece organización en carpetas y continúa sincronizándose en todos los dispositivos con Fotos en iCloud. Para una comparación detallada lado a lado, lee [Álbum Oculto del iPhone vs. bóveda de fotos](https://freezonapp.com/guides/es-419/iphone-hidden-album-vs-photo-vault/).",
+            "Cuando buscas una separación real sin renunciar a los fondos de tu pantalla bloqueada:",
+            "1. Abre Freezon en tu iPhone o iPad (iOS 18 / iPadOS 18 o posterior) y crea tu **Álbum diario**, más un **Álbum privado** opcional detrás de una contraseña completamente independiente.",
+            "2. Importa las fotos privadas, videos, GIF o Live Photos que nunca quieres cerca de Recuerdos, En espera o Fotos aleatorias en la pantalla bloqueada. Freezon conserva la calidad original y cifra cada archivo localmente con AES-256-GCM.",
+            "3. Abre Freezon y verifica que todo se vea bien; luego elige limpiar los originales de Fotos de Apple (confirmado por iOS) y vacía **Eliminado** en Fotos de Apple. Consulta nuestra lista completa sobre [cómo mover fotos privadas fuera de Fotos de Apple](https://freezonapp.com/guides/es-419/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mantén activa la rotación diaria en la pantalla bloqueada mientras aíslas fotos privadas",
+          "paragraphs": [
+            "Cuando tus archivos privados viven exclusivamente dentro de Freezon, puedes dejar activados Fotos aleatorias en la pantalla bloqueada, En espera y Recuerdos de Fotos de Apple para viajes, mascotas y amigos, sabiendo que los momentos privados están completamente fuera del sistema de selección de Apple.",
+            "**Límite con contraseña independiente:** Tu Álbum privado siempre exige su propia contraseña (nunca el código del iPhone ni Face ID), y el bloqueo automático por inactividad junto con la pantalla de privacidad en segundo plano mantienen la bóveda cerrada cada vez que dejas el teléfono.",
+            "**Sin filtraciones accidentales en la pantalla de inicio tampoco:** Si también usas widgets de fotos en la pantalla de inicio, descubre cómo funciona esta misma separación en nuestra guía para [mantener fotos privadas fuera de los widgets de Fotos del iPhone](https://freezonapp.com/guides/es-419/iphone-photo-widgets-private-photos/).",
+            "**Acceso sin conexión con respaldos cifrados opcionales:** Explora tu biblioteca privada sin conexión, sin cuenta y sin anuncios. Crea en cualquier momento un respaldo local cifrado en archivo .pvb desde la app Archivos gratis, o desbloquea Freezon Pro (compra única de por vida, sin suscripción) para quitar los límites gratuitos (100 elementos en el Álbum diario y 10 en el Álbum privado) y activar el respaldo opcional en iCloud con cifrado de extremo a extremo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Preguntas frecuentes",
+          "paragraphs": [
+            "**¿Puede Freezon desactivar directamente los Recuerdos de Fotos de Apple o editar mi fondo de pantalla bloqueada?** No. Freezon nunca modifica ajustes del sistema iOS ni preferencias de Fotos de Apple. Evita filtraciones de forma limpia guardando el contenido privado seleccionado en un almacenamiento separado y cifrado localmente fuera de Fotos de Apple, una vez que confirmas la eliminación de los originales del sistema.",
+            "**Si muevo fotos a Freezon y borro los originales en Fotos de Apple, ¿pierdo calidad o el movimiento de las Live Photos?** No. Freezon importa y exporta fotos, videos, GIF y Live Photos compatibles como recursos originales sin volver a comprimirlos. Revisa siempre tus archivos importados dentro de Freezon antes de vaciar **Eliminado** en Fotos de Apple.",
+            "**¿Puedo usar Face ID en mi álbum diario y mantener mi álbum privado solo con contraseña?** Sí. En la configuración de doble álbum de Freezon, el Álbum diario admite Face ID o Touch ID opcional en dispositivos compatibles, mientras que el Álbum privado siempre se desbloquea con su propia contraseña independiente."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Pantalla de desbloqueo de Freezon en inglés, donde una contraseña independiente abre el álbum cifrado correspondiente por separado del código del iPhone.",
+        "Pantalla de Settings de Freezon en inglés con las opciones de Password & Security, incluyendo Change Password, Update Recovery Code y Auto-Lock."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como impedir que fotos privadas apareçam em Memórias, Fotos em Destaque e Fotos Aleatórias na Tela Bloqueada do iPhone",
+      "deck": "Mantenha Fotos Aleatórias na Tela Bloqueada, Em Espera e Memórias do Fotos da Apple ativos enquanto isola fotos privadas no Freezon com senha independente.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Nada estraga mais a graça das Fotos Aleatórias na Tela Bloqueada do iPhone, do modo Em Espera ou das Memórias do Fotos da Apple do que uma selfie constrangedora, a foto de um ex ou um registro íntimo iluminando a tela de repente sobre a mesa de um café ou do escritório. Embora o iOS permita desativar Conteúdo em Destaque ou excluir pessoas específicas, a única forma de manter os destaques do dia a dia rodando e garantir que fotos escolhidas nunca reapareçam é mover esses itens privados do Fotos da Apple para o “Freezon” — um cofre de fotos criptografado no dispositivo e trancado por senha própria.",
+            "O Freezon não altera ajustes do Fotos da Apple nem papéis de parede da Tela Bloqueada diretamente. Em vez disso, depois que você importa as fotos privadas e limpa os originais do sistema, o Fotos da Apple simplesmente deixa de ter acesso a elas — mantendo Fotos Aleatórias, o relógio Em Espera e Memórias leves e sem sustos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Ajustes rápidos no iOS para evitar surpresas constrangedoras agora",
+          "paragraphs": [
+            "Se quiser ajustar primeiro as opções nativas de curadoria da Apple, comece por aqui:",
+            "**Desative o Conteúdo em Destaque globalmente:** Abra **Ajustes → Apps → Fotos** e desative **Mostrar Conteúdo em Destaque** para impedir a geração automática de Memórias e Fotos em Destaque no app Fotos e nos widgets.",
+            "**Mostre uma pessoa menos vezes (ou nunca):** No Fotos da Apple, abra uma foto de alguém que você não quer rever, toque no botão ... e escolha **Mostrar [Nome] Menos Vezes** (com menos frequência ou nunca).",
+            "**Limite Fotos Aleatórias na Tela Bloqueada a um álbum manual:** Mantenha pressionada a Tela Bloqueada, toque em **Personalizar**, escolha **Fotos Aleatórias** e selecione **Álbum** em vez de Pessoas ou Natureza para que o papel de parede exiba apenas fotos escolhidas por você.",
+            "Essas opções ajudam, mas desligar o Conteúdo em Destaque também desliga todas as boas lembranças — e esquecer de excluir uma única foto nova já a deixa elegível para a curadoria automática."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por que o álbum Ocultos do Fotos da Apple deixa brechas — e como o armazenamento separado resolve",
+          "paragraphs": [
+            "Mover uma imagem para o álbum Ocultos do Fotos da Apple a retira de Memórias, Fotos em Destaque e Fotos Aleatórias na Tela Bloqueada. Porém, Ocultos continua dentro do Fotos da Apple, desbloqueia com exatamente a mesma senha do iPhone ou Face ID, não oferece organização por pastas e segue sincronizando em todos os aparelhos conectados ao Fotos do iCloud. Para uma comparação completa lado a lado, leia [Álbum Ocultos do iPhone vs. cofre de fotos](https://freezonapp.com/guides/pt-BR/iphone-hidden-album-vs-photo-vault/).",
+            "Quando você quer separação de verdade sem abrir mão dos papéis de parede da Tela Bloqueada:",
+            "1. Abra o Freezon no iPhone ou iPad (iOS 18 / iPadOS 18 ou posterior) e crie seu **Álbum Diário**, além de um **Álbum Privado** opcional protegido por uma senha totalmente independente.",
+            "2. Importe as fotos privadas, vídeos, GIFs ou Live Photos que você nunca quer perto de Memórias, Em Espera ou Fotos Aleatórias na Tela Bloqueada. O Freezon preserva a qualidade original e criptografa cada arquivo localmente com AES-256-GCM.",
+            "3. Abra o Freezon e confirme que os itens importados estão perfeitos; depois escolha limpar os originais do Fotos da Apple (com confirmação do iOS) e esvazie **Apagados** no Fotos da Apple. Veja nossa lista completa sobre [como mover fotos privadas para fora do Fotos da Apple](https://freezonapp.com/guides/pt-BR/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mantenha a rotação diária da Tela Bloqueada ativa enquanto isola fotos privadas",
+          "paragraphs": [
+            "Com os arquivos privados guardados exclusivamente no Freezon, você pode deixar Fotos Aleatórias na Tela Bloqueada, Em Espera e Memórias do Fotos da Apple ligados para viagens, pets e amigos — sabendo que momentos privados estão totalmente fora do fluxo automático da Apple.",
+            "**Barreira com senha independente:** Seu Álbum Privado sempre exige a própria senha (nunca o código da tela bloqueada nem o Face ID), e o bloqueio automático por inatividade somado à tela de privacidade em segundo plano mantém o cofre fechado sempre que você apoia o celular.",
+            "**Sem vazamentos acidentais na Tela de Início também:** Se você também usa widgets de fotos na Tela de Início, veja como essa mesma separação funciona no nosso guia sobre [como manter fotos privadas fora dos widgets de fotos do iPhone](https://freezonapp.com/guides/pt-BR/iphone-photo-widgets-private-photos/).",
+            "**Acesso offline com backups criptografados opcionais:** Navegue pela sua biblioteca privada offline, sem conta e sem anúncios. Faça backup gratuito quando quiser em um arquivo local criptografado .pvb pelo app Arquivos da Apple, ou desbloqueie o Freezon Pro (compra única vitalícia, sem assinatura) para remover os limites gratuitos (100 itens no Álbum Diário e 10 no Álbum Privado) e ativar o backup opcional criptografado de ponta a ponta no iCloud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perguntas frequentes",
+          "paragraphs": [
+            "**O Freezon pode desligar diretamente as Memórias do Fotos da Apple ou editar o papel de parede da Tela Bloqueada?** Não. O Freezon nunca modifica ajustes do sistema iOS nem preferências do Fotos da Apple. Ele evita vazamentos de forma limpa ao guardar as mídias privadas selecionadas em armazenamento separado e criptografado localmente fora do Fotos da Apple, assim que você confirma a remoção dos originais do sistema.",
+            "**Se eu mover fotos para o Freezon e apagar os originais do Fotos da Apple, perco qualidade ou o movimento das Live Photos?** Não. O Freezon importa e exporta fotos, vídeos, GIFs e Live Photos compatíveis como recursos originais, sem recompressão. Sempre confira seus itens importados dentro do Freezon antes de esvaziar **Apagados** no Fotos da Apple.",
+            "**Posso usar Face ID no álbum diário e manter o álbum privado apenas com senha?** Sim. Na estrutura de álbum duplo do Freezon, o Álbum Diário aceita Face ID ou Touch ID opcional em dispositivos compatíveis, enquanto o Álbum Privado sempre desbloqueia apenas com sua senha independente."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Tela de desbloqueio do Freezon em inglês, onde uma senha independente abre o álbum criptografado correspondente separadamente do código do iPhone.",
+        "Tela de Settings do Freezon em inglês exibindo opções de Password & Security, incluindo Change Password, Update Recovery Code e Auto-Lock."
+      ]
+    },
+    "de": {
+      "title": "So verhinderst du private Fotos in iPhone-Rückblicken, Empfohlenen Fotos und im Sperrbildschirm-Fotowechsel",
+      "deck": "Nutze Sperrbildschirm-Fotowechsel, StandBy und Apple Fotos-Rückblicke im Alltag weiter, während private Aufnahmen in Freezon hinter einem eigenen Passwort isoliert bleiben.",
+      "download": "Im App Store ansehen",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Nichts verdirbt die Freude am Sperrbildschirm-Fotowechsel des iPhones, am StandBy-Modus oder an Apple Fotos-Rückblicken schneller als ein unangenehmes Selfie, ein Foto vom Ex oder ein privater Schnappschuss, der plötzlich auf dem Café- oder Schreibtisch aufleuchtet. Zwar lassen sich in iOS empfohlene Inhalte abschalten oder einzelne Personen ausschließen, doch der einzige Weg, alltägliche Highlights weiterlaufen zu lassen und ausgewählte Fotos zuverlässig fernzuhalten, besteht darin, diese privaten Aufnahmen aus Apple Fotos in „Freezon“ zu verschieben — einen lokal verschlüsselten Fototresor mit eigenem Passwort.",
+            "Freezon ändert weder die Einstellungen von Apple Fotos noch deine Sperrbildschirm-Hintergründe direkt. Sobald du private Fotos importierst und die System-Originale bereinigst, hat Apple Fotos schlicht keinen Zugriff mehr darauf — so bleiben Sperrbildschirm-Fotowechsel, StandBy-Uhr und Rückblicke entspannt und sorgenfrei."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Schnelle iOS-Einstellungen gegen peinliche Überraschungen",
+          "paragraphs": [
+            "Wenn du zuerst die integrierten Kuratierungsoptionen von Apple anpassen möchtest, starte hier:",
+            "**Empfohlene Inhalte global deaktivieren:** Öffne **Einstellungen → Apps → Fotos** und schalte **Empfohlene Inhalte anzeigen** aus, damit Rückblicke und Empfohlene Fotos nicht mehr automatisch in Fotos und Widgets erscheinen.",
+            "**Eine Person weniger (oder nie) vorschlagen:** Öffne in Apple Fotos ein Bild der Person, tippe auf die ...-Taste und wähle **[Name] weniger vorschlagen** (seltener oder nie).",
+            "**Sperrbildschirm-Fotowechsel auf ein eigenes Album begrenzen:** Halte den Sperrbildschirm gedrückt, tippe auf **Anpassen**, wähle **Fotowechsel** und entscheide dich für **Album** statt Personen oder Natur, damit nur handverlesene Bilder rotieren.",
+            "Diese Schalter helfen kurzfristig, doch das Abschalten empfohlener Inhalte beendet auch alle schönen Erinnerungen — und vergisst du nur ein einziges neues Foto auszuschließen, landet es wieder in der Automatik."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum das Album „Ausgeblendet“ Lücken lässt — und getrennter Speicher sie schließt",
+          "paragraphs": [
+            "Verschiebst du ein Bild in Apple Fotos in das Album „Ausgeblendet“, taucht es nicht mehr in Rückblicken, Empfohlenen Fotos oder im Sperrbildschirm-Fotowechsel auf. Dennoch bleibt „Ausgeblendet“ Teil von Apple Fotos, entsperrt mit genau deinem iPhone-Code oder Face ID, bietet keine Ordnerstruktur und synchronisiert weiter über alle Geräte mit iCloud-Fotos. Einen ausführlichen Vergleich findest du unter [iPhone-Album „Ausgeblendet“ vs. Fototresor](https://freezonapp.com/guides/de/iphone-hidden-album-vs-photo-vault/).",
+            "Wenn du echte Trennung möchtest, ohne auf deine Sperrbildschirm-Hintergründe zu verzichten:",
+            "1. Öffne Freezon auf deinem iPhone oder iPad (iOS 18 / iPadOS 18 oder neuer) und richte dein **Alltagsalbum** sowie optional ein **Privates Album** hinter einem völlig unabhängigen Passwort ein.",
+            "2. Importiere die privaten Fotos, Videos, GIFs oder Live Photos, die niemals in Rückblicken, StandBy oder im Sperrbildschirm-Fotowechsel auftauchen sollen. Freezon bewahrt die Originalqualität und verschlüsselt jede Datei lokal per AES-256-GCM.",
+            "3. Öffne Freezon, prüfe alle importierten Elemente und bereinige anschließend die Originale aus Apple Fotos (mit iOS-Bestätigung) sowie **Zuletzt gelöscht** in Apple Fotos. Die komplette Schritt-für-Schritt-Liste steht in unserem Leitfaden zum [Verschieben privater Fotos aus Apple Fotos](https://freezonapp.com/guides/de/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Alltags-Rotation aktiv lassen und private Fotos sauber isolieren",
+          "paragraphs": [
+            "Liegen private Inhalte ausschließlich in Freezon, kannst du Sperrbildschirm-Fotowechsel, StandBy und Apple Fotos-Rückblicke für Reisen, Haustiere und Freunde eingeschaltet lassen — in dem Wissen, dass private Momente komplett außerhalb von Apples Automatik liegen.",
+            "**Unabhängige Passwortgrenze:** Dein Privates Album verlangt immer ein eigenes Passwort (niemals deinen Gerätecode oder Face ID), und automatische Sperre bei Inaktivität plus Hintergrund-Sichtschutz halten den Tresor geschlossen, sobald du das iPhone weglegst.",
+            "**Auch keine versehentlichen Leaks auf dem Home-Bildschirm:** Wenn du außerdem Foto-Widgets auf dem Home-Bildschirm nutzt, zeigt dir unser Ratgeber, wie du [private Fotos aus iPhone-Foto-Widgets heraushältst](https://freezonapp.com/guides/de/iphone-photo-widgets-private-photos/).",
+            "**Offline-Zugriff mit optionalen verschlüsselten Backups:** Durchsuche deine private Mediathek offline, ohne Konto und ohne Werbung. Erstelle jederzeit kostenlos lokale verschlüsselte .pvb-Backups über die Apple Dateien-App oder schalte Freezon Pro (einmaliger lebenslanger Kauf, kein Abo) frei, um die kostenlosen Limits (100 Elemente im Alltagsalbum, 10 im Privaten Album) aufzuheben und optionale Ende-zu-Ende-verschlüsselte iCloud-Backups zu nutzen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Häufige Fragen",
+          "paragraphs": [
+            "**Kann Freezon Apple Fotos-Rückblicke direkt abschalten oder meinen Sperrbildschirm bearbeiten?** Nein. Freezon verändert weder iOS-Systemeinstellungen noch Einstellungen von Apple Fotos. Es verhindert unerwünschte Einblendungen sauber, indem ausgewählte private Medien in einem getrennten, lokal verschlüsselten Speicher außerhalb von Apple Fotos liegen, sobald du das Entfernen der System-Originale bestätigst.",
+            "**Verliere ich Bildqualität oder die Bewegung von Live Photos, wenn ich Fotos nach Freezon verschiebe und die Originale in Apple Fotos lösche?** Nein. Freezon importiert und exportiert unterstützte Fotos, Videos, GIFs und Live Photos als Originalressourcen ohne erneute Komprimierung. Prüfe deine importierten Elemente immer zuerst in Freezon, bevor du **Zuletzt gelöscht** in Apple Fotos leerst.",
+            "**Kann ich Face ID für mein Alltagsalbum nutzen, während mein Privates Album nur per Passwort öffnet?** Ja. Im Dual-Album-Aufbau von Freezon unterstützt das Alltagsalbum auf kompatiblen Geräten optional Face ID oder Touch ID, während das Private Album immer ausschließlich mit seinem eigenen unabhängigen Passwort entsperrt wird."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Der englische Entsperrbildschirm von Freezon, auf dem ein unabhängiges Passwort das passende verschlüsselte Album getrennt vom iPhone-Code öffnet.",
+        "Die englische Settings-Ansicht von Freezon mit Optionen unter Password & Security, darunter Change Password, Update Recovery Code und Auto-Lock."
+      ]
+    },
+    "fr": {
+      "title": "Comment empêcher vos photos privées d’apparaître dans Souvenirs, Photos en vedette et le Mélange de photos sur l’écran verrouillé",
+      "deck": "Gardez le Mélange de photos sur l’écran verrouillé, le mode En veille et Souvenirs actifs au quotidien tout en isolant vos photos privées dans Freezon derrière un mot de passe indépendant.",
+      "download": "Voir sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Rien ne gâche plus vite le plaisir du Mélange de photos sur l’écran verrouillé de l’iPhone, du mode En veille ou des Souvenirs de Photos d’Apple qu’un selfie gênant, la photo d’un ex ou un cliché intime qui s’allume soudain sur une table de café ou un bureau. Si iOS permet de désactiver le contenu en vedette ou d’exclure certaines personnes, le seul moyen de profiter de vos meilleurs moments quotidiens tout en garantissant que certaines photos ne réapparaissent jamais consiste à les sortir de Photos d’Apple vers « Freezon », un coffre photo chiffré sur l’appareil et verrouillé par son propre mot de passe.",
+            "Freezon ne modifie pas directement les réglages de Photos d’Apple ni vos fonds d’écran verrouillé. Une fois vos photos privées importées et les originaux système nettoyés, Photos d’Apple n’y a tout simplement plus accès : votre Mélange de photos, votre horloge En veille et vos Souvenirs restent agréables et sans stress."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Réglages rapides d’iOS pour éviter les mauvaises surprises immédiatement",
+          "paragraphs": [
+            "Si vous souhaitez d’abord ajuster les options de mise en avant intégrées d’Apple, commencez ici :",
+            "**Désactiver globalement le contenu en vedette :** Ouvrez **Réglages → Apps → Photos** puis désactivez **Afficher le contenu en vedette** afin d’empêcher la génération automatique de Souvenirs et de Photos en vedette dans Photos et les widgets.",
+            "**Moins mettre en avant (ou jamais) une personne :** Dans Photos d’Apple, ouvrez une photo de la personne concernée, touchez le bouton ... puis choisissez **Moins mettre [Nom] en avant** (moins souvent ou jamais).",
+            "**Limiter le Mélange de photos sur l’écran verrouillé à un album manuel :** Maintenez votre écran verrouillé appuyé, touchez **Personnaliser**, choisissez **Mélange de photos**, puis sélectionnez **Album** au lieu de Personnes ou Nature afin que le fond d’écran ne puise que dans vos propres choix.",
+            "Ces réglages dépannent, mais couper le contenu en vedette supprime aussi tous les beaux souvenirs — et il suffit d’oublier d’exclure une seule nouvelle photo pour qu’elle redevienne éligible à la sélection automatique."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi l’album Masquées de Photos d’Apple laisse des failles — et comment un stockage séparé y remédie",
+          "paragraphs": [
+            "Déplacer une image dans l’album Masquées de Photos d’Apple l’exclut des Souvenirs, des Photos en vedette et du Mélange de photos sur l’écran verrouillé. Toutefois, Masquées reste dans Photos d’Apple, se déverrouille exactement avec le code de votre iPhone ou Face ID, ne propose aucune organisation par dossiers et continue de se synchroniser sur chaque appareil connecté à Photos iCloud. Pour une comparaison détaillée, consultez [Album Masquées de l’iPhone vs coffre photo](https://freezonapp.com/guides/fr/iphone-hidden-album-vs-photo-vault/).",
+            "Pour obtenir une vraie séparation sans renoncer à vos fonds d’écran verrouillé :",
+            "1. Ouvrez Freezon sur votre iPhone ou iPad (iOS 18 / iPadOS 18 ou ultérieur) et créez votre **Album quotidien**, ainsi qu’un **Album privé** optionnel protégé par un mot de passe totalement indépendant.",
+            "2. Importez les photos privées, vidéos, GIF ou Live Photos que vous ne voulez jamais voir près des Souvenirs, du mode En veille ou du Mélange de photos sur l’écran verrouillé. Freezon préserve la qualité d’origine et chiffre chaque fichier localement en AES-256-GCM.",
+            "3. Ouvrez Freezon pour vérifier que vos éléments importés s’affichent correctement, puis choisissez de nettoyer les originaux dans Photos d’Apple (avec confirmation d’iOS) et videz **Supprimées récemment** dans Photos d’Apple. Suivez notre liste complète pour [sortir vos photos privées de Photos d’Apple](https://freezonapp.com/guides/fr/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Gardez la rotation quotidienne de l’écran verrouillé tout en isolant vos photos privées",
+          "paragraphs": [
+            "Une fois vos fichiers privés conservés strictement dans Freezon, vous pouvez laisser le Mélange de photos sur l’écran verrouillé, le mode En veille et les Souvenirs de Photos d’Apple activés pour vos voyages, animaux et amis, en sachant que vos moments privés sont entièrement hors du circuit automatique d’Apple.",
+            "**Frontière par mot de passe indépendant :** Votre Album privé exige toujours son propre mot de passe (jamais le code de l’écran verrouillé ni Face ID), et le verrouillage automatique en cas d’inactivité ainsi que le voile de confidentialité en arrière-plan referment le coffre dès que vous posez votre téléphone.",
+            "**Aucune fuite accidentelle sur l’écran d’accueil non plus :** Si vous utilisez aussi des widgets photo sur l’écran d’accueil, voyez comment cette même séparation s’applique dans notre guide pour [empêcher vos photos privées d’apparaître dans les widgets Photos sur iPhone](https://freezonapp.com/guides/fr/iphone-photo-widgets-private-photos/).",
+            "**Accès hors ligne et sauvegardes chiffrées en option :** Parcourez votre bibliothèque privée hors ligne, sans compte et sans publicité. Créez gratuitement à tout moment une sauvegarde locale chiffrée au format .pvb dans Apple Fichiers, ou débloquez Freezon Pro (achat unique à vie, sans abonnement) pour lever les limites gratuites (100 éléments dans l’Album quotidien, 10 dans l’Album privé) et activer la sauvegarde iCloud chiffrée de bout en bout en option."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Questions fréquentes",
+          "paragraphs": [
+            "**Freezon peut-il désactiver directement les Souvenirs de Photos d’Apple ou modifier mon fond d’écran verrouillé ?** Non. Freezon ne modifie jamais les réglages système d’iOS ni les préférences de Photos d’Apple. Il empêche proprement toute apparition indésirable en conservant vos médias privés sélectionnés dans un espace séparé et chiffré localement hors de Photos d’Apple, une fois la suppression des originaux système confirmée.",
+            "**Si je déplace des photos dans Freezon et supprime les originaux dans Photos d’Apple, vais-je perdre en qualité ou perdre l’animation des Live Photos ?** Non. Freezon importe et exporte les photos, vidéos, GIF et Live Photos pris en charge sous forme de ressources originales, sans recompression. Vérifiez toujours vos éléments importés dans Freezon avant de vider **Supprimées récemment** dans Photos d’Apple.",
+            "**Puis-je utiliser Face ID pour mon album quotidien tout en gardant mon album privé uniquement par mot de passe ?** Oui. Avec la double structure d’albums de Freezon, l’Album quotidien accepte Face ID ou Touch ID en option sur les appareils compatibles, tandis que l’Album privé se déverrouille toujours uniquement avec son propre mot de passe indépendant."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "L’écran de déverrouillage de Freezon en anglais, où un mot de passe indépendant ouvre l’album chiffré correspondant séparément du code de l’iPhone.",
+        "L’écran Settings de Freezon en anglais affichant les options Password & Security, dont Change Password, Update Recovery Code et Auto-Lock."
+      ]
+    },
+    "it": {
+      "title": "Come evitare che le foto private compaiano in Ricordi, Foto in primo piano e Foto casuali sulla schermata di blocco dell’iPhone",
+      "deck": "Mantieni attivi Foto casuali sulla schermata di blocco, StandBy e Ricordi di Foto di Apple mentre isoli le foto private in Freezon con una password indipendente.",
+      "download": "Visualizza su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Nulla rovina la magia di Foto casuali sulla schermata di blocco dell’iPhone, della modalità StandBy o dei Ricordi di Foto di Apple più in fretta di un selfie imbarazzante, una foto dell’ex o uno scatto privato che si accende all’improvviso sul tavolo di un bar o sulla scrivania in ufficio. Sebbene iOS consenta di disattivare i contenuti in primo piano o escludere determinate persone, l’unico modo per continuare a godersi i ricordi quotidiani con la certezza che alcune foto non riaffiorino mai è spostare quegli scatti privati fuori da Foto di Apple dentro «Freezon», un archivio fotografico crittografato sul dispositivo e protetto da una password separata.",
+            "Freezon non modifica direttamente le impostazioni di Foto di Apple né gli sfondi della schermata di blocco. Una volta importate le foto private e rimossi gli originali di sistema, Foto di Apple semplicemente non ha più accesso a quei file, così Foto casuali, l’orologio StandBy e i Ricordi restano piacevoli e senza imprevisti."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Impostazioni rapide di iOS per fermare subito le sorprese imbarazzanti",
+          "paragraphs": [
+            "Se vuoi intervenire prima sulle opzioni integrate di selezione automatica di Apple, parti da qui:",
+            "**Disattiva i contenuti in primo piano ovunque:** Apri **Impostazioni → App → Foto** e disattiva **Mostra contenuti in primo piano** per interrompere la creazione automatica di Ricordi e Foto in primo piano nell’app Foto e nei widget.",
+            "**Mostra meno (o mai) una persona:** In Foto di Apple, apri una foto della persona che non vuoi rivedere, tocca il pulsante ... e scegli **Mostra meno [Nome]** (meno spesso oppure mai).",
+            "**Limita Foto casuali sulla schermata di blocco a un album manuale:** Tieni premuta la schermata di blocco, tocca **Personalizza**, seleziona **Foto casuali** e scegli **Album** anziché Persone o Natura, così lo sfondo pescherà solo dalle foto selezionate da te.",
+            "Questi interruttori aiutano, ma spegnere i contenuti in primo piano spegne anche tutti i ricordi più belli — e dimenticare di escludere anche una sola nuova foto la lascia idonea alla selezione automatica."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché l’album Nascosti di Foto di Apple lascia lacune — e come uno spazio separato risolve il problema",
+          "paragraphs": [
+            "Spostare un’immagine nell’album Nascosti di Foto di Apple la esclude da Ricordi, Foto in primo piano e Foto casuali sulla schermata di blocco. Tuttavia Nascosti resta dentro Foto di Apple, si sblocca con esattamente lo stesso codice dell’iPhone o Face ID, non offre cartelle organizzate e continua a sincronizzarsi su tutti i dispositivi collegati a Foto di iCloud. Per un confronto approfondito, leggi [Album Nascosti su iPhone vs. album protetto](https://freezonapp.com/guides/it/iphone-hidden-album-vs-photo-vault/).",
+            "Quando desideri una separazione reale senza rinunciare agli sfondi della schermata di blocco:",
+            "1. Apri Freezon su iPhone o iPad (iOS 18 / iPadOS 18 o successivo) e crea il tuo **Album quotidiano**, più un **Album privato** opzionale protetto da una password del tutto indipendente.",
+            "2. Importa le foto private, i video, le GIF o le Live Photo che non vuoi mai vedere vicino a Ricordi, StandBy o Foto casuali sulla schermata di blocco. Freezon mantiene la qualità originale e crittografa ogni file in locale con AES-256-GCM.",
+            "3. Apri Freezon e verifica che gli elementi importati siano corretti, poi scegli di ripulire gli originali da Foto di Apple (con conferma di iOS) e svuota **Eliminati di recente** in Foto di Apple. Consulta la checklist completa su [come spostare le foto private fuori da Foto di Apple](https://freezonapp.com/guides/it/move-photos-out-of-apple-photos/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tieni attiva la rotazione quotidiana sulla schermata di blocco isolando le foto private",
+          "paragraphs": [
+            "Quando gli elementi privati vivono esclusivamente dentro Freezon, puoi lasciare attivi Foto casuali sulla schermata di blocco, StandBy e Ricordi di Foto di Apple per viaggi, animali domestici e amici, sapendo che i momenti privati sono del tutto fuori dal flusso automatico di Apple.",
+            "**Confine con password indipendente:** Il tuo Album privato richiede sempre la propria password (mai il codice di blocco dell’iPhone né Face ID), mentre il blocco automatico per inattività e la schermata privacy in background richiudono l’archivio appena appoggi il telefono.",
+            "**Nessuna sorpresa nemmeno sulla schermata Home:** Se usi anche i widget fotografici sulla schermata Home, scopri come funziona la stessa separazione nella nostra guida su [come evitare che le foto private compaiano nei widget Foto dell’iPhone](https://freezonapp.com/guides/it/iphone-photo-widgets-private-photos/).",
+            "**Accesso offline con backup crittografati opzionali:** Sfoglia la tua libreria privata offline, senza account né pubblicità. Crea gratuitamente quando vuoi un backup locale crittografato in file .pvb tramite l’app File di Apple, oppure sblocca Freezon Pro (acquisto una tantum a vita, nessun abbonamento) per rimuovere i limiti gratuiti (100 elementi nell’Album quotidiano, 10 nell’Album privato) e attivare il backup opzionale su iCloud crittografato end-to-end."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Domande frequenti",
+          "paragraphs": [
+            "**Freezon può disattivare direttamente i Ricordi di Foto di Apple o modificare lo sfondo della schermata di blocco?** No. Freezon non modifica mai le impostazioni di sistema di iOS né le preferenze di Foto di Apple. Previene le esposizioni indesiderate in modo pulito custodendo i file privati selezionati in uno spazio separato e crittografato localmente fuori da Foto di Apple, una volta confermata la rimozione degli originali di sistema.",
+            "**Se sposto le foto in Freezon ed elimino gli originali da Foto di Apple, perdo qualità o il movimento delle Live Photo?** No. Freezon importa ed esporta foto, video, GIF e Live Photo supportate come risorse originali senza ricomprimerle. Controlla sempre i file importati dentro Freezon prima di svuotare **Eliminati di recente** in Foto di Apple.",
+            "**Posso usare Face ID per l’album quotidiano mantenendo l’album privato protetto solo da password?** Sì. Nella configurazione a doppio album di Freezon, l’Album quotidiano supporta Face ID o Touch ID opzionale sui dispositivi compatibili, mentre l’Album privato si sblocca sempre esclusivamente con la propria password indipendente."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "La schermata di sblocco di Freezon in inglese, dove una password indipendente apre l’album crittografato corrispondente separatamente dal codice dell’iPhone.",
+        "La schermata Settings di Freezon in inglese con le opzioni di Password & Security, tra cui Change Password, Update Recovery Code e Auto-Lock."
+      ]
+    }
+  }
+}
