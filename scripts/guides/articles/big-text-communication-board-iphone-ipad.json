@@ -1,0 +1,540 @@
+{
+  "slug": "big-text-communication-board-iphone-ipad",
+  "product": "banner",
+  "screens": [
+    "comm-static-editor",
+    "comm-paged-fullscreen"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    1,
+    2
+  ],
+  "content": {
+    "en": {
+      "title": "Lost Your Voice? Use Your iPhone or iPad as a Big-Text Communication Board",
+      "deck": "Turn your iPhone or iPad into an offline, ad-free big-text communication board with full-screen static text, paged notes, handwriting, and one-tap saved phrases.",
+      "download": "Download on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "When laryngitis hits, a quiet room makes speaking awkward, or you are talking with someone who is hard of hearing, squinting at tiny text in Apple Notes slows everything down. With “Freezon Banner”, you can type a short phrase or write by hand and show it full screen in bold, high-contrast letters that anyone across a counter or table can read at a glance—offline, with no account and no ads popping up mid-conversation.",
+            "Unlike a notes app that leaves toolbars, keyboards, and dim gray text on screen, Freezon Banner hides every control in full screen, keeps your display awake while you hold it up, and raises brightness automatically by default so your message stays legible in bright cafés, clinics, or noisy waiting rooms."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Type a Clear Message and Go Full Screen",
+          "paragraphs": [
+            "For quick everyday exchanges—ordering at a café, confirming a name at a pharmacy counter, or answering a quick question—[showing big text full screen](https://freezonapp.com/guides/show-full-screen-text-iphone-ipad/) in Static mode takes just seconds.",
+            "1. Open Freezon Banner, enter your message (for example, “NO ICE PLEASE” or “LOST MY VOICE”), and set **Mode** to **Static**.",
+            "2. Keep **Text Size** on automatic so short phrases expand to fill the screen, or switch to manual sizing if you want tighter control over line breaks.",
+            "3. Under **Colors**, choose a high-contrast preset from **Recommended Pairs** such as **White / Black** or **Bright Yellow / Black**, or tap **Swap Colors** if dark text on a white background feels easier to read in direct sunlight.",
+            "4. Tap **Go Full Screen**. On iPhone, **Auto Landscape in Full Screen** turns the message sideways by default so each letter is wider and easier to spot from a couple of steps away.",
+            "If you hand your phone across a desk or hold it while walking, tap the screen once and hit **Lock** so stray touches do not close your message. Press and hold **Hold to Unlock** for about one second when you are ready to type the next reply."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Split Longer Notes Into Readable Pages",
+          "paragraphs": [
+            "Sometimes two or three words are not enough—like explaining a food allergy, describing symptoms at a clinic, or sharing a delivery instruction. Squeezing a full sentence onto one screen shrinks the letters until the other person has to lean in.",
+            "Instead of switching to scrolling text that moves too fast for someone to read comfortably, turn on **Split into pages** while in **Static** mode. This paged layout works especially well when communicating with older family members or anyone who prefers steady text over moving letters:"
+          ],
+          "bullets": [
+            "Set a comfortable manual text size so every line stays large and easy to read.",
+            "Freezon Banner splits your message automatically across clean pages without shrinking the font.",
+            "Choose a page interval between 1 and 10 seconds for hands-free flipping, or tap Previous and Next on screen to advance each page at the listener's pace."
+          ]
+        },
+        {
+          "heading": "Switch to Handwriting for Quick Notes or Sketches",
+          "paragraphs": [
+            "Typing is not always the fastest way to get a point across—especially when you want to draw a quick arrow, sketch an item, or write a character or name by hand.",
+            "Open the **Draw** tab in Freezon Banner to turn your iPhone or iPad into a clean full-screen notepad. Pick a **Landscape** or **Portrait** canvas, use the free **Solid pen** or **Pencil** with your finger or a compatible Apple Pencil, and tap full screen to show what you wrote. When the conversation moves on, tap **Undo** or **Clear canvas** to start the next reply cleanly."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Save Everyday Phrases for One-Tap Replies",
+          "paragraphs": [
+            "Repeating the same explanation all day gets tiring fast. On iPhone and iPad, Freezon Banner keeps up to 20 recent signs automatically, and new users can star up to 5 **Favorites** for free—enough to cover your core daily replies. Open the library tab, tap **Show** on any saved card, and swipe between saved messages in full screen with **Previous** and **Next**. If you need a larger phrasebook for ongoing care, work, or travel, the one-time Freezon Banner Pro purchase unlocks up to 100 Favorites and custom **Groups** (such as Café, Clinic, and Travel) with no subscription.",
+            "If you are looking for a lightweight, ad-free tool beyond communication boards, you can also explore how this [free LED banner app for iPhone](https://freezonapp.com/guides/free-led-banner-app-iphone/) handles scrolling announcements and pickup signs on the same device.",
+            "Save the messages you reach for most often so they are ready without retyping:"
+          ],
+          "bullets": [
+            "I LOST MY VOICE",
+            "NO ICE, WARM WATER PLEASE",
+            "I AM ALLERGIC TO PEANUTS",
+            "PLEASE SPEAK SLOWER",
+            "THANK YOU"
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "paragraphs": [
+            "**Does Freezon Banner work offline in hospitals, planes, or basements?** Yes. Core typing, hand-drawing, favorites, and full-screen display all run locally on your iPhone or iPad (iOS 17 or iPadOS 17 and later) with no account required and no internet connection needed.",
+            "**What stays free for daily big-text communication?** Static full-screen text, **Split into pages**, scrolling text, preset high-contrast color pairs, **System** (five weights), **Pixel**, and **Heavy Sans** fonts, **Standard**, **Outline**, and **Dot Matrix** effects, basic hand-drawing with **Solid pen** and **Pencil**, full-screen **Lock**, up to 20 Recents, and up to 5 Favorites for new users are all free.",
+            "**Can I prevent someone from accidentally editing my message when I show them my screen?** Yes. In full screen, editing tools are hidden automatically. Tap the screen once and tap **Lock** to freeze the on-screen controls until you press **Hold to Unlock** for about one second."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "The Create editor in Static mode showing “NO ICE PLEASE” in bold white text on a black background with Go Full Screen ready.",
+        "Full-screen Split into pages display on iPhone showing large, easy-to-read white text on a black background."
+      ]
+    },
+    "zh-Hans": {
+      "title": "嗓子哑了说不出话？把 iPhone 或 iPad 当成大字沟通板",
+      "deck": "无需登录、无广告且支持离线，用全屏静态大字、分页长句、手写笔谈和常用短语收藏，把 iPhone 或 iPad 变成随身大字沟通板。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "嗓子哑了发不出声、身处不便开口的安静场所，或是和听力不便的长辈交流时，在备忘录里凑近看小字既慢又费眼。用「定格手持弹幕」，输入简短文字或直接手写，就能把内容全屏放大成清晰的高对比度大字，隔着柜台或餐桌也能一眼看清——全程离线可用，无需注册账号，聊到一半也不会弹出广告。",
+            "和界面留着工具栏、键盘和浅灰小字的备忘录不同，「定格手持弹幕」进入全屏后会自动隐藏所有控件，举着手机时保持屏幕常亮，并默认自动拉高亮度，在明亮的咖啡馆、诊所或嘈杂的候诊区里同样清晰易读。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "输入清晰短句，一键全屏展示",
+          "paragraphs": [
+            "在咖啡馆点单、药房柜台核对姓名，或者快速回答问题时，用静态模式[在 iPhone 或 iPad 上全屏显示大字](https://freezonapp.com/guides/zh-Hans/show-full-screen-text-iphone-ipad/)只需几秒钟。",
+            "1. 打开「定格手持弹幕」，输入想表达的内容（例如「去冰，谢谢」或「嗓子哑了说不出话」），将**模式**设为**静态**。",
+            "2. **字号**保持自动，让短句撑满整块屏幕；如果想精细控制换行位置，也可以切换到手动字号。",
+            "3. 在**颜色**中选择**推荐配色**里的高对比度组合（如**白字黑底**或**亮黄黑底**）；如果在强光下黑字白底更清楚，点一下**互换颜色**即可切换。",
+            "4. 点击**全屏展示**。在 iPhone 上，**全屏自动横屏**默认开启，文字会自动横过来显示，每个字都更宽大，隔着两三步也很好辨认。",
+            "需要把手机递过柜台，或边走边举着展示时，轻点屏幕一次再点**锁定**，就能防止误触退出画面；准备输入下一句时，按住**长按解锁**约 1 秒即可恢复操作。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "把长句自动拆成易读的分页大字",
+          "paragraphs": [
+            "有时候两三个字不够说明情况，比如交代食物过敏、在诊所描述症状，或是写清配送要求。把整段话硬塞进同一屏，字号会缩得很小，对方不得不凑近屏幕才能看清。",
+            "与其换成对方来不及看完的滚动字幕，不如在**静态**模式下打开**分页显示**。这种静止分页的排版方式尤其适合与家中长辈沟通，也更照顾不习惯盯滚动文字的读者："
+          ],
+          "bullets": [
+            "手动设定一个舒适的字号，让每一行都保持醒目好读。",
+            "应用会按字号自动将长文拆分成多页，不会为了塞满一屏而缩小字体。",
+            "可选择 1 到 10 秒的自动换页间隔实现免手翻页，也能直接点击屏幕上的上一页或下一页，按对方的阅读节奏切换。"
+          ]
+        },
+        {
+          "heading": "切到手写笔谈，随手写字或画示意图",
+          "paragraphs": [
+            "打字并不总是表达最快的办法——尤其是需要画个方向箭头、勾勒物品轮廓，或者直接手写生僻字与姓名的时候。",
+            "切换到「定格手持弹幕」的**手绘**标签页，就能把 iPhone 或 iPad 变成干净的全屏手写板。选好**横向**或**纵向**画布，用免费的**实线笔**或**铅笔**直接以手指或兼容的 Apple Pencil 书写，点一下全屏即可展示给对方看。聊到下一句时，点**撤销**或**清空画布**就能利落开始新回复。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "把日常短语存进收藏，点一下直接回复",
+          "paragraphs": [
+            "同一句解释一天重复打十几遍很快就会累。在 iPhone 和 iPad 上，「定格手持弹幕」会自动保留最近使用过的 20 条记录，新用户还可免费收藏最多 5 条常用内容，足以覆盖每天最高频的回复。打开资料库标签页，点击任意已存卡片上的**展示**，就能在全屏状态下通过**上一条**和**下一条**快速切换已存短语。如果因长期照护、工作沟通或出行需要更大的短语库，一次性买断 Pro 即可解锁最多 100 条收藏与自定义**分组**（例如咖啡馆、诊所、出行），无需订阅。",
+            "除了日常大字沟通板，如果你还想用同一款轻巧无广告的工具制作滚动提示或接机牌，也可以看看这款 [iPhone 免费手持弹幕应用](https://freezonapp.com/guides/zh-Hans/free-led-banner-app-iphone/)的其他日常用法。",
+            "把最常反复说明的话提前存好，用时免打字直接亮屏："
+          ],
+          "bullets": [
+            "我嗓子哑了说不出话",
+            "去冰，麻烦给温水",
+            "我对花生过敏",
+            "请说慢一点",
+            "谢谢"
+          ]
+        },
+        {
+          "heading": "常见问题",
+          "paragraphs": [
+            "**在医院、飞机上或地下室没有网络也能用吗？** 可以。核心的文字输入、手写笔谈、收藏管理和全屏展示都在 iPhone 或 iPad（需 iOS 17 或 iPadOS 17 及以上系统）本机离线运行，无需账号，也不依赖网络连接。",
+            "**用于日常大字沟通，哪些功能一直免费？** 全屏静态大字、**分页显示**、滚动字幕、预设高对比度配色组合、**系统**字体（5 档字重）、**像素体**与**超粗黑体**、**标准**／**空心**／**灯珠**文字效果、使用**实线笔**与**铅笔**的基础手绘、全屏**锁定**、最多 20 条最近使用记录，以及新用户最多 5 条收藏均免费可用。",
+            "**把屏幕递给对方看时，能防止误触改到我的文字吗？** 可以。进入全屏后编辑工具会自动隐藏；轻点屏幕一次再点**锁定**即可冻结屏幕控制，直到你按住**长按解锁**约 1 秒后才会恢复操作。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "英文创作页处于静态模式，黑底白字醒目显示「NO ICE PLEASE」，可直接点击全屏展示。",
+        "iPhone 全屏分页显示效果，黑底呈现清晰易读的大号白色文字。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "失聲說不出話？把 iPhone 或 iPad 變成手機大字溝通板",
+      "deck": "免登入、無廣告且支援離線，透過全螢幕靜態大字、分頁長句、手寫筆談與常用短語收藏，把 iPhone 或 iPad 當成隨身溝通板。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "突然失聲或喉嚨發炎、身在不便開口的安靜空間，或是與聽力較弱的家人對話時，在備忘錄裡盯著小字看既慢又吃力。用「定格手持彈幕」，輸入簡短字句或直接手寫筆談，就能全螢幕顯示粗大、高對比的文字，隔著櫃檯或餐桌也能一眼看清——全程離線可用，無需帳號，也不會在對話中途跳出廣告。",
+            "和螢幕上仍留著工具列、鍵盤與淡灰小字的筆記 App 不同，「定格手持彈幕」進入全螢幕後會隱藏所有控制項，舉著手機時保持螢幕常亮，並預設自動提高亮度，讓訊息在明亮的咖啡廳、診所或吵雜候診區都一樣清楚好讀。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "輸入清楚短句，一鍵全螢幕顯示",
+          "paragraphs": [
+            "在咖啡廳點餐、藥局櫃檯核對姓名，或是快速回覆問題時，用靜態模式[在 iPhone 或 iPad 全螢幕顯示大字](https://freezonapp.com/guides/zh-Hant/show-full-screen-text-iphone-ipad/)只要幾秒鐘。",
+            "1. 開啟「定格手持彈幕」，輸入想表達的訊息（例如「去冰，謝謝」或「我失聲說不出話」），將**模式**設為**靜態**。",
+            "2. 將**字體大小**保持在自動，讓短句自動放大填滿畫面；若想更精準控制換行，也可改用手動調整。",
+            "3. 在**顏色**中挑選**推薦配色**的高對比組合（例如**白字黑底**或**亮黃黑底**）；在強光下若覺得白底黑字較清楚，點一下**互換顏色**就能立即對調。",
+            "4. 點擊**全螢幕展示**。在 iPhone 上，**全螢幕自動橫向**預設開啟，文字會自動轉為橫向顯示，每個字更寬大，隔幾步遠也容易辨識。",
+            "如果需要把手機遞過櫃檯或邊走邊展示，輕點螢幕一下再點**鎖定**，就能避免誤觸關閉畫面；要輸入下一則回覆時，按住**長按解鎖**約 1 秒即可恢復操作。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "把較長說明拆成好讀的分頁大字",
+          "paragraphs": [
+            "有時兩三個字不足以說清楚，例如說明食物過敏、在診所描述症狀，或交代外送與取件注意事項。把一整句話硬塞進單一畫面，字體會縮得很小，對方得湊近才看得清楚。",
+            "與其切到速度太快、讓人讀起來吃力的捲動文字，不如在**靜態**模式下開啟**分頁顯示**。這種靜止分頁版面特別適合和家中長輩溝通，也適合偏好靜態文字而非移動字句的對象："
+          ],
+          "bullets": [
+            "手動設定舒適的字體大小，讓每一行都維持大字清晰。",
+            "App 會自動把內容拆成多頁呈現，不會為了塞進同一畫面而縮小字體。",
+            "可選擇 1 到 10 秒的換頁間隔自動翻頁，也能直接點螢幕上的上一頁與下一頁，配合對方閱讀速度切換。"
+          ]
+        },
+        {
+          "heading": "切換手寫筆談，快速寫字或畫圖示意",
+          "paragraphs": [
+            "打字不一定總是最快的方式——特別是想畫個箭頭、簡略畫出物品形狀，或直接手寫姓名與生難字的時候。",
+            "開啟「定格手持彈幕」的**手繪**分頁，就能把 iPhone 或 iPad 變成俐落的全螢幕手寫板。選好**橫向**或**直向**畫布，用免費的**實線筆**或**鉛筆**以手指或相容的 Apple Pencil 書寫，再點全螢幕即可給對方看。換下一句話題時，點**還原**或**清除畫布**就能乾脆開始新回覆。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "收藏日常短語，一點立刻回覆",
+          "paragraphs": [
+            "同一句說明整天重複輸入很快就會累。在 iPhone 與 iPad 上，「定格手持彈幕」會自動保留最近使用過的 20 筆記錄，新用戶還能免費收藏最多 5 則**收藏**內容，足夠應付日常最常用的回覆。開啟資料庫分頁，點選任一張卡片的**顯示**，就能在全螢幕畫面以**上一則**與**下一則**滑動切換已存短語。若因長期照護、工作或旅行需要更完整的短語庫，一次性買斷 Pro 即可解鎖最多 100 則收藏與自訂**分組**（如咖啡廳、診所、旅行），無需訂閱。",
+            "除了手機大字溝通板，如果想在同一台裝置上用輕巧無廣告的工具製作捲動公告或接機看板，也可以參考這款 [iPhone 免費跑馬燈 App](https://freezonapp.com/guides/zh-Hant/free-led-banner-app-iphone/) 的其他用途。",
+            "把最常重複用到的訊息先存下來，臨時需要時免重新打字："
+          ],
+          "bullets": [
+            "我失聲說不出話",
+            "去冰，請給我溫水",
+            "我對花生過敏",
+            "請說慢一點",
+            "謝謝"
+          ]
+        },
+        {
+          "heading": "常見問題",
+          "paragraphs": [
+            "**在醫院、飛機上或地下室沒有網路時也能使用嗎？** 可以。核心的文字輸入、手寫筆談、收藏與全螢幕顯示都在 iPhone 或 iPad（iOS 17 或 iPadOS 17 及以上版本）本機執行，無需帳號，也完全不需要網路連線。",
+            "**日常大字溝通有哪些功能是免費的？** 全螢幕靜態文字、**分頁顯示**、捲動文字、預設高對比配色組合、**系統**字體（五種字重）、**像素體**與**超粗黑體**、**標準**／**外框**／**燈珠**文字效果、使用**實線筆**與**鉛筆**的基礎手繪、全螢幕**鎖定**、最多 20 筆最近使用，以及新用戶最多 5 則收藏全部免費。",
+            "**把螢幕拿給別人看時，能避免對方誤觸改到我的訊息嗎？** 可以。進入全螢幕後編輯工具會自動隱藏；點一下螢幕再點**鎖定**即可鎖住畫面控制項，直到你按住**長按解鎖**約 1 秒才會解除。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "英文創作畫面處於靜態模式，黑底白字清楚顯示「NO ICE PLEASE」，隨時可點擊進入全螢幕。",
+        "iPhone 全螢幕分頁顯示畫面，黑底上呈現大字且清晰易讀的白色文字。"
+      ]
+    },
+    "ja": {
+      "title": "声が出ないときの筆談ボードに！iPhone・iPadで大きな文字を表示する方法",
+      "deck": "オフライン・広告なし・登録不要。固定表示、ページ分割、手描き筆談、定型文のお気に入りでiPhoneやiPadを見やすい筆談アプリとして活用できます。",
+      "download": "App Storeでダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "風邪や喉の不調で声が出ないとき、静かな場所で話しづらいとき、あるいは耳が遠い相手とやり取りするとき、メモアプリの小さな文字をのぞき込んでもらうのは手間がかかります。「Freezon Banner」を筆談アプリとして使えば、短い文章を入力したり手描きしたりして、カウンター越しやテーブル越しでもひと目で読める高コントラストな大きな文字で表示できます。アカウント不要・オフライン対応で、会話の途中に広告が出ることもありません。",
+            "ツールバーやキーボード、薄いグレーの文字が画面に残るメモアプリとは異なり、Freezon Bannerは全画面表示にすると操作ボタンをすべて隠し、掲げている間はスリープを防止します。初期設定で画面の明るさも自動で最大に上がるため、明るいカフェや病院の受付、にぎやかな待合室でも文字がはっきり見えます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "わかりやすい文章を入力して全画面で表示する",
+          "paragraphs": [
+            "カフェでの注文、薬局カウンターでの名前確認、ちょっとした返答など、日常のやり取りなら固定モードで[iPhoneやiPadに大きな文字を全画面表示](https://freezonapp.com/guides/ja/show-full-screen-text-iphone-ipad/)するのが数秒で完了します。",
+            "1. Freezon Bannerを開いて伝えたい言葉（例：「氷なしでお願いします」「声が出ません」）を入力し、**モード**を**固定**にします。",
+            "2. 短い言葉を画面いっぱいに広げたいときは**文字サイズ**を自動のままにし、改行位置を自分で整えたいときは手動サイズに切り替えます。",
+            "3. **カラー**の**おすすめ配色**から**白 / 黒**や**明るい黄 / 黒**などの高コントラスト配色を選びます。直射日光の下で白背景に黒文字のほうが見やすい場合は、**色を入れ替え**をタップします。",
+            "4. **全画面表示**をタップします。iPhoneでは初期設定で**全画面時に自動で横向き**がオンになっているため、画面が横向きになり、数歩離れた位置からでも読みやすい横幅の大きな文字になります。",
+            "カウンター越しに端末を差し出したり、歩きながら見せたりするときは、画面を1回タップして**ロック**を押しておくと、手が触れても表示が閉じません。次の返答を入力するときは、**長押しで解除**を約1秒押すだけで元に戻せます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "少し長い説明はページ分割で読みやすく見せる",
+          "paragraphs": [
+            "食物アレルギーの説明、病院での症状、配達時の細かなお願いなど、二言三言では収まらない場面もあります。長い文章を1画面に無理やり詰め込むと文字が小さくなり、相手が顔を近づけなければ読めなくなります。",
+            "読むスピードに合わないスクロール表示へ切り替える代わりに、**固定**モードのまま**ページ分割**をオンにしてみましょう。文字が動かず落ち着いて読めるため、高齢の家族とやり取りするときや、流れる文字が苦手な相手との筆談に特に向いています。"
+          ],
+          "bullets": [
+            "読みやすい手動の文字サイズを設定し、どの行も大きくくっきり表示します。",
+            "文字を小さくすることなく、Freezon Bannerが文章を自動で複数ページに分けます。",
+            "1〜10秒の間隔で自動ページ送りにすることも、画面の「前へ」「次へ」をタップして相手のペースに合わせてめくることもできます。"
+          ]
+        },
+        {
+          "heading": "手描きに切り替えてサッと筆談・簡単な図を描く",
+          "paragraphs": [
+            "矢印をサッと描きたいとき、物の形を簡単に伝えたいとき、漢字や名前をそのまま書きたいときは、文字入力より手書きのほうが早い場合があります。",
+            "Freezon Bannerの**手描き**タブを開けば、iPhoneやiPadがすっきりした全画面メモボードになります。**横向き**または**縦向き**のキャンバスを選び、無料の**実線ペン**や**鉛筆**を使って指や対応するApple Pencilで書き込み、全画面表示で相手に見せましょう。次のやり取りに移るときは、**元に戻す**や**キャンバスをクリア**ですぐに書き直せます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "よく使う定型文を保存してワンタップで返す",
+          "paragraphs": [
+            "同じ説明を何度も打ち直すのは負担になります。iPhoneとiPadのFreezon Bannerは最近使ったサインを最大20件まで自動保存し、新規ユーザーでも**お気に入り**に最大5件まで無料で登録できるため、日常の定番フレーズをしっかりカバーできます。ライブラリタブを開いて保存済みカードの**表示**をタップすれば、全画面のまま**前へ**と**次へ**で登録した定型文を切り替えられます。介護・仕事・旅行などでさらに多くのフレーズを整理したい場合は、買い切りのFreezon Banner Proで最大100件のお気に入りとカスタム**グループ**（カフェ、病院、旅行など）をサブスクリプションなしで利用できます。",
+            "筆談ボード以外にも、軽量で広告のないツールとして活用したい場合は、同じ端末で流れる案内や出迎えボードを作れる[iPhone向け無料電光掲示板アプリ](https://freezonapp.com/guides/ja/free-led-banner-app-iphone/)の使い方もあわせてチェックしてみてください。",
+            "繰り返し使う言葉をあらかじめ保存しておけば、打ち直さずにすぐ見せられます。"
+          ],
+          "bullets": [
+            "声が出ません",
+            "氷なしで、温かいお水をお願いします",
+            "ピーナッツアレルギーがあります",
+            "もう少しゆっくり話してください",
+            "ありがとうございます"
+          ]
+        },
+        {
+          "heading": "よくある質問",
+          "paragraphs": [
+            "**病院や機内、地下など電波の届かない場所でも使えますか？** はい。文字入力、手描き、お気に入り、全画面表示といった基本機能はすべてiPhoneやiPad（iOS 17 / iPadOS 17以降）の端末内で動作するため、アカウント登録もインターネット接続も不要です。",
+            "**日常の筆談・大きな文字表示で無料で使える範囲はどこまでですか？** 全画面の固定表示、**ページ分割**、スクロール表示、高コントラストのおすすめ配色、**システム**（5段階の太さ）・**ピクセル**・**極太ゴシック**フォント、**標準**・**アウトライン**・**LEDドット**効果、**実線ペン**と**鉛筆**による基本の手描き、全画面**ロック**、最近使った項目（最大20件）、新規ユーザー向けのお気に入り（最大5件）はすべて無料です。",
+            "**画面を相手に見せるとき、誤って文字を編集されてしまうのを防げますか？** はい。全画面表示では編集ツールが自動で隠れます。さらに画面を1回タップして**ロック**を選ぶと、**長押しで解除**を約1秒押すまで画面上の操作を固定できます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "英語の作成画面（固定モード）。黒い背景に白い太字で「NO ICE PLEASE」が表示され、全画面表示の準備が整っています。",
+        "iPhoneでの「ページ分割」全画面表示。黒い背景に大きく読みやすい白い文字が表示されています。"
+      ]
+    },
+    "ko": {
+      "title": "목소리가 안 나올 때, 아이폰·아이패드로 큰 글씨 필담 보드 만들기",
+      "deck": "계정이나 광고 없이 오프라인으로 사용하는 큰 글씨 보여주기 가이드. 고정 화면, 페이지 나누기, 손글씨 필담, 자주 쓰는 문구 저장까지 한 번에 정리했습니다.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "목감기로 목소리가 안 나올 때, 조용한 공간에서 말하기 어려울 때, 혹은 청력이 약한 분과 대화할 때 애플 메모 앱의 작은 글씨를 들여다보게 하면 대화가 자꾸 끊깁니다. ‘Freezon Banner’를 필담 보드로 쓰면 짧은 문구를 입력하거나 손으로 직접 써서 카운터나 테이블 건너편에서도 한눈에 읽히는 선명한 고대비 큰 글씨로 전체 화면에 띄울 수 있습니다. 오프라인으로 작동하며 계정 로그인도, 대화 도중 뜨는 광고도 없습니다.",
+            "도구 모음과 키보드, 흐린 회색 글씨가 화면에 그대로 남는 메모 앱과 달리 Freezon Banner는 전체 화면에서 모든 조작 버튼을 숨깁니다. 들고 보여주는 동안 화면이 꺼지지 않도록 유지하고, 기본 설정으로 화면 밝기를 자동으로 높여 밝은 카페나 병원 접수처, 시끄러운 대기실에서도 글씨가 또렷하게 보입니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "선명한 문구를 입력하고 전체 화면으로 띄우기",
+          "paragraphs": [
+            "카페 주문, 약국에서 이름 확인, 간단한 질문에 답하는 일상적인 상황에서는 고정 모드로 [아이폰·아이패드 전체 화면에 큰 글씨 띄우기](https://freezonapp.com/guides/ko/show-full-screen-text-iphone-ipad/)를 몇 초 만에 끝낼 수 있습니다.",
+            "1. Freezon Banner를 열고 전할 문구(예: “얼음 빼주세요” 또는 “목소리가 안 나와요”)를 입력한 뒤 **모드**를 **고정**으로 설정하세요.",
+            "2. 짧은 문구가 화면을 꽉 채우도록 **글자 크기**를 자동으로 두거나, 줄바꿈을 직접 조절하고 싶다면 수동 크기로 바꾸세요.",
+            "3. **색상**의 **추천 조합**에서 **흰색 / 검정**이나 **밝은 노랑 / 검정** 같은 고대비 배색을 고르세요. 햇빛이 강한 곳에서 흰 배경에 검은 글씨가 더 잘 보인다면 **색상 반전**을 탭하면 됩니다.",
+            "4. **전체 화면 보기**를 탭하세요. 아이폰에서는 **전체 화면 자동 가로 모드**가 기본으로 켜져 있어 화면이 가로로 회전하며, 몇 걸음 떨어진 곳에서도 알아보기 쉽게 글자가 더 넓고 커집니다.",
+            "데스크 너머로 폰을 건네주거나 걸으면서 들고 보여줄 때는 화면을 한 번 탭하고 **잠금**을 누르면 실수로 화면을 건드려도 메시지가 닫히지 않습니다. 다음 답장을 입력할 때는 **길게 눌러 잠금 해제**를 약 1초간 누르면 됩니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "긴 내용은 페이지 나누기로 읽기 쉽게 보여주기",
+          "paragraphs": [
+            "음식 알레르기를 알리거나 병원에서 증상을 설명하고, 배송 요청 사항을 전할 때는 두세 단어로 부족합니다. 긴 문장을 한 화면에 억지로 넣으면 글자가 작아져 상대방이 얼굴을 가까이 대야 읽을 수 있습니다.",
+            "읽기 버거울 만큼 빨리 지나가는 스크롤 글씨 대신 **고정** 모드에서 **페이지 나누기**를 켜 보세요. 움직이지 않는 페이지 방식은 연세가 있는 가족과 대화하거나 흐르는 글씨보다 멈춰 있는 텍스트를 편하게 읽는 분들에게 특히 잘 맞습니다."
+          ],
+          "bullets": [
+            "보기 편한 수동 글자 크기를 정해 모든 줄을 크고 선명하게 유지합니다.",
+            "글자를 줄이지 않고 Freezon Banner가 내용을 깔끔한 여러 페이지로 자동 분할합니다.",
+            "1~10초 간격으로 자동 넘김을 설정하거나, 화면의 이전/다음 버튼을 탭해 상대방의 읽기 속도에 맞춰 페이지를 넘길 수 있습니다."
+          ]
+        },
+        {
+          "heading": "빠른 필담이나 스케치가 필요할 때는 손글씨로 전환하기",
+          "paragraphs": [
+            "화살표를 그리거나 물건 모양을 간단히 스케치하고, 이름이나 특정 글자를 직접 적고 싶을 때는 타이핑보다 손글씨가 훨씬 빠릅니다.",
+            "Freezon Banner의 **그리기** 탭을 열면 아이폰이나 아이패드가 깔끔한 전체 화면 필담 보드로 바뀝니다. **가로** 또는 **세로** 캔버스를 고른 뒤 무료로 제공되는 **실선 펜**이나 **연필**로 손가락 또는 호환되는 Apple Pencil로 적고 전체 화면으로 보여주세요. 다음 이야기로 넘어갈 때는 **실행 취소**나 **캔버스 지우기**를 눌러 바로 새로 쓸 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "자주 쓰는 문구를 저장해 한 번의 탭으로 답하기",
+          "paragraphs": [
+            "같은 설명을 하루 종일 반복해서 입력하면 금세 지칩니다. 아이폰과 아이패드의 Freezon Banner는 최근 사용한 메시지 최대 20개를 자동으로 보관하며, 신규 사용자도 **즐겨찾기**에 최대 5개까지 무료로 저장할 수 있어 핵심 일상 문구를 충분히 담아둘 수 있습니다. 보관함 탭에서 저장된 카드의 **표시**를 탭하면 전체 화면에서 **이전**과 **다음**으로 저장해 둔 문구를 바로 넘겨볼 수 있습니다. 간병, 업무, 여행 등으로 더 많은 문구집이 필요하다면 구독 없는 일회성 Freezon Banner Pro 구매로 최대 100개의 즐겨찾기와 사용자 지정 **그룹**(예: 카페, 병원, 여행)을 잠금 해제할 수 있습니다.",
+            "필담 보드 외에도 가볍고 광고 없는 도구로 활용하고 싶다면 같은 기기에서 스크롤 안내 문구와 픽업 사인을 만드는 [아이폰 무료 전광판 앱](https://freezonapp.com/guides/ko/free-led-banner-app-iphone/) 활용법도 함께 살펴보세요.",
+            "가장 자주 쓰는 문구를 미리 저장해 두면 다시 입력하지 않고 바로 보여줄 수 있습니다."
+          ],
+          "bullets": [
+            "목소리가 안 나와요",
+            "얼음 빼고 따뜻한 물로 주세요",
+            "땅콩 알레르기가 있어요",
+            "천천히 말씀해 주세요",
+            "감사합니다"
+          ]
+        },
+        {
+          "heading": "자주 묻는 질문",
+          "paragraphs": [
+            "**병원이나 비행기, 지하처럼 인터넷이 안 되는 곳에서도 쓸 수 있나요?** 네. 핵심 텍스트 입력, 손글씨 그리기, 즐겨찾기, 전체 화면 표시 모두 아이폰과 아이패드(iOS 17 또는 iPadOS 17 이상) 기기 안에서 오프라인으로 작동하며 계정이나 인터넷 연결이 필요하지 않습니다.",
+            "**일상적인 큰 글씨 소통에서 무료로 쓸 수 있는 기능은 무엇인가요?** 전체 화면 고정 텍스트, **페이지 나누기**, 스크롤 텍스트, 기본 제공 고대비 색상 조합, **시스템**(5단계 굵기)·**픽셀**·**초굵은 고딕** 글꼴, **기본**·**외곽선**·**도트 매트릭스** 효과, **실선 펜**과 **연필** 기본 손글씨 그리기, 전체 화면 **잠금**, 최근 기록 최대 20개, 신규 사용자 기준 즐겨찾기 최대 5개가 모두 무료입니다.",
+            "**화면을 보여줄 때 상대방이 실수로 내 문구를 수정하는 걸 막을 수 있나요?** 네. 전체 화면에서는 편집 도구가 자동으로 숨겨집니다. 화면을 한 번 탭한 뒤 **잠금**을 누르면 **길게 눌러 잠금 해제**를 약 1초간 누를 때까지 화면 조작이 고정됩니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "고정 모드의 영문 작성 화면. 검은 배경에 굵은 흰색 글씨로 ‘NO ICE PLEASE’가 표시되어 있으며 전체 화면 보기 준비가 되어 있습니다.",
+        "아이폰에서 페이지 나누기 전체 화면으로 표시한 모습. 검은 배경에 크고 읽기 쉬운 흰색 글씨가 보입니다."
+      ]
+    },
+    "es-419": {
+      "title": "¿Perdiste la voz? Usa tu iPhone o iPad como tablero de texto grande",
+      "deck": "Convierte tu iPhone o iPad en un tablero de comunicación sin conexión ni anuncios con texto grande en pantalla, páginas legibles, escritura a mano y frases guardadas.",
+      "download": "Descargar en App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Cuando te quedas sin voz por laringitis, estás en un lugar silencioso donde hablar resulta incómodo o conversas con alguien con dificultad auditiva, hacer que la otra persona entrecierre los ojos frente al texto diminuto de Apple Notes retrasa todo. Con «Freezon Banner» puedes escribir una frase corta o trazarla a mano y mostrar texto grande en pantalla completa, con letras gruesas y de alto contraste fáciles de leer al instante desde el otro lado de una mesa o mostrador: sin conexión, sin cuenta y sin anuncios que interrumpan la charla.",
+            "A diferencia de una app de notas que deja barras de herramientas, teclados y texto gris tenue a la vista, Freezon Banner oculta todos los controles en pantalla completa, mantiene la pantalla encendida mientras la sostienes y sube el brillo al máximo de forma predeterminada para que comunicarse sin hablar en iPhone siga siendo claro en cafeterías luminosas, clínicas o salas de espera concurridas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Escribe un mensaje claro y muéstralo en pantalla completa",
+          "paragraphs": [
+            "Para intercambios rápidos del día a día —pedir en una cafetería, confirmar tu nombre en la farmacia o responder una pregunta breve—, [mostrar texto grande en pantalla completa](https://freezonapp.com/guides/es-419/show-full-screen-text-iphone-ipad/) en modo Static toma solo unos segundos.",
+            "1. Abre Freezon Banner, escribe tu mensaje (por ejemplo, «SIN HIELO POR FAVOR» o «PERDÍ LA VOZ») y selecciona **Static** en **Mode**.",
+            "2. Deja **Text Size** en automático para que las frases cortas llenen toda la pantalla, o cambia a tamaño manual si prefieres controlar con precisión los saltos de línea.",
+            "3. En **Colors**, elige una combinación de alto contraste en **Recommended Pairs** como **White / Black** o **Bright Yellow / Black**, o toca **Swap Colors** si prefieres letras oscuras sobre fondo blanco bajo luz solar directa.",
+            "4. Toca **Go Full Screen**. En iPhone, **Auto Landscape in Full Screen** gira el mensaje en horizontal de forma predeterminada para que cada letra sea más ancha y fácil de distinguir a un par de pasos de distancia.",
+            "Si pasas tu teléfono sobre un mostrador o lo sostienes mientras caminas, toca la pantalla una vez y pulsa **Lock** para evitar que un toque accidental cierre el mensaje. Mantén presionado **Hold to Unlock** durante aproximadamente un segundo cuando quieras escribir la siguiente respuesta."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Divide notas más largas en páginas fáciles de leer",
+          "paragraphs": [
+            "A veces dos o tres palabras no bastan, como al explicar una alergia alimentaria, describir síntomas en una clínica o dar una indicación de entrega. Meter una oración completa en una sola pantalla reduce tanto las letras que la otra persona tiene que inclinarse para leer.",
+            "En lugar de cambiar a texto en desplazamiento que avanza demasiado rápido para leerlo con calma, activa **Split into pages** dentro del modo **Static**. Este diseño por páginas resulta especialmente útil al conversar con familiares mayores o con quien prefiere texto quieto en lugar de letras en movimiento:"
+          ],
+          "bullets": [
+            "Define un tamaño de letra manual cómodo para que cada línea siga siendo grande y fácil de leer.",
+            "Freezon Banner divide tu mensaje automáticamente en páginas limpias sin encoger la fuente.",
+            "Elige un intervalo de 1 a 10 segundos para pasar de página sin usar las manos, o toca Previous y Next en pantalla para avanzar al ritmo de quien lee."
+          ]
+        },
+        {
+          "heading": "Cambia a escritura a mano para notas rápidas o dibujos",
+          "paragraphs": [
+            "Escribir en el teclado no siempre es lo más rápido, sobre todo cuando quieres dibujar una flecha, hacer un boceto rápido o escribir un nombre o carácter a mano.",
+            "Abre la pestaña **Draw** en Freezon Banner para convertir tu iPhone o iPad en un bloc limpio a pantalla completa. Elige un lienzo **Landscape** o **Portrait**, usa las herramientas gratuitas **Solid pen** o **Pencil** con el dedo o con un Apple Pencil compatible y toca pantalla completa para mostrar lo que escribiste. Cuando siga la conversación, toca **Undo** o **Clear canvas** para empezar la siguiente respuesta sin desorden."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Guarda frases cotidianas para responder con un toque",
+          "paragraphs": [
+            "Repetir la misma explicación todo el día cansa rápido. En iPhone y iPad, Freezon Banner guarda automáticamente hasta 20 letreros recientes, y los usuarios nuevos pueden marcar hasta 5 **Favorites** gratis, suficiente para cubrir tus respuestas diarias esenciales. Abre la pestaña de biblioteca, toca **Show** en cualquier tarjeta guardada y cambia entre mensajes en pantalla completa con **Previous** y **Next**. Si necesitas un repertorio más amplio para cuidados continuos, trabajo o viajes, la compra única de Freezon Banner Pro desbloquea hasta 100 favoritos y **Groups** personalizados (como Café, Clínica y Viaje) sin suscripción.",
+            "Si buscas una herramienta ligera y sin anuncios más allá de los tableros de comunicación, también puedes ver cómo esta [app gratuita de letrero LED para iPhone](https://freezonapp.com/guides/es-419/free-led-banner-app-iphone/) sirve para avisos en movimiento y carteles de recogida en el mismo dispositivo.",
+            "Guarda los mensajes que más usas para tenerlos listos sin volver a escribirlos:"
+          ],
+          "bullets": [
+            "PERDÍ LA VOZ",
+            "SIN HIELO, AGUA TIBIA POR FAVOR",
+            "SOY ALÉRGICO AL MANÍ",
+            "POR FAVOR HABLA MÁS DESPACIO",
+            "GRACIAS"
+          ]
+        },
+        {
+          "heading": "Preguntas frecuentes",
+          "paragraphs": [
+            "**¿Freezon Banner funciona sin conexión en hospitales, aviones o sótanos?** Sí. La escritura de texto, el dibujo a mano, los favoritos y la visualización en pantalla completa funcionan de forma local en tu iPhone o iPad (iOS 17 o iPadOS 17 y posterior), sin cuenta y sin conexión a internet.",
+            "**¿Qué funciones siguen siendo gratuitas para comunicarse a diario con texto grande?** El texto estático en pantalla completa, **Split into pages**, el texto en desplazamiento, los pares preestablecidos de colores de alto contraste, las fuentes **System** (cinco grosores), **Pixel** y **Heavy Sans**, los efectos **Standard**, **Outline** y **Dot Matrix**, el dibujo básico con **Solid pen** y **Pencil**, el bloqueo en pantalla completa (**Lock**), hasta 20 recientes y hasta 5 favoritos para usuarios nuevos son todos gratuitos.",
+            "**¿Puedo evitar que alguien edite mi mensaje por accidente cuando le muestro la pantalla?** Sí. En pantalla completa las herramientas de edición se ocultan automáticamente. Toca la pantalla una vez y pulsa **Lock** para bloquear los controles hasta que mantengas presionado **Hold to Unlock** durante aproximadamente un segundo."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Editor Create en inglés en modo Static mostrando «NO ICE PLEASE» en letras blancas gruesas sobre fondo negro, listo para tocar Go Full Screen.",
+        "Visualización en pantalla completa de Split into pages en iPhone con texto blanco grande y fácil de leer sobre fondo negro."
+      ]
+    },
+    "pt-BR": {
+      "title": "Ficou sem voz? Use o iPhone ou iPad como quadro de comunicação em texto grande",
+      "deck": "Transforme o iPhone ou iPad em um quadro de comunicação offline e sem anúncios com texto grande na tela do iPhone, notas paginadas, escrita à mão e frases salvas.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Quando a voz some por laringite, um ambiente silencioso torna difícil falar ou você está conversando com alguém com deficiência auditiva, tentar ler letras minúsculas no app Notas atrasa tudo. Com o “Freezon Banner”, você digita uma frase curta ou escreve à mão e exibe texto grande na tela do iPhone ou iPad em tela cheia, com letras fortes e de alto contraste fáceis de ler de relance do outro lado de um balcão ou mesa — offline, sem conta e sem anúncios interrompendo a conversa.",
+            "Ao contrário de um app de notas que deixa barras de ferramentas, teclado e texto cinza claro visíveis, o Freezon Banner oculta todos os controles em tela cheia, mantém a tela acesa enquanto você segura o aparelho e eleva o brilho automaticamente por padrão para ajudar você a se comunicar sem falar com clareza em cafés iluminados, clínicas ou salas de espera movimentadas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Digite uma mensagem clara e abra em tela cheia",
+          "paragraphs": [
+            "Para trocas rápidas do dia a dia — fazer um pedido no café, confirmar seu nome na farmácia ou responder a uma pergunta rápida —, [mostrar letras grandes na tela inteira](https://freezonapp.com/guides/pt-BR/show-full-screen-text-iphone-ipad/) no modo Static leva apenas alguns segundos.",
+            "1. Abra o Freezon Banner, digite sua mensagem (por exemplo, “SEM GELO POR FAVOR” ou “FIQUEI SEM VOZ”) e defina **Mode** como **Static**.",
+            "2. Mantenha **Text Size** no automático para que frases curtas preencham toda a tela, ou mude para o ajuste manual se quiser controlar melhor as quebras de linha.",
+            "3. Em **Colors**, escolha uma combinação de alto contraste em **Recommended Pairs**, como **White / Black** ou **Bright Yellow / Black**, ou toque em **Swap Colors** se letras escuras em fundo branco ficarem mais fáceis de ler sob sol forte.",
+            "4. Toque em **Go Full Screen**. No iPhone, **Auto Landscape in Full Screen** gira a mensagem na horizontal por padrão para que cada letra fique mais larga e fácil de enxergar a alguns passos de distância.",
+            "Se você passar o celular por cima de um balcão ou segurá-lo enquanto caminha, toque uma vez na tela e aperte **Lock** para impedir que toques acidentais fechem a mensagem. Mantenha **Hold to Unlock** pressionado por cerca de um segundo quando quiser digitar a próxima resposta."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Divida recados maiores em páginas fáceis de ler",
+          "paragraphs": [
+            "Às vezes duas ou três palavras não bastam — como ao explicar uma alergia alimentar, descrever sintomas em uma clínica ou passar uma instrução de entrega. Apertar uma frase inteira em uma única tela encolhe as letras até a outra pessoa precisar se aproximar demais.",
+            "Em vez de trocar para texto rolando rápido demais para ler com tranquilidade, ative **Split into pages** no modo **Static**. Esse formato paginado funciona especialmente bem ao conversar com familiares mais velhos ou com quem prefere texto parado em vez de letras em movimento:"
+          ],
+          "bullets": [
+            "Escolha um tamanho de letra manual confortável para que cada linha continue grande e fácil de ler.",
+            "O Freezon Banner divide sua mensagem automaticamente em páginas limpas sem reduzir o tamanho da fonte.",
+            "Defina um intervalo de 1 a 10 segundos para trocar de página sem usar as mãos, ou toque em Previous e Next na tela para avançar no ritmo de quem lê."
+          ]
+        },
+        {
+          "heading": "Alterne para escrita à mão para recados rápidos ou desenhos",
+          "paragraphs": [
+            "Digitar nem sempre é o jeito mais rápido de se fazer entender — principalmente quando você quer desenhar uma seta, rabiscar um objeto ou escrever um nome ou caractere à mão.",
+            "Abra a aba **Draw** no Freezon Banner para transformar seu iPhone ou iPad em um bloco limpo em tela cheia. Escolha uma tela **Landscape** ou **Portrait**, use as ferramentas gratuitas **Solid pen** ou **Pencil** com o dedo ou um Apple Pencil compatível e toque em tela cheia para mostrar o que escreveu. Quando a conversa avançar, toque em **Undo** ou **Clear canvas** para começar a próxima resposta sem bagunça."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Salve frases do dia a dia para responder com um toque",
+          "paragraphs": [
+            "Repetir a mesma explicação o dia inteiro cansa depressa. No iPhone e no iPad, o Freezon Banner guarda automaticamente até 20 avisos recentes, e novos usuários podem favoritar até 5 **Favorites** de graça — o suficiente para cobrir suas respostas diárias essenciais. Abra a aba da biblioteca, toque em **Show** em qualquer cartão salvo e navegue entre mensagens em tela cheia com **Previous** e **Next**. Se precisar de um repertório maior para cuidados contínuos, trabalho ou viagens, a compra única do Freezon Banner Pro libera até 100 favoritos e **Groups** personalizados (como Café, Clínica e Viagem), sem assinatura.",
+            "Se você procura uma ferramenta leve e sem anúncios além dos quadros de comunicação, confira também como este [app gratuito de letreiro LED para iPhone](https://freezonapp.com/guides/pt-BR/free-led-banner-app-iphone/) lida com avisos em movimento e placas de recepção no mesmo aparelho.",
+            "Salve as mensagens que você mais usa para deixá-las prontas sem precisar digitar tudo de novo:"
+          ],
+          "bullets": [
+            "FIQUEI SEM VOZ",
+            "SEM GELO, ÁGUA MORNA POR FAVOR",
+            "TENHO ALERGIA A AMENDOIM",
+            "POR FAVOR, FALE MAIS DEVAGAR",
+            "OBRIGADO"
+          ]
+        },
+        {
+          "heading": "Perguntas frequentes",
+          "paragraphs": [
+            "**O Freezon Banner funciona offline em hospitais, aviões ou subsolos?** Sim. A digitação, o desenho à mão, os favoritos e a exibição em tela cheia rodam localmente no seu iPhone ou iPad (iOS 17 ou iPadOS 17 e posterior), sem exigir conta nem conexão com a internet.",
+            "**O que continua gratuito para se comunicar todos os dias com texto grande?** Texto estático em tela cheia, **Split into pages**, texto em rolagem, pares predefinidos de cores de alto contraste, fontes **System** (cinco pesos), **Pixel** e **Heavy Sans**, efeitos **Standard**, **Outline** e **Dot Matrix**, desenho básico com **Solid pen** e **Pencil**, bloqueio em tela cheia (**Lock**), até 20 recentes e até 5 favoritos para novos usuários são todos gratuitos.",
+            "**Posso impedir que alguém edite minha mensagem sem querer quando eu mostrar a tela?** Sim. Em tela cheia, as ferramentas de edição ficam ocultas automaticamente. Toque na tela uma vez e aperte **Lock** para travar os controles até você manter **Hold to Unlock** pressionado por cerca de um segundo."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Editor Create em inglês no modo Static mostrando “NO ICE PLEASE” em letras brancas grossas sobre fundo preto, pronto para tocar em Go Full Screen.",
+        "Exibição em tela cheia de Split into pages no iPhone com texto branco grande e fácil de ler sobre fundo preto."
+      ]
+    }
+  }
+}
