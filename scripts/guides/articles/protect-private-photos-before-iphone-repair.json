@@ -1,0 +1,675 @@
+{
+  "slug": "protect-private-photos-before-iphone-repair",
+  "product": "vault",
+  "screens": [
+    "repair-unlock-boundary",
+    "repair-backup-verified"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    2,
+    3
+  ],
+  "content": {
+    "en": {
+      "title": "How to Protect and Back Up Private Photos Before iPhone Repair or Battery Replacement",
+      "deck": "Protect private photos before iPhone screen repair or battery replacement with an independent album password and an off-device encrypted backup you can restore with your Recovery Code.",
+      "download": "View on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Dropping your iPhone off for a screen repair or battery replacement puts you in a frustrating spot: you do not want to erase your entire phone if the shop only needs an hour, yet you do not want anyone browsing your camera roll—or a surprise diagnostic reset wiping your private photos forever. Moving sensitive photos into “Freezon” gives you both layers of safety before check-in: an independent album password separate from your iPhone passcode, plus an encrypted backup you can restore with your Recovery Code if the device gets wiped or swapped.",
+            "Everything stays encrypted on your device with AES-256-GCM encryption, no account required, and no uploads to developer servers."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Start With Apple's Official Pre-Repair Steps",
+          "paragraphs": [
+            "Before handing over your iPhone to an Apple Store or third-party repair shop, handle the basics first:",
+            "**Back up your iPhone as usual** via iCloud Backup or a computer—repair technicians may reset or replace the hardware during service.",
+            "**Follow Apple's repair preparation checklist** ([Prepare your iPhone for service](https://support.apple.com/en-us/109519)), including checking whether Repair State applies to your service visit and avoiding sharing your device passcode with unofficial repair shops whenever possible.",
+            "**Remember what stays exposed if a technician does need access:** If a repair shop asks for your device passcode to test cameras, speakers, or sensors, Apple Photos—including its Hidden album—unlocks with that exact same passcode."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Keep Private Photos Behind a Separate Password When You Cannot Erase",
+          "paragraphs": [
+            "If you are not wiping your phone before a quick battery or screen service, move sensitive personal photos, ID scans, medical records, and screenshots out of Apple Photos beforehand.",
+            "1. Open Freezon on your iPhone or iPad (iOS 18 / iPadOS 18 or later) and store your sensitive items in the **Private Album**, which always unlocks with its own independent password rather than Face ID or your iPhone passcode. See how [setting a separate password for private photos](https://freezonapp.com/guides/separate-password-for-iphone-photos/) closes the lock-screen passcode gap.",
+            "2. Verify your imported photos and videos inside Freezon, then confirm cleanup of the originals from Apple Photos—and empty Apple Photos' **Recently Deleted** album so removed copies do not linger in the system library.",
+            "3. Tap to lock Freezon immediately before handing over your phone (and keep idle Auto-Lock short, such as 30 seconds or 1 minute). Even if someone unlocks your iPhone screen to run hardware tests, Freezon's Private Album remains locked and unreadable."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Back Up Your Private Vault Before Handing Over Your iPhone",
+          "paragraphs": [
+            "Hardware repairs sometimes end in a factory reset or a replacement unit. Because Freezon stores your encrypted photos locally on your device—and never keeps a copy on developer servers—you must back up your vault and save your Recovery Code **off the iPhone** before service:",
+            "**Free local .pvb encrypted file backup:** In Freezon **Settings → Encrypted Backup**, create an encrypted .pvb backup for each album you use (Everyday and Private are backed up separately) and save or copy it off your iPhone—for example, to your Mac, an iPad, or an external drive via Apple Files or AirDrop.",
+            "**Optional automatic encrypted iCloud backup (Pro):** With the one-time **Freezon Pro** lifetime purchase (no subscription), you can turn on [automatic encrypted iCloud backup](https://freezonapp.com/guides/icloud-automatic-encrypted-photo-backup/). Freezon encrypts your backup on device using your Recovery Code before saving it to your own personal iCloud space.",
+            "**Save your Recovery Code outside the phone:** Write down or store each album's current Recovery Code in a password manager or safe place off your iPhone. Neither Apple nor Freezon can recover lost passwords or Recovery Codes.",
+            "If your phone comes back wiped or replaced, install Freezon, choose Restore from Backup during setup, and enter your matching Recovery Code to bring back your photos, videos, albums, and notes cleanly."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Selling or Trading In Your Old iPhone Instead?",
+          "paragraphs": [
+            "If you are selling, gifting, or trading in your iPhone rather than getting it repaired, do not rely on leaving apps installed—always complete your encrypted Freezon backup, verify that you can restore it on your new device, and then erase all content and settings on the old phone. Follow our full step-by-step checklist for [backing up and transferring private photos to a new iPhone](https://freezonapp.com/guides/backup-private-photos-before-switching-iphone/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "paragraphs": [
+            "**If a repair technician asks for my iPhone passcode, can they open my Freezon Private Album?** No. Freezon's Private Album uses its own independent password and local encryption keys—separate from your iPhone passcode and Face ID. Just make sure you have cleaned up the originals from Apple Photos and emptied Apple Photos' Recently Deleted.",
+            "**What if the repair shop wipes my iPhone or gives me a replacement device?** As long as you created an encrypted .pvb file backup off the device (free) or an encrypted iCloud backup (Pro) before repair—and kept your matching Recovery Code—you can restore your encrypted albums on the reset or replacement iPhone.",
+            "**Does restoring an iCloud backup on a repaired iPhone require buying Pro again?** No. Restoring an encrypted iCloud backup does not require Pro—only the same iCloud account that holds the backup and the matching Recovery Code. And if you purchased Freezon Pro, you can also use Restore Purchases with the same Apple Account."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Freezon locked screen requiring an independent album password separate from your iPhone lock-screen passcode.",
+        "Freezon Encrypted Backup screen showing verified backup status before handing over your iPhone for service."
+      ]
+    },
+    "zh-Hans": {
+      "title": "iPhone 送修或换电池前，如何保护并备份私密照片",
+      "deck": "iPhone 换屏或换电池前不想抹掉整机，又怕送修时被翻相册或刷机丢图？用独立相册密码隔离私密照片，并在手机外留好加密备份与恢复码。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "把 iPhone 送去换屏或换电池，常常让人进退两难：店里也许只要一小时，没必要把整台手机抹掉，但又担心送修期间有人翻看相册，或者检测维修时被意外重置、把私密照片彻底清空。在送修交机前把敏感照片移进「定格私密相册」，就能同时做好两道防护：一道是与 iPhone 锁屏密码完全分开的独立相册密码，另一道是手机外留存的加密备份——即便机器被刷机或换新，也能凭安全恢复码完整找回。",
+            "所有内容均采用 AES-256-GCM 在本机加密保存，无需注册账号，也不会上传到开发者服务器。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "先完成 Apple 官方的送修前准备",
+          "paragraphs": [
+            "无论是去 Apple Store 还是第三方维修店，交出 iPhone 前都应先把官方基础步骤做到位：",
+            "**照常备份整台 iPhone：**先通过 iCloud 云备份或电脑做好整机备份。维修检测过程中，技术人员可能会重置系统或直接更换整机，私密相册不能替代整机 iOS 备份。",
+            "**核对 Apple 官方送修清单：**参考官方说明（[在送修前准备好你的 iPhone](https://support.apple.com/en-us/109519)），确认本次维修是否适用“维修状态”，并尽量避免向非官方维修店提供设备锁屏密码。",
+            "**清楚提供锁屏密码后的隐私风险：**如果维修点要求提供锁屏密码来测试摄像头、扬声器或传感器，Apple“照片”（包括其中的“已隐藏”相簿）都会用同一个锁屏密码直接解锁。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "不抹机送修时，用独立密码锁住私密照片",
+          "paragraphs": [
+            "如果是短时间换电池或换屏、不打算清空整机，送修前先把敏感私人照片、证件照、病历记录和重要截图从 Apple“照片”里移出来。",
+            "1. 在 iPhone 或 iPad（需 iOS 18 / iPadOS 18 及以上）打开「定格私密相册」，把敏感内容存进**私密相册**。私密相册始终只用独立密码解锁，不走面容 ID，也不与 iPhone 锁屏密码挂钩。详见[如何为 iPhone 私密照片设置独立密码](https://freezonapp.com/guides/zh-Hans/separate-password-for-iphone-photos/)。",
+            "2. 在定格里确认导入的照片和视频都能正常查看，再按系统提示清理 Apple“照片”中的原图，并手动清空系统“照片”里的**最近删除**，避免删掉的副本还留在系统相册里。",
+            "3. 交机前先点一下立即锁定定格（同时把空闲自动锁定调短，例如 30 秒或 1 分钟）。即便维修人员解锁了你的 iPhone 屏幕去测硬件，定格里的私密相册依然保持锁定，无法查看。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "交机前，把私密相册备份到手机之外",
+          "paragraphs": [
+            "硬件维修有时会以恢复出厂设置或更换设备告终。由于「定格私密相册」只在本机加密保存照片，绝不在开发者服务器上留存副本，送修前务必把加密备份和安全恢复码都存到**iPhone 以外的地方**：",
+            "**免费本地 .pvb 加密文件备份：**在定格的**设置 → 加密备份**中，为你使用的每个相册分别生成 .pvb 加密备份文件（日常相册与私密相册分开备份），并通过 Apple“文件”或隔空投送保存到 Mac、iPad 或外接硬盘等手机之外的位置。",
+            "**可选 iCloud 自动加密备份（Pro）：**一次买断 **Freezon Pro**（无订阅制）后，可开启[iCloud 自动加密备份](https://freezonapp.com/guides/zh-Hans/icloud-automatic-encrypted-photo-backup/)。备份会先在你的设备上用安全恢复码加密，再存入你自己的个人 iCloud 空间。",
+            "**把安全恢复码存在手机外：**将每个相册当前的安全恢复码抄写下来，或放进手机之外可访问的密码管理器。Apple 和定格开发者都无法找回遗失的密码或安全恢复码。",
+            "如果修完拿回来时手机被抹掉或换了新机，重新安装定格，在初始化时选择“从备份恢复”，输入对应的安全恢复码，就能完整恢复照片、视频、相册和备注。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "如果是卖掉或折抵旧 iPhone？",
+          "paragraphs": [
+            "如果你是要出售、转赠或官方折抵旧 iPhone，而不是送去维修，千万别把 App 留在旧机上。请先做好定格加密备份，确认在新设备上已能正常恢复，再把旧机“抹掉所有内容和设置”。完整操作步骤可参考[换新 iPhone 前如何备份并迁移私密照片](https://freezonapp.com/guides/zh-Hans/backup-private-photos-before-switching-iphone/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常见问题",
+          "paragraphs": [
+            "**如果维修人员要了我的 iPhone 锁屏密码，能打开定格里的私密相册吗？** 不能。定格的私密相册使用独立密码和本地加密密钥，与 iPhone 锁屏密码和面容 ID 完全分离。送修前只要确认已清理 Apple“照片”原图并清空“最近删除”即可。",
+            "**万一维修店把我的 iPhone 刷机重置，或者直接换了一台新机怎么办？** 只要送修前已经在手机外保存了免费的 .pvb 本地加密备份文件，或开启并完成了 Pro 的 iCloud 加密备份，并且保留了对应的安全恢复码，就可以在重置后或更换的新 iPhone 上把加密相册完整恢复回来。",
+            "**在修好或更换的 iPhone 上恢复 iCloud 备份，需要重新买 Pro 吗？** 不需要。恢复已有的 iCloud 加密备份不要求开通 Pro，只需登录存放该备份的同一个 iCloud 账号并输入对应的安全恢复码。如果你曾买断过 Freezon Pro，也可以用同一个 Apple 账户点击“恢复购买”。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "「定格私密相册」英文锁定界面，需要输入与 iPhone 锁屏密码分离的独立相册密码。",
+        "「定格私密相册」英文加密备份界面，送修前可确认加密备份已完成校验。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "iPhone 送修或換電池前，如何保護並備份私密照片",
+      "deck": "iPhone 換螢幕或換電池前不想清除整支手機，又怕送修時相簿被翻看或重置丟圖？用獨立相簿密碼保護私密照片，並在手機外備妥加密備份與復原碼。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "把 iPhone 送去換螢幕或換電池，常常讓人很兩難：維修店也許只需要一小時，你不想清除整支手機，但又擔心有人翻看相機膠捲，或檢測過程中突然被重置、讓私密照片從此消失。交機前把敏感照片移進「定格私密相簿」，就能一次準備好兩層防護：與 iPhone 螢幕鎖定密碼完全分開的獨立相簿密碼，以及存放在手機外的加密備份——就算手機被清除或更換整新機，也能憑復原碼完整還原。",
+            "所有檔案都在你的裝置上以 AES-256-GCM 加密儲存，無須註冊帳號，也不會上傳至開發者伺服器。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "先完成 Apple 官方的送修前步驟",
+          "paragraphs": [
+            "在把 iPhone 交給 Apple 直營店或第三方維修中心之前，請先處理好官方基本步驟：",
+            "**照常備份你的 iPhone：**先透過 iCloud 備份或電腦建立完整裝置備份。維修技術人員在檢修期間可能會重置系統或更換硬體，私密相簿不能取代完整的 iOS 裝置備份。",
+            "**確認 Apple 送修準備清單：**參考官方說明（[送修前先為 iPhone 做好準備](https://support.apple.com/en-us/109519)），查看這次維修是否適用「維修狀態」，並盡量避免將裝置鎖定密碼提供給非官方維修店家。",
+            "**留意提供鎖定密碼後的暴露範圍：**如果維修店需要你的裝置密碼來測試相機、揚聲器或感測器，Apple「照片」（包括「已隱藏」相簿）都會用同一組鎖定密碼直接解鎖。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "不清除整機時，用獨立密碼守住私密照片",
+          "paragraphs": [
+            "如果只是短時間換電池或換螢幕、不打算清除整支手機，請先將敏感私人照片、證件掃描、醫療紀錄與截圖移出 Apple「照片」。",
+            "1. 在 iPhone 或 iPad（iOS 18 / iPadOS 18 或以上版本）開啟「定格私密相簿」，把敏感項目放進**私密相簿**；私密相簿一律使用獨立密碼解鎖，不經由 Face ID，也不與 iPhone 鎖定密碼共用。進一步了解[如何為 iPhone 私密照片設定獨立密碼](https://freezonapp.com/guides/zh-Hant/separate-password-for-iphone-photos/)。",
+            "2. 在「定格私密相簿」中確認匯入的照片和影片都能正常檢視，接著依系統提示清除 Apple「照片」中的原始檔案，並清空「照片」App 裡的**最近刪除**，避免殘留副本留在系統圖庫中。",
+            "3. 交機前先點一下立即鎖定「定格私密相簿」（並把閒置自動鎖定設短，例如 30 秒或 1 分鐘）。即使有人解鎖你的 iPhone 螢幕進行硬體測試，私密相簿依然處於鎖定狀態，無法讀取。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "交機前先在手機外完成加密備份",
+          "paragraphs": [
+            "硬體維修有時會以回復原廠設定或更換裝置作結。因為「定格私密相簿」只在裝置本機儲存加密照片，從不在開發者伺服器保留副本，送修前務必將相簿備份與復原碼存放在 **iPhone 以外的位置**：",
+            "**免費本機 .pvb 加密檔案備份：**在「定格私密相簿」前往**設定 → 加密備份**，為你使用的每個相簿各建立一份 .pvb 加密備份（日常相簿與私密相簿分開備份），再透過 Apple「檔案」或 AirDrop 存到 Mac、iPad 或外接硬碟等裝置外的位置。",
+            "**選用自動加密 iCloud 備份（Pro）：**一次性買斷 **Freezon Pro** 終身版（免訂閱）後，即可開啟[自動加密 iCloud 備份](https://freezonapp.com/guides/zh-Hant/icloud-automatic-encrypted-photo-backup/)。備份會先在你的裝置上以復原碼加密，再儲存到你自己的個人 iCloud 空間。",
+            "**把復原碼存在手機之外：**將每個相簿目前的復原碼抄寫保存，或存進手機以外可存取的密碼管理器。Apple 與開發者都無法幫你找回遺失的密碼或復原碼。",
+            "如果取回手機時裝置已被清除或換新，只要重新安裝「定格私密相簿」，於初始設定選擇「從備份回復」並輸入對應的復原碼，就能完整找回照片、影片、相簿與備註。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "打算賣掉或折抵舊 iPhone？",
+          "paragraphs": [
+            "如果你是要出售、贈送或折抵舊 iPhone 而非送修，千萬不要把 App 留在舊機上——請務必先完成加密備份、確認在新裝置上能順利還原，最後再清除舊手機的所有內容和設定。完整換機清單請見[換新 iPhone 前備份並移轉私密照片指南](https://freezonapp.com/guides/zh-Hant/backup-private-photos-before-switching-iphone/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常見問題",
+          "paragraphs": [
+            "**維修人員如果問我要 iPhone 鎖定密碼，能打開我的私密相簿嗎？** 不能。「定格私密相簿」的私密相簿採用獨立密碼與本機加密金鑰，與 iPhone 鎖定密碼及 Face ID 完全分開。只要確認已清除 Apple「照片」原檔並清空「最近刪除」即可。",
+            "**如果維修店把我的 iPhone 清除重置，或換了一支替換機怎麼辦？** 只要送修前已在手機外建立免費的 .pvb 加密檔案備份，或完成 Pro 的 iCloud 加密備份，並留存對應的復原碼，就能在重置後或替換的 iPhone 上完整還原你的加密相簿。",
+            "**在修好的 iPhone 上還原 iCloud 備份需要重新購買 Pro 嗎？** 不需要。還原加密 iCloud 備份無須 Pro，只需登入保存該備份的同一個 iCloud 帳號並輸入對應的復原碼。如果你先前已購買 Freezon Pro，也能使用同一個 Apple 帳號執行「回復購買」。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "「定格私密相簿」英文鎖定畫面，需輸入與 iPhone 鎖定密碼分開的獨立相簿密碼。",
+        "「定格私密相簿」英文加密備份畫面，送修前可確認備份狀態已完成驗證。"
+      ]
+    },
+    "ja": {
+      "title": "iPhoneを修理・バッテリー交換に出す前にプライベート写真を保護・バックアップする方法",
+      "deck": "iPhoneの画面修理やバッテリー交換の前に初期化できないときも、独立したアルバムパスワードと端末外の暗号化バックアップで大切な写真を守り、万一の初期化後も復元できます。",
+      "download": "App Storeからダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "iPhoneを画面修理やバッテリー交換に出すときは悩ましいものです。1時間ほどで終わる修理のために本体をすべて初期化したくはない一方で、写真フォルダを見られたくないし、診断や修理の途中で初期化されて大切な写真が消えるのも避けたいところです。預ける前に見られたくない写真を「Freezon」へ移しておけば、iPhoneのパスコードとは別の独立パスワードと、初期化・本体交換後にもリカバリーコードで戻せる暗号化バックアップという2層の備えを一度に整えられます。",
+            "すべてのデータはアカウント登録なしで端末内にAES-256-GCM暗号化保存され、開発者のサーバーへアップロードされることはありません。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "まずはApple公式の修理前準備を済ませる",
+          "paragraphs": [
+            "Apple Storeや街の修理店にiPhoneを預ける前に、まずは基本の公式手順を済ませておきましょう。",
+            "**通常どおりiPhone全体をバックアップする：**iCloudバックアップまたはパソコンで端末全体をバックアップしておきます。修理作業中に初期化や本体交換が行われることがあり、写真保管アプリはiOS全体のバックアップ代わりにはなりません。",
+            "**Appleの修理前チェックリストを確認する：**公式ガイド（[iPhoneの修理準備をする](https://support.apple.com/en-us/109519)）を確認し、「修理状態」が利用できるかチェックしたうえで、非正規の修理店にはできる限りパスコードを教えないようにします。",
+            "**パスコードを伝えた場合に何が閲覧可能になるか把握しておく：**カメラ・スピーカー・センサーの動作確認のためパスコード入力を求められた場合、Appleの「写真」アプリは「非表示」アルバムを含め、その同じパスコードで開けてしまいます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "初期化できない修理前に、別のパスワードで写真を守る",
+          "paragraphs": [
+            "短時間のバッテリー交換や画面修理で本体を初期化しない場合は、見られたくない個人写真、身分証の画像、医療記録、スクリーンショットをあらかじめApple「写真」から移しておきましょう。",
+            "1. iPhoneまたはiPad（iOS 18 / iPadOS 18以降）でFreezonを開き、見られたくない項目を**プライベートアルバム**に保存します。プライベートアルバムはFace IDやiPhoneのパスコードではなく、常に独立した専用パスワードでロック解除します。詳しくは[iPhoneの写真に別パスワードを設定する方法](https://freezonapp.com/guides/ja/separate-password-for-iphone-photos/)をご覧ください。",
+            "2. Freezon内に正しく取り込めたことを確認してから、Apple「写真」側のオリジナル削除を承認し、Apple「写真」の**最近削除した項目**も空にしてシステムライブラリ内にコピーを残さないようにします。",
+            "3. 端末を預ける直前にFreezonを手動で即時ロックし、自動ロックまでの時間も30秒や1分など短めに設定します。動作確認のために誰かがiPhoneのロックを解除しても、Freezonのプライベートアルバムはロックされたままで閲覧できません。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "iPhoneを預ける前に暗号化バックアップを端末外へ保存する",
+          "paragraphs": [
+            "ハードウェア修理では、工場出荷時状態への初期化や交換機での返却になることがあります。Freezonは暗号化した写真を端末ローカルに保存し、開発者サーバーには一切コピーを持たないため、修理前にバックアップとリカバリーコードを必ず**iPhoneの外**に保存しておいてください。",
+            "**無料のローカル.pvb暗号化ファイルバックアップ：**Freezonの**設定 → 暗号化バックアップ**から、使用しているアルバムごとに暗号化.pvbファイルを作成し（日常アルバムとプライベートアルバムは別々にバックアップ）、Apple「ファイル」やAirDropでMac・iPad・外部ドライブなどiPhone外へ保存またはコピーします。",
+            "**任意のiCloud自動暗号化バックアップ（Pro）：**買い切り（サブスクなし）の**Freezon Pro**があれば、[iCloud自動暗号化バックアップ](https://freezonapp.com/guides/ja/icloud-automatic-encrypted-photo-backup/)を有効にできます。バックアップはリカバリーコードを使って端末内で暗号化されたあと、ご自身の個人iCloudストレージへ保存されます。",
+            "**リカバリーコードを端末外に控える：**各アルバムの現在のリカバリーコードを、iPhone外から確認できるパスワードマネージャーや紙のメモなどに安全に保管してください。紛失したパスワードやリカバリーコードは、AppleもFreezonも復旧できません。",
+            "初期化または交換されたiPhoneが戻ってきたら、Freezonをインストールして初期設定時に「バックアップから復元」を選び、対応するリカバリーコードを入力するだけで写真・動画・アルバム・メモをきれいに戻せます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "修理ではなく売却・下取りに出す場合は？",
+          "paragraphs": [
+            "修理ではなくiPhoneを売却・譲渡・下取りに出す場合は、アプリを入れたままにせず、必ずFreezonの暗号化バックアップを作成し、新しい端末で復元できることを確認してから旧端末のすべてのコンテンツと設定を消去してください。詳しい手順は[機種変更前にプライベート写真をバックアップ・移行する方法](https://freezonapp.com/guides/ja/backup-private-photos-before-switching-iphone/)にまとめています。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "よくある質問",
+          "paragraphs": [
+            "**修理店にiPhoneのパスコードを聞かれた場合、Freezonのプライベートアルバムも開かれますか？** いいえ。FreezonのプライベートアルバムはiPhoneのパスコードやFace IDとは切り離された独立パスワードと端末ローカルの暗号鍵で保護されています。事前にApple「写真」からオリジナルを削除し、「最近削除した項目」も空にしておけば安心です。",
+            "**修理中にiPhoneが初期化されたり交換機になったりしたらどうなりますか？** 修理前に無料のローカル.pvb暗号化バックアップを端末外へ保存しているか、ProのiCloud暗号化バックアップを済ませてあり、対応するリカバリーコードが手元にあれば、初期化後や交換後のiPhoneで暗号化アルバムを復元できます。",
+            "**修理後のiPhoneでiCloudバックアップを復元するとき、Proを買い直す必要はありますか？** いいえ。暗号化iCloudバックアップの復元自体にProは不要で、バックアップを保存した同じiCloudアカウントと対応するリカバリーコードがあれば復元できます。Freezon Proを購入済みの場合は、同じApple Accountで「購入を復元」も利用できます。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "iPhoneのパスコードとは別の独立アルバムパスワードを求めるFreezonのロック画面（英語表示）。",
+        "修理に出す前にバックアップ完了状態を確認できるFreezonの暗号化バックアップ画面（英語表示）。"
+      ]
+    },
+    "ko": {
+      "title": "아이폰 수리·배터리 교체 전 개인 사진 숨기기 및 암호화 백업 방법",
+      "deck": "아이폰 액정 수리나 배터리 교체 전 기기를 초기화하기 어렵다면, 잠금화면 암호와 분리된 독립 앨범 비밀번호와 기기 외부 암호화 백업으로 개인 사진을 안전하게 지키세요.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "액정 수리나 배터리 교체를 위해 아이폰을 맡길 때는 늘 고민이 생깁니다. 한 시간이면 끝날 수리 때문에 폰을 통째로 초기화하기는 번거롭지만, 누군가 사진첩을 들여다보거나 진단 과정에서 기기가 초기화되어 개인 사진이 영영 사라지는 일은 피하고 싶기 때문입니다. 수리 접수 전에 민감한 사진을 ‘Freezon’으로 옮겨 두면 두 가지 안전장치를 함께 챙길 수 있습니다. 아이폰 잠금화면 암호와 분리된 독립 앨범 비밀번호, 그리고 기기가 초기화되거나 리퍼 교체되어도 복구 코드로 되살릴 수 있는 암호화 백업입니다.",
+            "모든 파일은 계정 없이 기기 내부에서 AES-256-GCM으로 암호화되어 저장되며, 개발자 서버로 업로드되지 않습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "먼저 Apple 공식 수리 전 준비 단계부터 확인하기",
+          "paragraphs": [
+            "Apple Store나 사설 수리점에 아이폰을 맡기기 전에는 기본적인 공식 절차를 먼저 챙기세요.",
+            "**평소처럼 iPhone 전체 백업하기:** iCloud 백업이나 컴퓨터로 기기 전체를 먼저 백업해 두세요. 수리 과정에서 기기가 초기화되거나 교체될 수 있으며, 사진 보관 앱이 전체 iOS 백업을 대신하지는 않습니다.",
+            "**Apple 공식 수리 준비 안내 확인하기:** 공식 체크리스트([서비스를 위해 iPhone 준비하기](https://support.apple.com/en-us/109519))를 확인해 ‘수리 상태’ 적용 여부를 살펴보고, 비공식 수리점에는 가급적 기기 암호를 알려 주지 마세요.",
+            "**기기 암호를 공유했을 때 노출되는 범위 기억하기:** 카메라·스피커·센서 점검을 위해 수리점이 아이폰 암호를 요구하면, Apple 사진 앱은 ‘가려진 항목’ 앨범까지 그 동일한 암호로 열립니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "초기화 없이 맡길 때 별도 비밀번호로 개인 사진 격리하기",
+          "paragraphs": [
+            "간단한 배터리 교체나 화면 수리라 기기를 초기화하지 않고 맡긴다면, 민감한 개인 사진, 신분증 사본, 진료 기록, 스크린샷을 미리 Apple 사진 앱에서 빼 두세요.",
+            "1. iPhone 또는 iPad(iOS 18 / iPadOS 18 이상)에서 Freezon을 열고 민감한 항목을 **비공개 앨범**에 저장합니다. 비공개 앨범은 Face ID나 아이폰 잠금 암호가 아니라 항상 독립된 전용 비밀번호로만 잠금이 해제됩니다. 자세한 내용은 [아이폰 사진에 별도 비밀번호 설정하기](https://freezonapp.com/guides/ko/separate-password-for-iphone-photos/) 가이드를 참고하세요.",
+            "2. Freezon 안에 사진과 동영상이 정상적으로 가져와졌는지 확인한 뒤 Apple 사진의 원본 정리를 승인하고, Apple 사진의 **최근 삭제된 항목**까지 비워 시스템 보관함에 복사본이 남지 않도록 하세요.",
+            "3. 폰을 건네기 직전 Freezon을 즉시 잠그고, 자동 잠금 대기 시간도 30초나 1분처럼 짧게 두세요. 수리 기사가 하드웨어 점검을 위해 아이폰 화면 잠금을 풀더라도 Freezon 비공개 앨범은 잠긴 상태로 유지됩니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "아이폰을 맡기기 전에 비공개 앨범을 기기 밖으로 백업하기",
+          "paragraphs": [
+            "하드웨어 수리는 공장 초기화나 교체품(리퍼) 지급으로 끝날 때도 있습니다. Freezon은 암호화된 사진을 기기 로컬에 저장하고 개발자 서버에 사본을 두지 않으므로, 수리 전에 반드시 백업과 복구 코드를 **아이폰 바깥**에 보관해야 합니다.",
+            "**무료 로컬 .pvb 암호화 파일 백업:** Freezon의 **설정 → 암호화 백업**에서 사용하는 앨범별로 암호화된 .pvb 백업을 만든 뒤(일상 앨범과 비공개 앨범은 따로 백업) Apple 파일 앱이나 AirDrop으로 Mac, iPad, 외장 드라이브 등 기기 외부에 저장하거나 복사하세요.",
+            "**선택형 자동 암호화 iCloud 백업(Pro):** 구독 없는 일회성 평생 구매인 **Freezon Pro**를 사용하면 [iCloud 자동 암호화 백업](https://freezonapp.com/guides/ko/icloud-automatic-encrypted-photo-backup/)을 켤 수 있습니다. 백업은 복구 코드로 기기에서 먼저 암호화된 뒤 본인 개인 iCloud 공간에 저장됩니다.",
+            "**복구 코드를 폰 밖에 따로 기록하기:** 각 앨범의 현재 복구 코드를 메모해 두거나 기기 외부에서 확인할 수 있는 암호 관리자에 저장하세요. Apple도 Freezon도 분실한 비밀번호나 복구 코드를 복구할 수 없습니다.",
+            "아이폰이 초기화되거나 교체되어 돌아오면 Freezon을 설치한 뒤 설정 단계에서 백업에서 복원을 선택하고 일치하는 복구 코드를 입력해 사진, 동영상, 앨범, 메모를 깔끔하게 복원할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "수리가 아니라 중고 판매나 보상 판매를 앞두고 있다면?",
+          "paragraphs": [
+            "아이폰을 수리하는 대신 판매, 양도, 보상 판매할 계획이라면 앱을 남겨 두지 말고 반드시 Freezon 암호화 백업을 완료한 뒤 새 기기에서 복원되는지 확인하고 구형 폰의 모든 콘텐츠 및 설정을 지우세요. 전체 체크리스트는 [새 아이폰으로 바꾸기 전 개인 사진 백업 및 옮기기](https://freezonapp.com/guides/ko/backup-private-photos-before-switching-iphone/)에서 확인할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "자주 묻는 질문",
+          "paragraphs": [
+            "**수리 기사가 아이폰 잠금 암호를 물어보면 Freezon 비공개 앨범도 열 수 있나요?** 아니요. Freezon 비공개 앨범은 아이폰 암호 및 Face ID와 분리된 독립 비밀번호와 로컬 암호화 키를 사용합니다. 수리 전 Apple 사진에서 원본을 정리하고 최근 삭제된 항목만 비워 두면 됩니다.",
+            "**수리점에서 아이폰을 초기화하거나 교체 기기를 주면 어떻게 하나요?** 수리 전에 무료 .pvb 암호화 파일 백업을 기기 외부에 저장해 두었거나 Pro의 암호화 iCloud 백업을 만들어 두고 일치하는 복구 코드를 보관했다면, 초기화된 폰이나 교체 기기에서 암호화 앨범을 그대로 복원할 수 있습니다.",
+            "**수리된 아이폰에서 iCloud 백업을 복원할 때 Pro를 다시 결제해야 하나요?** 아니요. 암호화된 iCloud 백업을 복원하는 데는 Pro가 필요하지 않으며, 백업이 저장된 동일한 iCloud 계정과 일치하는 복구 코드만 있으면 됩니다. Freezon Pro를 이미 구매했다면 같은 Apple 계정에서 구매 복원도 사용할 수 있습니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "아이폰 잠금화면 암호와 분리된 독립 앨범 비밀번호를 요구하는 Freezon 잠금 화면(영어 UI).",
+        "수리 접수 전 검증된 백업 상태를 확인할 수 있는 Freezon 암호화 백업 화면(영어 UI)."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo proteger y respaldar tus fotos privadas antes de reparar tu iPhone o cambiar la batería",
+      "deck": "Protege tus fotos privadas antes de llevar tu iPhone a reparación de pantalla o cambio de batería con una contraseña de álbum independiente y un respaldo cifrado fuera del dispositivo.",
+      "download": "Descargar en App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Llevar tu iPhone a reparar la pantalla o cambiar la batería te pone en una situación incómoda: no quieres borrar todo el teléfono si el taller solo tarda una hora, pero tampoco quieres que alguien revise tu carrete ni que un restablecimiento de diagnóstico borre tus fotos privadas para siempre. Mover tus fotos sensibles a «Freezon» antes de entregarlo te da dos capas de protección: una contraseña de álbum independiente de tu código del iPhone y un respaldo cifrado que puedes restaurar con tu código de recuperación si borran o reemplazan el equipo.",
+            "Todo permanece cifrado en tu dispositivo con AES-256-GCM, sin necesidad de cuenta y sin subidas a servidores del desarrollador."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Empieza con los pasos oficiales de Apple antes de la reparación",
+          "paragraphs": [
+            "Antes de entregar tu iPhone en un Apple Store o un taller externo, cubre primero lo esencial:",
+            "**Respalda tu iPhone como siempre** mediante Respaldo de iCloud o una computadora: los técnicos pueden restablecer o reemplazar el hardware durante el servicio, y una bóveda de fotos no reemplaza un respaldo completo de iOS.",
+            "**Sigue la lista oficial de preparación de Apple** ([Prepara tu iPhone para el servicio](https://support.apple.com/en-us/109519)), revisa si el Estado de reparación aplica a tu visita y evita compartir el código de desbloqueo de tu teléfono con talleres no oficiales siempre que sea posible.",
+            "**Ten claro qué queda expuesto si el técnico necesita acceso:** Si un taller pide el código del dispositivo para probar cámaras, bocinas o sensores, Fotos de Apple —incluido el álbum Oculto— se desbloquea con ese mismo código."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mantén tus fotos privadas con otra contraseña cuando no puedes borrar el equipo",
+          "paragraphs": [
+            "Si no vas a borrar todo el teléfono antes de un cambio rápido de batería o pantalla, saca antes de Fotos de Apple tus fotos personales sensibles, escaneos de identificaciones, documentos médicos y capturas de pantalla.",
+            "1. Abre Freezon en tu iPhone o iPad (iOS 18 / iPadOS 18 o posterior) y guarda tus archivos sensibles en el **Álbum privado**, que siempre se desbloquea con su propia contraseña independiente en lugar de Face ID o el código del iPhone. Consulta cómo [configurar una contraseña independiente para tus fotos privadas](https://freezonapp.com/guides/es-419/separate-password-for-iphone-photos/) cierra la brecha del código de bloqueo.",
+            "2. Verifica que tus fotos y videos importados se vean bien dentro de Freezon, confirma la limpieza de los originales en Fotos de Apple y vacía el álbum **Eliminado** de Fotos para que no queden copias en la biblioteca del sistema.",
+            "3. Toca para bloquear Freezon de inmediato antes de entregar el teléfono y deja el bloqueo automático en un tiempo corto, como 30 segundos o 1 minuto. Aunque alguien desbloquee la pantalla del iPhone para hacer pruebas de hardware, el Álbum privado de Freezon seguirá bloqueado e ilegible."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Respalda tu bóveda privada fuera del iPhone antes de entregarlo",
+          "paragraphs": [
+            "Las reparaciones de hardware a veces terminan en un restablecimiento de fábrica o un equipo de reemplazo. Como Freezon guarda tus fotos cifradas de forma local en el dispositivo y nunca mantiene copias en servidores del desarrollador, debes respaldar tu bóveda y guardar tu código de recuperación **fuera del iPhone** antes del servicio:",
+            "**Respaldo local cifrado en archivo .pvb (gratis):** En Freezon, ve a **Configuración → Respaldo cifrado**, crea un respaldo cifrado .pvb para cada álbum que uses (el álbum Diario y el Álbum privado se respaldan por separado) y guárdalo o cópialo fuera de tu iPhone, por ejemplo en tu Mac, un iPad o una unidad externa mediante Archivos de Apple o AirDrop.",
+            "**Respaldo automático cifrado en iCloud opcional (Pro):** Con la compra única de por vida **Freezon Pro** (sin suscripción), puedes activar el [respaldo automático cifrado en iCloud](https://freezonapp.com/guides/es-419/icloud-automatic-encrypted-photo-backup/). Freezon cifra el respaldo en tu dispositivo con tu código de recuperación antes de guardarlo en tu propio espacio personal de iCloud.",
+            "**Guarda tu código de recuperación fuera del teléfono:** Anota o guarda el código de recuperación vigente de cada álbum en un administrador de contraseñas o en un lugar seguro fuera del iPhone. Ni Apple ni Freezon pueden recuperar contraseñas o códigos de recuperación perdidos.",
+            "Si tu teléfono regresa borrado o reemplazado, instala Freezon, elige Restaurar desde respaldo durante la configuración e ingresa el código de recuperación correspondiente para recuperar tus fotos, videos, álbumes y notas sin complicaciones."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "¿Vas a vender o entregar a cuenta tu iPhone anterior?",
+          "paragraphs": [
+            "Si vas a vender, regalar o entregar tu iPhone a cambio de otro en lugar de repararlo, no dejes apps instaladas: completa siempre tu respaldo cifrado de Freezon, comprueba que puedes restaurarlo en tu nuevo dispositivo y luego borra todo el contenido y la configuración del teléfono anterior. Sigue nuestra lista paso a paso para [respaldar y transferir fotos privadas a un iPhone nuevo](https://freezonapp.com/guides/es-419/backup-private-photos-before-switching-iphone/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Preguntas frecuentes",
+          "paragraphs": [
+            "**Si un técnico pide el código de mi iPhone, ¿puede abrir mi Álbum privado en Freezon?** No. El Álbum privado de Freezon usa su propia contraseña independiente y claves de cifrado locales, separadas del código del iPhone y de Face ID. Solo asegúrate de haber limpiado los originales de Fotos de Apple y vaciado el álbum Eliminado.",
+            "**¿Qué pasa si el taller borra mi iPhone o me da un equipo de reemplazo?** Mientras hayas creado antes de la reparación un respaldo cifrado en archivo .pvb fuera del dispositivo (gratis) o un respaldo cifrado en iCloud (Pro), y conserves tu código de recuperación correspondiente, podrás restaurar tus álbumes cifrados en el iPhone restablecido o de reemplazo.",
+            "**¿Restaurar un respaldo de iCloud en un iPhone reparado requiere volver a comprar Pro?** No. Restaurar un respaldo cifrado de iCloud no requiere Pro: solo necesitas la misma cuenta de iCloud que guarda el respaldo y el código de recuperación correspondiente. Si ya compraste Freezon Pro, también puedes usar Restaurar compras con la misma Cuenta de Apple."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Pantalla bloqueada de Freezon en inglés que solicita una contraseña de álbum independiente del código de bloqueo del iPhone.",
+        "Pantalla de respaldo cifrado de Freezon en inglés mostrando un respaldo verificado antes de entregar el iPhone a servicio."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como proteger e fazer backup de fotos privadas antes de levar o iPhone na assistência ou trocar a bateria",
+      "deck": "Proteja fotos sensíveis antes do reparo de tela ou troca de bateria do iPhone com uma senha de álbum independente e um backup criptografado fora do aparelho.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Deixar o iPhone na assistência para conserto de tela ou troca de bateria coloca você em uma situação difícil: não dá vontade de apagar o aparelho inteiro se o serviço levar só uma hora, mas você também não quer ninguém mexendo no rolo da câmera nem um reset de diagnóstico apagando suas fotos privadas para sempre. Mover arquivos sensíveis para o “Freezon” antes de entregar o aparelho garante duas camadas de segurança: uma senha de álbum separada do código do iPhone e um backup criptografado que você restaura com o Código de Recuperação se o aparelho for apagado ou substituído.",
+            "Tudo permanece criptografado no seu dispositivo com AES-256-GCM, sem precisar de conta e sem envios para servidores do desenvolvedor."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comece pelos passos oficiais da Apple antes do reparo",
+          "paragraphs": [
+            "Antes de entregar seu iPhone em uma Apple Store ou assistência técnica independente, cuide primeiro do básico:",
+            "**Faça o backup habitual do iPhone** pelo Backup do iCloud ou no computador — os técnicos podem redefinir ou substituir o aparelho durante o atendimento, e um cofre de fotos não substitui o backup completo do iOS.",
+            "**Siga a lista oficial de preparo da Apple** ([Prepare seu iPhone para serviço](https://support.apple.com/en-us/109519)), verificando se o Estado de Reparo se aplica ao seu atendimento e evitando compartilhar a senha do aparelho com assistências não oficiais sempre que possível.",
+            "**Lembre-se do que fica exposto se o técnico precisar de acesso:** Se a assistência pedir o código do dispositivo para testar câmeras, alto-falantes ou sensores, o app Fotos da Apple — incluindo o álbum Oculto — desbloqueia com esse mesmo código."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Proteja fotos privadas com uma senha separada quando não puder apagar o iPhone",
+          "paragraphs": [
+            "Se você não vai apagar o telefone antes de uma troca rápida de bateria ou tela, tire antes do Fotos da Apple suas fotos pessoais sensíveis, cópias de documentos, exames médicos e capturas de tela.",
+            "1. Abra o Freezon no seu iPhone ou iPad (iOS 18 / iPadOS 18 ou posterior) e guarde seus itens sensíveis no **Álbum Privado**, que sempre desbloqueia com sua própria senha independente, e não com Face ID ou com o código do iPhone. Veja como [definir uma senha separada para fotos privadas](https://freezonapp.com/guides/pt-BR/separate-password-for-iphone-photos/) fecha a brecha do código da tela bloqueada.",
+            "2. Confirme que as fotos e vídeos importados abrem corretamente no Freezon, confirme a limpeza dos originais no Fotos da Apple e esvazie o álbum **Apagados** do Fotos para que as cópias removidas não continuem na biblioteca do sistema.",
+            "3. Toque para bloquear o Freezon imediatamente antes de entregar o aparelho e mantenha o bloqueio automático curto, como 30 segundos ou 1 minuto. Mesmo que alguém desbloqueie a tela do iPhone para testar o hardware, o Álbum Privado do Freezon continua trancado e ilegível."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Faça backup do cofre privado fora do iPhone antes de entregar o aparelho",
+          "paragraphs": [
+            "Reparos de hardware às vezes terminam em restauração de fábrica ou troca por outro aparelho. Como o Freezon armazena suas fotos criptografadas localmente no dispositivo e nunca guarda cópias em servidores do desenvolvedor, faça o backup do cofre e guarde seu Código de Recuperação **fora do iPhone** antes do serviço:",
+            "**Backup local gratuito em arquivo .pvb criptografado:** No Freezon, acesse **Ajustes → Backup criptografado**, gere um backup .pvb criptografado para cada álbum que você usa (o álbum Diário e o Álbum Privado têm backups separados) e salve ou copie o arquivo para fora do iPhone — por exemplo, para um Mac, iPad ou unidade externa via Arquivos da Apple ou AirDrop.",
+            "**Backup automático criptografado no iCloud opcional (Pro):** Com a compra única vitalícia do **Freezon Pro** (sem assinatura), você pode ativar o [backup automático criptografado no iCloud](https://freezonapp.com/guides/pt-BR/icloud-automatic-encrypted-photo-backup/). O Freezon criptografa o backup no aparelho com seu Código de Recuperação antes de enviá-lo para o seu espaço pessoal do iCloud.",
+            "**Guarde o Código de Recuperação fora do celular:** Anote ou armazene o Código de Recuperação atual de cada álbum em um gerenciador de senhas ou local seguro fora do iPhone. Nem a Apple nem o Freezon conseguem recuperar senhas ou Códigos de Recuperação perdidos.",
+            "Se o aparelho voltar apagado ou substituído, instale o Freezon, escolha Restaurar de Backup durante a configuração e informe o Código de Recuperação correspondente para recuperar suas fotos, vídeos, álbuns e notas."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Vai vender ou dar seu iPhone antigo na troca?",
+          "paragraphs": [
+            "Se você vai vender, doar ou entregar seu iPhone como parte do pagamento em vez de consertá-lo, não deixe apps instalados: conclua sempre o backup criptografado do Freezon, confirme que consegue restaurá-lo no novo aparelho e depois apague todo o conteúdo e ajustes do telefone antigo. Confira nosso guia passo a passo para [fazer backup e transferir fotos privadas para um iPhone novo](https://freezonapp.com/guides/pt-BR/backup-private-photos-before-switching-iphone/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perguntas frequentes",
+          "paragraphs": [
+            "**Se o técnico pedir o código do meu iPhone, ele consegue abrir meu Álbum Privado no Freezon?** Não. O Álbum Privado do Freezon usa sua própria senha independente e chaves locais de criptografia, separadas do código do iPhone e do Face ID. Apenas certifique-se de ter removido os originais do Fotos da Apple e esvaziado o álbum Apagados.",
+            "**E se a assistência apagar meu iPhone ou entregar um aparelho substituto?** Desde que você tenha criado antes do reparo um backup criptografado em arquivo .pvb fora do dispositivo (gratuito) ou um backup criptografado no iCloud (Pro) — e guardado o Código de Recuperação correspondente — você pode restaurar seus álbuns criptografados no iPhone redefinido ou substituto.",
+            "**Restaurar um backup do iCloud em um iPhone reparado exige comprar o Pro novamente?** Não. Restaurar um backup criptografado do iCloud não exige o Pro — apenas a mesma conta do iCloud que guarda o backup e o Código de Recuperação correspondente. Se você já comprou o Freezon Pro, também pode usar Restaurar Compras com a mesma Conta Apple."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Tela de bloqueio do Freezon em inglês solicitando uma senha de álbum independente do código do iPhone.",
+        "Tela de backup criptografado do Freezon em inglês exibindo status de backup verificado antes de levar o iPhone na assistência."
+      ]
+    },
+    "de": {
+      "title": "Private Fotos vor iPhone-Reparatur oder Akkutausch schützen und sichern",
+      "deck": "Schütze vertrauliche Fotos vor Displayreparatur oder Akkutausch mit einem eigenen Albumpasswort und einem verschlüsselten Backup außerhalb des iPhones.",
+      "download": "Im App Store ansehen",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Wenn du dein iPhone für eine Displayreparatur oder einen Akkutausch abgibst, steckst du in einer Zwickmühle: Für einen kurzen Termin möchtest du nicht gleich das ganze Gerät löschen, aber ebenso wenig soll jemand durch deine Fotos blättern oder ein ungeplanter Reset bei der Diagnose deine privaten Aufnahmen endgültig vernichten. Wenn du sensible Bilder vorher in „Freezon“ verschiebst, erhältst du beide Schutzebenen: ein eigenständiges Albumpasswort getrennt vom iPhone-Code und ein verschlüsseltes Backup, das du nach einem Reset oder Gerätetausch mit deinem Wiederherstellungscode zurückholst.",
+            "Alles bleibt mit AES-256-GCM lokal auf deinem Gerät verschlüsselt – ohne Benutzerkonto und ohne Uploads auf Server des Entwicklers."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Zuerst Apples offizielle Schritte vor der Reparatur erledigen",
+          "paragraphs": [
+            "Bevor du dein iPhone in einem Apple Store oder einer unabhängigen Werkstatt abgibst, erledige zuerst die Grundlagen:",
+            "**Sichere dein iPhone wie gewohnt** über iCloud-Backup oder einen Computer – bei der Reparatur kann das Gerät zurückgesetzt oder ausgetauscht werden, und ein Fototresor ersetzt kein vollständiges iOS-Backup.",
+            "**Folge Apples offizieller Reparatur-Checkliste** ([iPhone für den Service vorbereiten](https://support.apple.com/en-us/109519)), prüfe, ob der Reparaturzustand für deinen Termin gilt, und gib deinen Gerätecode nach Möglichkeit nicht an nicht autorisierte Werkstätten weiter.",
+            "**Bedenke, was offenliegt, falls ein Techniker doch Zugriff braucht:** Fragt eine Werkstatt nach dem iPhone-Code, um Kameras, Lautsprecher oder Sensoren zu testen, entsperrt derselbe Code auch Apple Fotos samt dem Album „Ausgeblendet“."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Private Fotos mit eigenem Passwort trennen, wenn du nicht löschst",
+          "paragraphs": [
+            "Wenn du dein iPhone vor einem schnellen Akku- oder Displaytausch nicht komplett löschst, verschiebe sensible Privataufnahmen, Ausweiskopien, medizinische Unterlagen und Screenshots vorab aus Apple Fotos.",
+            "1. Öffne Freezon auf deinem iPhone oder iPad (iOS 18 / iPadOS 18 oder neuer) und lege sensible Inhalte im **Privaten Album** ab, das immer mit seinem eigenen unabhängigen Passwort entsperrt wird – statt mit Face ID oder dem iPhone-Code. Lies, wie [ein separates Passwort für private iPhone-Fotos](https://freezonapp.com/guides/de/separate-password-for-iphone-photos/) diese Sperrbildschirm-Lücke schließt.",
+            "2. Prüfe deine importierten Fotos und Videos in Freezon, bestätige anschließend das Entfernen der Originale aus Apple Fotos und leere dort das Album **Zuletzt gelöscht**, damit keine Kopien in der Systemmediathek bleiben.",
+            "3. Sperre Freezon unmittelbar vor der Abgabe per Tippen und stelle die automatische Sperre kurz ein, etwa auf 30 Sekunden oder 1 Minute. Selbst wenn jemand dein iPhone für Hardwaretests entsperrt, bleibt das Private Album in Freezon gesperrt und unlesbar."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Privaten Fototresor vor der Abgabe außerhalb des iPhones sichern",
+          "paragraphs": [
+            "Hardwarereparaturen enden manchmal mit einem Zurücksetzen auf Werkseinstellungen oder einem Austauschgerät. Da Freezon deine verschlüsselten Fotos lokal auf deinem Gerät speichert und niemals Kopien auf Entwicklerservern ablegt, musst du dein Backup und deinen Wiederherstellungscode vor dem Service **außerhalb des iPhones** sichern:",
+            "**Kostenloses lokales .pvb-Backup:** Erstelle in Freezon unter **Einstellungen → Verschlüsseltes Backup** für jedes genutzte Album ein verschlüsseltes .pvb-Backup (Alltags- und Privates Album werden getrennt gesichert) und speichere oder kopiere es weg vom iPhone – zum Beispiel über Apple Dateien oder AirDrop auf deinen Mac, ein iPad oder ein externes Laufwerk.",
+            "**Optionales automatisches verschlüsseltes iCloud-Backup (Pro):** Mit dem einmaligen **Freezon Pro**-Lebenszeitkauf (kein Abo) kannst du das [automatische verschlüsselte iCloud-Backup](https://freezonapp.com/guides/de/icloud-automatic-encrypted-photo-backup/) aktivieren. Freezon verschlüsselt das Backup direkt auf dem Gerät mit deinem Wiederherstellungscode, bevor es in deinem persönlichen iCloud-Speicher abgelegt wird.",
+            "**Wiederherstellungscode außerhalb des iPhones aufbewahren:** Notiere den aktuellen Wiederherstellungscode jedes Albums oder speichere ihn in einem Passwortmanager außerhalb des iPhones. Weder Apple noch Freezon können verlorene Passwörter oder Wiederherstellungscodes wiederherstellen.",
+            "Kommt dein iPhone zurückgesetzt oder ausgetauscht zurück, installiere Freezon, wähle beim Einrichten „Aus Backup wiederherstellen“ und gib deinen passenden Wiederherstellungscode ein, um Fotos, Videos, Alben und Notizen sauber wiederherzustellen."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Altes iPhone stattdessen verkaufen oder in Zahlung geben?",
+          "paragraphs": [
+            "Wenn du dein iPhone verkaufst, verschenkst oder in Zahlung gibst statt es reparieren zu lassen, verlass dich nicht auf installierte Apps: Erstelle immer zuerst dein verschlüsseltes Freezon-Backup, prüfe die Wiederherstellung auf dem neuen Gerät und lösche danach alle Inhalte und Einstellungen auf dem alten iPhone. Die komplette Schritt-für-Schritt-Anleitung findest du unter [Private Fotos vor dem iPhone-Wechsel sichern und übertragen](https://freezonapp.com/guides/de/backup-private-photos-before-switching-iphone/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Häufige Fragen",
+          "paragraphs": [
+            "**Kann ein Techniker mein Privates Album in Freezon öffnen, wenn er nach meinem iPhone-Code fragt?** Nein. Das Private Album von Freezon nutzt ein eigenes unabhängiges Passwort und lokale Verschlüsselungsschlüssel – getrennt von deinem iPhone-Code und Face ID. Achte nur darauf, die Originale aus Apple Fotos zu entfernen und „Zuletzt gelöscht“ zu leeren.",
+            "**Was passiert, wenn die Werkstatt mein iPhone löscht oder mir ein Austauschgerät gibt?** Solange du vor der Reparatur ein kostenloses verschlüsseltes .pvb-Backup außerhalb des Geräts oder ein verschlüsseltes iCloud-Backup (Pro) erstellt und den passenden Wiederherstellungscode aufbewahrt hast, kannst du deine verschlüsselten Alben auf dem zurückgesetzten oder neuen iPhone wiederherstellen.",
+            "**Muss ich Pro neu kaufen, um ein iCloud-Backup auf dem reparierten iPhone wiederherzustellen?** Nein. Das Wiederherstellen eines verschlüsselten iCloud-Backups erfordert kein Pro – nur denselben iCloud-Account, in dem das Backup liegt, und den passenden Wiederherstellungscode. Wenn du Freezon Pro gekauft hast, kannst du mit demselben Apple Account außerdem „Käufe wiederherstellen“ nutzen."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Englischer Sperrbildschirm von Freezon mit eigenem Albumpasswort getrennt vom iPhone-Sperrcode.",
+        "Englischer Bildschirm „Encrypted Backup“ in Freezon mit bestätigtem Backup-Status vor der Reparaturabgabe."
+      ]
+    },
+    "fr": {
+      "title": "Comment protéger et sauvegarder vos photos privées avant une réparation d’iPhone ou un changement de batterie",
+      "deck": "Protégez vos photos privées avant une réparation d’écran ou un changement de batterie sur iPhone grâce à un mot de passe d’album distinct et une sauvegarde chiffrée hors appareil.",
+      "download": "Voir sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Déposer votre iPhone pour remplacer l’écran ou la batterie vous place dans un dilemme : vous ne voulez pas effacer tout le téléphone si l’intervention ne dure qu’une heure, mais vous ne voulez ni que quelqu’un parcoure votre pellicule ni qu’une réinitialisation de diagnostic supprime définitivement vos photos privées. Déplacer vos photos sensibles dans « Freezon » avant le dépôt vous apporte deux protections : un mot de passe d’album indépendant de votre code iPhone, et une sauvegarde chiffrée restaurable avec votre code de récupération en cas d’effacement ou de remplacement.",
+            "Tout reste chiffré sur votre appareil en AES-256-GCM, sans compte requis et sans envoi vers des serveurs du développeur."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Commencez par les étapes officielles d’Apple avant réparation",
+          "paragraphs": [
+            "Avant de confier votre iPhone à un Apple Store ou à un réparateur tiers, commencez par l’essentiel :",
+            "**Sauvegardez votre iPhone comme d’habitude** via la sauvegarde iCloud ou un ordinateur : les techniciens peuvent réinitialiser ou remplacer l’appareil pendant l’intervention, et un coffre-fort photo ne remplace pas une sauvegarde iOS complète.",
+            "**Suivez la liste officielle de préparation d’Apple** ([Préparer votre iPhone pour une réparation](https://support.apple.com/en-us/109519)), vérifiez si l’État de réparation s’applique à votre rendez-vous et évitez autant que possible de communiquer le code de votre iPhone à un atelier non agréé.",
+            "**Sachez ce qui reste accessible si un technicien a besoin d’entrer :** Si un atelier demande le code de l’appareil pour tester les caméras, les haut-parleurs ou les capteurs, Photos d’Apple — y compris l’album Masquées — se déverrouille avec ce même code."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Placez vos photos privées derrière un mot de passe distinct sans effacer l’iPhone",
+          "paragraphs": [
+            "Si vous n’effacez pas votre téléphone avant un remplacement rapide de batterie ou d’écran, sortez d’abord de Photos d’Apple vos photos personnelles sensibles, copies de pièces d’identité, documents médicaux et captures d’écran.",
+            "1. Ouvrez Freezon sur votre iPhone ou iPad (iOS 18 / iPadOS 18 ou ultérieur) et placez vos fichiers sensibles dans l’**Album privé**, qui se déverrouille toujours avec son propre mot de passe indépendant plutôt qu’avec Face ID ou le code de l’iPhone. Découvrez comment [définir un mot de passe distinct pour vos photos privées](https://freezonapp.com/guides/fr/separate-password-for-iphone-photos/) comble la faille du code d’écran.",
+            "2. Vérifiez vos photos et vidéos importées dans Freezon, confirmez la suppression des originaux dans Photos d’Apple, puis videz l’album **Suppressions récentes** de Photos afin qu’aucune copie ne reste dans la photothèque système.",
+            "3. Touchez pour verrouiller Freezon immédiatement avant de remettre votre téléphone et réglez le verrouillage automatique sur une durée courte, comme 30 secondes ou 1 minute. Même si quelqu’un déverrouille votre iPhone pour des tests matériels, l’Album privé de Freezon reste verrouillé et illisible."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sauvegardez votre coffre privé hors de l’iPhone avant le dépôt",
+          "paragraphs": [
+            "Une réparation matérielle peut aboutir à une réinitialisation d’usine ou à un appareil de remplacement. Comme Freezon stocke vos photos chiffrées localement sur votre appareil et ne conserve jamais de copie sur des serveurs du développeur, sauvegardez votre coffre et conservez votre code de récupération **en dehors de l’iPhone** avant l’intervention :",
+            "**Sauvegarde locale gratuite en fichier .pvb chiffré :** Dans Freezon, ouvrez **Réglages → Sauvegarde chiffrée**, créez une sauvegarde chiffrée .pvb pour chaque album utilisé (l’album Quotidien et l’Album privé sont sauvegardés séparément) et enregistrez-la ou copiez-la hors de l’iPhone — par exemple sur votre Mac, un iPad ou un disque externe via Fichiers d’Apple ou AirDrop.",
+            "**Sauvegarde iCloud automatique chiffrée en option (Pro) :** Avec l’achat unique à vie **Freezon Pro** (sans abonnement), vous pouvez activer la [sauvegarde iCloud automatique chiffrée](https://freezonapp.com/guides/fr/icloud-automatic-encrypted-photo-backup/). Freezon chiffre la sauvegarde sur votre appareil avec votre code de récupération avant de l’enregistrer dans votre propre espace iCloud personnel.",
+            "**Conservez votre code de récupération hors du téléphone :** Notez ou enregistrez le code de récupération actuel de chaque album dans un gestionnaire de mots de passe ou un endroit sûr hors de l’iPhone. Ni Apple ni Freezon ne peuvent récupérer un mot de passe ou un code de récupération perdu.",
+            "Si votre téléphone revient effacé ou remplacé, installez Freezon, choisissez Restaurer depuis une sauvegarde lors de la configuration et saisissez le code de récupération correspondant pour retrouver proprement photos, vidéos, albums et notes."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Vous vendez ou faites reprendre votre ancien iPhone ?",
+          "paragraphs": [
+            "Si vous vendez, donnez ou faites reprendre votre iPhone plutôt que de le faire réparer, ne laissez pas d’apps installées : effectuez toujours votre sauvegarde chiffrée Freezon, vérifiez que vous pouvez la restaurer sur votre nouvel appareil, puis effacez tout le contenu et les réglages de l’ancien téléphone. Suivez notre guide complet pour [sauvegarder et transférer vos photos privées vers un nouvel iPhone](https://freezonapp.com/guides/fr/backup-private-photos-before-switching-iphone/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Questions fréquentes",
+          "paragraphs": [
+            "**Si un réparateur demande le code de mon iPhone, peut-il ouvrir mon Album privé Freezon ?** Non. L’Album privé de Freezon utilise son propre mot de passe indépendant et des clés de chiffrement locales, distincts du code iPhone et de Face ID. Assurez-vous simplement d’avoir nettoyé les originaux dans Photos d’Apple et vidé l’album Suppressions récentes.",
+            "**Que faire si l’atelier efface mon iPhone ou me remet un appareil de remplacement ?** Tant que vous avez créé avant la réparation une sauvegarde locale chiffrée .pvb hors de l’appareil (gratuite) ou une sauvegarde iCloud chiffrée (Pro) et conservé le code de récupération correspondant, vous pouvez restaurer vos albums chiffrés sur l’iPhone réinitialisé ou remplacé.",
+            "**Faut-il racheter Pro pour restaurer une sauvegarde iCloud sur un iPhone réparé ?** Non. Restaurer une sauvegarde iCloud chiffrée ne nécessite pas Pro : il suffit du même compte iCloud contenant la sauvegarde et du code de récupération correspondant. Si vous avez acheté Freezon Pro, vous pouvez aussi utiliser Restaurer les achats avec le même Compte Apple."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Écran de verrouillage de Freezon en anglais exigeant un mot de passe d’album distinct du code de l’iPhone.",
+        "Écran de sauvegarde chiffrée de Freezon en anglais affichant un état de sauvegarde vérifié avant le dépôt en réparation."
+      ]
+    },
+    "it": {
+      "title": "Come proteggere e fare il backup delle foto private prima di riparare l’iPhone o cambiare la batteria",
+      "deck": "Proteggi le foto sensibili prima di una riparazione dello schermo o del cambio batteria dell’iPhone con una password dell’album indipendente e un backup crittografato fuori dal dispositivo.",
+      "download": "Visualizza su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Portare l’iPhone in assistenza per sostituire lo schermo o la batteria mette sempre in difficoltà: non vuoi inizializzare l’intero telefono se l’intervento dura solo un’ora, ma non vuoi nemmeno che qualcuno sfogli il rullino o che un ripristino diagnostico cancelli per sempre le tue foto private. Spostare gli scatti sensibili in «Freezon» prima della consegna ti offre due livelli di protezione: una password dell’album separata dal codice dell’iPhone e un backup crittografato da ripristinare con il tuo Codice di recupero se il dispositivo viene inizializzato o sostituito.",
+            "Tutto resta crittografato sul dispositivo con AES-256-GCM, senza account obbligatorio e senza caricamenti sui server dello sviluppatore."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Inizia dai passaggi ufficiali Apple prima della riparazione",
+          "paragraphs": [
+            "Prima di consegnare l’iPhone a un Apple Store o a un centro riparazioni di terze parti, occupati prima delle basi:",
+            "**Fai il backup abituale dell’iPhone** con Backup di iCloud o su un computer: i tecnici potrebbero inizializzare o sostituire l’hardware durante l’assistenza e una cassaforte per foto non sostituisce un backup completo di iOS.",
+            "**Segui la lista ufficiale Apple di preparazione** ([Prepara il tuo iPhone per l’assistenza](https://support.apple.com/en-us/109519)), verifica se lo Stato di riparazione è applicabile al tuo intervento ed evita quando possibile di condividere il codice di sblocco con centri non ufficiali.",
+            "**Ricorda cosa resta esposto se un tecnico deve accedere al telefono:** Se il laboratorio chiede il codice del dispositivo per testare fotocamere, altoparlanti o sensori, Foto di Apple — incluso l’album Nascosti — si sblocca con quello stesso codice."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Proteggi le foto private con una password separata quando non inizializzi",
+          "paragraphs": [
+            "Se non inizializzi il telefono prima di un rapido cambio batteria o schermo, sposta prima fuori da Foto di Apple le foto personali sensibili, le scansioni di documenti, i referti medici e gli screenshot.",
+            "1. Apri Freezon su iPhone o iPad (iOS 18 / iPadOS 18 o successivo) e salva i contenuti sensibili nell’**Album privato**, che si sblocca sempre con la propria password indipendente anziché con Face ID o il codice dell’iPhone. Scopri come [impostare una password separata per le foto private](https://freezonapp.com/guides/it/separate-password-for-iphone-photos/) chiude la falla del codice di blocco.",
+            "2. Verifica foto e video importati in Freezon, conferma la pulizia degli originali da Foto di Apple e svuota l’album **Eliminati di recente** di Foto per non lasciare copie nella libreria di sistema.",
+            "3. Tocca per bloccare subito Freezon prima di consegnare il telefono e imposta un blocco automatico breve, come 30 secondi o 1 minuto. Anche se qualcuno sblocca lo schermo dell’iPhone per test hardware, l’Album privato di Freezon resta bloccato e illeggibile."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fai il backup della cassaforte privata fuori dall’iPhone prima della consegna",
+          "paragraphs": [
+            "Le riparazioni hardware talvolta si concludono con un ripristino alle impostazioni di fabbrica o un’unità sostitutiva. Poiché Freezon conserva le foto crittografate localmente sul dispositivo e non tiene mai copie sui server dello sviluppatore, devi eseguire il backup della cassaforte e salvare il Codice di recupero **fuori dall’iPhone** prima dell’assistenza:",
+            "**Backup locale gratuito in file .pvb crittografato:** In Freezon apri **Impostazioni → Backup crittografato**, crea un backup .pvb crittografato per ogni album che usi (Quotidiano e Privato vengono salvati separatamente) e salvalo o copialo fuori dall’iPhone — ad esempio su Mac, iPad o un’unità esterna tramite File di Apple o AirDrop.",
+            "**Backup automatico crittografato su iCloud opzionale (Pro):** Con l’acquisto unico a vita **Freezon Pro** (senza abbonamento) puoi attivare il [backup automatico crittografato su iCloud](https://freezonapp.com/guides/it/icloud-automatic-encrypted-photo-backup/). Freezon crittografa il backup sul dispositivo con il tuo Codice di recupero prima di salvarlo nel tuo spazio iCloud personale.",
+            "**Salva il Codice di recupero fuori dal telefono:** Annota o conserva il Codice di recupero attuale di ogni album in un gestore di password o in un luogo sicuro fuori dall’iPhone. Né Apple né Freezon possono recuperare password o Codici di recupero smarriti.",
+            "Se il telefono torna inizializzato o sostituito, installa Freezon, scegli Ripristina da backup durante la configurazione e inserisci il Codice di recupero corrispondente per riavere foto, video, album e note in modo ordinato."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Stai invece vendendo o permutando il vecchio iPhone?",
+          "paragraphs": [
+            "Se stai vendendo, regalando o dando in permuta il tuo iPhone anziché farlo riparare, non affidarti alle app lasciate installate: completa sempre il backup crittografato Freezon, verifica di poterlo ripristinare sul nuovo dispositivo e poi inizializza tutti i contenuti e le impostazioni sul vecchio telefono. Segui la nostra guida passo passo per [fare il backup e trasferire foto private su un nuovo iPhone](https://freezonapp.com/guides/it/backup-private-photos-before-switching-iphone/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Domande frequenti",
+          "paragraphs": [
+            "**Se un tecnico chiede il codice del mio iPhone, può aprire il mio Album privato su Freezon?** No. L’Album privato di Freezon usa una propria password indipendente e chiavi di crittografia locali, separate dal codice dell’iPhone e da Face ID. Assicurati soltanto di aver rimosso gli originali da Foto di Apple e svuotato Eliminati di recente.",
+            "**Che succede se il centro assistenza inizializza il mio iPhone o mi consegna un dispositivo sostitutivo?** Purché prima della riparazione tu abbia creato un backup crittografato in file .pvb fuori dal dispositivo (gratuito) o un backup crittografato su iCloud (Pro) e conservato il Codice di recupero corrispondente, potrai ripristinare gli album crittografati sull’iPhone ripristinato o sostitutivo.",
+            "**Ripristinare un backup iCloud su un iPhone riparato richiede di acquistare di nuovo Pro?** No. Ripristinare un backup iCloud crittografato non richiede Pro: bastano lo stesso account iCloud che contiene il backup e il Codice di recupero corrispondente. Se hai acquistato Freezon Pro, puoi anche usare Ripristina acquisti con lo stesso Apple Account."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Schermata di blocco di Freezon in inglese che richiede una password dell’album indipendente dal codice dell’iPhone.",
+        "Schermata Backup crittografato di Freezon in inglese con stato di backup verificato prima della consegna in assistenza."
+      ]
+    }
+  }
+}

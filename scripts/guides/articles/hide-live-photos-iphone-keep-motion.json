@@ -1,0 +1,665 @@
+{
+  "slug": "hide-live-photos-iphone-keep-motion",
+  "product": "vault",
+  "screens": [
+    "live-photo-media-types",
+    "live-photo-viewer"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    2,
+    3
+  ],
+  "content": {
+    "en": {
+      "title": "How to Hide Live Photos on iPhone Without Losing Motion or Sound",
+      "deck": "Lock iPhone Live Photos behind an independent password in Freezon while keeping their original motion and sound intact—play offline with a long press, edit a still frame safely, and export without recompression.",
+      "download": "Download Freezon on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Many photo-hiding apps flatten an iPhone Live Photo into an ordinary still image the moment you import it—stripping away the motion and sound that made the moment worth saving. With “Freezon”, you can lock Live Photos behind an independent password on your iPhone or iPad while keeping their original resources intact, playing them offline with a long press, and exporting them back to Apple Photos without recompression.",
+            "Core encryption, offline Live Photo playback, local .pvb encrypted backups, and still-frame editing all run on your device with no account required and no automatic upload to developer servers."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Why Ordinary Photo Vaults Flatten Live Photos",
+          "paragraphs": [
+            "A Live Photo is not a single JPEG or HEIC—it pairs a still image with a short motion-and-audio clip. Apps that grab only the preview image during import silently drop the video track, turning your Live Photo into a silent still forever once you delete the original from Apple Photos.",
+            "Apple Photos' built-in Hidden album keeps Live Photos intact, yet it shares your iPhone lock-screen passcode and stays inside your main photo library. When you want a separate password and on-device encryption without sacrificing Live Photo motion, you need a vault that stores original Live Photo resources directly."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Import Live Photos Without Losing Motion or Sound",
+          "paragraphs": [
+            "Moving Live Photos into Freezon on iPhone or iPad (iOS 18 / iPadOS 18 or later) takes four straightforward steps:",
+            "1. Open Freezon and unlock your **Everyday Album** (up to 100 items free, optional Face ID or Touch ID) or your **Private Album** (up to 10 items free, always protected by an independent password).",
+            "2. Tap **Import**, choose **Select Photo or Video** or **Select a System Album**, and pick the Live Photos you want to move. Freezon runs a quick preflight check and encrypts each original resource locally with AES-256-GCM encryption.",
+            "3. Open **Albums → Media Type → Live Photo** to find all your imported Live Photos grouped cleanly in one place—separated from ordinary stills, videos, and screenshots.",
+            "4. Before deleting anything from Apple Photos, open a few imported Live Photos inside Freezon and verify their playback. Once confirmed, you can use Freezon's optional cleanup step (confirmed by iOS) and empty Apple Photos' **Recently Deleted**. For a complete transfer checklist, see [moving private photos out of Apple Photos](https://freezonapp.com/guides/move-photos-out-of-apple-photos/).",
+            "If you also want to lock standard clips alongside your Live Photos, read our guide on [locking videos with a separate password on iPhone or iPad](https://freezonapp.com/guides/hide-videos-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Play, Zoom, and Edit a Still Frame While Keeping the Original Live Photo",
+          "paragraphs": [
+            "Inside Freezon, your encrypted Live Photos behave the way you expect even with Airplane Mode turned on:",
+            "**Press and hold to play:** Long-press any Live Photo in the viewer to play its motion and sound smoothly offline, or double-tap and pinch to zoom into details.",
+            "**Edit a still frame safely:** Need to blur a background face, add a mosaic, or use the opaque **Black Out** brush before sending a frame to someone? Tap the “...” menu to open Freezon's built-in editor (included free with no Pro gate). Freezon edits the still frame and lets you save a new encrypted static copy or share directly—your original encrypted Live Photo is never replaced or flattened. See our walkthrough on [blurring or pixelating part of a photo on iPhone](https://freezonapp.com/guides/edit-private-photos-iphone-ipad/).",
+            "**Export back without compression:** Whenever you want a Live Photo back in Apple Photos, export it directly from Freezon as its original resource while keeping your encrypted vault copy safe."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Keep Your Live Photos Backed Up Before Changing Phones",
+          "paragraphs": [
+            "Because Live Photos include both image and motion data, keep an encrypted backup before upgrading or resetting your device. You can create a local encrypted .pvb file backup in Apple Files for free (restorable with your album's Recovery Code), or unlock **Freezon Pro** (one-time lifetime purchase, no subscription) to lift free item limits and turn on optional end-to-end encrypted iCloud backup in your own personal iCloud storage."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "paragraphs": [
+            "**Does Freezon compress Live Photos or remove their sound when importing?** No. Freezon imports and exports supported Live Photos as original resources without recompressing them, preserving both motion and sound for offline long-press playback inside your encrypted album.",
+            "**What happens if I edit or redact a Live Photo inside Freezon?** Freezon edits the static still frame and lets you share it directly or save it as a separate encrypted static photo. It does not overwrite or replace your original Live Photo.",
+            "**Should I delete the original Live Photo from Apple Photos right away?** Always open your imported Live Photos in Freezon and long-press to confirm playback first. Once verified, you can confirm iOS deletion of the Apple Photos originals and clear Apple Photos' **Recently Deleted** album."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "The Media Type screen in Freezon listing Photos, Videos, Live Photos, and Screenshots in separate encrypted categories.",
+        "The detail viewer in Freezon displaying an imported Live Photo ready for offline long-press playback and still-frame editing."
+      ]
+    },
+    "zh-Hans": {
+      "title": "iPhone 上如何隐藏实况照片（Live Photo）且保留动态与声音",
+      "deck": "用「定格私密相册」为 iPhone 实况照片加上独立密码，完整保留动态与声音，支持离线长按播放、安全编辑静帧且不破坏原片，并可无损导出回系统「照片」。",
+      "download": "在 App Store 下载「定格私密相册」",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "不少私密相册在导入 iPhone 实况照片（Live Photo）的那一刻，就会把它压成一张普通静态图——原本最值得留存的动态画面和声音也随之消失。使用「定格私密相册」，你可以在 iPhone 或 iPad 上用独立密码锁定实况照片，同时完整保留原始资源，支持离线长按播放，并在需要时无二次压缩地导出回 Apple「照片」。",
+            "核心加密、实况照片离线播放、本地 .pvb 加密备份以及静帧编辑全部在设备本机完成，无需注册账号，也不会自动上传至开发者服务器。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "为什么普通私密相册会把实况照片变成静态图",
+          "paragraphs": [
+            "一张实况照片并不是单个 JPEG 或 HEIC 文件，而是由一张静帧图像与一段简短的动态和音频片段组合而成。如果应用在导入时只抓取预览静图，就会悄悄丢掉视频轨道；一旦你删掉 Apple「照片」里的原件，这张实况照片就永远变成无声静态图了。",
+            "Apple「照片」自带的「已隐藏」相簿虽然能保留实况照片的动态效果，但它与 iPhone 锁屏密码共用同一把锁，而且依然留在主图库里。当你希望既有独立密码和本机加密，又不牺牲实况照片的动态与声音，就需要一款直接保存实况照片原始资源的私密相册。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "保留动态与声音导入实况照片的四步流程",
+          "paragraphs": [
+            "在 iPhone 或 iPad（需 iOS 18 / iPadOS 18 或更高版本）上将实况照片移入定格私密相册，只需简单的四步：",
+            "1. 打开定格私密相册，解锁你的**日常相册**（免费支持最多 100 项，可选面容 ID 或触控 ID）或**私密相册**（免费支持最多 10 项，始终由独立密码保护）。",
+            "2. 轻点**导入**，选择**选择照片或视频**或**选择系统相册**，勾选想要移入的实况照片。应用会先做快速预检，再使用 AES-256-GCM 算法在本地对每个原始资源进行加密。",
+            "3. 前往**相册 → 媒体类型 → 实况照片**，即可在一个独立分类中查看所有已导入的实况照片，与普通静态照片、视频和截屏清晰分开。",
+            "4. 在删除 Apple「照片」中的原片之前，先在定格私密相册里打开几张已导入的实况照片检查播放效果。确认无误后，再按需使用应用提供的清理步骤（由 iOS 系统弹窗确认），并清空 Apple「照片」的**最近删除**。完整迁移核对清单可查看[如何将隐私照片从 Apple“照片”移入 iPhone 私密相册](https://freezonapp.com/guides/zh-Hans/move-photos-out-of-apple-photos/)。",
+            "如果你想连同普通视频一起用独立密码锁起来，也可以阅读[如何在 iPhone 或 iPad 上用独立密码锁住视频](https://freezonapp.com/guides/zh-Hans/hide-videos-iphone-ipad/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "离线播放、缩放并编辑静帧，同时完整保留实况原片",
+          "paragraphs": [
+            "在定格私密相册里，即使开启飞行模式，加密后的实况照片依然符合你的日常使用习惯：",
+            "**长按即可播放：** 在查看器中长按任意实况照片，即可离线流畅播放动态画面与声音；双击或双指缩放可查看细节。",
+            "**安全编辑静帧：** 发送某张画面前，想给背景路人模糊打码、加马赛克或用不透明的**涂黑**画笔遮盖敏感信息？轻点「...」菜单即可打开内置编辑器（免费包含，无 Pro 门槛）。应用只编辑静态帧，支持保存为新的加密静态副本或直接分享，绝不会替换或压平你的加密实况原片。具体操作可参考[iPhone 或 iPad 上怎么给照片打码](https://freezonapp.com/guides/zh-Hans/edit-private-photos-iphone-ipad/)。",
+            "**无压缩导回系统相册：** 无论何时想把某张实况照片放回 Apple「照片」，都可以直接从定格私密相册按原始资源导出，同时安全保留加密相册里的副本。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "换机前记得先为实况照片做好加密备份",
+          "paragraphs": [
+            "由于实况照片同时包含图像与动态数据，升级或重置设备前务必先留好加密备份。你可以免费在 Apple「文件」中创建本地加密的 .pvb 文件备份（凭相册对应的恢复码恢复），也可以一次性解锁 **Freezon Pro**（终身买断、无订阅），解除免费条目数量上限，并按需开启存于个人 iCloud 空间的端到端加密 iCloud 备份。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常见问题",
+          "paragraphs": [
+            "**导入实况照片时，定格私密相册会压缩画质或去掉声音吗？** 不会。定格私密相册按原始资源导入和导出受支持的实况照片，不进行二次压缩，在加密相册内完整保留动态与声音，支持离线长按播放。",
+            "**在定格私密相册里编辑或打码实况照片会怎样？** 应用只针对静态帧进行编辑，你可以直接分享或另存为一张独立的加密静态照片，不会覆盖或替换原来的实况照片。",
+            "**导入后应该立刻删除 Apple「照片」里的原始实况照片吗？** 建议先在定格私密相册中打开已导入的实况照片并长按确认播放正常。确认无误后，再通过 iOS 确认删除 Apple「照片」中的原件，并清空**最近删除**相簿。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "定格私密相册的「媒体类型」界面，将照片、视频、实况照片和截屏分别归入独立加密分类。",
+        "定格私密相册的详情查看器，展示已导入的实况照片，支持离线长按播放与静帧编辑。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "如何在 iPhone 隱藏原況照片（Live Photo）同時保留動態與聲音",
+      "deck": "用「定格私密相簿」為 iPhone 原況照片加上獨立密碼，完整保留原始動態與聲音，離線長按即可播放，還能安全編輯靜態影格並無損匯出回 Apple「照片」。",
+      "download": "在 App Store 下載「定格私密相簿」",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "許多隱藏照片 App 在匯入 iPhone 原況照片（Live Photo）的當下，就會將它壓平為一般靜態圖片，把原本最值得留存的動態與聲音一併剝除。使用「定格私密相簿」，你可以在 iPhone 或 iPad 上以獨立密碼鎖住原況照片，同時完整保留原始資源，離線長按就能播放，也能不經重新壓縮直接匯出回 Apple「照片」。",
+            "核心加密、原況照片離線播放、本機 .pvb 加密備份與靜態影格編輯全都在裝置本機執行，不需要帳號，也不會自動上傳至開發者伺服器。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "為什麼一般私密相簿會把原況照片壓成靜態圖",
+          "paragraphs": [
+            "一張原況照片並不是單一 JPEG 或 HEIC 檔案，而是結合了一張靜態影像與一段短動態和音訊片段。若 App 在匯入時只擷取預覽靜圖，就會默默丟失影片軌；一旦你刪除 Apple「照片」中的原檔，這張原況照片就會永遠變成無聲靜態圖。",
+            "Apple「照片」內建的「已隱藏」相簿雖然能保留原況照片完整內容，但它共用你的 iPhone 鎖定畫面密碼，而且仍留在主要照片圖庫內。當你需要獨立密碼與裝置本機加密，又不想犧牲原況照片的動態效果，就需要能直接保存原況照片原始資源的相簿。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "保留動態與聲音匯入原況照片的四個步驟",
+          "paragraphs": [
+            "在 iPhone 或 iPad（需 iOS 18 / iPadOS 18 或以上版本）將原況照片移入定格私密相簿，只需四個簡單步驟：",
+            "1. 開啟定格私密相簿，解鎖你的**日常相簿**（免費最多 100 項目，可選 Face ID 或 Touch ID）或**私密相簿**（免費最多 10 項目，一律由獨立密碼保護）。",
+            "2. 點一下**匯入**，選擇**選取照片或影片**或**選取系統相簿**，挑選想移入的原況照片。定格私密相簿會先執行快速預檢，再以 AES-256-GCM 在本機加密每一份原始資源。",
+            "3. 前往**相簿 → 媒體類型 → 原況照片**，就能在同一處整齊找到所有匯入的原況照片，與一般靜態照片、影片和截圖清楚分開。",
+            "4. 刪除 Apple「照片」裡的任何原檔前，先在定格私密相簿中打開幾張匯入的原況照片確認播放正常。確認無誤後，即可視需要使用定格私密相簿的清理步驟（由 iOS 確認）並清空 Apple「照片」的**最近刪除**。完整移轉檢查清單請見[如何將私密照片從 Apple「照片」移入 iPhone 照片保險箱](https://freezonapp.com/guides/zh-Hant/move-photos-out-of-apple-photos/)。",
+            "如果你也想將一般影片與原況照片一起上鎖，請參考我們的[如何在 iPhone 或 iPad 上用獨立密碼鎖住影片](https://freezonapp.com/guides/zh-Hant/hide-videos-iphone-ipad/)指南。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "離線播放、縮放並編輯靜態影格，同時保留原始原況照片",
+          "paragraphs": [
+            "在定格私密相簿裡，就算開啟飛航模式，加密後的原況照片仍符合你熟悉的互動體驗：",
+            "**按住即可播放：** 在檢視器中長按任一張原況照片，即可離線流暢播放動態與聲音；點兩下或雙指縮放就能檢視細節。",
+            "**安全編輯靜態影格：** 傳送畫面給別人前，想先模糊背景人臉、加上馬賽克，或使用不透明的**塗黑**筆刷？點一下「...」選單即可開啟內建編輯器（免費提供，沒有 Pro 限制）。定格私密相簿只會編輯靜態影格，讓你存成新的加密靜態複本或直接分享，絕不覆蓋或壓平原本的加密原況照片。詳細做法請見[如何在 iPhone 或 iPad 上模糊照片局部或加上馬賽克](https://freezonapp.com/guides/zh-Hant/edit-private-photos-iphone-ipad/)。",
+            "**無壓縮匯出回系統相簿：** 無論何時想把原況照片放回 Apple「照片」，都可以直接從定格私密相簿以原始資源匯出，同時安全保留相簿內的加密複本。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "換手機前先為原況照片做好加密備份",
+          "paragraphs": [
+            "因為原況照片同時包含影像與動態資料，升級或重置裝置前記得先建立加密備份。你可以免費在 Apple「檔案」建立本機加密的 .pvb 檔案備份（使用該相簿的復原碼即可還原），或一次性解鎖 **Freezon Pro**（終身買斷、無訂閱），解除免費項目數量上限並開啟可選的端對端加密 iCloud 備份，安全存放在你個人的 iCloud 空間中。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常見問題",
+          "paragraphs": [
+            "**定格私密相簿匯入原況照片時會壓縮或移除聲音嗎？** 不會。定格私密相簿以原始資源匯入及匯出支援的原況照片，不經重新壓縮，完整保留動態與聲音，可在加密相簿中離線長按播放。",
+            "**在定格私密相簿裡編輯或遮蔽原況照片會發生什麼事？** 定格私密相簿會針對靜態影格進行編輯，並讓你直接分享或另存為獨立的加密靜態照片，不會覆蓋或取代你的原始原況照片。",
+            "**我應該立刻從 Apple「照片」刪除原始原況照片嗎？** 請務必先在定格私密相簿中打開匯入的原況照片並長按確認可正常播放。確認無誤後，再透過 iOS 確認刪除 Apple「照片」中的原檔，並清空**最近刪除**相簿。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "定格私密相簿的「媒體類型」畫面，將照片、影片、原況照片與截圖分開歸納於加密分類中。",
+        "定格私密相簿的詳細檢視器，顯示已匯入的原況照片，隨時可離線長按播放與編輯靜態影格。"
+      ]
+    },
+    "ja": {
+      "title": "iPhoneのLive Photos（ライブフォト）を動きと音声のまま隠す方法",
+      "deck": "FreezonならiPhoneのLive Photos（ライブフォト）を独立パスワードで暗号化保護。元の動きと音声を保ったままオフラインで長押し再生でき、静止フレーム編集や無圧縮書き出しにも対応します。",
+      "download": "App StoreでFreezonをダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "一般的な写真隠しアプリの多くは、iPhoneのLive Photos（ライブフォト）を読み込んだ瞬間に通常の静止画へ変換してしまい、残しておきたかった動きや音声が失われます。「Freezon」を使えば、iPhoneやiPadでLive Photosを元のリソースのまま独立したパスワードでロックし、オフラインで長押し再生したり、再圧縮なしでAppleの「写真」へ書き出したりできます。",
+            "主要な暗号化処理、Live Photosのオフライン再生、ローカルの .pvb 暗号化バックアップ、静止フレームの編集まですべて端末内で完結し、アカウント登録や開発者サーバーへの自動アップロードは不要です。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "一般的な写真保管アプリでLive Photosが静止画になる理由",
+          "paragraphs": [
+            "Live Photoは1枚のJPEGやHEICではなく、静止画と短い動画・音声クリップがペアになっています。読み込み時にプレビュー画像だけを取得するアプリは動画トラックを静かに破棄するため、Appleの「写真」から元データを消した時点で二度と動かない無音の静止画になってしまいます。",
+            "Appleの「写真」に標準搭載された「非表示」アルバムはLive Photosをそのまま保持できますが、iPhoneのロック画面パスコードを共有し、メインの写真ライブラリ内にとどまります。Live Photosの動きを失わずに専用パスワードと端末内暗号化を両立するには、Live Photosのオリジナルリソースを直接保存できる保管庫が必要です。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "動きと音声を保ったままLive Photosを読み込む手順",
+          "paragraphs": [
+            "iPhoneまたはiPad（iOS 18 / iPadOS 18以降）でLive PhotosをFreezonへ移す手順は次の4ステップです。",
+            "1. Freezonを開き、**日常用アルバム**（無料は最大100件、Face ID・Touch ID対応）または**プライベートアルバム**（無料は最大10件、常に独立したパスワードで保護）のロックを解除します。",
+            "2. **読み込み**をタップし、**写真やビデオを選択**または**システムアルバムを選択**から移動したいLive Photosを選びます。Freezonは簡単な事前チェックの後、各オリジナルリソースを端末内でAES-256-GCM方式により暗号化します。",
+            "3. **アルバム → メディアタイプ → Live Photo** を開くと、読み込んだすべてのLive Photosが通常の静止画・動画・スクリーンショットとは別にひとまとまりで表示されます。",
+            "4. Appleの「写真」から元データを削除する前に、Freezon内でいくつかLive Photosを開いて再生を確認してください。問題なければ、Freezonの任意のクリーンアップ手順（iOSの確認画面で承認）を使い、Appleの「写真」の**最近削除した項目**を空にします。詳しい移行チェックリストは[Appleの「写真」アプリからiPhoneの写真保管アプリにプライベートな写真を移動する方法](https://freezonapp.com/guides/ja/move-photos-out-of-apple-photos/)をご覧ください。",
+            "Live Photosとあわせて通常の動画も別パスワードでロックしたい場合は、[iPhoneやiPadで動画を端末とは別のパスワードでロックする方法](https://freezonapp.com/guides/ja/hide-videos-iphone-ipad/)も参考にしてください。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "元のLive Photoを残したまま再生・拡大・静止フレーム編集",
+          "paragraphs": [
+            "Freezonに保存された暗号化Live Photosは、機内モードをオンにした状態でも思い通りに扱えます。",
+            "**長押しで再生：** ビューアでLive Photoを長押しすると、動きと音声をオフラインで滑らかに再生できます。ダブルタップやピンチ操作での拡大表示にも対応しています。",
+            "**静止フレームを安全に編集：** 誰かに送る前に背景の顔をぼかしたり、モザイクや不透明な**黒塗り**ブラシを使いたいときは、「...」メニューからFreezon内蔵エディタ（無料、Pro不要）を開きます。編集対象は静止フレームのみで、新しい暗号化静止画コピーとして保存するか直接共有できるため、元の暗号化Live Photoが上書きされたり静止画に変わったりすることはありません。手順の詳細は[iPhone・iPadで写真の一部をぼかす・モザイクをかける方法](https://freezonapp.com/guides/ja/edit-private-photos-iphone-ipad/)で確認できます。",
+            "**圧縮なしで書き出し：** Appleの「写真」へ戻したいときは、暗号化アルバム内のコピーを安全に残したまま、Freezonからオリジナルリソースとしてそのまま書き出せます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "機種変更の前にLive Photosを暗号化バックアップしておく",
+          "paragraphs": [
+            "Live Photosには画像データと動画データの両方が含まれるため、端末の買い替えや初期化の前に暗号化バックアップを作成しておきましょう。Appleの「ファイル」にローカルの暗号化 .pvb ファイルバックアップを無料で作成できます（各アルバムのリカバリーコードで復元可能）。また、**Freezon Pro**（買い切り・サブスクリプションなし）を一度購入すれば無料件数制限が解除され、個人のiCloudストレージに保存するオプションのエンドツーエンド暗号化iCloudバックアップも利用できます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "よくある質問",
+          "paragraphs": [
+            "**読み込み時にFreezonはLive Photosを圧縮したり音声を削除したりしますか？** いいえ。Freezonは対応するLive Photosを再圧縮せずオリジナルリソースのまま読み込み・書き出しするため、暗号化アルバム内で動きと音声を保ったままオフラインで長押し再生できます。",
+            "**Freezon内でLive Photoを編集・黒塗りするとどうなりますか？** Freezonは静止フレームを編集し、そのまま共有するか別の暗号化静止画として保存できます。元のLive Photoが上書きされたり置き換わったりすることはありません。",
+            "**Appleの「写真」にある元のLive Photoはすぐ削除しても大丈夫ですか？** まずはFreezonで読み込んだLive Photosを開き、長押しして正常に再生できることを確認してください。確認後にiOSの確認画面でAppleの「写真」の元データを削除し、**最近削除した項目**アルバムを空にすることをおすすめします。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "写真・ビデオ・Live Photos・スクリーンショットを暗号化カテゴリ別に整理するFreezonのメディアタイプ画面。",
+        "読み込んだLive Photoをオフラインの長押し再生や静止フレーム編集ができる状態で表示するFreezonの詳細ビューア。"
+      ]
+    },
+    "ko": {
+      "title": "아이폰 Live Photo(라이브 포토) 움직임과 소리 그대로 숨기는 방법",
+      "deck": "Freezon에서 독립 비밀번호로 iPhone Live Photo를 잠그세요. 원본 움직임과 소리를 그대로 유지하며 오프라인 길게 눌러 재생, 정지 프레임 편집, 무압축 내보내기를 지원합니다.",
+      "download": "App Store에서 Freezon 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "많은 사진 숨기기 앱은 iPhone Live Photo(라이브 포토)를 가져오는 순간 일반 정지 사진으로 변환해 버려, 그 순간을 특별하게 만든 움직임과 소리가 사라집니다. ‘Freezon’을 사용하면 iPhone이나 iPad에서 원본 리소스를 그대로 유지한 채 독립 비밀번호로 Live Photo를 잠그고, 오프라인에서 길게 눌러 재생하며, 재압축 없이 Apple 사진 앱으로 다시 내보낼 수 있습니다.",
+            "핵심 암호화, 오프라인 Live Photo 재생, 로컬 .pvb 암호화 백업, 정지 프레임 편집은 모두 계정 없이 기기 내부에서 실행되며 개발자 서버로 자동 업로드되지 않습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "일반 사진 금고 앱이 Live Photo를 정지 사진으로 바꾸는 이유",
+          "paragraphs": [
+            "Live Photo는 단일 JPEG나 HEIC 파일이 아니라 정지 이미지에 짧은 움직임과 오디오 클립이 함께 묶인 형식입니다. 가져오기 과정에서 미리보기 이미지만 추출하는 앱은 동영상 트랙을 조용히 버리기 때문에, Apple 사진 앱에서 원본을 삭제하면 소리 없는 정지 사진으로 영영 남아 버립니다.",
+            "Apple 사진 앱에 기본 내장된 가려진 항목 앨범은 Live Photo를 유지해 주지만 iPhone 잠금 화면 암호를 그대로 공유하고 기본 사진 보관함 안에 머뭅니다. Live Photo의 움직임을 포기하지 않으면서 별도 비밀번호와 기기 내 암호화를 원한다면 원본 Live Photo 리소스를 직접 보관하는 금고가 필요합니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "움직임과 소리를 유지하며 Live Photo 가져오는 4단계",
+          "paragraphs": [
+            "iPhone 또는 iPad(iOS 18 / iPadOS 18 이상)에서 Freezon으로 Live Photo를 옮기는 방법은 간단합니다.",
+            "1. Freezon을 열고 **일상 앨범**(무료 최대 100개 항목, Face ID 또는 Touch ID 선택 사용)이나 **비공개 앨범**(무료 최대 10개 항목, 항상 독립 비밀번호로 보호)의 잠금을 해제합니다.",
+            "2. **가져오기**를 탭하고 **사진 또는 동영상 선택**이나 **시스템 앨범 선택**을 고른 뒤 옮길 Live Photo를 선택합니다. Freezon은 빠른 사전 확인을 거쳐 각 원본 리소스를 기기 로컬에 AES-256-GCM 암호화로 저장합니다.",
+            "3. **앨범 → 미디어 유형 → Live Photo**로 이동하면 가져온 모든 Live Photo가 일반 사진, 동영상, 스크린샷과 분리되어 한곳에 깔끔하게 정리되어 있습니다.",
+            "4. Apple 사진 앱에서 원본을 지우기 전에 Freezon 안에서 가져온 Live Photo 몇 개를 열어 재생 상태를 확인하세요. 확인이 끝나면 Freezon의 선택적 정리 단계(iOS 확인 팝업 포함)를 사용하고 Apple 사진 앱의 **최근 삭제된 항목**을 비울 수 있습니다. 전체 이전 체크리스트는 [Apple 사진 앱에서 iPhone 사진 금고로 개인 사진을 옮기는 방법](https://freezonapp.com/guides/ko/move-photos-out-of-apple-photos/)을 참고하세요.",
+            "Live Photo와 함께 일반 동영상도 별도의 비밀번호로 잠그고 싶다면 [iPhone 또는 iPad에서 별도의 비밀번호로 동영상 잠그는 방법](https://freezonapp.com/guides/ko/hide-videos-iphone-ipad/) 가이드를 확인하세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "원본 Live Photo를 유지한 채 재생, 확대, 정지 프레임 편집하기",
+          "paragraphs": [
+            "Freezon 안의 암호화된 Live Photo는 에어플레인 모드를 켠 상태에서도 자연스럽게 작동합니다.",
+            "**길게 눌러 재생:** 뷰어에서 Live Photo를 길게 누르면 움직임과 소리가 오프라인에서도 부드럽게 재생되며, 두 번 탭하거나 두 손가락으로 확대해 세부 장면을 볼 수 있습니다.",
+            "**정지 프레임 안전하게 편집:** 사진을 보내기 전에 배경 속 얼굴을 흐리게 하거나 모자이크, 불투명한 **검게 칠하기** 브러시를 쓰고 싶다면 “...” 메뉴를 눌러 Freezon 내장 편집기(무료 포함, Pro 제한 없음)를 여세요. Freezon은 정지 프레임만 편집해 새로운 암호화 정지 사진 사본으로 저장하거나 바로 공유할 수 있게 해주며, 원본 암호화 Live Photo를 덮어쓰거나 평면화하지 않습니다. 자세한 방법은 [iPhone이나 iPad에서 사진 일부를 흐리게 하거나 모자이크 처리하는 방법](https://freezonapp.com/guides/ko/edit-private-photos-iphone-ipad/)에서 확인하세요.",
+            "**압축 없이 다시 내보내기:** Live Photo를 다시 Apple 사진 앱으로 옮기고 싶을 때는 금고의 암호화 사본을 안전하게 유지한 채 Freezon에서 원본 리소스 그대로 내보낼 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "기기 변경 전에 Live Photo 암호화 백업해 두기",
+          "paragraphs": [
+            "Live Photo에는 이미지와 움직임 데이터가 모두 들어 있으므로 기기를 교체하거나 초기화하기 전에 암호화 백업을 준비해 두세요. Apple 파일 앱에 로컬 암호화 .pvb 파일 백업을 무료로 만들 수 있으며(해당 앨범의 복구 코드로 복원 가능), 구독 없는 일회성 평생 구매인 **Freezon Pro**를 잠금 해제하면 무료 항목 제한을 없애고 개인 iCloud 저장소를 사용하는 선택형 종단간 암호화 iCloud 백업을 켤 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "자주 묻는 질문",
+          "paragraphs": [
+            "**Freezon은 Live Photo를 가져올 때 압축하거나 소리를 제거하나요?** 아니요. Freezon은 지원하는 Live Photo를 재압축 없이 원본 리소스 그대로 가져오고 내보내므로, 암호화된 앨범 안에서 움직임과 소리를 유지한 채 오프라인으로 길게 눌러 재생할 수 있습니다.",
+            "**Freezon 안에서 Live Photo를 편집하거나 가리면 어떻게 되나요?** Freezon은 정지 프레임만 편집하여 바로 공유하거나 별도의 암호화된 정지 사진으로 저장합니다. 원본 Live Photo를 덮어쓰거나 바꾸지 않습니다.",
+            "**Apple 사진 앱의 원본 Live Photo를 바로 삭제해도 되나요?** 항상 Freezon에서 가져온 Live Photo를 열어 길게 눌러 재생이 정상인지 먼저 확인하세요. 확인을 마친 뒤 iOS 확인 창을 통해 Apple 사진 앱 원본을 삭제하고 **최근 삭제된 항목** 앨범을 비우는 것이 안전합니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "사진, 동영상, Live Photo, 스크린샷을 별도의 암호화 카테고리로 분류해 보여 주는 Freezon 미디어 유형 화면.",
+        "가져온 Live Photo를 오프라인 길게 눌러 재생하고 정지 프레임을 편집할 수 있는 Freezon 상세 뷰어."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo ocultar Live Photos en iPhone sin perder el movimiento ni el sonido",
+      "deck": "Bloquea tus Live Photos en iPhone con una contraseña independiente en Freezon sin perder movimiento ni sonido: reprodúcelas sin conexión, edita un fotograma fijo y expórtalas sin recompresión.",
+      "download": "Descargar Freezon en App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Muchas apps para ocultar fotos convierten una Live Photo de iPhone en una imagen fija común apenas la importas, eliminando el movimiento y el sonido que hacían especial ese momento. Con «Freezon», puedes bloquear tus Live Photos con una contraseña independiente en tu iPhone o iPad conservando intactos sus recursos originales, reproducirlas sin conexión manteniendo presionado y exportarlas de vuelta a Fotos de Apple sin recompresión.",
+            "El cifrado principal, la reproducción sin conexión de Live Photos, los respaldos locales cifrados en archivos .pvb y la edición de fotogramas fijos funcionan directamente en tu dispositivo, sin cuenta obligatoria ni cargas automáticas a servidores del desarrollador."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por qué las bóvedas de fotos comunes aplanan las Live Photos",
+          "paragraphs": [
+            "Una Live Photo no es un simple JPEG o HEIC: combina una imagen fija con un breve clip de movimiento y audio. Las apps que solo toman la imagen de vista previa durante la importación descartan en silencio la pista de video, convirtiendo tu Live Photo en una foto fija sin sonido para siempre una vez que borras la original de Fotos de Apple.",
+            "El álbum Oculto integrado en Fotos de Apple conserva las Live Photos intactas, pero comparte el mismo código de bloqueo de tu iPhone y sigue dentro de tu fototeca principal. Cuando buscas una contraseña independiente y cifrado en el dispositivo sin renunciar al movimiento de tus Live Photos, necesitas una bóveda que guarde directamente los recursos originales de cada Live Photo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Importa Live Photos sin perder movimiento ni sonido",
+          "paragraphs": [
+            "Pasar Live Photos a Freezon en iPhone o iPad (iOS 18 / iPadOS 18 o posterior) solo toma cuatro pasos sencillos:",
+            "1. Abre Freezon y desbloquea tu **Álbum diario** (hasta 100 elementos gratis, con Face ID o Touch ID opcional) o tu **Álbum privado** (hasta 10 elementos gratis, siempre protegido por una contraseña independiente).",
+            "2. Toca **Importar**, elige **Seleccionar foto o video** o **Seleccionar un álbum del sistema** y escoge las Live Photos que deseas mover. Freezon realiza una verificación previa rápida y cifra cada recurso original de forma local con AES-256-GCM.",
+            "3. Abre **Álbumes → Tipo de medio → Live Photo** para encontrar todas tus Live Photos importadas agrupadas con claridad en un solo lugar, separadas de fotos fijas comunes, videos y capturas de pantalla.",
+            "4. Antes de borrar nada en Fotos de Apple, abre algunas Live Photos importadas dentro de Freezon y comprueba su reproducción. Una vez verificado, puedes usar el paso opcional de limpieza de Freezon (confirmado por iOS) y vaciar **Eliminado** en Fotos de Apple. Para una lista completa de verificación, consulta [cómo pasar fotos privadas de Fotos de Apple a una bóveda de fotos en el iPhone](https://freezonapp.com/guides/es-419/move-photos-out-of-apple-photos/).",
+            "Si también quieres proteger clips de video normales junto con tus Live Photos, lee nuestra guía sobre [cómo bloquear videos con una contraseña independiente en iPhone o iPad](https://freezonapp.com/guides/es-419/hide-videos-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Reproduce, haz zoom y edita un fotograma fijo sin alterar la Live Photo original",
+          "paragraphs": [
+            "Dentro de Freezon, tus Live Photos cifradas responden como esperas incluso con el Modo de vuelo activado:",
+            "**Mantén presionado para reproducir:** Mantén presionada cualquier Live Photo en el visor para reproducir su movimiento y sonido con fluidez sin conexión, o toca dos veces y pellizca para acercar los detalles.",
+            "**Edita un fotograma fijo con seguridad:** ¿Necesitas difuminar un rostro del fondo, agregar un mosaico o usar el pincel opaco **Tapar en negro** antes de enviar una imagen? Toca el menú «...» para abrir el editor integrado de Freezon (incluido gratis, sin requisito de Pro). Freezon edita el fotograma fijo y te permite guardar una nueva copia fija cifrada o compartirla al instante; tu Live Photo cifrada original nunca se reemplaza ni se aplana. Consulta el paso a paso en [cómo difuminar o pixelar parte de una foto en iPhone o iPad](https://freezonapp.com/guides/es-419/edit-private-photos-iphone-ipad/).",
+            "**Exporta de vuelta sin compresión:** Cuando quieras devolver una Live Photo a Fotos de Apple, expórtala directamente desde Freezon como recurso original mientras mantienes a salvo tu copia cifrada en la bóveda."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Respalda tus Live Photos antes de cambiar de teléfono",
+          "paragraphs": [
+            "Como las Live Photos contienen tanto imagen como datos de movimiento, guarda un respaldo cifrado antes de cambiar o restablecer tu dispositivo. Puedes crear gratis un respaldo local cifrado en archivo .pvb dentro de Archivos de Apple (restaurable con el Código de recuperación de tu álbum), o desbloquear **Freezon Pro** (compra única de por vida, sin suscripción) para quitar los límites gratuitos y activar el respaldo opcional cifrado de extremo a extremo en tu propio espacio personal de iCloud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Preguntas frecuentes",
+          "paragraphs": [
+            "**¿Freezon comprime las Live Photos o elimina su sonido al importarlas?** No. Freezon importa y exporta las Live Photos compatibles como recursos originales sin recomprimirlas, conservando el movimiento y el sonido para reproducirlas sin conexión manteniendo presionado dentro de tu álbum cifrado.",
+            "**¿Qué ocurre si edito o censuro una Live Photo dentro de Freezon?** Freezon edita el fotograma fijo y te permite compartirlo directamente o guardarlo como una foto fija cifrada aparte. Nunca sobrescribe ni reemplaza tu Live Photo original.",
+            "**¿Debo borrar de inmediato la Live Photo original de Fotos de Apple?** Abre siempre tus Live Photos importadas en Freezon y mantén presionado para confirmar la reproducción primero. Una vez comprobado, puedes confirmar en iOS la eliminación de los originales de Fotos de Apple y vaciar el álbum **Eliminado**."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Pantalla de Tipo de medio en Freezon que separa Fotos, Videos, Live Photos y Capturas de pantalla en categorías cifradas.",
+        "Visor de detalles en Freezon mostrando una Live Photo importada lista para reproducir sin conexión manteniendo presionado y editar su fotograma fijo."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como esconder Live Photos no iPhone sem perder movimento nem som",
+      "deck": "Proteja Live Photos no iPhone com senha separada no Freezon mantendo o movimento e o som originais: reproduza offline ao pressionar, edite um quadro estático e exporte sem recompressão.",
+      "download": "Baixar Freezon na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Muitos apps para esconder fotos transformam uma Live Photo do iPhone em uma imagem estática comum no instante em que você a importa — removendo o movimento e o som que tornaram aquele momento especial. Com o “Freezon”, você bloqueia Live Photos com uma senha independente no iPhone ou iPad mantendo seus recursos originais intactos, reproduz tudo offline com um toque longo e exporta de volta para o app Fotos da Apple sem recompressão.",
+            "A criptografia principal, a reprodução offline de Live Photos, os backups locais criptografados em arquivo .pvb e a edição de quadros estáticos funcionam diretamente no seu dispositivo, sem exigir conta e sem envio automático para servidores do desenvolvedor."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Por que cofres de fotos comuns transformam Live Photos em fotos estáticas",
+          "paragraphs": [
+            "Uma Live Photo não é um único arquivo JPEG ou HEIC — ela combina uma imagem estática com um pequeno clipe de movimento e áudio. Apps que capturam apenas a prévia durante a importação descartam silenciosamente a faixa de vídeo, transformando sua Live Photo em uma imagem muda para sempre assim que você apaga o original no Fotos da Apple.",
+            "O álbum Ocultos nativo do Fotos da Apple preserva as Live Photos, mas usa o mesmo código da tela bloqueada do iPhone e permanece dentro da sua fototeca principal. Quando você quer uma senha separada e criptografia local sem abrir mão do movimento das Live Photos, precisa de um cofre que armazene diretamente os recursos originais."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Importe Live Photos sem perder movimento nem som",
+          "paragraphs": [
+            "Mover Live Photos para o Freezon no iPhone ou iPad (iOS 18 / iPadOS 18 ou posterior) leva quatro passos diretos:",
+            "1. Abra o Freezon e desbloqueie seu **Álbum do dia a dia** (até 100 itens grátis, Face ID ou Touch ID opcionais) ou seu **Álbum privado** (até 10 itens grátis, sempre protegido por uma senha independente).",
+            "2. Toque em **Importar**, escolha **Selecionar foto ou vídeo** ou **Selecionar um álbum do sistema** e selecione as Live Photos que deseja mover. O Freezon faz uma checagem rápida e criptografa cada recurso original localmente com AES-256-GCM.",
+            "3. Acesse **Álbuns → Tipo de mídia → Live Photo** para encontrar todas as suas Live Photos importadas reunidas em um só lugar — separadas de fotos comuns, vídeos e capturas de tela.",
+            "4. Antes de apagar qualquer arquivo do Fotos da Apple, abra algumas Live Photos importadas no Freezon e confira a reprodução. Depois de confirmar, você pode usar a etapa opcional de limpeza do Freezon (confirmada pelo iOS) e esvaziar **Apagados** no Fotos da Apple. Para o passo a passo completo, veja [como mover fotos privadas do Fotos da Apple para um cofre de fotos no iPhone](https://freezonapp.com/guides/pt-BR/move-photos-out-of-apple-photos/).",
+            "Se você também quiser proteger vídeos comuns junto com suas Live Photos, leia nosso guia sobre [como bloquear vídeos com uma senha separada no iPhone ou iPad](https://freezonapp.com/guides/pt-BR/hide-videos-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Reproduza, dê zoom e edite um quadro estático mantendo a Live Photo original",
+          "paragraphs": [
+            "Dentro do Freezon, suas Live Photos criptografadas funcionam como você espera mesmo com o Modo Avião ativado:",
+            "**Pressione e segure para reproduzir:** Mantenha pressionada qualquer Live Photo no visualizador para reproduzir movimento e som com fluidez offline, ou dê dois toques e faça pinça para ampliar detalhes.",
+            "**Edite um quadro estático com segurança:** Precisa desfocar um rosto ao fundo, aplicar mosaico ou usar o pincel opaco **Cobrir de preto** antes de enviar um quadro para alguém? Toque no menu “...” para abrir o editor integrado do Freezon (gratuito, sem bloqueio Pro). O Freezon edita apenas o quadro estático e permite salvar uma nova cópia estática criptografada ou compartilhar diretamente — sua Live Photo original criptografada nunca é substituída nem achatada. Veja o tutorial em [como desfocar ou pixelizar parte de uma foto no iPhone ou iPad](https://freezonapp.com/guides/pt-BR/edit-private-photos-iphone-ipad/).",
+            "**Exporte de volta sem compressão:** Sempre que quiser levar uma Live Photo de volta ao Fotos da Apple, exporte-a diretamente do Freezon como recurso original mantendo sua cópia criptografada segura no cofre."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Faça backup das suas Live Photos antes de trocar de celular",
+          "paragraphs": [
+            "Como Live Photos reúnem imagem e dados de movimento, mantenha um backup criptografado antes de trocar ou restaurar o aparelho. Você pode criar gratuitamente um backup local criptografado em arquivo .pvb no app Arquivos da Apple (restaurável com o Código de recuperação do seu álbum) ou desbloquear o **Freezon Pro** (compra única vitalícia, sem assinatura) para remover os limites gratuitos e ativar o backup opcional criptografado de ponta a ponta no seu espaço pessoal do iCloud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perguntas frequentes",
+          "paragraphs": [
+            "**O Freezon comprime Live Photos ou remove o som ao importar?** Não. O Freezon importa e exporta Live Photos compatíveis como recursos originais sem recompressão, preservando movimento e som para reprodução offline com toque longo dentro do seu álbum criptografado.",
+            "**O que acontece se eu editar ou censurar uma Live Photo dentro do Freezon?** O Freezon edita o quadro estático e permite compartilhá-lo diretamente ou salvá-lo como uma foto estática criptografada separada. Ele nunca sobrescreve nem substitui sua Live Photo original.",
+            "**Devo apagar a Live Photo original do Fotos da Apple imediatamente?** Sempre abra suas Live Photos importadas no Freezon e mantenha pressionado para confirmar a reprodução primeiro. Depois de conferir, você pode confirmar a exclusão dos originais pelo iOS no Fotos da Apple e esvaziar o álbum **Apagados**."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Tela de Tipo de mídia no Freezon separando Fotos, Vídeos, Live Photos e Capturas de tela em categorias criptografadas.",
+        "Visualizador de detalhes do Freezon exibindo uma Live Photo importada pronta para reprodução offline com toque longo e edição do quadro estático."
+      ]
+    },
+    "de": {
+      "title": "Live Photos auf dem iPhone verstecken – ohne Bewegung oder Ton zu verlieren",
+      "deck": "Schütze Live Photos auf dem iPhone mit einem eigenen Passwort in Freezon, ohne Bewegung oder Ton zu verlieren – offline per langem Druck abspielen, Standbild sicher bearbeiten und ohne Neukompression exportieren.",
+      "download": "Freezon im App Store laden",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Viele Apps zum Verstecken von Fotos wandeln ein iPhone Live Photo schon beim Import in ein gewöhnliches Standbild um – und streichen genau die Bewegung und den Ton, die den Moment besonders gemacht haben. Mit „Freezon“ sperrst du Live Photos auf deinem iPhone oder iPad hinter einem eigenen Passwort, bewahrst die Originalressourcen unverändert auf, spielst sie offline per langem Druck ab und exportierst sie ohne erneute Komprimierung zurück in Apple Fotos.",
+            "Kernverschlüsselung, Offline-Wiedergabe von Live Photos, lokale verschlüsselte .pvb-Backups und die Standbildbearbeitung laufen vollständig auf deinem Gerät – ohne Konto und ohne automatischen Upload auf Entwickler-Server."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Warum gewöhnliche Fototresore Live Photos zu Standbildern machen",
+          "paragraphs": [
+            "Ein Live Photo ist nicht nur eine einzelne JPEG- oder HEIC-Datei, sondern verbindet ein Standbild mit einem kurzen Bewegungs- und Audioclip. Apps, die beim Import lediglich das Vorschaubild übernehmen, verwerfen stillschweigend die Videospur – sobald du das Original aus Apple Fotos löschst, bleibt für immer nur ein stummes Standbild zurück.",
+            "Das integrierte Album „Ausgeblendet“ in Apple Fotos erhält zwar Live Photos, teilt aber deinen iPhone-Sperrbildschirmcode und verbleibt in deiner Hauptmediathek. Wenn du ein separates Passwort und lokale Verschlüsselung möchtest, ohne auf die Live-Photo-Bewegung zu verzichten, brauchst du einen Tresor, der Originalressourcen von Live Photos direkt speichert."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Live Photos ohne Verlust von Bewegung oder Ton importieren",
+          "paragraphs": [
+            "Der Umzug von Live Photos in Freezon auf iPhone oder iPad (iOS 18 / iPadOS 18 oder neuer) gelingt in vier klaren Schritten:",
+            "1. Öffne Freezon und entsperre dein **Alltagsalbum** (bis zu 100 Einträge kostenlos, optional Face ID oder Touch ID) oder dein **Privates Album** (bis zu 10 Einträge kostenlos, immer durch ein eigenes Passwort geschützt).",
+            "2. Tippe auf **Importieren**, wähle **Foto oder Video auswählen** oder **Systemalbum auswählen** und markiere die gewünschten Live Photos. Freezon führt eine kurze Vorprüfung durch und verschlüsselt jede Originalressource lokal mit AES-256-GCM.",
+            "3. Öffne **Alben → Medientyp → Live Photo**, um alle importierten Live Photos übersichtlich an einem Ort zu finden – sauber getrennt von normalen Fotos, Videos und Bildschirmfotos.",
+            "4. Bevor du etwas aus Apple Fotos löschst, öffne ein paar importierte Live Photos in Freezon und prüfe die Wiedergabe. Sobald alles passt, kannst du Freezons optionale Bereinigung (von iOS bestätigt) nutzen und **Zuletzt gelöscht** in Apple Fotos leeren. Eine vollständige Checkliste findest du in [Private Fotos aus Apple Fotos in einen Fototresor auf dem iPhone übertragen](https://freezonapp.com/guides/de/move-photos-out-of-apple-photos/).",
+            "Wenn du neben deinen Live Photos auch reguläre Clips mit einem eigenen Passwort schützen möchtest, lies unseren Ratgeber [Videos auf iPhone oder iPad mit einem eigenen Passwort schützen](https://freezonapp.com/guides/de/hide-videos-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Abspielen, zoomen und ein Standbild bearbeiten – das Original-Live-Photo bleibt erhalten",
+          "paragraphs": [
+            "In Freezon verhalten sich deine verschlüsselten Live Photos selbst im Flugmodus genau wie erwartet:",
+            "**Zum Abspielen gedrückt halten:** Halte ein beliebiges Live Photo in der Detailansicht gedrückt, um Bewegung und Ton flüssig offline abzuspielen, oder tippe doppelt und zoome mit zwei Fingern in Details.",
+            "**Standbild sicher bearbeiten:** Möchtest du vor dem Versenden ein Gesicht im Hintergrund weichzeichnen, ein Mosaik setzen oder den deckenden Pinsel **Schwärzen** nutzen? Tippe auf das Menü „...“ für den integrierten Freezon-Editor (kostenlos enthalten, ohne Pro-Schranke). Freezon bearbeitet das Standbild und lässt dich eine neue verschlüsselte statische Kopie sichern oder direkt teilen – dein ursprüngliches verschlüsseltes Live Photo wird niemals überschrieben oder verflacht. Mehr dazu unter [Fotos auf iPhone oder iPad teilweise verpixeln oder unscharf machen](https://freezonapp.com/guides/de/edit-private-photos-iphone-ipad/).",
+            "**Ohne Komprimierung zurückexportieren:** Wann immer du ein Live Photo wieder in Apple Fotos brauchst, exportierst du es direkt als Originalressource aus Freezon, während deine verschlüsselte Tresorkopie sicher bleibt."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Live Photos vor einem Gerätewechsel verschlüsselt sichern",
+          "paragraphs": [
+            "Da Live Photos sowohl Bild- als auch Bewegungsdaten enthalten, solltest du vor einem Gerätewechsel oder Zurücksetzen ein verschlüsseltes Backup anlegen. Du kannst kostenlos ein lokales verschlüsseltes .pvb-Dateibackup in Apple Dateien erstellen (wiederherstellbar mit dem Wiederherstellungscode deines Albums) oder **Freezon Pro** (einmaliger Kauf auf Lebenszeit, kein Abo) freischalten, um die Gratis-Limits aufzuheben und das optionale Ende-zu-Ende-verschlüsselte iCloud-Backup in deinem persönlichen iCloud-Speicher zu aktivieren."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Häufige Fragen",
+          "paragraphs": [
+            "**Komprimiert Freezon Live Photos beim Import oder entfernt den Ton?** Nein. Freezon importiert und exportiert unterstützte Live Photos ohne Neukompression als Originalressourcen und bewahrt sowohl Bewegung als auch Ton für die Offline-Wiedergabe per langem Druck im verschlüsselten Album.",
+            "**Was passiert, wenn ich ein Live Photo in Freezon bearbeite oder schwärze?** Freezon bearbeitet das statische Standbild und lässt dich das Ergebnis direkt teilen oder als separates verschlüsseltes Standbild speichern. Dein originales Live Photo wird weder überschrieben noch ersetzt.",
+            "**Sollte ich das originale Live Photo sofort aus Apple Fotos löschen?** Öffne deine importierten Live Photos immer zuerst in Freezon und halte sie gedrückt, um die Wiedergabe zu prüfen. Erst nach dieser Prüfung solltest du das Löschen der Originale in Apple Fotos über iOS bestätigen und das Album **Zuletzt gelöscht** leeren."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Der Bildschirm „Medientyp“ in Freezon mit getrennten verschlüsselten Kategorien für Fotos, Videos, Live Photos und Screenshots.",
+        "Die Detailansicht in Freezon mit einem importierten Live Photo, bereit für Offline-Wiedergabe per langem Druck und Standbildbearbeitung."
+      ]
+    },
+    "fr": {
+      "title": "Comment cacher des Live Photos sur iPhone sans perdre le mouvement ni le son",
+      "deck": "Verrouillez vos Live Photos sur iPhone avec un mot de passe distinct dans Freezon tout en gardant mouvement et son : lecture hors ligne par appui long, retouche d’image fixe et export sans recompression.",
+      "download": "Télécharger Freezon sur l’App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "De nombreuses applications pour cacher des photos aplatissent une Live Photo iPhone en simple image fixe dès l’importation, supprimant le mouvement et le son qui faisaient toute la valeur du souvenir. Avec « Freezon », vous verrouillez vos Live Photos derrière un mot de passe indépendant sur iPhone ou iPad en gardant leurs ressources d’origine intactes, vous les lisez hors ligne par un appui long et vous les exportez vers Photos d’Apple sans recompression.",
+            "Le chiffrement local, la lecture hors ligne des Live Photos, les sauvegardes locales chiffrées en fichier .pvb et l’édition de l’image fixe fonctionnent entièrement sur votre appareil, sans compte requis et sans envoi automatique vers les serveurs du développeur."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pourquoi les coffres-forts photo classiques aplatissent les Live Photos",
+          "paragraphs": [
+            "Une Live Photo n’est pas un simple JPEG ou HEIC : elle associe une image fixe à un court extrait animé et sonore. Les applications qui ne récupèrent que l’aperçu fixe lors de l’importation abandonnent silencieusement la piste vidéo, transformant définitivement votre Live Photo en image muette dès que vous supprimez l’original dans Photos d’Apple.",
+            "L’album Masquées intégré à Photos d’Apple conserve bien les Live Photos, mais il partage le code de verrouillage de votre iPhone et reste dans votre photothèque principale. Pour disposer d’un mot de passe distinct et d’un chiffrement local sans sacrifier l’animation des Live Photos, il faut un coffre-fort qui stocke directement leurs ressources d’origine."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Importer des Live Photos sans perdre le mouvement ni le son",
+          "paragraphs": [
+            "Transférer des Live Photos dans Freezon sur iPhone ou iPad (iOS 18 / iPadOS 18 ou ultérieur) se fait en quatre étapes simples :",
+            "1. Ouvrez Freezon et déverrouillez votre **Album du quotidien** (jusqu’à 100 éléments gratuits, Face ID ou Touch ID en option) ou votre **Album privé** (jusqu’à 10 éléments gratuits, toujours protégé par un mot de passe indépendant).",
+            "2. Touchez **Importer**, choisissez **Sélectionner une photo ou une vidéo** ou **Sélectionner un album système**, puis sélectionnez les Live Photos à déplacer. Freezon effectue une vérification rapide et chiffre chaque ressource d’origine localement en AES-256-GCM.",
+            "3. Ouvrez **Albums → Type de média → Live Photo** pour retrouver toutes vos Live Photos importées réunies proprement au même endroit, séparées des photos classiques, vidéos et captures d’écran.",
+            "4. Avant de supprimer quoi que ce soit dans Photos d’Apple, ouvrez quelques Live Photos importées dans Freezon pour vérifier leur lecture. Une fois confirmé, vous pouvez utiliser l’étape de nettoyage facultative de Freezon (confirmée par iOS) puis vider **Supprimés récemment** dans Photos d’Apple. Pour la liste complète des vérifications, consultez [comment déplacer des photos privées hors de Photos d’Apple sur iPhone](https://freezonapp.com/guides/fr/move-photos-out-of-apple-photos/).",
+            "Si vous souhaitez aussi verrouiller des vidéos classiques avec vos Live Photos, lisez notre guide pour [verrouiller une vidéo avec un mot de passe distinct sur iPhone ou iPad](https://freezonapp.com/guides/fr/hide-videos-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Lire, zoomer et modifier l’image fixe tout en gardant la Live Photo d’origine",
+          "paragraphs": [
+            "Dans Freezon, vos Live Photos chiffrées réagissent comme prévu même lorsque le mode Avion est activé :",
+            "**Maintenir appuyé pour lire :** Appuyez longuement sur une Live Photo dans la visionneuse pour lire son mouvement et son son de façon fluide hors ligne, ou touchez deux fois et pincez pour zoomer sur les détails.",
+            "**Modifier l’image fixe en toute sécurité :** Besoin de flouter un visage en arrière-plan, d’ajouter une mosaïque ou d’utiliser le pinceau opaque **Noircir** avant d’envoyer une image ? Touchez le menu « ... » pour ouvrir l’éditeur intégré de Freezon (inclus gratuitement, sans limite Pro). Freezon modifie l’image fixe et vous permet d’enregistrer une nouvelle copie fixe chiffrée ou de la partager directement : votre Live Photo chiffrée d’origine n’est jamais remplacée ni aplatie. Voir notre guide pour [flouter ou pixelliser une partie d’une photo sur iPhone ou iPad](https://freezonapp.com/guides/fr/edit-private-photos-iphone-ipad/).",
+            "**Exporter sans compression :** Dès que vous voulez remettre une Live Photo dans Photos d’Apple, exportez-la directement depuis Freezon en ressource d’origine tout en conservant votre copie chiffrée dans le coffre-fort."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Sauvegarder vos Live Photos avant de changer de téléphone",
+          "paragraphs": [
+            "Comme les Live Photos incluent à la fois l’image et les données animées, créez une sauvegarde chiffrée avant de changer ou réinitialiser votre appareil. Vous pouvez créer gratuitement une sauvegarde locale chiffrée en fichier .pvb dans Fichiers d’Apple (restaurable avec le code de récupération de votre album), ou débloquer **Freezon Pro** (achat unique à vie, sans abonnement) pour lever les limites gratuites et activer la sauvegarde iCloud chiffrée de bout en bout optionnelle dans votre espace iCloud personnel."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Questions fréquentes",
+          "paragraphs": [
+            "**Freezon compresse-t-il les Live Photos ou supprime-t-il le son lors de l’importation ?** Non. Freezon importe et exporte les Live Photos compatibles en tant que ressources d’origine sans recompression, préservant le mouvement et le son pour une lecture hors ligne par appui long dans votre album chiffré.",
+            "**Que se passe-t-il si je modifie ou masque une Live Photo dans Freezon ?** Freezon modifie l’image fixe et vous permet de la partager directement ou de l’enregistrer comme une nouvelle photo fixe chiffrée. Votre Live Photo d’origine n’est ni écrasée ni remplacée.",
+            "**Dois-je supprimer immédiatement la Live Photo d’origine dans Photos d’Apple ?** Ouvrez toujours d’abord vos Live Photos importées dans Freezon et effectuez un appui long pour vérifier la lecture. Une fois vérifié, vous pouvez confirmer la suppression iOS des originaux dans Photos d’Apple puis vider l’album **Supprimés récemment**."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "L’écran Type de média de Freezon classant Photos, Vidéos, Live Photos et Captures d’écran dans des catégories chiffrées distinctes.",
+        "La visionneuse détaillée de Freezon affichant une Live Photo importée prête pour la lecture hors ligne par appui long et l’édition de l’image fixe."
+      ]
+    },
+    "it": {
+      "title": "Come nascondere le Live Photo su iPhone senza perdere movimento e audio",
+      "deck": "Proteggi le Live Photo su iPhone con una password separata in Freezon mantenendo movimento e audio originali: riproduci offline con pressione prolungata, modifica il fotogramma fisso ed esporta senza ricompressione.",
+      "download": "Scarica Freezon su App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Molte app per nascondere foto trasformano una Live Photo dell’iPhone in una normale immagine statica appena la importi, eliminando il movimento e l’audio che rendevano speciale quel ricordo. Con «Freezon» puoi proteggere le Live Photo con una password indipendente su iPhone o iPad mantenendo intatte le risorse originali, riprodurle offline con una pressione prolungata ed esportarle di nuovo in Foto di Apple senza ricompressione.",
+            "Crittografia locale, riproduzione offline delle Live Photo, backup locali crittografati in file .pvb e modifica del fotogramma fisso funzionano tutti sul tuo dispositivo, senza account obbligatorio e senza caricamenti automatici sui server dello sviluppatore."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perché le normali app cassaforte trasformano le Live Photo in foto statiche",
+          "paragraphs": [
+            "Una Live Photo non è un singolo file JPEG o HEIC: abbina un’immagine fissa a un breve filmato con audio. Le app che salvano solo l’anteprima statica durante l’importazione scartano in silenzio la traccia video, trasformando per sempre la Live Photo in una foto muta appena elimini l’originale da Foto di Apple.",
+            "L’album Nascosti integrato in Foto di Apple conserva le Live Photo, ma condivide il codice di sblocco dell’iPhone e resta nella libreria principale. Quando vuoi una password separata e la crittografia sul dispositivo senza rinunciare al movimento delle Live Photo, serve una cassaforte che archivi direttamente le risorse originali."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Importa Live Photo senza perdere movimento o audio",
+          "paragraphs": [
+            "Spostare Live Photo in Freezon su iPhone o iPad (iOS 18 / iPadOS 18 o successivo) richiede quattro semplici passaggi:",
+            "1. Apri Freezon e sblocca il tuo **Album quotidiano** (fino a 100 elementi gratis, Face ID o Touch ID facoltativi) oppure l’**Album privato** (fino a 10 elementi gratis, sempre protetto da una password indipendente).",
+            "2. Tocca **Importa**, scegli **Seleziona foto o video** oppure **Seleziona un album di sistema** e indica le Live Photo da trasferire. Freezon esegue una verifica rapida e crittografa localmente ogni risorsa originale con AES-256-GCM.",
+            "3. Vai in **Album → Tipo di contenuto → Live Photo** per trovare tutte le Live Photo importate raggruppate in modo ordinato, separate da foto statiche, video e screenshot.",
+            "4. Prima di eliminare qualsiasi file da Foto di Apple, apri alcune Live Photo importate in Freezon e verifica la riproduzione. Una volta confermato, puoi usare il passaggio facoltativo di pulizia di Freezon (confermato da iOS) e svuotare **Eliminati di recente** in Foto di Apple. Per la checklist completa consulta [come spostare foto private da Foto di Apple in una cassaforte su iPhone](https://freezonapp.com/guides/it/move-photos-out-of-apple-photos/).",
+            "Se vuoi bloccare anche video normali accanto alle Live Photo, leggi la guida su [come proteggere i video con una password separata su iPhone o iPad](https://freezonapp.com/guides/it/hide-videos-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Riproduci, ingrandisci e modifica un fotogramma fisso conservando la Live Photo originale",
+          "paragraphs": [
+            "In Freezon le tue Live Photo crittografate si comportano come ti aspetti anche in modalità Aereo:",
+            "**Tieni premuto per riprodurre:** Premi a lungo su qualsiasi Live Photo nel visualizzatore per riprodurre movimento e audio in modo fluido offline, oppure tocca due volte e pizzica per ingrandire i dettagli.",
+            "**Modifica il fotogramma fisso in sicurezza:** Devi sfocare un volto sullo sfondo, aggiungere un mosaico o usare il pennello coprente **Annerisci** prima di inviare un fotogramma? Tocca il menu «...» per aprire l’editor integrato di Freezon (gratuito, senza limiti Pro). Freezon modifica il fotogramma fisso e ti permette di salvare una nuova copia statica crittografata o condividerla subito: la tua Live Photo originale crittografata non viene mai sostituita né appiattita. Scopri come nella guida su [come sfocare o pixelare una parte di una foto su iPhone o iPad](https://freezonapp.com/guides/it/edit-private-photos-iphone-ipad/).",
+            "**Esporta di nuovo senza compressione:** Ogni volta che vuoi riportare una Live Photo in Foto di Apple, esportala direttamente da Freezon come risorsa originale mantenendo al sicuro la copia crittografata nella cassaforte."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Fai il backup delle Live Photo prima di cambiare telefono",
+          "paragraphs": [
+            "Poiché le Live Photo includono sia l’immagine sia i dati di movimento, crea un backup crittografato prima di cambiare o inizializzare il dispositivo. Puoi creare gratuitamente un backup locale crittografato in file .pvb in File di Apple (ripristinabile con il Codice di recupero dell’album) oppure sbloccare **Freezon Pro** (acquisto unico a vita, nessun abbonamento) per rimuovere i limiti gratuiti e attivare il backup facoltativo crittografato end-to-end sul tuo spazio personale iCloud."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Domande frequenti",
+          "paragraphs": [
+            "**Freezon comprime le Live Photo o rimuove l’audio durante l’importazione?** No. Freezon importa ed esporta le Live Photo supportate come risorse originali senza ricomprimerle, preservando movimento e audio per la riproduzione offline con pressione prolungata dentro l’album crittografato.",
+            "**Cosa succede se modifico o oscuro una Live Photo in Freezon?** Freezon modifica il fotogramma fisso e ti consente di condividerlo direttamente o salvarlo come foto statica crittografata separata. Non sovrascrive né sostituisce mai la Live Photo originale.",
+            "**Devo eliminare subito la Live Photo originale da Foto di Apple?** Apri sempre prima le Live Photo importate in Freezon e tieni premuto per verificare la riproduzione. Solo dopo la verifica conferma l’eliminazione degli originali su iOS in Foto di Apple e svuota l’album **Eliminati di recente**."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "La schermata Tipo di contenuto di Freezon che separa Foto, Video, Live Photo e Screenshot in categorie crittografate.",
+        "Il visualizzatore dettagli di Freezon con una Live Photo importata pronta per la riproduzione offline con pressione prolungata e la modifica del fotogramma fisso."
+      ]
+    }
+  }
+}
