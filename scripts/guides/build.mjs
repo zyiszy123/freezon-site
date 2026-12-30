@@ -188,12 +188,15 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   const productLang = vaultOnlyLanguages.includes(lang) ? 'en' : productLanguage(lang, product);
   const cover = guideCover(topic);
   const directory = !topic || topic === productGuides.banner.topic;
-  const theme = product === 'vault' || directory ? 'vault-reading' : 'seasonal';
-  const themeVersion = theme === 'vault-reading' ? '20261230' : '20261216-christmas';
-  const extras = directory
-    ? '<link rel="stylesheet" href="/assets/guide-directory.css?v=20261230">' +
-      (topic ? '\n  <script defer src="/assets/guide-directory.js?v=20261230"></script>' : '')
-    : `<script defer src="/assets/${theme}.js?v=${themeVersion}"></script>`;
+  const resources = ['<link rel="stylesheet" href="/assets/vault-reading.css?v=20261230">'];
+  if (directory) {
+    resources.push('<link rel="stylesheet" href="/assets/guide-directory.css?v=20261230">');
+    if (topic) resources.push('<script defer src="/assets/guide-directory.js?v=20261230"></script>');
+  } else {
+    if (product === 'banner') resources.push('<link rel="stylesheet" href="/assets/guide-banner.css?v=20261230">');
+    resources.push('<script defer src="/assets/vault-reading.js?v=20261230"></script>');
+    if (product === 'banner') resources.push('<script defer src="/assets/guide-banner.js?v=20261230"></script>');
+  }
   const guideLandingPath = topic && topic !== productGuides[product].topic
     ? guidePath(lang, productGuides[product].topic)
     : guidePath(lang);
@@ -220,8 +223,7 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   <link rel="stylesheet" href="/assets/site.css?v=20261027-1">
   ${topic ? '<link rel="stylesheet" href="/assets/app-store-qr.css?v=20261120-3">' : ''}
   <link rel="stylesheet" href="/assets/guides.css?v=${guideStyleVersion}">${hasComparison ? '\n  <link rel="stylesheet" href="/assets/guide-comparison.css?v=20261127-4">' : ''}
-  <link rel="stylesheet" href="/assets/${theme}.css?v=${themeVersion}">
-  ${extras}
+  ${resources.join('\n  ')}
 </head>
 <body class="guide-page">
   <a class="skip-link" href="#main-content">${html(skip)}</a>

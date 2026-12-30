@@ -1,0 +1,211 @@
+/* Adapt the shared reading layout for step-by-step Banner tutorials. */
+.guide-shell {
+  padding-block: clamp(40px, 4vw, 64px) 72px;
+}
+.guide-header h1 {
+  font-size: clamp(36px, 4.2vw, 62px);
+  line-height: 1.16;
+  word-break: auto-phrase;
+}
+.guide-header .guide-deck {
+  margin-top: 18px;
+}
+.guide-languages {
+  margin-top: 24px;
+}
+.guide-header {
+  margin-bottom: 36px;
+}
+.guide-cover {
+  margin-bottom: clamp(32px, 4.5vw, 64px);
+}
+.guide-article > :is(section, .guide-figure, .guide-download, .guide-pager) {
+  max-width: 740px;
+  margin-inline: auto;
+}
+.reader-text {
+  min-width: 0;
+}
+.reader-text :is(p, ul) {
+  max-width: none;
+}
+.reader-text h2 {
+  line-height: 1.3;
+  text-wrap: pretty;
+}
+.contents button {
+  display: none;
+}
+#guide-sections {
+  display: grid;
+  gap: 4px;
+}
+#guide-sections a {
+  padding: 9px 14px;
+  border-radius: 12px;
+}
+#guide-sections a[aria-current] {
+  background: #eaf2ff;
+  color: var(--accent-strong);
+  font-weight: 550;
+}
+.contents strong {
+  padding-inline: 14px;
+}
+
+/* Keep the native aspect ratio for both phone editors and wide LED displays. */
+.guide-figure {
+  margin-block: 28px 40px;
+  padding: clamp(16px, 2.6vw, 36px);
+}
+.guide-figure a {
+  width: fit-content;
+  max-width: 100%;
+  cursor: zoom-in;
+}
+.guide-figure img {
+  width: auto;
+  max-width: 100%;
+  max-height: 560px;
+  border: none;
+  box-shadow: 0 8px 25px #1623391c;
+}
+.guide-figure figcaption {
+  margin: 20px auto 0;
+  max-width: 56ch;
+  line-height: 1.55;
+}
+.guide-download {
+  margin-top: 46px;
+  background: var(--ink-soft);
+  border: 0;
+  border-radius: 22px;
+  padding: 28px 34px;
+}
+.guide-download .store-download-group {
+  width: 100%;
+}
+.guide-download-actions {
+  column-gap: 12px;
+}
+.guide-download-actions::before {
+  content: '';
+  width: 54px;
+  height: 54px;
+  background: url('/assets/freezon-banner-icon.png') center / cover;
+  border-radius: 23%;
+  margin-right: 6px;
+}
+.guide-download .text-link {
+  padding-inline: 10px;
+}
+.guide-pager-label {
+  color: var(--accent);
+}
+.guide-pager-link {
+  padding-block: 24px;
+  gap: 9px;
+}
+html:has(.guide-viewer[open]) {
+  overflow: hidden;
+}
+.guide-viewer {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-out;
+}
+.guide-viewer::backdrop {
+  background: #101724e8;
+}
+.guide-viewer img {
+  display: block;
+  max-width: 92vw;
+  max-height: 83vh;
+  max-height: 83dvh;
+  border-radius: 14px;
+}
+.guide-viewer button {
+  position: fixed;
+  top: max(14px, env(safe-area-inset-top));
+  right: max(14px, env(safe-area-inset-right));
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: white;
+  color: var(--paper);
+  font-size: 26px;
+  cursor: pointer;
+}
+@media (max-width: 1000px) {
+  .reader-layout .contents {
+    display: block;
+    position: static;
+    max-height: none;
+    padding: 0;
+    margin-bottom: 26px;
+    overflow: visible;
+    background: var(--ink-soft);
+    border-radius: 16px;
+  }
+  .contents strong,
+  .contents button[aria-expanded="false"] + #guide-sections {
+    display: none;
+  }
+  .contents button {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    background: none;
+    border: 0;
+    padding: 16px 20px;
+    color: var(--paper);
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .contents button::after {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid var(--accent);
+    border-bottom: 2px solid var(--accent);
+    transform: rotate(45deg);
+  }
+  .contents button[aria-expanded="true"]::after {
+    transform: rotate(225deg);
+  }
+  #guide-sections {
+    padding: 0 8px 10px;
+  }
+}
+@media (max-width: 700px) {
+  .guide-header {
+    margin-bottom: 26px;
+  }
+  .guide-header h1 {
+    font-size: clamp(31px, 8vw, 42px);
+  }
+  .reader-text h2 {
+    font-size: 24px;
+  }
+  .guide-figure {
+    margin-block: 22px 30px;
+    border-radius: 16px;
+  }
+  .guide-figure figcaption {
+    margin-top: 15px;
+  }
+  .guide-download {
+    padding: 22px 12px;
+  }
+  .guide-download-actions {
+    justify-content: center;
+    column-gap: 6px;
+  }
+  .guide-download-actions::before {
+    display: none;
+  }
+}
