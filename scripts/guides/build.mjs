@@ -1,4 +1,4 @@
-import { accessSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { accessSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 import { englishRenderNotes, englishScreenshotNotes, guideActionLabels, guideHubCopy, guideLanguages, guidePagerLabels, guideProductLabels, locales, vaultOnlyLanguages } from './locales.mjs';
@@ -19,10 +19,14 @@ const productGuides = {
   banner: { topic: 'banner', product: 'banner' },
 };
 const html = (value) => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[c]);
-const alternates = (topic, product = 'vault') => [...guideLanguages(product), 'x-default'].map(lang =>
+// An individual guide can have more translations than its product directory.
+const pageLanguages = (topic, product) => guideContent.has(topic)
+  ? languages.filter(lang => Object.hasOwn(guideContent.get(topic), lang))
+  : guideLanguages(product);
+const alternates = (topic, product = 'vault') => [...pageLanguages(topic, product), 'x-default'].map(lang =>
   `<link rel="alternate" hreflang="${lang}" href="${origin}${guidePath(lang === 'x-default' ? 'en' : lang, topic)}">`).join('\n  ');
 const languageNav = (current, topic, product = 'vault') => `<nav class="guide-languages" aria-label="${html(locales[current][9])}">
-  ${guideLanguages(product).map(lang => `<a href="${guidePath(lang, topic)}" lang="${lang}" hreflang="${lang}"${current === lang ? ' aria-current="page"' : ''}>${html(locales[lang][0])}</a>`).join('\n  ')}
+  ${pageLanguages(topic, product).map(lang => `<a href="${guidePath(lang, topic)}" lang="${lang}" hreflang="${lang}"${current === lang ? ' aria-current="page"' : ''}>${html(locales[lang][0])}</a>`).join('\n  ')}
 </nav>`;
 const p = (value) => `<p>${html(value)}</p>`;
 function guideParagraph(value) {
@@ -106,7 +110,7 @@ function guideStructuredData({ lang, topic, title, description, product, canonic
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Freezon', item: `${origin}${productURL(lang, product)}` },
-      { '@type': 'ListItem', position: 2, name: productGuidesTitle, item: `${origin}${guidePath(lang, productGuides[product].topic)}` },
+      { '@type': 'ListItem', position: 2, name: productGuidesTitle, item: `${origin}${directoryPath(lang, product)}` },
       { '@type': 'ListItem', position: 3, name: title, item: canonical },
     ],
   };
@@ -198,7 +202,7 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
     if (product === 'banner') resources.push('<script defer src="/assets/guide-banner.js?v=20261230"></script>');
   }
   const guideLandingPath = topic && topic !== productGuides[product].topic
-    ? guidePath(lang, productGuides[product].topic)
+    ? directoryPath(lang, product)
     : guidePath(lang);
   const structuredData = guideStructuredData({
     lang, topic, title, description, product, canonical, cover, icon,
@@ -258,8 +262,8 @@ function heading(title, description, lang, topic, product = 'vault') {
 
 function figure(lang, screen, caption, product = 'vault', topic, screenLocale) {
   const imageLang = screenLocale ?? (vaultOnlyLanguages.includes(lang) ? 'en' : lang);
-  const articleImage = topic && [imageLang, productLanguage(imageLang, product)]
-    .map(mediaLang => `/guides/media/${topic}/${mediaLang}/${screen}.webp`)
+  const articleImage = topic && [`${imageLang}/`, `${productLanguage(imageLang, product)}/`, '']
+    .map(folder => `/guides/media/${topic}/${folder}${screen}.webp`)
     .find(url => existsSync(resolve(root, url.slice(1))));
   const bannerLocale = productLanguage(imageLang, product);
   const galleryScreen = product === 'banner' && /^(ipad|iphone)-(\d{2}-[a-z0-9-]+)$/.exec(screen);
@@ -332,6 +336,9 @@ ${downloadActions(lang, install, campaignURL(country))}
 const bundleDir = resolve(root, 'scripts/guides/articles');
 const bundles = existsSync(bundleDir) ? guideBundles(bundleDir, slug) : [];
 const guideContent = new Map(bundles.map(bundle => [bundle.slug, bundle.content]));
+function directoryPath(lang, product) {
+  return guidePath(guideLanguages(product).includes(lang) ? lang : 'en', productGuides[product].topic);
+}
 const bundlesByProduct = Object.fromEntries(Object.keys(products).map(product =>
   [product, bundles.filter(bundle => bundle.product === product)]));
 const readingOrder = {
@@ -346,10 +353,11 @@ function guidePager(lang, topic, product) {
   const [label, previous, next] = guidePagerLabels[lang];
   const link = (neighbor, rel, text, arrow) => {
     if (!neighbor) return '';
+    const targetLang = pageLanguages(neighbor, product).includes(lang) ? lang : 'en';
     const title = neighbor === slug
-      ? (lang === 'en' ? flagship.title : split(article[lang])[0])
-      : guideContent.get(neighbor)[lang].title;
-    return `<a class="guide-pager-link" rel="${rel}" href="${guidePath(lang, neighbor)}">
+      ? (targetLang === 'en' ? flagship.title : split(article[targetLang])[0])
+      : guideContent.get(neighbor)[targetLang].title;
+    return `<a class="guide-pager-link" rel="${rel}" href="${guidePath(targetLang, neighbor)}">
         <span class="guide-pager-label">${rel === 'prev' ? `<span aria-hidden="true">${arrow}</span> ` : ''}${html(text)}${rel === 'next' ? ` <span aria-hidden="true">${arrow}</span>` : ''}</span>
         <span class="guide-pager-title">${html(title)}</span>
       </a>`;
@@ -363,7 +371,7 @@ function guidePager(lang, topic, product) {
     </nav>` : '';
 }
 
-const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLocale, screenKind, screenKinds, screenSections, publishedAt, updatedAt, content }) => guideLanguages(product).map(lang => {
+const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLocale, screenKind, screenKinds, screenSections, publishedAt, updatedAt, content }) => pageLanguages(topic, product).map(lang => {
   const { title, deck, releaseNotice, figureNote, sections, download, captions } = content[lang];
   const hasWideComparison = sections.some(section => section.pricing || (section.comparison && section.comparison.columns.length > 4));
   const images = new Map();
@@ -372,7 +380,7 @@ const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLoca
     figures.push(figure(lang, screens[i], captions[i], product, topic, screenLocale));
     images.set(section, figures);
   });
-  const firstScreenshot = screenLocale === 'en' || vaultOnlyLanguages.includes(lang) ? Math.min(...screenSections) : -1;
+  const firstScreenshot = screenLocale === 'en' || (product === 'vault' && vaultOnlyLanguages.includes(lang)) ? Math.min(...screenSections) : -1;
   const pager = guidePager(lang, topic, product);
   const cover = coverImage(guideCover(topic), false, title);
   const body = `<article class="guide-article">
@@ -396,6 +404,7 @@ const bannerScenes = {
   'big-text-communication-board-iphone-ipad': 'communication',
   'set-up-scrolling-text-on-iphone': 'basics',
   'draw-a-birthday-led-sign': 'events',
+  'christmas-led-sign-iphone-ipad': 'events',
   'use-iphone-ipad-as-a-teleprompter': 'filming',
   'iphone-airport-pickup-sign': 'communication',
   'draw-neon-concert-sign-ipad': 'events',
@@ -450,13 +459,14 @@ function productGuideCount(product) {
 
 function productGuideCard(lang, product) {
   const copy = guideHubCopy[lang];
-  const { topic } = productGuides[product];
   const [productTitle, deck] = guideProductLabels[lang][product];
   const cover = guideCover(product === 'vault' ? 'hide-live-photos-iphone-keep-motion' : 'iphone-concert-scrolling-led-sign');
-  const targetLang = guideLanguages(product).includes(lang) ? lang : 'en';
+  const localLinks = guideLanguages(product).includes(lang) ? '' : bundlesByProduct[product]
+    .filter(({ content }) => content[lang])
+    .map(({ slug, content }) => `\n    <p><a href="${guidePath(lang, slug)}">${html(content[lang].title)}</a></p>`).join('');
   const anchor = product === 'vault' ? 'photo-vault-guides' : 'banner-guides';
   return `<article class="guide-product-card" id="${anchor}">
-    <a class="guide-product-card-link" href="${guidePath(targetLang, topic)}">
+    <a class="guide-product-card-link" href="${directoryPath(lang, product)}">
       <div class="guide-product-visual">
         <img src="${cover}" width="1200" height="630" decoding="async" alt="">
       </div>
@@ -466,7 +476,7 @@ function productGuideCard(lang, product) {
         <p>${html(deck)}</p>
         <span class="guide-product-action" aria-hidden="true">→</span>
       </div>
-    </a>
+    </a>${localLinks}
   </article>`;
 }
 
@@ -538,5 +548,42 @@ replaceRegion('sitemap.xml', 'localized-guides', languages.filter(lang => lang !
 replaceRegion('sitemap.xml', 'guide-product-pages', languages.flatMap(lang =>
   ['vault', 'banner'].filter(product => guideLanguages(product).includes(lang)).map(product =>
     `  <url><loc>${origin}${guidePath(lang, productGuides[product].topic)}</loc></url>`)).join('\n'));
-replaceRegion('sitemap.xml', 'article-bundles', bundles.flatMap(({ slug: topic, product }) => guideLanguages(product).map(lang =>
-  `  <url><loc>${origin}${guidePath(lang, topic)}</loc></url>`)).join('\n'));
+replaceRegion('sitemap.xml', 'article-bundles', bundlePages.map(([path]) =>
+  `  <url><loc>${origin}${path.slice(0, -'index.html'.length)}</loc></url>`).join('\n'));
+
+// Compare with files on disk, not just the bundles: a separately published
+// translation must not silently disappear when the next guide is built.
+const sitemap = readFileSync(resolve(root, 'sitemap.xml'), 'utf8');
+const urls = new Set();
+for (const [, url] of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+  if (urls.has(url)) throw new Error(`Duplicate sitemap URL: ${url}`);
+  urls.add(url);
+}
+for (const { key } of Object.values(products)) {
+  for (const section of ['support', 'privacy']) {
+    const page = readFileSync(resolve(root, section, key, 'index.html'), 'utf8');
+    for (const [, url] of page.matchAll(/hreflang="(?!x-default")[^"]+" href="([^"]+)"/g)) {
+      if (!urls.has(url)) throw new Error(`Missing localized sitemap URL: ${url}`);
+    }
+  }
+}
+const directoryLinks = new Set();
+const pages = readdirSync(resolve(root, 'guides'), { recursive: true })
+  .filter(path => path.endsWith('index.html')).map(path => `/guides/${path.slice(0, -'index.html'.length)}`);
+const routes = new Set(pages);
+const directories = new Set(languages.flatMap(lang => [
+  guidePath(lang), ...Object.keys(products).map(product => directoryPath(lang, product)),
+]));
+for (const path of routes) {
+  if (!urls.has(origin + path)) throw new Error(`Missing guide in sitemap: ${path}`);
+  const page = readFileSync(resolve(root, path.slice(1), 'index.html'), 'utf8');
+  for (const [, href] of page.matchAll(/<a\s[^>]*?href="([^"]+)"/g)) {
+    const link = new URL(href, origin + path);
+    if (link.origin !== origin || !link.pathname.startsWith('/guides/') || link.pathname.startsWith('/guides/media/')) continue;
+    if (!routes.has(link.pathname)) throw new Error(`Broken guide link: ${path} -> ${href}`);
+    if (directories.has(path)) directoryLinks.add(link.pathname);
+  }
+}
+for (const path of routes) {
+  if (!directories.has(path) && !directoryLinks.has(path)) throw new Error(`Guide missing from directory: ${path}`);
+}

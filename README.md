@@ -25,4 +25,6 @@ For the first photo vault guide, update localized copy in `scripts/guides/photo-
 
 New guides are generated from reviewed locale packages in `scripts/guides/articles/`. Run the same guide builder to render all of the product's languages and update the product listings and sitemap. The Freezon editorial workspace prepares, verifies, and optionally publishes these packages. Commit only the public packages and generated pages; keep reviews and product evidence outside the website repo.
 
+Keep all published translations in the article package, including seasonal guides. Banner requires seven languages; existing extra translations (for example, the Christmas guide) are listed directly on the local guide hub when there is no translated Banner directory. The builder checks the generated sitemap against the guide files, directory links and localized support/privacy pages. Do not add articles only to generated HTML or sitemap regions: rebuilding replaces those entries.
+
 Only material intended for public distribution belongs in this repository. Product implementation evidence, diagnostic captures, and internal artwork records stay outside Git tracking.

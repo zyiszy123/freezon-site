@@ -19,6 +19,17 @@
   background: white;
   border-radius: 0;
 }
+.guide-product-card:has(> p) .guide-product-card-link {
+  block-size: auto;
+}
+.guide-product-card > p {
+  margin: 16px 0 0;
+  font-size: 16px;
+}
+.guide-product-card > p a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
 .guide-product-visual {
   aspect-ratio: 40 / 21;
   overflow: hidden;

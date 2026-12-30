@@ -36,9 +36,15 @@
   <url><loc>https://freezonapp.com/support/freezon/?lang=ko</loc><lastmod>2026-10-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://freezonapp.com/support/freezon/?lang=es-419</loc><lastmod>2026-10-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://freezonapp.com/support/freezon/?lang=pt-BR</loc><lastmod>2026-10-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://freezonapp.com/support/freezon/?lang=de</loc></url>
+  <url><loc>https://freezonapp.com/support/freezon/?lang=fr</loc></url>
+  <url><loc>https://freezonapp.com/support/freezon/?lang=it</loc></url>
   <url><loc>https://freezonapp.com/privacy/freezon/?lang=ko</loc><lastmod>2026-10-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://freezonapp.com/privacy/freezon/?lang=es-419</loc><lastmod>2026-10-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://freezonapp.com/privacy/freezon/?lang=pt-BR</loc><lastmod>2026-10-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://freezonapp.com/privacy/freezon/?lang=de</loc></url>
+  <url><loc>https://freezonapp.com/privacy/freezon/?lang=fr</loc></url>
+  <url><loc>https://freezonapp.com/privacy/freezon/?lang=it</loc></url>
   <url><loc>https://freezonapp.com/guides/</loc></url>
   <url><loc>https://freezonapp.com/guides/iphone-hidden-album-vs-photo-vault/</loc></url>
   <!-- guide-product-pages:start -->
@@ -135,6 +141,16 @@
   <url><loc>https://freezonapp.com/guides/de/choose-private-photo-vault-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/fr/choose-private-photo-vault-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/it/choose-private-photo-vault-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/christmas-led-sign-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/zh-Hans/christmas-led-sign-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/zh-Hant/christmas-led-sign-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/ja/christmas-led-sign-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/ko/christmas-led-sign-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/es-419/christmas-led-sign-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/pt-BR/christmas-led-sign-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/de/christmas-led-sign-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/fr/christmas-led-sign-iphone-ipad/</loc></url>
+  <url><loc>https://freezonapp.com/guides/it/christmas-led-sign-iphone-ipad/</loc></url>
   <url><loc>https://freezonapp.com/guides/concert-sign-message-ideas/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hans/concert-sign-message-ideas/</loc></url>
   <url><loc>https://freezonapp.com/guides/zh-Hant/concert-sign-message-ideas/</loc></url>

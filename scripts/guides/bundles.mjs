@@ -14,9 +14,13 @@ export const productURL = (lang, product) => {
   const locale = productLanguage(lang, product);
   return locale === 'en' || vaultOnlyLanguages.includes(locale) ? `/${locale}${route}` : locale === 'zh-Hans' ? route : `${route}?lang=${locale}`;
 };
-export const campaignToken = slug => `web_${slug.slice(0, 17)}_${createHash('sha256').update(slug).digest('hex').slice(0, 8)}`;
+// Keep attribution continuous for the guide published before it had a bundle.
+export const campaignToken = slug => slug === 'christmas-led-sign-iphone-ipad'
+  ? 'web_christmas_led_sign'
+  : `web_${slug.slice(0, 17)}_${createHash('sha256').update(slug).digest('hex').slice(0, 8)}`;
 export const appStoreURL = (slug, product, lang) => {
-  const path = lang === 'en' ? '/app/apple-store/' : `/${locales[lang][1]}/app/`;
+  const globalStore = lang === 'en' || (slug === 'christmas-led-sign-iphone-ipad' && lang.startsWith('zh-'));
+  const path = globalStore ? '/app/apple-store/' : `/${locales[lang][1]}/app/`;
   return `https://apps.apple.com${path}id${products[product].app}?pt=129433115&ct=${campaignToken(slug)}&mt=8`;
 };
 
@@ -39,9 +43,10 @@ export function guideBundles(dir, reservedSlug) {
       screenKinds.every(kind => kind === 'capture' || kind === 'render') && screenKind === undefined), 'invalid per-screen figure kinds');
     const screenSections = plannedSections === undefined ? screens.map((_, i) => i + 1) : plannedSections;
     check(Array.isArray(screenSections) && screenSections.length === screens.length && screenSections.every(i => Number.isInteger(i) && i >= 0), 'invalid screenshot sections');
-    const languages = guideLanguages(product);
-    check(content && Object.keys(content).length === languages.length, `required languages for ${product}: ${languages.join(', ')}`);
-    for (const lang of languages) {
+    const required = guideLanguages(product);
+    check(content && required.every(lang => Object.hasOwn(content, lang)), `required languages for ${product}: ${required.join(', ')}`);
+    for (const lang of Object.keys(content)) {
+      check(Object.hasOwn(locales, lang), `unknown language: ${lang}`);
       const entry = content[lang];
       check(entry && plain(entry.title, 150) && plain(entry.deck, 360) && plain(entry.download, 80) &&
         (entry.releaseNotice === undefined || plain(entry.releaseNotice, 320)) &&
