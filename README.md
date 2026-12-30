@@ -13,6 +13,8 @@ The site uses static HTML, CSS, and JavaScript. No build is required. Language p
 
 After editing a product page's localized content or shared markup, run `node scripts/products/build.mjs` and commit the generated pages with their sources. Standalone product URLs include localized text, metadata, and images in HTML.
 
+For Photo Vault only, edit `scripts/products/vault.mjs` and `scripts/products/vault-locales.json`, then run `node scripts/products/build.mjs --vault-only`. This writes the root, English, German, French, and Italian pages without regenerating Banner. Vault reading styles and the optional table of contents live in `assets/vault-reading.css` and `assets/vault-reading.js`.
+
 For local preview, run `python3 -m http.server 4173 --bind 127.0.0.1`. Run the vault verification helper against that server, or set `FREEZON_VERIFY_BASE` to another preview URL.
 
 Guides use `guides/<slug>/index.html` and the shared `assets/guides.css`. Use the confirmed article copy and a canonical URL matching the route. New guides share one set of English interface figures across languages. Prefer a SwiftUI render for new static illustrations; use `screenKind: "render"` in the article bundle so the first figure is labeled as an illustration. Existing guides keep their original screenshots. Add each new article to the appropriate product group and to `sitemap.xml`. End each article with a localized product features link and the product's existing QR image from `assets/appstore/` beside the download button. When available, use the article's App Store Connect campaign URL for the button.

@@ -187,6 +187,8 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   const { icon, key } = products[product];
   const productLang = vaultOnlyLanguages.includes(lang) ? 'en' : productLanguage(lang, product);
   const cover = guideCover(topic);
+  const theme = product === 'vault' && topic ? 'vault-reading' : 'seasonal';
+  const themeVersion = theme === 'vault-reading' ? '20261230' : '20261216-christmas';
   const guideLandingPath = topic && topic !== productGuides[product].topic
     ? guidePath(lang, productGuides[product].topic)
     : guidePath(lang);
@@ -213,8 +215,8 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   <link rel="stylesheet" href="/assets/site.css?v=20261027-1">
   ${topic ? '<link rel="stylesheet" href="/assets/app-store-qr.css?v=20261120-3">' : ''}
   <link rel="stylesheet" href="/assets/guides.css?v=${guideStyleVersion}">${hasComparison ? '\n  <link rel="stylesheet" href="/assets/guide-comparison.css?v=20261127-4">' : ''}
-  <link rel="stylesheet" href="/assets/seasonal.css?v=20261216-christmas">
-  <script defer src="/assets/seasonal.js?v=20261216-christmas"></script>
+  <link rel="stylesheet" href="/assets/${theme}.css?v=${themeVersion}">
+  <script defer src="/assets/${theme}.js?v=${themeVersion}"></script>
 </head>
 <body class="guide-page">
   <a class="skip-link" href="#main-content">${html(skip)}</a>
