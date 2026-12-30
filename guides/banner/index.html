@@ -24,8 +24,9 @@
   <link rel="stylesheet" href="/assets/site.css?v=20261027-1">
   <link rel="stylesheet" href="/assets/app-store-qr.css?v=20261120-3">
   <link rel="stylesheet" href="/assets/guides.css?v=20261211-2">
-  <link rel="stylesheet" href="/assets/seasonal.css?v=20261216-christmas">
-  <script defer src="/assets/seasonal.js?v=20261216-christmas"></script>
+  <link rel="stylesheet" href="/assets/vault-reading.css?v=20261230">
+  <link rel="stylesheet" href="/assets/guide-directory.css?v=20261230">
+  <script defer src="/assets/guide-directory.js?v=20261230"></script>
 </head>
 <body class="guide-page">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -54,60 +55,68 @@
 </nav>
     </header>
     <div class="guide-list-section">
-      <p class="guide-list-count">18 guides</p>
-      <ul class="guide-list" role="list"><li>
-        <a class="guide-list-link" href="/guides/big-text-communication-board-iphone-ipad/"><div><h3>Lost Your Voice? Use Your iPhone or iPad as a Big-Text Communication Board</h3><p>Turn your iPhone or iPad into an offline, ad-free big-text communication board with full-screen static text, paged notes, handwriting, and one-tap saved phrases.</p></div><img loading="lazy" src="/guides/media/big-text-communication-board-iphone-ipad/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
-      </li>
-<li>
-        <a class="guide-list-link" href="/guides/big-text-sign-loud-bar-club-iphone/"><div><h3>How to Show Big Text in a Loud Bar or Club on iPhone (Order Drinks &amp; Song Requests)</h3><p>Flash high-contrast big text full screen on your iPhone to order drinks, request DJ tracks, or flag down friends in loud bars and clubs—offline, with no account and no ads.</p></div><img loading="lazy" src="/guides/media/big-text-sign-loud-bar-club-iphone/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
-      </li>
-<li>
-        <a class="guide-list-link" href="/guides/concert-sign-message-ideas/"><div><h3>What to Write on a Concert Sign: Short Ideas That Fit on a Phone</h3><p>Short concert sign ideas and simple layout tips for clear, readable messages on iPhone and iPad.</p></div><img loading="lazy" src="/guides/media/concert-sign-message-ideas/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
-      </li>
-<li>
-        <a class="guide-list-link" href="/guides/draw-a-birthday-led-sign/"><div><h3>How to Make a Hand-Drawn Birthday LED Sign on iPhone and iPad</h3><p>Learn how to craft a vibrant, glowing birthday LED sign in Freezon Banner for iPhone and iPad using drawing tools, decorative borders, and the Neon effect.</p></div><img loading="lazy" src="/guides/media/draw-a-birthday-led-sign/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
-      </li>
-<li>
-        <a class="guide-list-link" href="/guides/draw-neon-concert-sign-ipad/"><div><h3>How to Draw a Neon Concert Sign on iPad</h3><p>Draw &quot;LET&#39;S GO!&quot; with a star on iPad, explore the glow effects, and display your concert sign full screen.</p></div><img loading="lazy" src="/guides/media/draw-neon-concert-sign-ipad/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
-      </li>
-<li>
-        <a class="guide-list-link" href="/guides/free-led-banner-app-iphone/"><div><h3>Free LED Banner App for iPhone: Make a Full-Screen Sign in Seconds</h3><p>Create a full-screen scrolling LED banner or static sign on iPhone or iPad, with no account required and offline support.</p></div><img loading="lazy" src="/guides/media/free-led-banner-app-iphone/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
-      </li>
-<li>
-        <a class="guide-list-link" href="/guides/ipad-full-screen-led-sign/"><div><h3>How to Turn an iPad into a Full-Screen LED Sign</h3><p>Turn an iPad into a clean, full-screen LED sign or scrolling banner for reception desks and event check-ins with Freezon Banner.</p></div><img loading="lazy" src="/guides/media/ipad-full-screen-led-sign/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
-      </li>
-<li>
-        <a class="guide-list-link" href="/guides/ipad-rotating-digital-sign-craft-fair-cafe/"><div><h3>How to Use an iPad as a Rotating Digital Sign for Craft Fairs, Pop-Up Shops, and Cafés</h3><p>Turn an iPad (iPadOS 17+) into an offline, ad-free rotating counter sign for craft fairs, pop-up shops, and cafés with Freezon Banner—free Split into pages or one-time Pro Auto-play playlists.</p></div><img loading="lazy" src="/guides/media/ipad-rotating-digital-sign-craft-fair-cafe/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
-      </li>
-<li>
-        <a class="guide-list-link" href="/guides/iphone-airport-pickup-sign/"><div><h3>How to Make an Airport Pickup Sign on iPhone or iPad</h3><p>Turn your iPhone or iPad into an easy-to-read airport pickup sign. Set up a static name display, preview it, and show it full screen.</p></div><img loading="lazy" src="/guides/media/iphone-airport-pickup-sign/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
-      </li>
-<li>
-        <a class="guide-list-link" href="/guides/iphone-concert-light-stick/"><div><h3>How to Turn Your iPhone Screen Into a Concert Glow Stick</h3><p>Pair five colors with waves, hearts and pulsing rings to light up your iPhone or iPad at a concert.</p></div><img loading="lazy" src="/guides/media/iphone-concert-light-stick/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
-      </li>
-<li>
+      <div class="guide-filters" hidden role="group" aria-label="Banner guides">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="basics" aria-pressed="false">Basics</button>
+        <button type="button" data-filter="events" aria-pressed="false">Concerts &amp; celebrations</button>
+        <button type="button" data-filter="communication" aria-pressed="false">Communication</button>
+        <button type="button" data-filter="business" aria-pressed="false">Work &amp; stores</button>
+        <button type="button" data-filter="filming" aria-pressed="false">Filming</button>
+      </div>
+      <p class="guide-list-count" role="status">18 guides</p>
+      <ul class="guide-list" role="list"><li data-scene="events">
         <a class="guide-list-link" href="/guides/iphone-concert-scrolling-led-sign/"><div><h3>How to Make a Scrolling LED Sign on iPhone for Concerts</h3><p>Turn your iPhone into a scrolling LED concert banner or bold static sign in under a minute with offline editing and full-screen display.</p></div><img loading="lazy" src="/guides/media/iphone-concert-scrolling-led-sign/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
       </li>
-<li>
-        <a class="guide-list-link" href="/guides/make-neon-text-on-iphone-ipad/"><div><h3>How to Make Neon Text on iPhone or iPad: Type a Glowing Sign</h3><p>Open “Freezon Banner” on iPhone or iPad, type a short message, and pick the Neon text effect for a glowing fullscreen sign. Preview the Neon text effect and shape it into a glowing fullscreen sign.</p></div><img loading="lazy" src="/guides/media/make-neon-text-on-iphone-ipad/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+<li data-scene="business">
+        <a class="guide-list-link" href="/guides/ipad-rotating-digital-sign-craft-fair-cafe/"><div><h3>How to Use an iPad as a Rotating Digital Sign for Craft Fairs, Pop-Up Shops, and Cafés</h3><p>Turn an iPad (iPadOS 17+) into an offline, ad-free rotating counter sign for craft fairs, pop-up shops, and cafés with Freezon Banner—free Split into pages or one-time Pro Auto-play playlists.</p></div><img loading="lazy" src="/guides/media/ipad-rotating-digital-sign-craft-fair-cafe/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
       </li>
-<li>
-        <a class="guide-list-link" href="/guides/mirror-text-iphone-ipad-teleprompter/"><div><h3>How to Mirror Text on iPhone or iPad for Teleprompter Glass and Mirror Shots</h3><p>Flip static, paged, or scrolling text horizontally on iPhone or iPad with a single Mirror toggle in Freezon Banner—free, offline, and ready for beam-splitter teleprompters or mirror shots.</p></div><img loading="lazy" src="/guides/media/mirror-text-iphone-ipad-teleprompter/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+<li data-scene="communication">
+        <a class="guide-list-link" href="/guides/big-text-communication-board-iphone-ipad/"><div><h3>Lost Your Voice? Use Your iPhone or iPad as a Big-Text Communication Board</h3><p>Turn your iPhone or iPad into an offline, ad-free big-text communication board with full-screen static text, paged notes, handwriting, and one-tap saved phrases.</p></div><img loading="lazy" src="/guides/media/big-text-communication-board-iphone-ipad/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
       </li>
-<li>
-        <a class="guide-list-link" href="/guides/on-air-in-a-meeting-desk-sign-ipad/"><div><h3>Turn an Old iPad or iPhone Into an &quot;On Air&quot; or &quot;In a Meeting&quot; Desk Sign</h3><p>Use a spare iPad or iPhone (iOS/iPadOS 17+) as an offline ON AIR or IN A MEETING desk sign in Freezon Banner—no account, no ads, screen awake, lockable controls, and 5 free Favorites.</p></div><img loading="lazy" src="/guides/media/on-air-in-a-meeting-desk-sign-ipad/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
-      </li>
-<li>
+<li data-scene="basics">
         <a class="guide-list-link" href="/guides/set-up-scrolling-text-on-iphone/"><div><h3>How to Set Up Scrolling Text on iPhone: Direction and Speed</h3><p>Set up scrolling text on iPhone or iPad in Freezon Banner: pick Scroll mode, choose horizontal or vertical direction, adjust speed, and tap Fullscreen. Free basic scrolling with no sign-in.</p></div><img loading="lazy" src="/guides/media/set-up-scrolling-text-on-iphone/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
       </li>
-<li>
-        <a class="guide-list-link" href="/guides/share-led-banner-iphone-ipad/"><div><h3>How to Share an LED Text Banner Between iPhone and iPad</h3><p>Learn how to share LED text banners between iPhone and iPad using share codes or banner files so your entire group has matching designs.</p></div><img loading="lazy" src="/guides/media/share-led-banner-iphone-ipad/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+<li data-scene="events">
+        <a class="guide-list-link" href="/guides/draw-a-birthday-led-sign/"><div><h3>How to Make a Hand-Drawn Birthday LED Sign on iPhone and iPad</h3><p>Learn how to craft a vibrant, glowing birthday LED sign in Freezon Banner for iPhone and iPad using drawing tools, decorative borders, and the Neon effect.</p></div><img loading="lazy" src="/guides/media/draw-a-birthday-led-sign/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
       </li>
-<li>
+<li data-scene="filming">
+        <a class="guide-list-link" href="/guides/use-iphone-ipad-as-a-teleprompter/"><div><h3>How to Use an iPhone or iPad as a Teleprompter With Scrolling Text</h3><p>Paste your script into “Freezon Banner”, set a slow upward scroll, and enter fullscreen to turn an iPhone or iPad into a simple teleprompter for talking-head videos or speech practice.</p></div><img loading="lazy" src="/guides/media/use-iphone-ipad-as-a-teleprompter/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+      </li>
+<li data-scene="communication">
+        <a class="guide-list-link" href="/guides/iphone-airport-pickup-sign/"><div><h3>How to Make an Airport Pickup Sign on iPhone or iPad</h3><p>Turn your iPhone or iPad into an easy-to-read airport pickup sign. Set up a static name display, preview it, and show it full screen.</p></div><img loading="lazy" src="/guides/media/iphone-airport-pickup-sign/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+      </li>
+<li data-scene="events">
+        <a class="guide-list-link" href="/guides/draw-neon-concert-sign-ipad/"><div><h3>How to Draw a Neon Concert Sign on iPad</h3><p>Draw &quot;LET&#39;S GO!&quot; with a star on iPad, explore the glow effects, and display your concert sign full screen.</p></div><img loading="lazy" src="/guides/media/draw-neon-concert-sign-ipad/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+      </li>
+<li data-scene="business">
+        <a class="guide-list-link" href="/guides/ipad-full-screen-led-sign/"><div><h3>How to Turn an iPad into a Full-Screen LED Sign</h3><p>Turn an iPad into a clean, full-screen LED sign or scrolling banner for reception desks and event check-ins with Freezon Banner.</p></div><img loading="lazy" src="/guides/media/ipad-full-screen-led-sign/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+      </li>
+<li data-scene="basics">
+        <a class="guide-list-link" href="/guides/make-neon-text-on-iphone-ipad/"><div><h3>How to Make Neon Text on iPhone or iPad: Type a Glowing Sign</h3><p>Open “Freezon Banner” on iPhone or iPad, type a short message, and pick the Neon text effect for a glowing fullscreen sign. Preview the Neon text effect and shape it into a glowing fullscreen sign.</p></div><img loading="lazy" src="/guides/media/make-neon-text-on-iphone-ipad/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+      </li>
+<li data-scene="events">
+        <a class="guide-list-link" href="/guides/iphone-concert-light-stick/"><div><h3>How to Turn Your iPhone Screen Into a Concert Glow Stick</h3><p>Pair five colors with waves, hearts and pulsing rings to light up your iPhone or iPad at a concert.</p></div><img loading="lazy" src="/guides/media/iphone-concert-light-stick/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+      </li>
+<li data-scene="business">
+        <a class="guide-list-link" href="/guides/on-air-in-a-meeting-desk-sign-ipad/"><div><h3>Turn an Old iPad or iPhone Into an &quot;On Air&quot; or &quot;In a Meeting&quot; Desk Sign</h3><p>Use a spare iPad or iPhone (iOS/iPadOS 17+) as an offline ON AIR or IN A MEETING desk sign in Freezon Banner—no account, no ads, screen awake, lockable controls, and 5 free Favorites.</p></div><img loading="lazy" src="/guides/media/on-air-in-a-meeting-desk-sign-ipad/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+      </li>
+<li data-scene="filming">
+        <a class="guide-list-link" href="/guides/mirror-text-iphone-ipad-teleprompter/"><div><h3>How to Mirror Text on iPhone or iPad for Teleprompter Glass and Mirror Shots</h3><p>Flip static, paged, or scrolling text horizontally on iPhone or iPad with a single Mirror toggle in Freezon Banner—free, offline, and ready for beam-splitter teleprompters or mirror shots.</p></div><img loading="lazy" src="/guides/media/mirror-text-iphone-ipad-teleprompter/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+      </li>
+<li data-scene="events">
+        <a class="guide-list-link" href="/guides/concert-sign-message-ideas/"><div><h3>What to Write on a Concert Sign: Short Ideas That Fit on a Phone</h3><p>Short concert sign ideas and simple layout tips for clear, readable messages on iPhone and iPad.</p></div><img loading="lazy" src="/guides/media/concert-sign-message-ideas/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+      </li>
+<li data-scene="communication">
+        <a class="guide-list-link" href="/guides/big-text-sign-loud-bar-club-iphone/"><div><h3>How to Show Big Text in a Loud Bar or Club on iPhone (Order Drinks &amp; Song Requests)</h3><p>Flash high-contrast big text full screen on your iPhone to order drinks, request DJ tracks, or flag down friends in loud bars and clubs—offline, with no account and no ads.</p></div><img loading="lazy" src="/guides/media/big-text-sign-loud-bar-club-iphone/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+      </li>
+<li data-scene="basics">
         <a class="guide-list-link" href="/guides/show-full-screen-text-iphone-ipad/"><div><h3>How to Show Big Text Full Screen on iPhone or iPad</h3><p>Create a short, static message and display it full screen on your iPhone or iPad.</p></div><img loading="lazy" src="/guides/media/show-full-screen-text-iphone-ipad/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
       </li>
-<li>
-        <a class="guide-list-link" href="/guides/use-iphone-ipad-as-a-teleprompter/"><div><h3>How to Use an iPhone or iPad as a Teleprompter With Scrolling Text</h3><p>Paste your script into “Freezon Banner”, set a slow upward scroll, and enter fullscreen to turn an iPhone or iPad into a simple teleprompter for talking-head videos or speech practice.</p></div><img loading="lazy" src="/guides/media/use-iphone-ipad-as-a-teleprompter/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+<li data-scene="basics">
+        <a class="guide-list-link" href="/guides/share-led-banner-iphone-ipad/"><div><h3>How to Share an LED Text Banner Between iPhone and iPad</h3><p>Learn how to share LED text banners between iPhone and iPad using share codes or banner files so your entire group has matching designs.</p></div><img loading="lazy" src="/guides/media/share-led-banner-iphone-ipad/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
+      </li>
+<li data-scene="basics">
+        <a class="guide-list-link" href="/guides/free-led-banner-app-iphone/"><div><h3>Free LED Banner App for iPhone: Make a Full-Screen Sign in Seconds</h3><p>Create a full-screen scrolling LED banner or static sign on iPhone or iPad, with no account required and offline support.</p></div><img loading="lazy" src="/guides/media/free-led-banner-app-iphone/cover.webp" width="1200" height="630" decoding="async" alt=""></a>
       </li></ul>
     </div>
   </article>

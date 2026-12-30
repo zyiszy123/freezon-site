@@ -187,8 +187,13 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   const { icon, key } = products[product];
   const productLang = vaultOnlyLanguages.includes(lang) ? 'en' : productLanguage(lang, product);
   const cover = guideCover(topic);
-  const theme = product === 'vault' && topic ? 'vault-reading' : 'seasonal';
+  const directory = !topic || topic === productGuides.banner.topic;
+  const theme = product === 'vault' || directory ? 'vault-reading' : 'seasonal';
   const themeVersion = theme === 'vault-reading' ? '20261230' : '20261216-christmas';
+  const extras = directory
+    ? '<link rel="stylesheet" href="/assets/guide-directory.css?v=20261230">' +
+      (topic ? '\n  <script defer src="/assets/guide-directory.js?v=20261230"></script>' : '')
+    : `<script defer src="/assets/${theme}.js?v=${themeVersion}"></script>`;
   const guideLandingPath = topic && topic !== productGuides[product].topic
     ? guidePath(lang, productGuides[product].topic)
     : guidePath(lang);
@@ -216,7 +221,7 @@ function layout(lang, topic, title, description, body, product = 'vault', hasCom
   ${topic ? '<link rel="stylesheet" href="/assets/app-store-qr.css?v=20261120-3">' : ''}
   <link rel="stylesheet" href="/assets/guides.css?v=${guideStyleVersion}">${hasComparison ? '\n  <link rel="stylesheet" href="/assets/guide-comparison.css?v=20261127-4">' : ''}
   <link rel="stylesheet" href="/assets/${theme}.css?v=${themeVersion}">
-  <script defer src="/assets/${theme}.js?v=${themeVersion}"></script>
+  ${extras}
 </head>
 <body class="guide-page">
   <a class="skip-link" href="#main-content">${html(skip)}</a>
@@ -382,43 +387,80 @@ const bundlePages = bundles.flatMap(({ slug: topic, product, screens, screenLoca
   return [`${guidePath(lang, topic)}index.html`, layout(lang, topic, title, deck, body, product, hasWideComparison, '20261126-1', { publishedAt, updatedAt, faqEntries: extractFaqEntries(sections) })];
 }));
 
-function guideCard(lang, topic, { title, deck }) {
+// The directory can feature useful starting points without changing article pager order.
+const bannerScenes = {
+  'iphone-concert-scrolling-led-sign': 'events',
+  'ipad-rotating-digital-sign-craft-fair-cafe': 'business',
+  'big-text-communication-board-iphone-ipad': 'communication',
+  'set-up-scrolling-text-on-iphone': 'basics',
+  'draw-a-birthday-led-sign': 'events',
+  'use-iphone-ipad-as-a-teleprompter': 'filming',
+  'iphone-airport-pickup-sign': 'communication',
+  'draw-neon-concert-sign-ipad': 'events',
+  'ipad-full-screen-led-sign': 'business',
+  'make-neon-text-on-iphone-ipad': 'basics',
+  'iphone-concert-light-stick': 'events',
+  'on-air-in-a-meeting-desk-sign-ipad': 'business',
+  'mirror-text-iphone-ipad-teleprompter': 'filming',
+  'concert-sign-message-ideas': 'events',
+  'big-text-sign-loud-bar-club-iphone': 'communication',
+  'show-full-screen-text-iphone-ipad': 'basics',
+  'share-led-banner-iphone-ipad': 'basics',
+  'free-led-banner-app-iphone': 'basics',
+};
+
+function bannerFilters(lang) {
+  const scenes = ['all', 'basics', 'events', 'communication', 'business', 'filming'];
+  const labels = {
+    en: ['All', 'Basics', 'Concerts & celebrations', 'Communication', 'Work & stores', 'Filming'],
+    'zh-Hans': ['全部', '入门设置', '演出与庆祝', '日常沟通', '商家与办公', '拍摄提词'],
+    'zh-Hant': ['全部', '入門設定', '演出與慶祝', '日常溝通', '商店與辦公', '拍攝提詞'],
+    ja: ['すべて', '基本設定', 'ライブとお祝い', '日常の会話', 'お店と仕事', '撮影とプロンプター'],
+    ko: ['전체', '기본 설정', '공연과 축하', '일상 대화', '매장과 업무', '촬영과 프롬프터'],
+    'es-419': ['Todo', 'Primeros pasos', 'Conciertos y fiestas', 'Comunicación', 'Tiendas y oficinas', 'Grabación'],
+    'pt-BR': ['Tudo', 'Primeiros passos', 'Shows e festas', 'Comunicação', 'Lojas e escritórios', 'Gravação'],
+  }[lang];
+  return `<div class="guide-filters" hidden role="group" aria-label="${html(guideProductLabels[lang].banner[2])}">
+        ${scenes.map((scene, i) => `<button type="button" data-filter="${scene}" aria-pressed="${i === 0}">${html(labels[i])}</button>`).join('\n        ')}
+      </div>`;
+}
+
+function guideCard(lang, topic, { title, deck }, scene) {
   const cover = guideCover(topic);
-  return `<li>
+  return `<li${scene ? ` data-scene="${scene}"` : ''}>
         <a class="guide-list-link${cover ? '' : ' guide-list-link-text'}" href="${guidePath(lang, topic)}"><div><h3>${html(title)}</h3>${p(deck)}</div>${coverImage(cover, true)}</a>
       </li>`;
 }
 
 function bundleCards(lang, product) {
-  return bundlesByProduct[product]
-    .filter(({content}) => Object.hasOwn(content, lang))
-    .map(({ slug: topic, content }) => guideCard(lang, topic, content[lang])).join('\n');
+  const cards = bundlesByProduct[product].filter(({content}) => Object.hasOwn(content, lang));
+  if (product === 'banner') {
+    const order = Object.keys(bannerScenes);
+    cards.sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
+  }
+  return cards.map(({ slug: topic, content }) => guideCard(lang, topic, content[lang],
+    product === 'banner' ? bannerScenes[topic] || 'basics' : null)).join('\n');
 }
 
 function productGuideCount(product) {
   return (product === 'vault' ? 1 : 0) + bundlesByProduct[product].length;
 }
 
-function productCover(lang, product) {
-  const coverLocale = lang.startsWith('zh') ? 'zh-Hans' : 'en';
-  return `/assets/guides/product-covers/${product}-${coverLocale}.webp`;
-}
-
 function productGuideCard(lang, product) {
   const copy = guideHubCopy[lang];
   const { topic } = productGuides[product];
-  const [productTitle, deck, fullTitle] = guideProductLabels[lang][product];
-  const cover = productCover(lang, product);
+  const [productTitle, deck] = guideProductLabels[lang][product];
+  const cover = guideCover(product === 'vault' ? 'hide-live-photos-iphone-keep-motion' : 'iphone-concert-scrolling-led-sign');
   const targetLang = guideLanguages(product).includes(lang) ? lang : 'en';
   const anchor = product === 'vault' ? 'photo-vault-guides' : 'banner-guides';
   return `<article class="guide-product-card" id="${anchor}">
     <a class="guide-product-card-link" href="${guidePath(targetLang, topic)}">
       <div class="guide-product-visual">
-        <img src="${cover}" width="720" height="480" decoding="async" alt="${html(fullTitle)}">
+        <img src="${cover}" width="1200" height="630" decoding="async" alt="">
       </div>
       <div class="guide-product-copy">
+        <h2><img src="/assets/${products[product].icon}" width="36" height="36" alt="">${html(productTitle)}</h2>
         <span class="guide-product-count">${html(copy.guideCount(productGuideCount(product)))}</span>
-        <h2>${html(productTitle)}</h2>
         <p>${html(deck)}</p>
         <span class="guide-product-action" aria-hidden="true">→</span>
       </div>
@@ -456,7 +498,8 @@ function guideIndexBody(lang, product) {
       ${languageNav(lang, topic, product)}
     </header>
     <div class="guide-list-section">
-      <p class="guide-list-count">${html(copy.guideCount(productGuideCount(product)))}</p>
+      ${product === 'banner' ? `${bannerFilters(lang)}
+      <p class="guide-list-count" role="status">${html(copy.guideCount(productGuideCount(product)))}</p>` : `<p class="guide-list-count">${html(copy.guideCount(productGuideCount(product)))}</p>`}
       <ul class="guide-list" role="list">${cards}</ul>
     </div>
   </article>`;
