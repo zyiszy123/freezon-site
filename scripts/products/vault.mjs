@@ -6,6 +6,7 @@ const read = (path) => JSON.parse(readFileSync(new URL(path, root), 'utf8'));
 const messages = read('scripts/products/vault-locales.json');
 const icon = read('scripts/products/vault-icons.json');
 const paths = { 'zh-Hans': '/', en: '/en/', de: '/de/', fr: '/fr/', it: '/it/' };
+const liveLabels = { 'zh-Hans': '定格实况', 'zh-Hant': '定格實況', en: 'Freezon Live', ja: 'Freezon Live', ko: 'Freezon Live', 'es-419': 'Freezon Live', 'pt-BR': 'Freezon Live', de: 'Freezon Live', fr: 'Freezon Live', it: 'Freezon Live' };
 const origin = 'https://freezonapp.com';
 const store = 'https://apps.apple.com/app/apple-store/id6810494416?pt=129433115&amp;ct=website_home&amp;mt=8';
 const esc = (s) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
@@ -102,6 +103,7 @@ function head(lang) {
 
 function home(lang) {
   const c = messages[lang];
+  const livePath = lang === 'en' ? '/en/freezon-live/' : '/freezon-live/';
   const dynamic = lang === 'zh-Hans';
   function t(key) {
     const value = esc(c[key]);
@@ -166,7 +168,7 @@ function home(lang) {
 <a class="skip" href="#main-content">${t('skip')}</a>
 <header class="mast">
  ${logo}
- <nav id="navigation" class="desktop-nav"><a href="#app-ui">${t('features')}</a><a href="#plans">${t('plans')}</a>${guide('guides')}${link('support', 'support')}${link('privacy', 'privacy')}</nav>
+ <nav id="navigation" class="desktop-nav"><a href="#app-ui">${t('features')}</a><a href="#plans">${t('plans')}</a>${guide('guides')}<a data-localized-link href="${livePath}">${liveLabels[lang]}</a>${link('support', 'support')}${link('privacy', 'privacy')}</nav>
  <div class="tools"><select data-language-select ${label('choose')}>${languages.map((l) => `<option value="${l}"${l === lang ? ' selected' : ''}>${esc(messages[l].language)}</option>`).join('')}</select>
  <a class="toplink" href="${store}">App Store ${icon.up}</a>
  <button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div>
@@ -237,7 +239,7 @@ function home(lang) {
  <p>iOS 18+ / iPadOS 18+</p></div>${buy}
 </section>
 </main>
-<footer>${logo}<small>© 2026 Freezon</small>${guide('guides')}${link('support', 'support')}${link('policy', 'privacy')}<a data-localized-link href="/freezon-banner/">${t('banner')}</a><a href="#home">${t('top')} ↑</a></footer>
+<footer>${logo}<small>© 2026 Freezon</small>${guide('guides')}${link('support', 'support')}${link('policy', 'privacy')}<a data-localized-link href="/freezon-banner/">${t('banner')}</a><a data-localized-link href="${livePath}">${liveLabels[lang]}</a><a href="#home">${t('top')} ↑</a></footer>
 <div class="registration"><a href="https://beian.miit.gov.cn/">吉ICP备2026009797号-1</a><a href="https://beian.mps.gov.cn/#/query/webSearch?code=33011002020711"><img src="/assets/public-security-record.png" alt="" width="16" height="16" loading="lazy">浙公网安备33011002020711号</a></div>
 <dialog class="gallery" ${label('preview')}>
  <div class="gallery-bar"><select ${label('device')}><option value="iphone">iPhone</option><option value="duo">iPhone Duo</option><option value="ipad">iPad</option></select>

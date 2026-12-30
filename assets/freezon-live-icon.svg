@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Freezon Live / Triptych (Production AppIcon)</title>
+  <!-- 正式图标源稿：FreezonLive/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png -->
+  <defs>
+    <linearGradient id="night" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#120F13"/>
+      <stop offset="100%" stop-color="#050406"/>
+    </linearGradient>
+    <linearGradient id="spine" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF9F5"/>
+    </linearGradient>
+    <linearGradient id="top" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF7647"/>
+      <stop offset="50%" stop-color="#FFC84B"/>
+      <stop offset="100%" stop-color="#FFF08D"/>
+    </linearGradient>
+    <linearGradient id="middle">
+      <stop offset="0%" stop-color="#FF7046"/>
+      <stop offset="100%" stop-color="#FF4369"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="56%" cy="30%" r="32%">
+      <stop stop-color="#FF8B29" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#FF8B29" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloom" cx="50%" cy="52%" r="29%">
+      <stop stop-color="#FF2C67" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FF2C67" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="depth" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity=".48"/>
+    </filter>
+    <linearGradient id="ridge">
+      <stop offset="0%" stop-color="#FF9334"/>
+      <stop offset="50%" stop-color="#FF792C"/>
+      <stop offset="100%" stop-color="#FF993D"/>
+    </linearGradient>
+    <linearGradient id="valley">
+      <stop offset="0%" stop-color="#FF523A"/>
+      <stop offset="50%" stop-color="#FF5340"/>
+      <stop offset="100%" stop-color="#FF6632"/>
+    </linearGradient>
+    <clipPath id="panorama">
+      <rect x="327.68" y="261.12" width="450.56" height="87.04" rx="43.52" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#night)"/>
+  <rect width="1024" height="1024" fill="url(#sun)"/>
+  <rect width="1024" height="1024" fill="url(#bloom)"/>
+  <!-- Shared Freezon geometry, in the original 1024-unit coordinate system. -->
+  <g id="freezon" filter="url(#depth)">
+    <rect x="286.72" y="225.28" width="87.04" height="573.44" rx="43.52" fill="url(#spine)"/>
+    <rect x="327.68" y="261.12" width="450.56" height="87.04" rx="43.52" fill="url(#top)"/>
+    <rect x="327.68" y="486.40" width="307.20" height="87.04" rx="43.52" fill="url(#middle)"/>
+  </g>
+  <g clip-path="url(#panorama)">
+    <circle cx="687" cy="299" r="26" fill="#FFFFEB"/>
+    <path d="M310 331 L393 287 Q411 277 432 287 L515 324 L596 300 Q614 294 633 301 L743 339 L800 316 V360 H310Z" fill="url(#ridge)"/>
+    <path d="M310 301 C394 288 454 340 501 326 L556 307 Q572 302 594 311 Q693 353 800 284 V360 H310Z" fill="url(#valley)"/>
+  </g>
+
+  <g fill="#100B0A">
+    <path d="M473 261.12h16v87.04h-16z M612 261.12h16v87.04h-16z"/>
+  </g>
+  <g id="live" fill="none" stroke="#FF4567" stroke-linecap="round">
+    <path d="M536.21 474.77 A78 78 0 1 1 536.21 585.07" stroke-width="17"/>
+    <path d="M495.53 470.04 A113 113 0 1 1 495.53 589.80" stroke-width="13.5" stroke-dasharray="0.1 27.7" opacity=".9"/>
+  </g>
+</svg>

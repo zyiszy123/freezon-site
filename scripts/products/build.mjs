@@ -17,6 +17,14 @@ const products = [
     art: '/assets/banner/en/ipad/01-banner.webp',
     alt: 'Freezon Banner artwork with people holding iPhone and iPad banners',
   },
+  {
+    source: 'freezon-live/index.html', route: '/freezon-live/', name: 'Freezon Live',
+    title: 'Freezon Live: Make Live Photos from video and photos',
+    description: 'Turn videos, GIFs, photos, and existing Live Photos into new works on iPhone and iPad, with moving collages and flexible exports.',
+    summary: 'Make the moment move again with Freezon Live.',
+    art: '/assets/freezon-live-icon.svg',
+    alt: 'Freezon Live app icon',
+  },
 ];
 
 const labels = {
@@ -44,7 +52,7 @@ function englishLinks(page, sourceRoute) {
   return page.replace(/\b(href|src|srcset)="(\.\.?\/[^"]*)"/g, (_, attr, url) => {
     const target = new URL(url, origin + sourceRoute);
     if (attr === 'href') {
-      if (target.pathname === '/' || target.pathname === '/freezon-banner/') target.pathname = '/en' + target.pathname;
+      if (target.pathname === '/' || target.pathname === '/freezon-banner/' || target.pathname === '/freezon-live/') target.pathname = '/en' + target.pathname;
       else if (/^\/(?:support|privacy)\//.test(target.pathname)) target.searchParams.set('lang', 'en');
     }
     return attr + '="' + target.pathname + target.search + target.hash + '"';

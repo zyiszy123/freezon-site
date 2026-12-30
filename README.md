@@ -4,7 +4,8 @@ Official product, support, and privacy pages for Freezon and Freezon Banner.
 
 - Freezon: `/`, `/support/freezon/`, `/privacy/freezon/`
 - Freezon Banner: `/freezon-banner/`, `/support/freezon-banner/`, `/privacy/freezon-banner/`
-- English product pages: `/en/` and `/en/freezon-banner/`. The old `?lang=en` product links still lead to these pages in browsers.
+- Freezon Live: `/freezon-live/`, `/support/freezon-live/`, `/privacy/freezon-live/`
+- English product pages: `/en/`, `/en/freezon-banner/`, and `/en/freezon-live/`. The old `?lang=en` product links still lead to these pages in browsers.
 - German, French, and Italian Photo Vault pages: `/de/`, `/fr/`, and `/it/`.
 - Guides: `/guides/` in English and `/guides/<locale>/` for other languages. Photo Vault has ten languages; Banner has seven.
 - Legacy `/support/` and `/privacy/` links redirect to the Freezon pages.

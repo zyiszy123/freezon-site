@@ -8,11 +8,15 @@
     support: "/support/freezon/",
     privacy: "/privacy/freezon/",
     "support-banner": "/support/freezon-banner/",
-    "privacy-banner": "/privacy/freezon-banner/"
+    "privacy-banner": "/privacy/freezon-banner/",
+    "home-live": "/freezon-live/",
+    "support-live": "/support/freezon-live/",
+    "privacy-live": "/privacy/freezon-live/"
   };
-  const englishProductRoutes = { "/": "/en/", "/freezon-banner/": "/en/freezon-banner/" };
+  const englishProductRoutes = { "/": "/en/", "/freezon-banner/": "/en/freezon-banner/", "/freezon-live/": "/en/freezon-live/" };
   const vaultProductRoutes = { en: "/en/", de: "/de/", fr: "/fr/", it: "/it/" };
   const imageAlts = { "zh-Hans": "Freezon / 定格 App 图标", "zh-Hant": "Freezon / 定格 App 圖示", en: "Freezon app icon", ja: "FreezonのAppアイコン", ko: "Freezon 앱 아이콘", "es-419": "Ícono de Freezon", "pt-BR": "Ícone do Freezon" };
+  const liveImageAlts = { "zh-Hans": "定格实况 / Freezon Live App 图标", "zh-Hant": "定格實況 / Freezon Live App 圖示", en: "Freezon Live app icon", ja: "Freezon Live アプリアイコン", ko: "Freezon Live 앱 아이콘", "es-419": "Ícono de Freezon Live", "pt-BR": "Ícone do Freezon Live", de: "Freezon Live App-Symbol", fr: "Icône de Freezon Live", it: "Icona di Freezon Live" };
   const bannerImageAlts = { "zh-Hans": "定格手持弹幕 App 图标", "zh-Hant": "定格手持彈幕 App 圖示", en: "Handheld Banner app icon", ja: "定格手持弹幕 App アイコン", ko: "Freezon Banner 앱 아이콘" };
   const pageContent = {
     home: {
@@ -74,6 +78,28 @@
       ja: ["プライバシーポリシー - 定格手持弹幕", "定格手持弹幕プライバシーポリシー：端末内に保存されるデータと、自動収集を行わない方針について説明します。", "定格手持弹幕における端末内データ、削除、サポートに関する取り扱いについて説明します。"]
     }
   };
+  const liveMeta = {
+    "zh-Hans": ["定格实况 / Freezon Live - 把视频和照片做成 Live Photo", "在 iPhone 和 iPad 上把视频、GIF、照片和已有实况做成新的 Live Photo，并支持动态拼图与多种导出。", "把视频和照片做成会动的 Live Photo。"],
+    "zh-Hant": ["定格實況 / Freezon Live - 把影片和照片做成 Live Photo", "在 iPhone 和 iPad 上把影片、GIF、照片和已有實況做成新的 Live Photo，並支援動態拼圖與多種輸出。", "把影片和照片做成會動的 Live Photo。"],
+    en: ["Freezon Live - Make Live Photos from video and photos", "Turn videos, GIFs, photos, and existing Live Photos into new works on iPhone and iPad, with moving collages and flexible exports.", "Make the moment move again."],
+    ja: ["Freezon Live - 写真と動画をLive Photoに", "iPhoneとiPadで動画、GIF、写真、既存のLive Photoから新しい作品を作り、動くコラージュや複数の形式で書き出せます。", "瞬間をもう一度動かす。"],
+    ko: ["Freezon Live - 사진과 동영상을 Live Photo로", "iPhone과 iPad에서 동영상, GIF, 사진과 기존 Live Photo로 새로운 작품을 만들고 동적 콜라주와 다양한 형식으로 내보냅니다.", "순간을 다시 움직이게."]
+  };
+  const liveFallback = {
+    "support-live": {
+      "zh-Hans": ["支持 - 定格实况", "定格实况支持：导入照片、视频和 GIF，制作动态拼图，导出 Live Photo、GIF、MP4 或静音副本。", "获取定格实况的制作、导出和联系支持帮助。"],
+      "zh-Hant": ["支援 - 定格實況", "定格實況支援：匯入照片、影片和 GIF，製作動態拼圖，輸出 Live Photo、GIF、MP4 或靜音副本。", "取得定格實況的製作、輸出和聯絡支援協助。"],
+      en: ["Support - Freezon Live", "Support for importing media, creating moving collages, and exporting Live Photo, GIF, MP4, or silent copies.", "Get help with Freezon Live creation and exports."]
+    },
+    "privacy-live": {
+      "zh-Hans": ["隐私政策 - 定格实况", "定格实况隐私政策：了解用于创作的媒体如何在设备上处理，以及你主动联系支持时发送的信息。", "定格实况说明本机创作数据、支持信息和静态网站的处理方式。"],
+      "zh-Hant": ["隱私權政策 - 定格實況", "定格實況隱私權政策：瞭解用於創作的媒體如何在裝置上處理，以及你主動聯絡支援時傳送的資訊。", "定格實況說明本機創作資料、支援資訊和靜態網站的處理方式。"],
+      en: ["Privacy Policy - Freezon Live", "Freezon Live Privacy Policy: how creation media is handled on your device and what you choose to send when contacting support.", "Freezon Live explains on-device creation data, support information, and this static website."]
+    }
+  };
+  pageContent["home-live"] = Object.fromEntries(supported.map(lang => [lang, liveMeta[lang] || liveMeta.en]));
+  pageContent["support-live"] = Object.fromEntries(supported.map(lang => [lang, liveFallback["support-live"][lang] || liveFallback["support-live"].en]));
+  pageContent["privacy-live"] = Object.fromEntries(supported.map(lang => [lang, liveFallback["privacy-live"][lang] || liveFallback["privacy-live"].en]));
   const interfaceLabels = {
     de: {"primary":"Hauptnavigation","mobile":"Mobile Navigation","language":"Sprache auswählen","open":"Menü öffnen","close":"Menü schließen","previous":"Vorheriges Bild","next":"Nächstes Bild","carousel":"App-Ansichten","pause":"Automatische Wiedergabe pausieren","play":"Automatische Wiedergabe fortsetzen","docs":["Support","Datenschutz"]},
     fr: {"primary":"Navigation principale","mobile":"Navigation mobile","language":"Choisir la langue","open":"Ouvrir le menu","close":"Fermer le menu","previous":"Image précédente","next":"Image suivante","carousel":"Écrans de l’app","pause":"Suspendre le défilement automatique","play":"Reprendre le défilement automatique","docs":["Assistance","Confidentialité"]},
@@ -108,11 +134,13 @@
   const pageName = () => {
     if (document.body.classList.contains("home-page")) return "home";
     if (document.body.classList.contains("banner-home-page")) return "home-banner";
+    if (document.body.classList.contains("live-home-page")) return "home-live";
+    const isLive = window.location.pathname.includes("freezon-live") || document.body.dataset.product === "freezon-live";
     const isBanner = window.location.pathname.includes("freezon-banner") || document.body.dataset.product === "freezon-banner";
-    if (window.location.pathname.includes("privacy")) return isBanner ? "privacy-banner" : "privacy";
-    return isBanner ? "support-banner" : "support";
+    if (window.location.pathname.includes("privacy")) return isLive ? "privacy-live" : isBanner ? "privacy-banner" : "privacy";
+    return isLive ? "support-live" : isBanner ? "support-banner" : "support";
   };
-  const isProductHome = () => ["home", "home-banner"].includes(pageName());
+  const isProductHome = () => ["home", "home-banner", "home-live"].includes(pageName());
 
   const updateMetadata = (lang) => {
     if (document.documentElement.dataset.fixedLanguage) return;
@@ -124,18 +152,18 @@
     document.querySelector('meta[property="og:title"]')?.setAttribute("content", content[0]);
     document.querySelector('meta[property="og:description"]')?.setAttribute("content", content[2]);
     document.querySelector('meta[property="og:locale"]')?.setAttribute("content", locales[lang]);
-    const alts = key.endsWith("-banner") ? bannerImageAlts : imageAlts;
+    const alts = key.includes("-live") ? liveImageAlts : key.endsWith("-banner") ? bannerImageAlts : imageAlts;
     document.querySelector('meta[property="og:image:alt"]')?.setAttribute("content", content[3] || alts[lang] || "Freezon");
     document.querySelector('meta[name="twitter:title"]')?.setAttribute("content", content[0]);
     document.querySelector('meta[name="twitter:description"]')?.setAttribute("content", content[2]);
     const canonicalURL = `https://freezonapp.com${pagePaths[key]}${isProductHome() && lang === "zh-Hans" ? "" : `?lang=${lang}`}`;
     document.querySelector('link[rel="canonical"]')?.setAttribute("href", canonicalURL);
     document.querySelector('meta[property="og:url"]')?.setAttribute("content", canonicalURL);
-    if (key === "home") {
+    if (key === "home" || key === "home-live") {
       const schemaElement = document.querySelector('script[type="application/ld+json"]');
       if (schemaElement) {
         const schema = JSON.parse(schemaElement.textContent);
-        schema.name = lang.startsWith("zh") ? "定格" : "Freezon";
+        schema.name = key === "home-live" ? "Freezon Live" : lang.startsWith("zh") ? "定格" : "Freezon";
         schema.description = content[1];
         schemaElement.textContent = JSON.stringify(schema);
       }
@@ -210,6 +238,10 @@
           destination.pathname = targetLanguage === "en" ? "/en/freezon-banner/" : productPath;
           if (targetLanguage === "en" || targetLanguage === "zh-Hans") destination.searchParams.delete("lang");
           else destination.searchParams.set("lang", targetLanguage);
+        } else if (productPath === "/freezon-live/") {
+          destination.pathname = lang === "en" ? "/en/freezon-live/" : productPath;
+          if (lang === "en" || lang === "zh-Hans") destination.searchParams.delete("lang");
+          else destination.searchParams.set("lang", lang);
         } else {
           const isBannerDocument = [pagePaths["support-banner"], pagePaths["privacy-banner"]].includes(productPath);
           destination.searchParams.set("lang", extraVaultLanguage && isBannerDocument ? "en" : lang);
