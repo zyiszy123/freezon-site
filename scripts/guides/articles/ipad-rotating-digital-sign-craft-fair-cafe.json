@@ -1,0 +1,456 @@
+{
+  "slug": "ipad-rotating-digital-sign-craft-fair-cafe",
+  "product": "banner",
+  "screens": [
+    "booth-paged-editor",
+    "booth-paged-fullscreen"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    1,
+    3
+  ],
+  "content": {
+    "en": {
+      "title": "How to Use an iPad as a Rotating Digital Sign for Craft Fairs, Pop-Up Shops, and Cafés",
+      "deck": "Turn an iPad (iPadOS 17+) into an offline, ad-free rotating counter sign for craft fairs, pop-up shops, and cafés with Freezon Banner—free Split into pages or one-time Pro Auto-play playlists.",
+      "download": "Download on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Running a weekend market stall, pop-up counter, or neighborhood coffee bar usually means juggling four announcements at once—today's special, prices, payment methods, and your social handle—while outdoor Wi-Fi barely loads a webpage. With “Freezon Banner”, you can turn an iPad (iPadOS 17 or later) into a clean, full-screen rotating counter sign that works completely offline, with no account, no monthly signage subscription, and no ads interrupting customers.",
+            "Depending on how many designs you want to rotate, you can start free with automatic multi-page flipping inside one banner, or loop an entire playlist of mixed text and hand-drawn signs with a single one-time Pro upgrade."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Option 1 (Free): Rotate Multiple Announcements With Split Into Pages",
+          "paragraphs": [
+            "If you want one clean style cycling through three or four counter messages—without shrinking your letters to fit everything on a single screen—use **Static** mode with **Split into pages**, which is completely free.",
+            "1. Open Freezon Banner on your iPad in landscape orientation and enter your booth details across separate lines—for example: “TODAY'S SPECIAL” / “Iced Oat Latte” / “Tap to Pay Accepted” / “Follow @oakandbean”.",
+            "2. Set **Mode** to **Static** and turn **Split into pages** on.",
+            "3. Adjust the manual text size until each line looks bold and effortless to read from across your table. Freezon Banner automatically splits the text into balanced full-screen pages instead of cramming it down.",
+            "4. Set your page timing between **1 and 10 seconds** (5–7 seconds works well so shoppers walking past can finish reading each card).",
+            "5. Pick a crisp free style such as **System** (Bold or Heavy) or **Heavy Sans**, pair **Standard**, **Outline**, or **Dot Matrix** text effects with a high-contrast preset from **Recommended Pairs** (like **Bright Yellow / Black** or **White / Black** on a **Solid** background), and tap **Go Full Screen**.",
+            "For a single welcome header or check-in pointer at a lobby desk, see our separate guide on [turning an iPad into a full-screen reception LED sign](https://freezonapp.com/guides/ipad-full-screen-led-sign/), or check how [full-screen static text works on iPhone and iPad](https://freezonapp.com/guides/show-full-screen-text-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Option 2 (Pro): Loop a Playlist of Mixed Text and Hand-Drawn Signs",
+          "paragraphs": [
+            "Want your counter display to rotate between completely different layouts—like a bold **Dot Matrix** price banner, a scrolling seasonal promo, and a hand-drawn coffee doodle made with Apple Pencil?",
+            "1. Create each sign separately (text banners in **Create**, custom illustrations in **Draw** using the free **Solid pen** and **Pencil** or Pro brushes) and star them into your **Favorites**.",
+            "2. Organize booth signs into a dedicated **Group** (such as “Weekend Market” or “Morning Menu”) and drag cards into the exact order you want shoppers to see.",
+            "3. Start **Auto-play** on that group. Freezon Banner loops sequentially through every displayable sign in the group—each scrolling sign finishes a full pass, paged text runs through all of its pages, and single-screen static signs or hand-drawn banners stay up for 3 seconds by default before advancing.",
+            "New users can save up to 5 Favorites for free; upgrading once to **Freezon Banner Pro** (one-time lifetime purchase, no subscription) unlocks **Auto-play** looping, custom **Groups** (up to 20 items per group), up to **100 Favorites**, plus **Neon**, **LED Grid**, custom colors, and extra fonts and drawing tools."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Keep Your Counter iPad Awake, Readable, and Customer-Proof",
+          "paragraphs": [
+            "A counter sign runs for hours in busy aisles, so four quick habits keep it trouble-free from setup to tear-down:",
+            "**Lock the display controls:** Once in full screen, tap once and hit **Lock**. Curious kids or elbows brushing the stand cannot exit your menu or open settings; press **Hold to Unlock** for about one second when you need to update a sold-out item.",
+            "**Match brightness to your booth lighting:** **Use Maximum Brightness in Full Screen** stays on by default, which is essential under bright outdoor market canopies. For cozy indoor coffee counters, toggle it off in **Settings** and dial brightness down so the screen blends cleanly with your space.",
+            "**Plug into a power bank or outlet:** Full-screen display keeps the iPad awake in the foreground all day, so run a charging cable neatly behind your stand.",
+            "**Copy text signs to a second table device:** Running two booths or pairing an iPad with a spare iPhone at the register? You can [share an LED text banner between iPhone and iPad](https://freezonapp.com/guides/share-led-banner-iphone-ipad/) using a short share code (up to 50 characters) or a .freezonbanner configuration file—no Wi-Fi server needed."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "paragraphs": [
+            "**Does Freezon Banner need Wi-Fi to run a rotating sign at an outdoor craft fair?** No. Text editing, hand-drawing, Split into pages, Favorites, and Pro Auto-play all run offline locally on your iPad (iPadOS 17 or later) with no account required.",
+            "**What is the difference between free Split into pages and Pro Auto-play?** **Split into pages** (free) automatically flips pages inside a single static text banner every 1 to 10 seconds using one shared style. **Auto-play** (one-time Pro) sequentially loops multiple separate saved signs—mixing static text, scrolling announcements, and hand-drawn illustrations inside a Favorite group.",
+            "**Can shoppers accidentally change my sign if they tap the iPad screen?** Tap the full-screen display once and tap **Lock** to lock the in-app controls. Anyone tapping the screen will stay on your rotating sign until you press **Hold to Unlock** for about one second."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "The English Create editor in Static mode with Split into pages enabled for multi-line craft fair and café counter notices, ready to tap Go Full Screen.",
+        "Full-screen Split into pages display showing page 1 of a rotating counter announcement with the Lock control bar visible."
+      ]
+    },
+    "zh-Hans": {
+      "title": "市集摆摊、快闪店与咖啡吧台指南：把 iPad 变成轮播电子招牌",
+      "deck": "用 iPad（iPadOS 17 及以上）搭配「定格手持弹幕」离线打造市集摆摊 iPad 电子招牌与快闪店、咖啡吧台轮播电子牌：免费静态分页自动换页，或一次性买断 Pro 循环播放文字与手绘分组，无需账号、无订阅、无广告。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "周末在市集摆摊、经营快闪店柜台或社区咖啡吧台时，常常需要同时展示四类信息——今日特饮、价格、收款方式和社交账号，而户外市集的 Wi-Fi 往往连网页都打不开。使用「定格手持弹幕」，你可以把一台运行 iPadOS 17 及以上的 iPad 变成简洁的全屏轮播电子牌，完全离线运行，无需登录账号，没有按月收费的标牌订阅，也不会弹出广告打断顾客。",
+            "根据你要轮播的画面数量，你可以先免费在单条灯牌里开启自动分页翻页，也可以通过一次性的终身 Pro 升级，循环播放由文字灯牌和手绘招牌组成的完整列表。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "方案一（免费）：用「分页显示」轮播多条公告",
+          "paragraphs": [
+            "如果你想用统一、利落的版式循环展示三四条吧台或摊位信息，又不想为了硬塞进一屏而把字缩得很小，可以直接使用完全免费的**静态**模式搭配**分页显示**。",
+            "1. 横屏打开「定格手持弹幕」，把摊位公告分行输入，例如：“今日特供” / “冰燕麦拿铁” / “支持扫码与刷卡” / “关注 @oakandbean”。",
+            "2. 将**模式**设为**静态**，并打开**分页显示**。",
+            "3. 手动调大字号，直到每一行字在摊位另一侧也能一眼看清。应用会自动把多行内容拆分成均衡的全屏页面，而不会强行缩小字号挤成一团。",
+            "4. 在 **1 到 10 秒**之间设定每页停留时间（建议 5–7 秒，方便路过的顾客完整读完每一页）。",
+            "5. 挑选清晰的免费样式，例如**系统字体**（粗体或重粗）或**超粗黑体**，将**标准**、**空心**或**灯珠**文字效果与**推荐配色**中的高对比度预设组合搭配（如**纯色**背景上的**亮黄／黑**或**白／黑**），然后点击**全屏展示**。",
+            "如果你只是在前台或签到桌放一块固定欢迎牌或方向指引牌，可以查看另一篇[将 iPad 变成全屏接待 LED 标牌的指南](https://freezonapp.com/guides/zh-Hans/ipad-full-screen-led-sign/)，或了解[如何在 iPhone 或 iPad 上全屏显示静态大字](https://freezonapp.com/guides/zh-Hans/show-full-screen-text-iphone-ipad/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "方案二（Pro）：循环播放文字与手绘混排灯牌列表",
+          "paragraphs": [
+            "想让吧台或摊位的 iPad 电子招牌在完全不同的版式之间自动切换——比如醒目的**灯珠**价目牌、滚动播放的季节促销条幅，再穿插一张用 Apple Pencil 手绘的咖啡插画？",
+            "1. 分别制作每一张招牌（在**创作**中做文字灯牌，在**手绘**中用免费的**实线笔**和**铅笔**或 Pro 画笔绘制手绘插画），并星标加入**收藏**。",
+            "2. 将摊位招牌整理进专属**分组**（例如“周末市集”或“早间菜单”），按希望顾客看到的先后顺序拖动排序。",
+            "3. 对该分组启动**自动播放**。应用会按顺序循环展示分组内所有可展示的作品：滚动文字会播完一整轮再切换，分页文字会播完所有页面，单屏静态文字和手绘招牌默认停留 3 秒后自动切到下一张。",
+            "新用户可免费保存最多 5 条收藏；一次性升级**「定格手持弹幕」Pro**（终身买断、无订阅）即可解锁**自动播放**循环、自定义**分组**（每组最多 20 条）、最多 **100 条收藏**，以及**霓虹**、**LED 网格**、自定义颜色与更多字体和手绘工具。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "让吧台 iPad 全天常亮、清晰易读又防误触",
+          "paragraphs": [
+            "市集与咖啡吧台的轮播电子牌往往要在人来人往的动线旁连续亮上好几个小时，养成以下四个小习惯就能从开摊省心到收摊：",
+            "**锁定显示控制：** 进入全屏后轻点一下屏幕并点击**锁定**。好奇的小朋友或路过碰到的手肘都无法退出菜单或误开设置；需要临时修改售罄品项时，按住**长按解锁**约 1 秒即可解锁。",
+            "**按现场光线调整亮度：** **全屏时使用最大亮度**默认开启，在明亮的户外市集遮阳棚下非常实用。若放在光线柔和的室内咖啡吧台，可在**设置**中关闭该开关并手动调低亮度，让屏幕更自然地融入门店氛围。",
+            "**接上移动电源或插座：** 全屏展示在前台运行时会整天保持屏幕常亮，建议把充电线整齐藏在支架后方持续供电。",
+            "**把文字招牌复制到第二台台面设备：** 同时摆两个摊位，或想在收银台旁配一台备用 iPhone？你可以通过短分享码（文字限 50 个字符以内）或 .freezonbanner 配置文件[在 iPhone 和 iPad 之间共享 LED 文字横幅](https://freezonapp.com/guides/zh-Hans/share-led-banner-iphone-ipad/)，无需搭建 Wi-Fi 服务器。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常见问题",
+          "paragraphs": [
+            "**在户外市集运行轮播电子招牌需要 Wi-Fi 吗？** 不需要。文字编辑、手绘、分页显示、收藏与 Pro 自动播放均在 iPad（iPadOS 17 及以上）本机离线运行，且无需注册账号。",
+            "**免费的「分页显示」和 Pro「自动播放」有什么区别？** **分页显示**（免费）是在同一条静态文字灯牌内，使用同一套样式每隔 1 到 10 秒自动翻页。**自动播放**（一次性买断 Pro）则是对收藏分组内的多张独立已存作品按顺序循环播放，可混排静态文字、滚动公告与手绘插画。",
+            "**顾客不小心点到 iPad 屏幕，会改乱我的招牌吗？** 在全屏状态下轻点一次画面再点**锁定**，即可锁定应用内控制栏。之后无论谁碰到屏幕，画面都会继续轮播，直到你按住**长按解锁**约 1 秒才会恢复操作。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "英文创作界面处于静态模式并已开启分页显示（Split into pages），用于多行市集与咖啡吧台公告，可直接点击全屏展示。",
+        "全屏分页显示画面，正在展示轮播吧台公告的第 1 页，并显示锁定（Lock）控制栏。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "市集、快閃店與咖啡廳櫃檯看板：把 iPad 變成輪播電子招牌",
+      "deck": "用 iPad（iPadOS 17 以上）搭配「定格手持彈幕」離線打造市集電子看板與攤位輪播電子招牌：免費靜態分頁自動換頁，或一次性買斷 Pro 循環播放文字與手繪分組，免帳號、無訂閱、無廣告。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "經營週末手作市集攤位、快閃店櫃檯或街角咖啡廳吧台時，往往得同時公告四件事——今日限定、價目、付款方式與社群帳號，但戶外市集的 Wi-Fi 連網頁都載不動。透過「定格手持彈幕」，你可以將運行 iPadOS 17 以上的 iPad 變成清爽的全螢幕市集電子看板，完全離線運作，免註冊帳號、不必付月費訂閱數位看板服務，也不會有廣告跳出來打擾客人。",
+            "依你想輪播的畫面多寡，可以先免費在單一招牌內啟用自動多頁切換，或透過一次性買斷的 Pro 升級，循環播放由文字招牌與手繪插畫混排而成的完整清單。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "方案一（免費）：用「分頁顯示」輪播多則攤位公告",
+          "paragraphs": [
+            "如果你希望用統一簡潔的版式輪播三、四則櫃檯資訊，又不想為了擠進單一畫面而把字縮得太小，直接使用完全免費的**靜態**模式搭配**分頁顯示**即可。",
+            "1. 將 iPad 橫放開啟「定格手持彈幕」，把攤位資訊分行輸入，例如：「今日特調」／「冰燕麥拿鐵」／「支援行動支付」／「追蹤 @oakandbean」。",
+            "2. 將**模式**設為**靜態**，並開啟**分頁顯示**。",
+            "3. 手動調大字體大小，讓每一行字隔著攤位桌面依然粗大好讀。App 會自動把內容拆分成視覺平衡的全螢幕頁面，不會硬把文字縮小塞成一團。",
+            "4. 在 **1 到 10 秒**之間設定換頁間隔（建議 5–7 秒，讓經過的逛展客人有足夠時間讀完每一頁）。",
+            "5. 挑選俐落的免費樣式，例如**系統字體**（粗體或重粗）或**超粗黑體**，將**標準**、**外框**或**燈珠**文字效果搭配**推薦配色**的高對比組合（例如**純色**背景上的**亮黃／黑**或**白／黑**），最後點按**全螢幕展示**。",
+            "若你只需要在接待處或報到桌放一塊單一歡迎標題或動線指引牌，可參考另一篇[將 iPad 變成全螢幕接待 LED 看板指南](https://freezonapp.com/guides/zh-Hant/ipad-full-screen-led-sign/)，或了解[如何在 iPhone 或 iPad 上顯示全螢幕大字](https://freezonapp.com/guides/zh-Hant/show-full-screen-text-iphone-ipad/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "方案二（Pro）：循環播放文字與手繪混排清單",
+          "paragraphs": [
+            "想讓咖啡廳櫃檯看板或攤位輪播電子招牌在截然不同的設計之間切換——例如醒目的**燈珠**價目牌、捲動播放的季節優惠，以及用 Apple Pencil 繪製的手繪咖啡小圖？",
+            "1. 分別製作每一款招牌（在**創作**建立文字看板，在**手繪**使用免費的**實線筆**與**鉛筆**或 Pro 畫筆繪製插畫），並加上星號存進**收藏**。",
+            "2. 把攤位招牌整理到專屬**分組**（如「週末市集」或「早間菜單」），再依希望客人看到的順序拖曳卡片排列。",
+            "3. 對該分組啟動**自動播放**。App 會依序循環播放分組內所有可顯示的招牌——捲動文字會完整播完一輪再換張，分頁文字會播完所有頁數，單一畫面靜態文字與手繪招牌預設停留 3 秒後再切到下一張。",
+            "新用戶可免費儲存最多 5 筆收藏；一次性升級**「定格手持彈幕」Pro**（終身買斷、無訂閱）即可解鎖**自動播放**循環、自訂**分組**（每組最多 20 項）、最多 **100 筆收藏**，以及**霓虹**、**LED 網格**、自訂顏色與更多字型及手繪工具。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "讓櫃檯 iPad 保持常亮、清晰好讀且防誤觸",
+          "paragraphs": [
+            "攤位與櫃檯看板往往會在人潮擁擠的走道旁連續顯示數小時，養成這四個習慣就能從開攤安心用到收攤：",
+            "**鎖定螢幕控制項：** 進入全螢幕後輕點畫面一次並點按**鎖定**。好奇的小朋友或手肘不小心碰到立架都無法跳出菜單或打開設定；要更新售完品項時，按住**長按解鎖**約 1 秒即可。",
+            "**配合現場燈光調整亮度：** **全螢幕時使用最大亮度**預設開啟，在明亮的戶外市集帳篷下格外關鍵；若是燈光溫馨的室內咖啡廳櫃檯，可在**設定**中關閉此開關並手動調低亮度，讓畫面自然融入空間。",
+            "**接上行動電源或插座：** 全螢幕展示在前景運作時會整天保持螢幕清醒，建議把充電線俐落收在立架後方持續供電。",
+            "**將文字看板複製到第二台桌面裝置：** 同時擺兩桌攤位，或在收銀台旁多放一支備用 iPhone？你可以透過短分享碼（文字上限 50 字元）或 .freezonbanner 設定檔[在 iPhone 與 iPad 之間分享 LED 跑馬燈文字看板](https://freezonapp.com/guides/zh-Hant/share-led-banner-iphone-ipad/)，完全不需要架設 Wi-Fi 伺服器。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "常見問題",
+          "paragraphs": [
+            "**在戶外手作市集執行輪播電子招牌需要 Wi-Fi 嗎？** 不需要。文字編輯、手繪、分頁顯示、收藏與 Pro 自動播放全都在 iPad（iPadOS 17 以上）本機離線運作，無需帳號。",
+            "**免費的「分頁顯示」與 Pro「自動播放」差在哪裡？** **分頁顯示**（免費）是在同一則靜態文字看板中，套用單一樣式每隔 1 到 10 秒自動翻頁；**自動播放**（一次性買斷 Pro）則是在收藏分組內依序循環播放多張獨立儲存的招牌，能把靜態文字、捲動公告與手繪插畫混排在一起。",
+            "**客人不小心點到 iPad 螢幕，會改到我的招牌嗎？** 在全螢幕畫面輕點一次並點按**鎖定**，即可鎖住 App 內控制項。旁人再怎麼點擊螢幕，畫面都會維持在你的輪播招牌，直到你按住**長按解鎖**約 1 秒才會解鎖。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "英文創作介面處於靜態模式並開啟分頁顯示（Split into pages），用於多行市集與咖啡廳櫃檯公告，可直接點擊全螢幕展示。",
+        "全螢幕分頁顯示畫面，呈現輪播櫃檯公告的第 1 頁，並顯示鎖定（Lock）控制列。"
+      ]
+    },
+    "ja": {
+      "title": "マルシェ・ポップアップ・カフェのカウンター案内板に！iPadを自動切替デジタルサイネージとして使う方法",
+      "deck": "iPad（iPadOS 17以降）と「Freezon Banner」でオフラインのマルシェ看板やイベント出店デジタルサイネージを作成。アカウント・月額課金・広告なしで、無料のページ分割切替や買い切りProの自動再生ループに対応します。",
+      "download": "App Store でダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "週末のマルシェ出店、ポップアップショップのカウンター、街のカフェでは、本日のおすすめ・価格・決済方法・SNSアカウントといった複数の案内を同時に伝えたくなりますが、屋外イベントのWi-FiではWebページすら開けないことがよくあります。「Freezon Banner」を使えば、iPad（iPadOS 17以降）をすっきりした全画面のマルシェ看板・カフェカウンター案内板に変えられ、アカウント不要・月額サブスクリプション不要・広告なしで完全にオフライン動作します。",
+            "切り替えたいデザインの量に応じて、まずは無料のページ分割機能で1つのバナー内を自動めくり表示するか、1回限りの買い切りProアップグレードでテキストと手描きサインを混ぜたプレイリスト全体をループ再生できます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "方法1（無料）：ページ分割で複数のお知らせを自動切替する",
+          "paragraphs": [
+            "統一感のあるすっきりしたデザインで3〜4件のカウンター案内を順に切り替えたいとき、文字を小さく詰めて1画面に押し込む代わりに、完全無料の**固定**モードと**ページ分割**を使いましょう。",
+            "1. iPadを横向きにしてFreezon Bannerを開き、ブースの案内を行ごとに分けて入力します（例：「本日のおすすめ」 / 「アイスオーツラテ」 / 「タッチ決済対応」 / 「@oakandbean をフォロー」）。",
+            "2. **モード**を**固定**に設定し、**ページ分割**をオンにします。",
+            "3. テーブル越しでもくっきり読みやすい大きさになるまで手動で文字サイズを調整します。Freezon Bannerは文字を無理に縮小せず、見やすいバランスの全画面ページへ自動で分割します。",
+            "4. 各ページの表示時間を **1〜10秒** の間で設定します（通りすがりのお客さまが各カードを読み終えやすい5〜7秒が目安です）。",
+            "5. **システム**（太字または極太）や**極太ゴシック**など視認性の高い無料フォントを選び、**標準**・**アウトライン**・**ドットマトリクス**の文字効果と**単色**背景の**おすすめ配色**（**明るい黄 / 黒**や**白 / 黒**など高コントラスト配色）を組み合わせて**全画面表示**をタップします。",
+            "受付デスク向けのシンプルなウェルカムボードや案内表示には、[iPadを全画面LEDサインにする方法](https://freezonapp.com/guides/ja/ipad-full-screen-led-sign/)や、[iPhoneやiPadの全画面で大きな文字を表示する方法](https://freezonapp.com/guides/ja/show-full-screen-text-iphone-ipad/)も参考にしてください。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "方法2（Pro）：テキストと手描きサインを混ぜたプレイリストをループ再生する",
+          "paragraphs": [
+            "イベント出店のデジタルサイネージとして、くっきりした**ドットマトリクス**の価格表示、季節限定キャンペーンのスクロール告知、さらにApple Pencilで描いたコーヒーイラストなど、まったく異なるレイアウトを順番に切り替えたい場合はProのグループ再生が便利です。",
+            "1. それぞれのサインを個別に作成し（テキストバナーは**作成**で、手描きイラストは**手描き**の無料**実線ペン**・**鉛筆**やProブラシで作成）、星印を付けて**お気に入り**に保存します。",
+            "2. ブース用のサインを専用**グループ**（「週末マルシェ」や「モーニングメニュー」など）にまとめ、お客さまに見せたい順番へカードをドラッグして並べ替えます。",
+            "3. そのグループで**自動再生**を開始します。Freezon Bannerはグループ内の表示可能なすべてのサインを順にループ再生します。スクロール表示は1周完了してから次へ進み、ページ分割テキストは全ページを表示し終えてから進み、1画面の固定表示や手描きサインは初期設定で3秒表示されたあと切り替わります。",
+            "新規ユーザーは無料で最大5件のお気に入りを保存できます。1回限りの買い切り版 **Freezon Banner Pro**（サブスクリプションなし）にアップグレードすると、**自動再生**ループ、カスタム**グループ**（1グループあたり最大20件）、最大 **100件のお気に入り**に加え、**ネオン**、**LEDグリッド**、カスタムカラー、追加フォントや描画ツールが解放されます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "カウンターのiPadをスリープさせず、見やすく誤操作も防ぐコツ",
+          "paragraphs": [
+            "人通りの多い通路やカウンターで何時間も表示し続けるサインは、次の4つの習慣を押さえておくと準備から撤収まで安心です。",
+            "**表示コントロールをロックする：** 全画面表示にしたら画面を1回タップして**ロック**を押しましょう。小さなお子さまが触れたり、スタンドに肘が当たったりしてもメニュー画面が閉じたり設定が開いたりしません。売り切れ商品の書き換えなどが必要なときは、**長押しで解除**を約1秒押すだけで元に戻せます。",
+            "**ブースの明るさに合わせて輝度を調整する：** 初期設定では**全画面時に最大輝度を使用**がオンになっており、明るい屋外マルシェのテント下で重宝します。落ち着いた照明の屋内カフェカウンターでは、**設定**でこのスイッチをオフにして明るさを控えめに調整すると空間に自然になじみます。",
+            "**モバイルバッテリーやコンセントに接続する：** 全画面表示がフォアグラウンドにある間、iPadは1日中スリープせず点灯し続けるため、充電ケーブルをスタンドの後ろにすっきり配線しておきましょう。",
+            "**テキストサインを2台目の端末へコピーする：** ブースを2か所構える場合や、レジ横に予備のiPhoneを並べる場合は、短い共有コード（50文字まで）または .freezonbanner 設定ファイルを使って[iPhoneとiPadの間でLEDテキストバナーを共有する方法](https://freezonapp.com/guides/ja/share-led-banner-iphone-ipad/)が便利です。Wi-Fiサーバーは必要ありません。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "よくある質問",
+          "paragraphs": [
+            "**屋外マルシェで自動切替サインを動かすのにWi-Fiは必要ですか？** いいえ。テキスト編集、手描き、ページ分割、お気に入り、Proの自動再生はすべてiPad（iPadOS 17以降）の端末内でオフライン動作し、アカウント登録も不要です。",
+            "**無料の「ページ分割」とProの「自動再生」の違いは何ですか？** **ページ分割**（無料）は、1つの固定テキストバナー内で共通のスタイルのまま1〜10秒ごとにページを自動切り替えします。**自動再生**（買い切りPro）は、お気に入りグループ内の複数・別々の保存済みサイン（固定テキスト、スクロール告知、手描きイラストの混在）を順番にループ再生します。",
+            "**お客さまがiPadの画面に触れて表示が変わってしまうことはありませんか？** 全画面表示中に画面を1回タップして**ロック**を選ぶと、アプリ内の操作コントロールがロックされます。誰かが画面をタップしても自動切替サインのまま維持され、**長押しで解除**を約1秒押すまで操作は有効になりません。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "英語の作成画面（固定モード）。マルシェやカフェの複数行カウンター案内向けに「ページ分割」がオンになっており、全画面表示の準備が整っています。",
+        "「ページ分割」の全画面表示。自動切替カウンター案内の1ページ目が表示され、ロック（Lock）操作バーが見えています。"
+      ]
+    },
+    "ko": {
+      "title": "플리마켓·팝업스토어·카페 카운터에서 아이패드를 순환 디지털 안내판으로 쓰는 방법",
+      "deck": "iPad(iPadOS 17 이상)와 ‘Freezon Banner’로 오프라인 플리마켓 아이패드 안내판, 팝업스토어 아이패드 전광판, 카페 카운터 아이패드 메뉴판을 만들어 보세요. 계정·구독·광고 없이 무료 페이지 나누기 또는 1회 구매 Pro 자동 재생을 지원합니다.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "주말 플리마켓 부스, 팝업스토어 카운터, 동네 카페를 운영하다 보면 오늘의 추천 메뉴, 가격, 결제 수단, SNS 계정까지 네 가지 안내를 한꺼번에 띄워야 할 때가 많습니다. 하지만 야외 행사장 Wi-Fi는 웹페이지 하나도 제대로 열리지 않기 일쑤입니다. ‘Freezon Banner’를 사용하면 iPad(iPadOS 17 이상)를 깔끔한 전체 화면 순환 카운터 안내판으로 만들 수 있으며, 계정이나 월간 디지털 사이니지 구독, 손님 시선을 방해하는 광고 없이 완전히 오프라인으로 작동합니다.",
+            "순환해서 보여 줄 디자인 수에 따라 하나의 배너 안에서 자동으로 여러 페이지를 넘기는 무료 기능으로 시작하거나, 1회 구매 Pro 업그레이드로 텍스트와 손그림 안내판을 섞은 전체 재생목록을 반복 재생할 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "방법 1(무료): 페이지 나누기로 여러 안내 문구 순환 표시하기",
+          "paragraphs": [
+            "한 화면에 억지로 글자를 줄여 넣지 않고, 깔끔한 하나의 스타일로 서너 가지 카운터 안내를 번갈아 보여 주고 싶다면 완전 무료인 **고정** 모드의 **페이지 나누기**를 사용하세요.",
+            "1. 아이패드를 가로 방향으로 두고 Freezon Banner를 열어 부스 안내 문구를 줄바꿈으로 나누어 입력합니다(예: “오늘의 추천” / “아이스 오트 라떼” / “카드·간편결제 가능” / “@oakandbean 팔로우”).",
+            "2. **모드**를 **고정**으로 설정하고 **페이지 나누기**를 켭니다.",
+            "3. 테이블 건너편에서도 굵고 편하게 읽힐 때까지 수동 글자 크기를 조절합니다. Freezon Banner가 내용을 한 화면에 구겨 넣지 않고 균형 잡힌 전체 화면 페이지로 자동 분할합니다.",
+            "4. 페이지 전환 시간을 **1~10초** 사이로 설정합니다(지나가는 손님이 각 화면을 끝까지 읽기 좋은 5~7초를 추천합니다).",
+            "5. **시스템**(Bold 또는 Heavy)이나 **초굵은 고딕** 같은 또렷한 무료 글꼴을 고르고, **기본**, **외곽선**, **도트 매트릭스** 텍스트 효과에 **단색** 배경의 **추천 조합**(예: **밝은 노랑 / 검정** 또는 **흰색 / 검정**)을 조합한 뒤 **전체 화면 보기**를 탭하세요.",
+            "안내 데스크용 단일 환영 문구나 체크인 방향 표시가 필요하다면 [iPad를 전체 화면 LED 전광판으로 활용하는 방법](https://freezonapp.com/guides/ko/ipad-full-screen-led-sign/)이나 [아이폰·아이패드 전체 화면에 큰 글씨 띄우기](https://freezonapp.com/guides/ko/show-full-screen-text-iphone-ipad/) 가이드도 함께 확인해 보세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "방법 2(Pro): 텍스트와 손그림 전광판을 섞은 재생목록 반복하기",
+          "paragraphs": [
+            "팝업스토어 아이패드 전광판이나 카페 카운터 아이패드 메뉴판에서 굵직한 **도트 매트릭스** 가격표, 흐르는 시즌 프로모션 문구, Apple Pencil로 그린 커피 일러스트처럼 전혀 다른 레이아웃을 번갈아 띄우고 싶다면 그룹 자동 재생을 활용해 보세요.",
+            "1. 각 안내판을 따로 만든 뒤(텍스트 배너는 **만들기**에서, 직접 그린 일러스트는 **그리기**에서 무료 **실선 펜**과 **연필** 또는 Pro 브러시로 제작) 별표를 눌러 **즐겨찾기**에 저장합니다.",
+            "2. 부스용 안내판을 전용 **그룹**(예: “주말 플리마켓” 또는 “모닝 메뉴”)에 정리하고, 손님에게 보여 줄 정확한 순서대로 카드를 드래그해 배치합니다.",
+            "3. 해당 그룹에서 **자동 재생**을 시작하세요. Freezon Banner가 그룹 안의 표시 가능한 모든 안내판을 순서대로 반복 재생합니다. 스크롤 배너는 한 바퀴를 끝까지 마친 뒤 넘어가고, 페이지 나누기 텍스트는 모든 페이지를 차례로 보여 주며, 단일 화면 고정 텍스트나 손그림 배너는 기본 3초 동안 머문 뒤 다음 화면으로 넘어갑니다.",
+            "신규 사용자는 최대 5개의 즐겨찾기를 무료로 저장할 수 있습니다. 구독 없는 1회 평생 구매 **Freezon Banner Pro**로 업그레이드하면 **자동 재생** 반복, 사용자 지정 **그룹**(그룹당 최대 20개 항목), 최대 **100개 즐겨찾기**와 함께 **네온**, **LED 그리드**, 사용자 지정 색상, 추가 글꼴과 그리기 도구가 잠금 해제됩니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "카운터 아이패드를 꺼짐·눈부심·오작동 없이 운영하는 4가지 팁",
+          "paragraphs": [
+            "분주한 통로와 카운터에서 몇 시간씩 켜 두는 플리마켓 아이패드 안내판은 아래 네 가지 습관만 챙겨도 준비부터 철수까지 문제없이 운영할 수 있습니다.",
+            "**화면 제어 잠그기:** 전체 화면에 들어간 뒤 화면을 한 번 탭하고 **잠금**을 누르세요. 호기심 많은 어린이나 지나가다 스친 팔꿈치 때문에 메뉴가 닫히거나 설정이 열리지 않습니다. 품절 메뉴를 수정할 때는 **길게 눌러 잠금 해제**를 약 1초간 누르면 됩니다.",
+            "**부스 조명에 맞춰 밝기 조절하기:** 기본으로 켜져 있는 **전체 화면에서 최대 밝기 사용**은 햇빛이 강한 야외 마켓 천막 아래에서 필수입니다. 아늑한 실내 카페 카운터에서는 **설정**에서 이 옵션을 끄고 화면 밝기를 낮춰 매장 분위기와 자연스럽게 맞추세요.",
+            "**보조 배터리나 콘센트 연결하기:** 전체 화면 표시는 포그라운드 실행 중 아이패드 화면을 하루 종일 켜진 상태로 유지하므로, 거치대 뒤쪽으로 충전 케이블을 깔끔하게 연결해 두는 것이 좋습니다.",
+            "**텍스트 안내판을 두 번째 기기로 복사하기:** 부스를 두 곳 운영하거나 계산대에 여분의 아이폰을 함께 세워 두고 싶다면, 짧은 공유 코드(최대 50자) 또는 .freezonbanner 설정 파일로 [iPhone과 iPad 간에 LED 전광판을 공유](https://freezonapp.com/guides/ko/share-led-banner-iphone-ipad/)할 수 있으며 Wi-Fi 서버가 필요 없습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "자주 묻는 질문",
+          "paragraphs": [
+            "**야외 플리마켓에서 순환 안내판을 돌리려면 Wi-Fi가 필요한가요?** 아니요. 텍스트 편집, 손그림 그리기, 페이지 나누기, 즐겨찾기, Pro 자동 재생 모두 계정 없이 iPad(iPadOS 17 이상) 기기 안에서 오프라인으로 실행됩니다.",
+            "**무료 페이지 나누기와 Pro 자동 재생의 차이는 무엇인가요?** **페이지 나누기**(무료)는 하나의 고정 텍스트 배너 안에서 같은 스타일로 1~10초마다 페이지를 자동 전환합니다. **자동 재생**(1회 구매 Pro)은 즐겨찾기 그룹에 담긴 여러 개의 개별 저장 안내판(고정 텍스트, 스크롤 공지, 손그림 일러스트 혼합)을 순서대로 반복 재생합니다.",
+            "**손님이 아이패드 화면을 탭하면 안내판이 실수로 바뀔 수 있나요?** 전체 화면에서 한 번 탭한 뒤 **잠금**을 누르면 앱 내 조작 버튼이 잠깁니다. 누군가 화면을 건드려도 **길게 눌러 잠금 해제**를 약 1초간 누르기 전까지 순환 안내판이 그대로 유지됩니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "고정 모드에서 페이지 나누기(Split into pages)가 켜진 영문 작성 화면. 플리마켓·카페 카운터용 여러 줄 안내가 입력되어 있으며 전체 화면 보기 준비가 되어 있습니다.",
+        "페이지 나누기 전체 화면 표시 모습. 순환 카운터 안내의 1페이지와 잠금(Lock) 제어 바가 보입니다."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo usar un iPad como letrero digital rotativo para ferias, puestos pop-up y cafeterías",
+      "deck": "Convierte un iPad (iPadOS 17+) en un letrero digital rotativo sin conexión ni anuncios para ferias, puestos pop-up y cafeterías con «Freezon Banner»: rotación gratuita con Split into pages o listas con Auto-play en Pro de pago único.",
+      "download": "Descargar en el App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Atender un puesto de feria de fin de semana, un puesto pop-up o una barra de café de barrio suele implicar mostrar cuatro avisos a la vez —la especialidad del día, precios, métodos de pago y tu cuenta de redes sociales— mientras el Wi-Fi al aire libre apenas alcanza para cargar una página web. Con «Freezon Banner», puedes convertir un iPad (iPadOS 17 o posterior) en un letrero digital rotativo en iPad para feria o cafetería, limpio y en pantalla completa, que funciona totalmente sin conexión, sin cuenta, sin suscripción mensual de señalización y sin anuncios que interrumpan a tus clientes.",
+            "Según cuántos diseños quieras alternar, puedes empezar gratis con el cambio automático de páginas dentro de un solo letrero, o reproducir en bucle una lista completa que combine carteles de texto y dibujos hechos a mano mediante una única compra de Pro."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Opción 1 (gratis): rota varios anuncios con Split into pages",
+          "paragraphs": [
+            "Si buscas un estilo limpio que alterne entre tres o cuatro avisos de mostrador —sin encoger las letras para que todo quepa en una sola pantalla—, usa el modo **Static** con **Split into pages**, que es completamente gratis.",
+            "1. Abre Freezon Banner en tu iPad en orientación horizontal y escribe los datos de tu puesto en líneas separadas; por ejemplo: “ESPECIAL DE HOY” / “Latte frío de avena” / “Aceptamos pago sin contacto” / “Síguenos @oakandbean”.",
+            "2. Selecciona **Static** en **Mode** y activa **Split into pages**.",
+            "3. Ajusta el tamaño manual del texto hasta que cada línea se vea gruesa y fácil de leer desde el otro lado de la mesa. Freezon Banner divide el texto automáticamente en páginas equilibradas a pantalla completa en lugar de amontonarlo.",
+            "4. Configura el tiempo por página entre **1 y 10 segundos** (de 5 a 7 segundos funciona muy bien para que quienes pasan caminando alcancen a leer cada tarjeta).",
+            "5. Elige un estilo gratuito nítido como **System** (Bold o Heavy) o **Heavy Sans**, combina los efectos de texto **Standard**, **Outline** o **Dot Matrix** con un par de alto contraste en **Recommended Pairs** (como **Bright Yellow / Black** o **White / Black** sobre fondo **Solid**) y toca **Go Full Screen**.",
+            "Si solo necesitas un saludo fijo o una indicación en un mostrador de recepción, consulta nuestra guía aparte sobre [cómo convertir un iPad en un letrero LED de pantalla completa](https://freezonapp.com/guides/es-419/ipad-full-screen-led-sign/), o revisa [cómo mostrar texto grande en toda la pantalla del iPhone o iPad](https://freezonapp.com/guides/es-419/show-full-screen-text-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Opción 2 (Pro): reproduce en bucle una lista con texto y dibujos a mano",
+          "paragraphs": [
+            "¿Quieres que la pantalla de tu mostrador alterne entre diseños totalmente distintos, como una lista de precios en **Dot Matrix**, una promoción de temporada con texto en movimiento y un dibujo de café hecho a mano con Apple Pencil?",
+            "1. Crea cada letrero por separado (letreros de texto en **Create** e ilustraciones en **Draw** usando las herramientas gratuitas **Solid pen** y **Pencil**, o pinceles Pro) y márcalos con estrella en **Favorites**.",
+            "2. Organiza los carteles de tu puesto en un **Group** dedicado (como “Feria de fin de semana” o “Menú de mañana”) y arrastra las tarjetas en el orden exacto en que quieres que las vean tus clientes.",
+            "3. Inicia **Auto-play** en ese grupo. Freezon Banner reproduce en bucle y en orden cada letrero mostrable del grupo: cada letrero en desplazamiento completa un recorrido entero, el texto paginado recorre todas sus páginas y los letreros estáticos de una pantalla o los dibujos a mano permanecen 3 segundos por defecto antes de avanzar.",
+            "Los usuarios nuevos pueden guardar hasta 5 favoritos gratis; una sola actualización a **Freezon Banner Pro** (compra única de por vida, sin suscripción) desbloquea la reproducción en bucle **Auto-play**, **Groups** personalizados (hasta 20 elementos por grupo), hasta **100 Favorites**, además de **Neon**, **LED Grid**, colores personalizados y fuentes y herramientas de dibujo adicionales."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mantén el iPad de tu mostrador encendido, legible y a prueba de toques",
+          "paragraphs": [
+            "Un letrero de mostrador funciona durante horas en pasillos concurridos, así que cuatro hábitos rápidos lo mantienen libre de problemas desde que montas el puesto hasta el cierre:",
+            "**Bloquea los controles de pantalla:** Una vez en pantalla completa, toca la pantalla una vez y elige **Lock**. Así, niños curiosos o roces accidentales contra el soporte no podrán cerrar tu menú ni abrir ajustes; mantén presionado **Hold to Unlock** alrededor de un segundo cuando necesites actualizar un producto agotado.",
+            "**Ajusta el brillo a la luz de tu puesto:** **Use Maximum Brightness in Full Screen** viene activado de forma predeterminada, algo esencial bajo carpas luminosas en ferias al aire libre. Para barras de café interiores con luz cálida, desactívalo en **Settings** y baja el brillo para que la pantalla combine con el ambiente.",
+            "**Conéctalo a una batería externa o toma de corriente:** La pantalla completa mantiene el iPad despierto en primer plano todo el día, así que pasa un cable de carga discretamente detrás del soporte.",
+            "**Copia letreros de texto a un segundo dispositivo de mesa:** ¿Atiendes dos puestos o combinas un iPad con un iPhone extra junto a la caja? Puedes [compartir un letrero de texto LED entre iPhone y iPad](https://freezonapp.com/guides/es-419/share-led-banner-iphone-ipad/) con un código corto (hasta 50 caracteres) o un archivo de configuración .freezonbanner, sin necesidad de un servidor Wi-Fi."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Preguntas frecuentes",
+          "paragraphs": [
+            "**¿Freezon Banner necesita Wi-Fi para mostrar un letrero rotativo en una feria al aire libre?** No. La edición de texto, el dibujo a mano, Split into pages, Favorites y Pro Auto-play funcionan localmente sin conexión en tu iPad (iPadOS 17 o posterior) y sin crear una cuenta.",
+            "**¿Cuál es la diferencia entre Split into pages gratis y Pro Auto-play?** **Split into pages** (gratis) pasa páginas automáticamente dentro de un solo letrero de texto estático cada 1 a 10 segundos con un mismo estilo. **Auto-play** (Pro de pago único) reproduce en bucle y en orden varios letreros guardados por separado, mezclando texto estático, anuncios en movimiento e ilustraciones dibujadas a mano dentro de un grupo de favoritos.",
+            "**¿Los clientes pueden cambiar mi letrero por accidente si tocan la pantalla del iPad?** Toca una vez la pantalla completa y pulsa **Lock** para bloquear los controles dentro de la app. Quien toque la pantalla seguirá viendo tu letrero rotativo hasta que mantengas presionado **Hold to Unlock** durante aproximadamente un segundo."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Editor Create en inglés en modo Static con Split into pages activado para avisos de varias líneas en ferias y cafeterías, listo para tocar Go Full Screen.",
+        "Pantalla completa de Split into pages mostrando la página 1 de un aviso rotativo de mostrador con la barra de control Lock visible."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como usar um iPad como placa digital rotativa para feiras, lojas pop-up e cafeterias",
+      "deck": "Transforme um iPad (iPadOS 17+) em uma placa digital rotativa no iPad para feira ou cafeteria, 100% offline e sem anúncios com “Freezon Banner”: rotação grátis com Split into pages ou playlist com Auto-play no Pro de compra única.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Tocar uma barraca de feira de fim de semana, um balcão de loja pop-up ou uma cafeteria de bairro costuma exigir mostrar quatro avisos ao mesmo tempo — o destaque do dia, preços, formas de pagamento e seu perfil nas redes sociais — enquanto o Wi-Fi ao ar livre mal carrega uma página. Com o “Freezon Banner”, você transforma um iPad (iPadOS 17 ou posterior) em uma placa digital rotativa no iPad para feira ou cafeteria, limpa e em tela cheia, que funciona totalmente offline, sem conta, sem mensalidade de sinalização digital e sem anúncios interrompendo os clientes.",
+            "Conforme o número de layouts que você quer alternar, dá para começar de graça com a troca automática de páginas dentro de um único letreiro ou colocar em loop uma playlist inteira misturando placas de texto e desenhos à mão com um único upgrade Pro."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Opção 1 (grátis): alterne vários avisos com Split into pages",
+          "paragraphs": [
+            "Se você quer um visual limpo alternando entre três ou quatro recados no balcão — sem encolher as letras para espremer tudo em uma única tela — use o modo **Static** com **Split into pages**, que é totalmente gratuito.",
+            "1. Abra o Freezon Banner no iPad na horizontal e digite as informações da sua barraca ou balcão em linhas separadas — por exemplo: “ESPECIAL DE HOJE” / “Latte Gelado de Aveia” / “Aceitamos Pix e Aproximação” / “Siga @oakandbean”.",
+            "2. Defina **Mode** como **Static** e ative **Split into pages**.",
+            "3. Ajuste o tamanho manual do texto até cada linha ficar marcante e fácil de ler do outro lado da mesa. O Freezon Banner divide o texto automaticamente em páginas equilibradas em tela cheia em vez de apertar as letras.",
+            "4. Escolha o tempo de cada página entre **1 e 10 segundos** (de 5 a 7 segundos funciona bem para quem passa andando conseguir ler cada cartão até o fim).",
+            "5. Selecione um estilo gratuito nítido, como **System** (Bold ou Heavy) ou **Heavy Sans**, combine os efeitos de texto **Standard**, **Outline** ou **Dot Matrix** com uma paleta de alto contraste em **Recommended Pairs** (como **Bright Yellow / Black** ou **White / Black** em fundo **Solid**) e toque em **Go Full Screen**.",
+            "Para um aviso único de boas-vindas ou placa de recepção em mesa de check-in, veja nosso guia separado sobre [como transformar um iPad em um letreiro LED em tela cheia](https://freezonapp.com/guides/pt-BR/ipad-full-screen-led-sign/), ou confira [como mostrar letras grandes na tela inteira do iPhone ou iPad](https://freezonapp.com/guides/pt-BR/show-full-screen-text-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Opção 2 (Pro): reproduza em loop uma lista com placas de texto e desenhos à mão",
+          "paragraphs": [
+            "Quer que a tela do balcão alterne entre visuais bem diferentes — como uma tabela de preços em **Dot Matrix**, uma promoção sazonal com texto em rolagem e uma ilustração de café desenhada à mão com o Apple Pencil?",
+            "1. Crie cada placa separadamente (letreiros de texto em **Create** e ilustrações em **Draw** usando as ferramentas gratuitas **Solid pen** e **Pencil**, ou pincéis Pro) e marque-as com estrela em **Favorites**.",
+            "2. Organize as placas do ponto de venda em um **Group** próprio (como “Feira de Domingo” ou “Cardápio da Manhã”) e arraste os cartões exatamente na ordem que você quer mostrar aos clientes.",
+            "3. Inicie o **Auto-play** nesse grupo. O Freezon Banner percorre em loop e em sequência todas as placas exibíveis do grupo — cada texto com rolagem completa uma passagem inteira, textos paginados passam por todas as páginas e placas estáticas de tela única ou desenhos à mão ficam 3 segundos na tela por padrão antes de avançar.",
+            "Novos usuários podem salvar até 5 favoritos de graça; um upgrade único para o **Freezon Banner Pro** (compra única vitalícia, sem assinatura) libera o loop de **Auto-play**, **Groups** personalizados (até 20 itens por grupo), até **100 Favorites**, além de **Neon**, **LED Grid**, cores personalizadas e fontes e ferramentas de desenho extras."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Mantenha o iPad do balcão aceso, legível e à prova de toques",
+          "paragraphs": [
+            "Uma placa de balcão fica ligada por horas em corredores movimentados, então quatro cuidados simples evitam imprevistos da montagem ao encerramento:",
+            "**Trave os controles da tela:** Já em tela cheia, toque uma vez na tela e selecione **Lock**. Crianças curiosas ou cotovelos esbarrando no suporte não conseguem sair do cardápio nem abrir ajustes; pressione **Hold to Unlock** por cerca de um segundo quando precisar atualizar um item esgotado.",
+            "**Combine o brilho com a iluminação do espaço:** **Use Maximum Brightness in Full Screen** fica ligado por padrão, o que faz toda a diferença sob tendas claras de feiras ao ar livre. Em cafeterias internas aconchegantes, desative a opção em **Settings** e reduza o brilho para a tela harmonizar com o ambiente.",
+            "**Conecte a um power bank ou tomada:** A exibição em tela cheia mantém o iPad desperto em primeiro plano o dia todo, então passe um cabo de energia discretamente atrás do suporte.",
+            "**Copie placas de texto para um segundo aparelho na mesa:** Opera duas barracas ou quer usar um iPad junto com um iPhone reserva no caixa? Você pode [compartilhar um letreiro de texto LED entre iPhone e iPad](https://freezonapp.com/guides/pt-BR/share-led-banner-iphone-ipad/) com um código curto (até 50 caracteres) ou um arquivo de configuração .freezonbanner — sem precisar de servidor Wi-Fi."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Perguntas frequentes",
+          "paragraphs": [
+            "**O Freezon Banner precisa de Wi-Fi para rodar uma placa rotativa em uma feira ao ar livre?** Não. Edição de texto, desenho à mão, Split into pages, Favorites e Pro Auto-play rodam localmente offline no seu iPad (iPadOS 17 ou posterior), sem precisar de conta.",
+            "**Qual é a diferença entre o Split into pages gratuito e o Auto-play do Pro?** O **Split into pages** (grátis) troca páginas automaticamente dentro de uma única placa de texto estático a cada 1 a 10 segundos usando um só estilo. O **Auto-play** (compra única Pro) coloca em loop sequencial várias placas salvas separadamente — misturando texto estático, avisos em rolagem e ilustrações feitas à mão dentro de um grupo de favoritos.",
+            "**Os clientes podem alterar minha placa por acidente se tocarem na tela do iPad?** Toque uma vez na exibição em tela cheia e aperte **Lock** para travar os controles dentro do app. Quem tocar na tela continuará vendo sua placa rotativa até você manter **Hold to Unlock** pressionado por cerca de um segundo."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Editor Create em inglês no modo Static com Split into pages ativado para avisos em várias linhas de feiras e cafeterias, pronto para tocar em Go Full Screen.",
+        "Exibição em tela cheia de Split into pages mostrando a página 1 de um aviso rotativo de balcão com a barra de controle Lock visível."
+      ]
+    }
+  }
+}

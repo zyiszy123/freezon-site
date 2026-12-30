@@ -1,0 +1,477 @@
+{
+  "slug": "big-text-sign-loud-bar-club-iphone",
+  "product": "banner",
+  "screens": [
+    "bar-order-fullscreen",
+    "bar-order-editor"
+  ],
+  "screenLocale": "en",
+  "screenSections": [
+    1,
+    2
+  ],
+  "content": {
+    "en": {
+      "title": "How to Show Big Text in a Loud Bar or Club on iPhone (Order Drinks & Song Requests)",
+      "deck": "Flash high-contrast big text full screen on your iPhone to order drinks, request DJ tracks, or flag down friends in loud bars and clubs—offline, with no account and no ads.",
+      "download": "Download on the App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Shouting across a packed bar or leaning over a DJ booth rarely works when the bass is shaking the floor—and typing in Apple Notes leaves tiny gray letters on a blinding white background that nobody can read in low light. With “Freezon Banner”, you can type a short drink order, song request, or meetup cue and flash it full screen in bold, high-contrast letters on a dark background—completely offline, with no account and no pop-up ads in basement clubs where signal drops out.",
+            "Because Freezon Banner hides every toolbar in full screen and automatically turns text landscape on iPhone by default, a bartender, DJ, or friend across the room can read your screen in a single glance."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Order Drinks Across a Crowded Bar in Seconds",
+          "paragraphs": [
+            "When a bartender finally glances your way, you have about two seconds to make your order clear. Keep the phrasing short and set up high-contrast dark-room colors so your screen stays readable without blinding anyone standing next to you.",
+            "1. Open Freezon Banner, type a short order across one or two clean lines—such as “2 GIN” / “& TONIC” or “1 WATER + 1 IPA”—and choose **Static** under **Mode**.",
+            "2. Leave **Text Size** on automatic so the letters expand to fill the screen cleanly.",
+            "3. Under **Colors**, pick a dark-room preset from **Recommended Pairs** such as **Bright Yellow / Black**, **Electric Cyan / Black**, or **White / Black** on a **Solid** background. Dark backgrounds cut glare in dimly lit bars while bright letters pop immediately.",
+            "4. Tap **Go Full Screen**. On iPhone, **Auto Landscape in Full Screen** rotates your sign horizontally by default so every letter is wider and easier to spot across the counter.",
+            "If you want a closer look at sizing and static formatting for everyday signs, see our guide on [showing big text full screen on iPhone or iPad](https://freezonapp.com/guides/show-full-screen-text-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Send Clear DJ Requests or Quick Notes Without Shouting",
+          "paragraphs": [
+            "If you want to suggest a track or ask a friend a quick question over loud music, short static lines beat fast scrolling in close quarters—nobody wants to wait ten seconds for a long marquee to finish passing across the screen.",
+            "**Keep song requests punchy:** Type the artist and track title in two short lines (for example, “NEXT SONG:” / “DAFT PUNK”), or switch to **Scroll** mode with **Horizontal** movement at a slow pace only if the title runs long.",
+            "**Avoid accidental taps in a crowd:** Once you go full screen, tap once and hit **Lock** so elbows or gripping the phone edge will not close your message. Press **Hold to Unlock** for about one second whenever you are ready to type the next line.",
+            "**Tame brightness in pitch-black rooms:** Freezon Banner enables **Use Maximum Brightness in Full Screen** by default. In a dark lounge where full brightness feels too harsh up close, turn that switch off in **Settings** and keep your iPhone brightness at a comfortable mid-level."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Save Your Go-To Orders and Spot Friends Across the Room",
+          "paragraphs": [
+            "New users can save up to **5 Favorites** for free in Freezon Banner (plus up to 20 recent signs automatically), and tap **Previous** or **Next** right inside full screen to flip between saved cards in one hand. If you want up to 100 Favorites, custom **Groups**, **Neon** / **Breathing Neon** effects, or **LED Grid** textures, the one-time Freezon Banner Pro purchase unlocks them with no subscription.",
+            "Trying to flag down friends who just walked into a dark venue? Tap the flashlight icon at the top of the **Create** screen to open **Cheer Flashlight** and hold up a glowing full-screen color pattern (Mint, Ice blue, Pink, Warm white, or White) in a Steady or Slow rhythm—much friendlier on people's eyes than waving a harsh white rear flashlight. Learn more color and rhythm pairings in our guide to [turning your iPhone screen into a glow stick](https://freezonapp.com/guides/iphone-concert-light-stick/).",
+            "For other offline sign uses—from pickup signs to marquee banners—explore what this [free LED banner app for iPhone](https://freezonapp.com/guides/free-led-banner-app-iphone/) includes out of the box.",
+            "Instead of retyping the same drink or message all night, star your regulars ahead of time:"
+          ],
+          "bullets": [
+            "2 GIN & TONIC",
+            "WATER PLEASE",
+            "CHECK PLEASE",
+            "MEET AT THE BAR",
+            "HEADING OUTSIDE"
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "paragraphs": [
+            "**Does Freezon Banner work in basement bars or clubs with no signal?** Yes. Typing, switching colors, accessing saved Favorites, Cheer Flashlight screen patterns, and full-screen display all run locally on your iPhone or iPad (iOS 17 / iPadOS 17 or later) with no account and no internet connection required.",
+            "**What features are free for ordering drinks or messaging in loud places?** Static full-screen text, scrolling text, **System** (five weights), **Pixel**, and **Heavy Sans** fonts, **Standard**, **Outline**, and **Dot Matrix** effects, preset **Recommended Pairs** on a solid background, full-screen **Lock**, Cheer Flashlight screen colors and rhythms, up to 20 Recents, and up to 5 Favorites for new users are all free.",
+            "**Does Cheer Flashlight change the color of my iPhone's rear camera flash?** No. Cheer Flashlight lights up your screen in five colors and rhythms; the rear hardware flashlight toggle controls only your device's white LED flash separately."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Full-screen landscape display on iPhone showing “2 GIN & TONIC” in bold bright yellow text on a pure black background.",
+        "The English Create editor in Static mode showing “NEXT SONG: DAFT PUNK” in bright electric cyan on a black background with Go Full Screen ready."
+      ]
+    },
+    "zh-Hans": {
+      "title": "太吵听不清怎么手机打大字？iPhone 酒吧点单、点歌与 Livehouse 找朋友指南",
+      "deck": "在音乐震耳的酒吧、夜店或 Livehouse，用 iPhone 全屏亮出黑底高对比大字点酒、给 DJ 点歌或举屏找朋友——离线可用，无需登录，也没有弹窗广告。",
+      "download": "在 App Store 下载",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "挤在人声鼎沸的吧台前喊话，或是凑到 DJ 台边沟通，现场低音一响几乎谁都听不清；而用系统备忘录打字，白花花的刺眼底色配着浅灰小字，在暗光环境里根本看不清。用「定格手持弹幕」当酒吧点歌手机弹幕或太吵听不清时的手机打大字工具，只需输入一句简短的点单、歌名或集合提示，就能在黑底上全屏亮出粗大醒目的高对比文字——全程离线运行，无需登录，在没信号的地下酒吧也不会弹出广告。",
+            "进入全屏后，「定格手持弹幕」会隐藏所有工具栏，并在 iPhone 上默认自动横屏放大文字，隔着吧台或人群，调酒师、DJ 或朋友一眼就能读懂你的屏幕。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "几秒钟在拥挤吧台亮出清晰点单",
+          "paragraphs": [
+            "当调酒师终于朝你这边看过来时，往往只有两秒钟交代清楚要喝什么。把内容写短，再配上暗光友好的高对比配色，既能一眼看清，又不会把身旁的人晃得睁不开眼。",
+            "1. 打开「定格手持弹幕」，分一到两行输入简短点单——例如「2杯金汤力」或「1杯水 + 1杯IPA」——并在**模式**下选择**静态**。",
+            "2. **字号**保持自动，让文字干净地放大填满整块屏幕。",
+            "3. 在**颜色**里的**推荐配色**中挑选适合暗场的深底组合，如**亮黄黑底**、**电光青黑底**或**白字黑底**，背景选择**纯色**。深色底能压住眩光，亮色大字在昏暗吧台立刻跳出来。",
+            "4. 点击**全屏展示**。在 iPhone 上，**全屏自动横屏**默认开启，文字会自动横过来显示，每个字都更宽大，隔着吧台也更好辨认。",
+            "如果想进一步了解日常静态标牌的字号与排版设置，可以参考我们的[在 iPhone 或 iPad 上显示全屏大字指南](https://freezonapp.com/guides/zh-Hans/show-full-screen-text-iphone-ipad/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "不用扯着嗓子：给 DJ 点歌或快速传话",
+          "paragraphs": [
+            "想在震耳音乐里向 DJ 点一首歌，或是问身边朋友一句短话，近距离下简短的静态大字比快速滚动的字幕更管用——没人愿意盯着手机等上十秒，才把一句长弹幕看完。",
+            "**点歌内容尽量精简：**把歌手和歌名分成两行短字（例如「下一首：」／「DAFT PUNK」）；只有歌名确实很长时，再切到**滚动**模式，选**横向**移动并调成较慢速度。",
+            "**人群中防误触退出：**进入全屏后轻点屏幕一次，再点**锁定**，这样被胳膊肘碰到或单手捏住边框都不会关掉画面。准备输入下一句时，按住**长按解锁**约 1 秒即可恢复。",
+            "**暗场里按需调低刺眼亮度：**应用默认开启**全屏最高亮度**。如果在灯光极暗的清吧或卡座近距离展示显得太晃眼，可以在**设置**里关掉该开关，让 iPhone 维持在柔和舒适的中等亮度。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "收藏常用点单，在 Livehouse 一眼找到朋友",
+          "paragraphs": [
+            "新用户在「定格手持弹幕」里可以免费保存最多 **5 条收藏**（并自动留存最近使用过的 20 条记录），进入全屏后单手点**上一条**或**下一条**就能在存好的卡片间快速切换。如果需要最多 100 条收藏、自定义**分组**、**霓虹**／**呼吸霓虹**效果或 **LED 网格**纹理，一次性买断 Pro 即可全部解锁，无需订阅。",
+            "朋友刚进昏暗的 Livehouse 找不到你在哪？点击**创作**页顶部的手电筒图标打开**应援闪光灯**，把屏幕切换成柔和的彩色动态光效（薄荷绿、冰蓝、粉色、暖白或白色）并配**常亮**或**慢闪**节奏举起来，比举着刺眼的背面白色手电筒对周围人友好得多。更多颜色和节奏搭配可查看[用 iPhone 屏幕做应援灯指南](https://freezonapp.com/guides/zh-Hans/iphone-concert-light-stick/)。",
+            "除了酒吧点单和夜场找人，想了解接机牌、滚动横幅等更多离线大字用法，也可以看看这款 [iPhone 免费手持弹幕应用](https://freezonapp.com/guides/zh-Hans/free-led-banner-app-iphone/)开箱即用的功能。",
+            "与其整晚反复重打同一句点酒或集合提示，不如提前把高频短句加进收藏："
+          ],
+          "bullets": [
+            "2杯金汤力",
+            "麻烦来杯水",
+            "买单谢谢",
+            "吧台见",
+            "我先去门口"
+          ]
+        },
+        {
+          "heading": "常见问题",
+          "paragraphs": [
+            "**在没有信号的地下酒吧或夜店里也能用吗？** 可以。打字、换配色、调取已保存的收藏、应援闪光灯屏幕光效以及全屏展示，全部在 iPhone 或 iPad（需 iOS 17 或 iPadOS 17 及以上系统）本机离线运行，无需登录，也不需要联网。",
+            "**在吵闹场所点单或传话，哪些功能免费可用？** 全屏静态大字、滚动字幕、**系统**（5 档字重）、**像素体**与**超粗黑体**字体，**标准**、**空心**与**灯珠**文字效果，纯色背景下的预设**推荐配色**，全屏**锁定**，应援闪光灯屏幕颜色与节奏，最多 20 条最近使用记录，以及新用户最多 5 条收藏全部免费。",
+            "**应援闪光灯会改变 iPhone 背面闪光灯的颜色吗？** 不会。应援闪光灯是用手机屏幕点亮五种颜色和节奏图案；背面硬件手电筒开关仅单独控制机身自带的白色 LED 闪光灯。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "iPhone 全屏横屏展示效果，纯黑底色上以粗体亮黄色显示「2 GIN & TONIC」。",
+        "英文创作页处于静态模式，黑底电光青字显示「NEXT SONG: DAFT PUNK」，可直接点击进入全屏展示。"
+      ]
+    },
+    "zh-Hant": {
+      "title": "太吵聽不清楚怎麼辦？用 iPhone 在酒吧點酒、夜店點歌秀手機大字",
+      "deck": "在音樂震耳的酒吧或夜店，把 iPhone 變成離線高對比手機大字與夜店跑馬燈 App，幾秒點酒、向 DJ 點歌或在暗場找朋友，免帳號、無廣告。",
+      "download": "在 App Store 下載",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "在擠滿人的吧檯前扯嗓子喊，或湊近 DJ 台說話，低音一響往往誰都聽不清楚；若打開備忘錄打字，刺眼的白底配淡灰小字，在昏暗燈光下根本沒人看得見。用「定格手持彈幕」把手機當成酒吧點酒手機大字與夜店跑馬燈 App，輸入簡短點酒內容、歌名或集合提示，就能在深色底色上全螢幕亮出粗大高對比文字——全程離線運作、無需帳號，在沒訊號的地下酒吧也不會跳出廣告。",
+            "因為「定格手持彈幕」進入全螢幕會隱藏所有工具列，並在 iPhone 上預設自動轉成橫向顯示，調酒師、DJ 或遠處的朋友瞄一眼就能看懂你的畫面。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "幾秒在擁擠吧檯亮出清楚點酒內容",
+          "paragraphs": [
+            "當調酒師終於轉頭看向你時，通常只有兩秒鐘讓對方看懂要點什麼。字句越精簡越好，並選好暗場高對比配色，清楚好讀又不刺身旁人的眼睛。",
+            "1. 開啟「定格手持彈幕」，分一到兩行輸入簡短點酒內容——例如「2杯琴通寧」或「1杯水 + 1杯IPA」——並在**模式**選擇**靜態**。",
+            "2. **字體大小**保持自動，讓字體俐落放大填滿畫面。",
+            "3. 在**顏色**的**推薦配色**中挑選適合暗室的組合，例如**亮黃黑底**、**電光青黑底**或**白字黑底**，背景維持**純色**。深色背景可減少昏暗吧檯的刺眼反光，亮字能瞬間跳出來。",
+            "4. 點一下**全螢幕展示**。在 iPhone 上，**全螢幕自動橫向**預設開啟，會把字牌自動轉橫，讓每個字更寬大，隔著吧檯也能輕鬆辨認。",
+            "想進一步看日常靜態字牌的字體大小與排版建議，可參考我們的[如何在 iPhone 或 iPad 上顯示全螢幕大字指南](https://freezonapp.com/guides/zh-Hant/show-full-screen-text-iphone-ipad/)。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "不用大喊：向 DJ 點歌或快速傳話",
+          "paragraphs": [
+            "在音樂震耳的環境裡想向 DJ 推薦曲目，或跟朋友問一句簡短的話，近距離下簡短的靜態字行比高速跑馬燈更好用——沒人想等十秒鐘看完一條慢慢滑過去的長字幕。",
+            "**點歌字句精簡有力：**把歌手與歌名分成兩行短字（例如「下一首：」／「DAFT PUNK」）；只有歌名真的太長時，再切到**捲動**模式並選較慢速度的**橫向**移動。",
+            "**在人群中避免誤觸：**進入全螢幕後輕點一下畫面並點**鎖定**，就算被手肘撞到或單手握到螢幕邊緣也不會關掉訊息。要改打下一句時，按住**長按解鎖**約 1 秒即可。",
+            "**全黑場地調整舒適亮度：**「定格手持彈幕」預設開啟**全螢幕最高亮度**。在燈光很暗的酒吧或包廂裡近距離給人看若覺得太亮，可到**設定**關閉該開關，讓 iPhone 保持柔和的中等亮度。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "收藏常點酒單，在暗場一眼找到朋友",
+          "paragraphs": [
+            "新用戶在「定格手持彈幕」可免費儲存最多 **5 則收藏**（並自動保留最近使用過的 20 筆記錄），在全螢幕狀態下單手點**上一則**或**下一則**就能快速切換存好的卡片。若需要最多 100 則收藏、自訂**分組**、**霓虹**／**呼吸霓虹**效果或 **LED 網格**紋理，一次性買斷 Pro 即可解鎖，無需訂閱。",
+            "想揮手示意剛走進暗場的朋友你在哪裡？點一下**創作**畫面頂端的手電筒圖示進入**應援手電筒**，舉起發光的全螢幕彩色光影（薄荷綠、冰藍、粉紅、暖白或白色）搭配**恆亮**或**慢閃**節奏，比揮舞刺眼的機背白色手電筒友善得多。更多顏色與節奏搭配可參考[把 iPhone 螢幕變成演唱會螢光棒指南](https://freezonapp.com/guides/zh-Hant/iphone-concert-light-stick/)。",
+            "想發掘接機舉牌、捲動跑馬燈等其他離線看板用法，也歡迎看看這款 [iPhone 免費跑馬燈 App](https://freezonapp.com/guides/zh-Hant/free-led-banner-app-iphone/) 內建的實用功能。",
+            "與其整晚反覆重打同一句點酒或找人訊息，不如先把常用字句加入收藏："
+          ],
+          "bullets": [
+            "2杯琴通寧",
+            "請給我水",
+            "結帳謝謝",
+            "吧檯見",
+            "我先去外面"
+          ]
+        },
+        {
+          "heading": "常見問題",
+          "paragraphs": [
+            "**在沒有訊號的地下酒吧或夜店也能用嗎？** 可以。打字、切換顏色、開啟已儲存的收藏、應援手電筒螢幕光影與全螢幕顯示全部在 iPhone 或 iPad（iOS 17 / iPadOS 17 以上）本機離線執行，無需帳號，也不需要網路連線。",
+            "**在吵雜場地用手機點酒或傳話，哪些功能是免費的？** 全螢幕靜態文字、捲動文字、**系統**（五種字重）、**像素體**與**超粗黑體**字體，**標準**、**外框**與**燈珠**文字效果，純色背景下的預設**推薦配色**，全螢幕**鎖定**，應援手電筒螢幕顏色與節奏，最多 20 筆最近使用，以及新用戶最多 5 則收藏全部免費。",
+            "**應援手電筒會改變 iPhone 機背相機閃光燈的顏色嗎？** 不會。應援手電筒是以手機螢幕呈現五種顏色與節奏光影；機背硬體手電筒開關僅獨立控制裝置原本的白色 LED 閃光燈。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "iPhone 全螢幕橫向顯示畫面，純黑背景上以粗體亮黃字呈現「2 GIN & TONIC」。",
+        "英文創作畫面處於靜態模式，黑底電光青字顯示「NEXT SONG: DAFT PUNK」，隨時可點按進入全螢幕。"
+      ]
+    },
+    "ja": {
+      "title": "うるさいバーやクラブで大きな文字を見せる方法：iPhoneで注文・DJリクエスト",
+      "deck": "重低音が響くクラブやバーでも、iPhoneの全画面に暗い背景と高コントラストな大きな文字を表示して注文や曲リクエスト、待ち合わせをスムーズに。オフライン・広告なしで使えます。",
+      "download": "App Storeでダウンロード",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "混雑したバーのカウンター越しに叫んだり、DJブースへ身を乗り出して話しかけたりしても、重低音が鳴り響くフロアではなかなか伝わりません。メモアプリに入力しても、まぶしい白背景に小さなグレーの文字では暗い店内ですぐに読めません。「Freezon Banner」をクラブの文字表示アプリや、うるさい場所で文字を見せるアプリとして使えば、短いドリンク注文や曲のリクエスト、合流の合図を暗い背景に高コントラストな大きな文字で全画面表示できます。アカウント登録不要・完全オフライン対応で、電波が届きにくい地下のクラブでもポップアップ広告は一切出ません。",
+            "全画面表示ではツールバーがすべて隠れ、iPhoneでは初期設定で自動的に横向きへ回転するため、バーテンダーやDJ、離れた場所にいる友達もひと目で画面を読み取れます。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "混雑したバーで数秒のうちに注文を伝える",
+          "paragraphs": [
+            "バーテンダーと目が合った瞬間、注文を伝えられる時間は2秒ほどしかありません。バーでの注文にiPhoneの大きな文字を使うときは、言葉を短くまとめ、暗い店内でも周囲をまぶしくしない高コントラスト配色を選んでおきましょう。",
+            "1. Freezon Bannerを開き、「2 GIN」／「& TONIC」や「ジントニック×2」のように1〜2行の短い注文を入力して、**モード**で**固定**を選びます。",
+            "2. **文字サイズ**は自動のままにして、文字が画面いっぱいにすっきり大きく広がるようにします。",
+            "3. **カラー**の**おすすめ配色**から、**明るい黄 / 黒**、**エレクトリックシアン / 黒**、**白 / 黒**など**単色**背景の暗所向け配色を選びます。黒背景なら薄暗いバーでもまぶしさを抑えつつ、明るい文字だけがくっきり際立ちます。",
+            "4. **全画面表示**をタップします。iPhoneでは**全画面時に自動で横向き**が初期設定でオンになっているため、画面が横向きになり、カウンター越しでも読みやすい横幅の大きな文字になります。",
+            "日常のボード作りでのサイズ調整や固定レイアウトのコツを詳しく知りたい場合は、[iPhoneやiPadの全画面で大きな文字を表示する方法](https://freezonapp.com/guides/ja/show-full-screen-text-iphone-ipad/)もご覧ください。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "叫ばずにDJリクエストや短いひと言を伝える",
+          "paragraphs": [
+            "大音量のフロアで曲をリクエストしたり、友達にちょっと声をかけたりするときは、至近距離では高速スクロールよりも短い固定表示のほうが伝わります。長いテロップが流れ切るまで10秒待つ人はほとんどいません。",
+            "**曲のリクエストは短くまとめる：**アーティスト名と曲名を2行の短い文字で入力します（例：「NEXT SONG:」／「DAFT PUNK」）。タイトルが長い場合だけ、**スクロール**モードの**横方向**をゆっくりした速度で使いましょう。",
+            "**人混みでの誤タップを防ぐ：**全画面にしたら画面を一度タップして**ロック**を押しておくと、肘が当たったり端末の端を握ったりしても表示が閉じません。次の言葉を入力したいときは、**長押しで解除**を約1秒押すだけで解除できます。",
+            "**真っ暗な店内では明るさを控えめにする：**Freezon Bannerは初期設定で**全画面時に最大輝度を使用**がオンになっています。暗いラウンジで近くから見せるときにまぶしすぎる場合は、**設定**でこのスイッチをオフにし、iPhone本体の明るさをちょうどよい中程度に保ちましょう。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "定番の注文を保存して、暗いフロアで友達に気づいてもらう",
+          "paragraphs": [
+            "新規ユーザーでもFreezon Bannerに無料で最大 **5件のお気に入り**を保存でき（最近使ったサインも最大20件まで自動保存）、全画面のまま片手で**前へ**・**次へ**をタップして登録済みのカードを切り替えられます。最大100件のお気に入り、カスタム**グループ**、**ネオン**／**ブリージングネオン**効果、**LEDグリッド**背景が必要な場合は、サブスクリプション不要の買い切り版Freezon Banner Proで解放できます。",
+            "暗い会場に入ってきたばかりの友達へ居場所を知らせたいときは、**作成**画面上部の懐中電灯アイコンから**応援フラッシュライト**を開き、画面全体がやさしく光るカラーパターン（ミント、アイスブルー、ピンク、ウォームホワイト、ホワイト）を常時点灯やスローのリズムで掲げてみてください。強烈な背面の白色ライトを振るより周囲の目にもずっと親切です。色とリズムの詳しい組み合わせは、[iPhoneの画面をライブ用ペンライト代わりにする方法](https://freezonapp.com/guides/ja/iphone-concert-light-stick/)で紹介しています。",
+            "空港での出迎えボードやスクロール看板など、その他のオフライン活用例については、[iPhone向け無料電光掲示板アプリ](https://freezonapp.com/guides/ja/free-led-banner-app-iphone/)で最初から使える機能もチェックしてみてください。",
+            "一晩中同じ注文やメッセージを打ち直す代わりに、よく使う定番フレーズをあらかじめお気に入りに登録しておきましょう。"
+          ],
+          "bullets": [
+            "ジントニック 2杯",
+            "お水お願いします",
+            "お会計お願いします",
+            "バーカウンターにいます",
+            "外に出ます"
+          ]
+        },
+        {
+          "heading": "よくある質問",
+          "paragraphs": [
+            "**電波の届かない地下のバーやクラブでも使えますか？** はい。文字入力、配色の変更、保存済みお気に入りの呼び出し、応援フラッシュライトの画面パターン、全画面表示はすべてiPhoneやiPad（iOS 17 / iPadOS 17以降）の端末内で動作し、アカウントもインターネット接続も不要です。",
+            "**うるさい場所での注文ややり取りに無料で使える機能は何ですか？** 全画面の固定表示、スクロール表示、**システム**（5段階の太さ）・**ピクセル**・**極太ゴシック**フォント、**標準**・**アウトライン**・**LEDドット**文字効果、単色背景のプリセット**おすすめ配色**、全画面**ロック**、応援フラッシュライトの画面カラーとリズム、最大20件の最近使った履歴、新規ユーザー向けの最大5件のお気に入りはすべて無料です。",
+            "**応援フラッシュライトでiPhone背面のカメラフラッシュの色も変わりますか？** いいえ。応援フラッシュライトは前面の画面を5色とリズムで光らせる機能です。背面のハードウェアフラッシュライトスイッチは、端末の白色LEDフラッシュのみを個別に制御します。"
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "iPhoneの横向き全画面表示。真っ黒な背景に明るい黄色の太字で「2 GIN & TONIC」が表示されています。",
+        "英語の作成画面（固定モード）。黒背景に鮮やかなエレクトリックシアンで「NEXT SONG: DAFT PUNK」を入力し、全画面表示の準備が整っています。"
+      ]
+    },
+    "ko": {
+      "title": "시끄러운 바·클럽에서 아이폰 큰 글씨 띄우기: 음료 주문과 DJ 신청곡 팁",
+      "deck": "음악 소리가 큰 클럽이나 바에서 계정·광고 없이 오프라인으로 아이폰 전체 화면 큰 글씨를 띄워 주문, 신청곡 전달, 친구 찾기를 한 번에 해결하세요.",
+      "download": "App Store에서 다운로드",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "사람이 가득 찬 바 카운터 너머로 소리치거나 DJ 부스 쪽으로 몸을 기울여 말해 봐도 바닥까지 울리는 베이스 앞에서는 잘 들리지 않습니다. 기본 메모 앱에 적자니 눈부신 흰 배경에 작은 회색 글씨라 어두운 조명에서는 아무도 읽지 못합니다. ‘Freezon Banner’를 클럽 전광판 어플이나 시끄러운 곳 글자 띄우기 앱으로 쓰면 짧은 음료 주문, 신청곡, 자리 안내를 어두운 배경 위 굵고 선명한 고대비 큰 글씨로 전체 화면에 바로 띄울 수 있습니다. 계정 로그인도, 지하 클럽처럼 신호가 끊긴 곳에서 갑자기 뜨는 팝업 광고도 없이 완전히 오프라인으로 작동합니다.",
+            "전체 화면에서는 모든 도구 모음이 사라지고 아이폰에서는 기본 설정으로 자동 가로 전환되므로, 바텐더나 DJ, 공간 건너편의 친구도 한눈에 화면을 읽을 수 있습니다."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "붐비는 바에서 몇 초 만에 정확하게 주문하기",
+          "paragraphs": [
+            "바텐더와 눈이 마주쳤을 때 주문을 또렷하게 전할 시간은 2초 남짓입니다. 바에서 주문 글자 앱을 쓸 때는 문구를 최대한 짧게 쓰고 어두운 실내에 맞는 고대비 배색을 맞춰 두면, 옆 사람 눈을 부시게 하지 않으면서도 화면이 또렷하게 읽힙니다.",
+            "1. Freezon Banner를 열고 “진토닉 2잔” 또는 “물 1 + IPA 1”처럼 한두 줄의 짧은 주문을 입력한 뒤 **모드**에서 **고정**을 선택하세요.",
+            "2. **글자 크기**는 자동으로 두어 글자가 화면을 깔끔하게 채우도록 합니다.",
+            "3. **색상**의 **추천 조합**에서 **단색** 배경의 어두운 실내 프리셋(**밝은 노랑 / 검정**, **일렉트릭 시안 / 검정**, **흰색 / 검정** 등)을 고르세요. 어두운 배경은 조명 낮은 바에서 눈부심을 줄여 주고, 밝은 글씨는 즉시 눈에 띕니다.",
+            "4. **전체 화면 보기**를 탭하세요. 아이폰에서는 **전체 화면 자동 가로 모드**가 기본으로 켜져 있어 글자가 가로로 넓어지며 카운터 건너편에서도 훨씬 쉽게 읽힙니다.",
+            "일상용 큰 글씨 사인의 크기 조절과 고정 화면 구성이 더 궁금하다면 [아이폰·아이패드 전체 화면에 큰 글씨 띄우기 가이드](https://freezonapp.com/guides/ko/show-full-screen-text-iphone-ipad/)를 함께 확인해 보세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "목청 높이지 않고 DJ 신청곡과 짧은 메시지 전하기",
+          "paragraphs": [
+            "큰 음악 소리 속에서 DJ에게 곡을 추천하거나 친구에게 간단히 말을 건넬 때는 가까운 거리에서 빠르게 지나가는 스크롤보다 짧은 고정 문구가 훨씬 낫습니다. 긴 자막이 다 지나갈 때까지 10초씩 기다려 줄 사람은 없으니까요.",
+            "**신청곡은 짧고 명료하게:** 아티스트와 곡 제목을 두 줄로 간결하게 적으세요(예: “NEXT SONG:” / “DAFT PUNK”). 제목이 아주 길 때만 **스크롤** 모드의 **가로** 방향을 느린 속도로 사용하는 편이 좋습니다.",
+            "**인파 속에서 오작동 막기:** 전체 화면에 들어간 뒤 화면을 한 번 탭해 **잠금**을 눌러 두면 팔꿈치에 부딪히거나 폰 가장자리를 쥐어도 메시지가 닫히지 않습니다. 다음 문구를 입력할 때는 **길게 눌러 잠금 해제**를 약 1초간 누르면 됩니다.",
+            "**어두운 라운지에서는 밝기 조절하기:** Freezon Banner는 기본으로 **전체 화면에서 최대 밝기 사용**이 켜져 있습니다. 아주 어두운 라운지에서 가까이 보여 줄 때 최대 밝기가 너무 눈부시다면 **설정**에서 이 스위치를 끄고 아이폰 밝기를 편안한 중간 수준으로 유지하세요."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "자주 쓰는 주문 저장하고 어두운 홀에서 친구 찾기",
+          "paragraphs": [
+            "신규 사용자도 Freezon Banner에서 최대 **5개의 즐겨찾기**를 무료로 저장할 수 있으며(최근 사용한 문구도 최대 20개 자동 보관), 전체 화면 안에서 한 손으로 **이전**이나 **다음**을 탭해 저장해 둔 카드를 바로 넘길 수 있습니다. 최대 100개 즐겨찾기, 사용자 지정 **그룹**, **네온** / **숨쉬는 네온** 효과, **LED 그리드** 질감이 필요하다면 구독 없는 일회성 Freezon Banner Pro 구매로 잠금 해제할 수 있습니다.",
+            "방금 어두운 공연장이나 클럽에 들어온 친구에게 내 위치를 알리고 싶나요? **작성** 화면 상단의 손전등 아이콘을 탭해 **응원 플래시**를 열고, 은은하게 빛나는 전체 화면 컬러 패턴(민트, 아이스 블루, 핑크, 웜 화이트, 화이트)을 스테디나 슬로우 리듬으로 들어 올려 보세요. 눈부신 후면 흰색 손전등을 흔드는 것보다 주변 사람들 눈에 훨씬 편안합니다. 더 많은 색상과 리듬 조합은 [아이폰 화면을 콘서트 응원봉으로 활용하는 방법](https://freezonapp.com/guides/ko/iphone-concert-light-stick/)에서 볼 수 있습니다.",
+            "공항 픽업 사인부터 스크롤 전광판까지 오프라인에서 활용할 수 있는 다른 기능이 궁금하다면 [아이폰 무료 전광판 앱](https://freezonapp.com/guides/ko/free-led-banner-app-iphone/)에 기본으로 포함된 기능도 살펴보세요.",
+            "밤새 똑같은 음료 주문이나 안내 문구를 매번 다시 입력하는 대신 자주 쓰는 문구를 미리 즐겨찾기해 두세요."
+          ],
+          "bullets": [
+            "진토닉 2잔",
+            "물 주세요",
+            "계산 부탁드려요",
+            "바 앞에서 만나요",
+            "잠깐 밖에 나가 있어요"
+          ]
+        },
+        {
+          "heading": "자주 묻는 질문",
+          "paragraphs": [
+            "**신호가 안 터지는 지하 바나 클럽에서도 작동하나요?** 네. 문구 입력, 색상 변경, 저장한 즐겨찾기 열기, 응원 플래시 화면 패턴, 전체 화면 표시 모두 아이폰과 아이패드(iOS 17 / iPadOS 17 이상) 기기 안에서 오프라인으로 실행되며 계정이나 인터넷 연결이 필요 없습니다.",
+            "**시끄러운 곳에서 주문하거나 메시지를 띄울 때 어떤 기능이 무료인가요?** 전체 화면 고정 텍스트, 스크롤 텍스트, **시스템**(5단계 굵기)·**픽셀**·**초굵은 고딕** 글꼴, **기본**·**외곽선**·**도트 매트릭스** 효과, 단색 배경의 기본 **추천 조합**, 전체 화면 **잠금**, 응원 플래시 화면 색상과 리듬, 최근 기록 최대 20개, 신규 사용자 기준 즐겨찾기 최대 5개가 모두 무료입니다.",
+            "**응원 플래시를 켜면 아이폰 후면 카메라 플래시 색상도 바뀌나요?** 아니요. 응원 플래시는 스마트폰 화면을 다섯 가지 색상과 리듬으로 빛나게 하는 기능이며, 후면 하드웨어 손전등 토글은 기기의 흰색 LED 플래시만 별도로 제어합니다."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "아이폰 가로 전체 화면 표시 모습. 순수한 검은 배경 위에 굵은 밝은 노란색 글씨로 ‘2 GIN & TONIC’이 표시되어 있습니다.",
+        "고정 모드의 영문 작성 화면. 검은 배경에 선명한 일렉트릭 시안 색상으로 ‘NEXT SONG: DAFT PUNK’가 입력되어 있으며 전체 화면 보기 준비가 되어 있습니다."
+      ]
+    },
+    "es-419": {
+      "title": "Cómo mostrar texto grande en un bar ruidoso o discoteca en iPhone (bebidas y DJ)",
+      "deck": "Muestra texto grande de alto contraste en pantalla completa con tu iPhone para pedir bebidas en un bar ruidoso, sugerir canciones al DJ o ubicar amigos: sin internet, sin cuenta y sin anuncios.",
+      "download": "Descargar en App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Gritar en una barra repleta o inclinarte sobre la cabina del DJ casi nunca funciona cuando el bajo hace vibrar el piso, y escribir en Notas de Apple deja letras grises diminutas sobre un fondo blanco cegador que nadie puede leer con poca luz. Con «Freezon Banner», puedes escribir un pedido corto, una canción para el DJ o un aviso para tus amigos y mostrar texto grande en discoteca o bares ruidosos a pantalla completa, con letras gruesas de alto contraste sobre fondo oscuro, totalmente sin conexión, sin cuenta y sin anuncios emergentes incluso en bares subterráneos sin señal.",
+            "Como Freezon Banner oculta todas las barras de herramientas en pantalla completa y gira el texto automáticamente a horizontal en el iPhone de forma predeterminada, el bartender, el DJ o tus amigos al otro lado del lugar pueden leer tu pantalla de un solo vistazo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Pide bebidas en una barra llena en segundos",
+          "paragraphs": [
+            "Cuando el bartender por fin voltea a verte, tienes unos dos segundos para que tu pedido quede claro. Para pedir bebidas en un bar ruidoso con iPhone, mantén el texto corto y usa colores de alto contraste para ambientes oscuros sin encandilar a quien está a tu lado.",
+            "1. Abre Freezon Banner, escribe un pedido corto en una o dos líneas limpias —como «2 GIN» / «& TONIC» o «1 AGUA + 1 IPA»— y elige **Static** en **Mode**.",
+            "2. Deja **Text Size** en automático para que las letras se expandan y llenen la pantalla con claridad.",
+            "3. En **Colors**, elige una combinación para cuartos oscuros en **Recommended Pairs** como **Bright Yellow / Black**, **Electric Cyan / Black** o **White / Black** sobre un fondo **Solid**. Los fondos oscuros reducen el resplandor en bares con poca luz mientras las letras brillantes destacan al instante.",
+            "4. Toca **Go Full Screen**. En iPhone, **Auto Landscape in Full Screen** gira tu letrero en horizontal de forma predeterminada para que cada letra sea más ancha y fácil de ver desde el otro lado de la barra.",
+            "Si quieres revisar más detalles sobre el tamaño y el formato estático para letreros cotidianos, consulta nuestra guía sobre [cómo mostrar texto grande en toda la pantalla del iPhone o iPad](https://freezonapp.com/guides/es-419/show-full-screen-text-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Envía pedidos claros al DJ o notas rápidas sin gritar",
+          "paragraphs": [
+            "Si quieres sugerir un tema o hacerle una pregunta rápida a un amigo por encima de la música, las líneas estáticas cortas funcionan mucho mejor de cerca que el texto en desplazamiento rápido: nadie quiere esperar diez segundos a que termine de pasar un letrero largo.",
+            "**Haz pedidos de canciones directos:** escribe el artista y el nombre de la canción en dos líneas cortas (por ejemplo, «NEXT SONG:» / «DAFT PUNK»), o cambia al modo **Scroll** con movimiento **Horizontal** lento solo si el título es muy largo.",
+            "**Evita toques accidentales entre la multitud:** cuando estés en pantalla completa, toca la pantalla una vez y pulsa **Lock** para que un codazo o sujetar el borde del teléfono no cierre tu mensaje. Mantén presionado **Hold to Unlock** alrededor de un segundo cuando quieras escribir la siguiente línea.",
+            "**Baja el brillo en salas muy oscuras:** Freezon Banner activa **Use Maximum Brightness in Full Screen** de forma predeterminada. En un lounge oscuro donde el brillo máximo resulta demasiado intenso de cerca, desactiva ese interruptor en **Settings** y deja el brillo de tu iPhone en un nivel medio más cómodo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Guarda tus pedidos habituales y ubica amigos al otro lado del lugar",
+          "paragraphs": [
+            "Los usuarios nuevos pueden guardar hasta **5 Favorites** gratis en Freezon Banner (además de hasta 20 letreros recientes automáticamente) y tocar **Previous** o **Next** dentro de la misma pantalla completa para pasar entre tarjetas guardadas con una sola mano. Si necesitas hasta 100 Favorites, **Groups** personalizados, efectos **Neon** / **Breathing Neon** o texturas **LED Grid**, la compra única de Freezon Banner Pro los desbloquea sin suscripción.",
+            "¿Intentas hacerles señas a amigos que acaban de entrar a un lugar oscuro? Toca el ícono de linterna en la parte superior de la pantalla **Create** para abrir **Cheer Flashlight** y levanta un patrón luminoso de color a pantalla completa (Mint, Ice blue, Pink, Warm white o White) en ritmo Steady o Slow: es mucho más amigable para la vista que agitar la linterna blanca trasera. Conoce más combinaciones de color y ritmo en nuestra guía para [convertir la pantalla de tu iPhone en una barra luminosa](https://freezonapp.com/guides/es-419/iphone-concert-light-stick/).",
+            "Para otros usos de letreros sin conexión —desde carteles de recogida hasta marquesinas—, descubre todo lo que incluye esta [app de letrero LED gratis para iPhone](https://freezonapp.com/guides/es-419/free-led-banner-app-iphone/) desde el primer momento.",
+            "En lugar de volver a escribir la misma bebida o mensaje toda la noche, guarda tus favoritos con estrella desde antes:"
+          ],
+          "bullets": [
+            "2 GIN & TONIC",
+            "AGUA POR FAVOR",
+            "LA CUENTA POR FAVOR",
+            "NOS VEMOS EN LA BARRA",
+            "SALGO UN MOMENTO"
+          ]
+        },
+        {
+          "heading": "Preguntas frecuentes",
+          "paragraphs": [
+            "**¿Freezon Banner funciona en bares subterráneos o discotecas sin señal?** Sí. Escribir, cambiar colores, abrir tus Favorites guardados, usar los patrones en pantalla de Cheer Flashlight y mostrar en pantalla completa funcionan localmente en tu iPhone o iPad (iOS 17 / iPadOS 17 o posterior), sin cuenta y sin conexión a internet.",
+            "**¿Qué funciones son gratis para pedir bebidas o escribir mensajes en lugares ruidosos?** El texto estático en pantalla completa, el texto en desplazamiento, las fuentes **System** (cinco grosores), **Pixel** y **Heavy Sans**, los efectos **Standard**, **Outline** y **Dot Matrix**, los pares preestablecidos de **Recommended Pairs** sobre fondo sólido, el bloqueo **Lock** en pantalla completa, los colores y ritmos en pantalla de Cheer Flashlight, hasta 20 recientes y hasta 5 Favorites para usuarios nuevos son gratis.",
+            "**¿Cheer Flashlight cambia el color del flash trasero de la cámara del iPhone?** No. Cheer Flashlight ilumina tu pantalla en cinco colores y ritmos; el interruptor de la linterna física trasera controla únicamente y por separado el flash LED blanco del dispositivo."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Visualización horizontal en pantalla completa en iPhone mostrando «2 GIN & TONIC» en texto amarillo brillante y grueso sobre fondo negro puro.",
+        "Editor Create en inglés en modo Static mostrando «NEXT SONG: DAFT PUNK» en cian eléctrico brillante sobre fondo negro, listo para tocar Go Full Screen."
+      ]
+    },
+    "pt-BR": {
+      "title": "Como mostrar texto grande em bar barulhento ou balada no iPhone (bebidas e DJ)",
+      "deck": "Exiba texto grande e de alto contraste em tela cheia no iPhone para pedir bebida em bar barulhento, sugerir músicas ao DJ ou achar amigos na balada — offline, sem conta e sem anúncios.",
+      "download": "Baixar na App Store",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Gritar no balcão lotado ou se inclinar sobre a cabine do DJ raramente funciona quando o grave está tremendo o chão — e digitar no app Notas deixa letras cinzas minúsculas num fundo branco ofuscante que ninguém consegue ler no escuro. Com o “Freezon Banner”, você digita um pedido curto, uma música ou um recado e exibe texto grande na balada ou em bares barulhentos em tela cheia, com letras fortes e de alto contraste sobre fundo escuro — 100% offline, sem conta e sem anúncios pop-up mesmo em bares no subsolo sem sinal.",
+            "Como o Freezon Banner oculta todas as barras de ferramentas em tela cheia e gira o texto automaticamente para a horizontal no iPhone por padrão, o bartender, o DJ ou um amigo do outro lado do ambiente lê sua tela de relance."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Peça bebidas no balcão lotado em segundos",
+          "paragraphs": [
+            "Quando o bartender finalmente olha na sua direção, você tem uns dois segundos para deixar o pedido claro. Para pedir bebida em bar barulhento no iPhone, mantenha o texto curto e use cores de alto contraste para ambientes escuros sem ofuscar quem está ao seu lado.",
+            "1. Abra o Freezon Banner, digite um pedido curto em uma ou duas linhas limpas — como “2 GIN” / “& TÔNICA” ou “1 ÁGUA + 1 IPA” — e escolha **Static** em **Mode**.",
+            "2. Deixe **Text Size** no automático para que as letras cresçam e preencham a tela com clareza.",
+            "3. Em **Colors**, escolha uma combinação para ambientes escuros em **Recommended Pairs**, como **Bright Yellow / Black**, **Electric Cyan / Black** ou **White / Black**, sobre fundo **Solid**. Fundos escuros reduzem o brilho excessivo em bares mal iluminados enquanto letras vibrantes saltam aos olhos na hora.",
+            "4. Toque em **Go Full Screen**. No iPhone, **Auto Landscape in Full Screen** gira seu aviso para a horizontal por padrão, deixando cada letra mais larga e fácil de enxergar do outro lado do balcão.",
+            "Se quiser ver mais detalhes sobre tamanho e formatação estática para avisos do dia a dia, confira nosso guia sobre [como mostrar letras grandes na tela inteira do iPhone ou iPad](https://freezonapp.com/guides/pt-BR/show-full-screen-text-iphone-ipad/)."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Envie pedidos claros para o DJ ou recados rápidos sem gritar",
+          "paragraphs": [
+            "Quando você quer pedir uma faixa ao DJ ou perguntar algo rápido a um amigo acima do som alto, linhas estáticas curtas funcionam muito melhor de perto do que texto rolando depressa — ninguém quer esperar dez segundos para um letreiro longo terminar de passar.",
+            "**Deixe os pedidos de música diretos:** digite o artista e o nome da faixa em duas linhas curtas (por exemplo, “NEXT SONG:” / “DAFT PUNK”), ou troque para o modo **Scroll** com movimento **Horizontal** em ritmo lento apenas se o título for muito comprido.",
+            "**Evite toques acidentais na multidão:** ao entrar em tela cheia, toque uma vez na tela e aperte **Lock** para que esbarrões ou segurar a borda do celular não fechem sua mensagem. Mantenha **Hold to Unlock** pressionado por cerca de um segundo sempre que quiser digitar a próxima linha.",
+            "**Suavize o brilho em ambientes bem escuros:** o Freezon Banner ativa **Use Maximum Brightness in Full Screen** por padrão. Em um lounge escuro onde o brilho máximo incomoda de perto, desative essa opção em **Settings** e mantenha o brilho do iPhone em um nível médio confortável."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Salve seus pedidos favoritos e encontre amigos do outro lado do salão",
+          "paragraphs": [
+            "Novos usuários podem salvar até **5 Favorites** grátis no Freezon Banner (além de até 20 avisos recentes automaticamente) e tocar em **Previous** ou **Next** direto na tela cheia para alternar entre cartões salvos com uma só mão. Se você quiser até 100 Favorites, **Groups** personalizados, efeitos **Neon** / **Breathing Neon** ou texturas **LED Grid**, a compra única do Freezon Banner Pro desbloqueia tudo sem assinatura.",
+            "Tentando chamar amigos que acabaram de chegar a um local escuro? Toque no ícone de lanterna no topo da tela **Create** para abrir o **Cheer Flashlight** e erga um padrão colorido iluminado em tela cheia (Mint, Ice blue, Pink, Warm white ou White) no ritmo Steady ou Slow — muito mais agradável para os olhos das pessoas do que balançar a lanterna branca traseira. Veja mais combinações de cores e ritmos no nosso guia para [transformar a tela do iPhone em um bastão luminoso](https://freezonapp.com/guides/pt-BR/iphone-concert-light-stick/).",
+            "Para outros usos de avisos offline — de placas de recepção a letreiros rolantes —, confira tudo o que este [app de letreiro LED grátis para iPhone](https://freezonapp.com/guides/pt-BR/free-led-banner-app-iphone/) já traz pronto para usar.",
+            "Em vez de digitar a mesma bebida ou recado a noite inteira, favorite suas frases mais usadas antes de sair:"
+          ],
+          "bullets": [
+            "2 GIN & TÔNICA",
+            "ÁGUA POR FAVOR",
+            "A CONTA POR FAVOR",
+            "TE ESPERO NO BAR",
+            "INDO LÁ FORA"
+          ]
+        },
+        {
+          "heading": "Perguntas frequentes",
+          "paragraphs": [
+            "**O Freezon Banner funciona em bares no subsolo ou baladas sem sinal?** Sim. Digitar, trocar cores, abrir Favorites salvos, usar os padrões de tela do Cheer Flashlight e exibir em tela cheia rodam localmente no seu iPhone ou iPad (iOS 17 / iPadOS 17 ou posterior), sem conta e sem precisar de conexão com a internet.",
+            "**Quais recursos são gratuitos para pedir bebidas ou mandar recados em lugares barulhentos?** Texto estático em tela cheia, texto rolante, fontes **System** (cinco pesos), **Pixel** e **Heavy Sans**, efeitos **Standard**, **Outline** e **Dot Matrix**, pares predefinidos de **Recommended Pairs** em fundo sólido, bloqueio **Lock** em tela cheia, cores e ritmos de tela do Cheer Flashlight, até 20 recentes e até 5 Favorites para novos usuários são todos gratuitos.",
+            "**O Cheer Flashlight muda a cor do flash traseiro da câmera do iPhone?** Não. O Cheer Flashlight ilumina a tela em cinco cores e ritmos; o botão da lanterna física traseira controla separadamente apenas o flash LED branco do aparelho."
+          ],
+          "bullets": []
+        }
+      ],
+      "captions": [
+        "Exibição horizontal em tela cheia no iPhone mostrando “2 GIN & TONIC” em texto amarelo vibrante e grosso sobre fundo preto puro.",
+        "Editor Create em inglês no modo Static mostrando “NEXT SONG: DAFT PUNK” em ciano elétrico brilhante sobre fundo preto, pronto para tocar em Go Full Screen."
+      ]
+    }
+  }
+}
