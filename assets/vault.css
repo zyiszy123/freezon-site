@@ -236,6 +236,31 @@ summary svg {
 .phone img {
   width: 100%;
 }
+/* Photo bounds in the 800 × 1636 device captures. Keep all native controls in place. */
+.private-photos {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 5.25%;
+  width: 89.5%;
+  margin-top: 49.125%;
+  aspect-ratio: 716 / 954;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(4, minmax(0, 1fr));
+  gap: 0.35% 0.46%;
+  background: #000;
+}
+/* These captures have a date line above the grid (447px instead of 393px). */
+html:is(:lang(de), :lang(fr), :lang(it)) .private-photos {
+  margin-top: 55.875%;
+}
+.private-photos img {
+  height: 100%;
+  object-fit: cover;
+}
+.private-view .private-photos {
+  display: grid;
+}
 .phone .shut {
   position: absolute;
   inset: 0;
@@ -415,8 +440,14 @@ summary svg {
 .vault-home .reset:hover {
   color: var(--accent);
 }
-.vault-home [data-mode='night'] .fan,
-.vault-home [data-mode='lock'] .fan {
+.private-fan,
+.private-view .everyday-fan {
+  opacity: 0;
+}
+.private-view .private-fan {
+  opacity: 1;
+}
+.demo[data-mode='lock'] .everyday-fan {
   opacity: 0.17;
   filter: blur(12px);
 }
@@ -1420,7 +1451,7 @@ html:has(dialog[open]) {
   .vault-home .stage {
     margin-top: 34px;
     height: clamp(310px, 88vw, 400px);
-    --phone: min(56vw, 265px);
+    --phone: clamp(186px, 56vw, 265px);
   }
   .vault-home .stage .phone {
     width: var(--phone);

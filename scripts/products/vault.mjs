@@ -92,10 +92,10 @@ function head(lang) {
   <meta name="twitter:description" content="${esc(summary)}">
   <meta name="twitter:image" content="${art}">
   <link rel="icon" href="/assets/freezon-icon.png">
-  <link rel="stylesheet" href="/assets/vault.css?v=20261230-2">
+  <link rel="stylesheet" href="/assets/vault.css?v=20261230-3">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
   <script defer src="/assets/site.js?v=20261211-1"></script>
-  <script defer src="/assets/vault.js?v=20261230-2"></script>
+  <script defer src="/assets/vault.js?v=20261230-3"></script>
   <script defer src="/assets/vault-tour.js?v=20261230"></script>
 </head>`;
 }
@@ -137,6 +137,13 @@ function home(lang) {
   <details class="scan"><summary>${icon.qr}${t('scan')}</summary><a href="${store}"><img src="/assets/appstore/freezon-qr.svg" alt="Freezon App Store">${t('scan')}</a></details></div>`;
   const choice = (key) =>
     `<button class="choice" data-show="${key}" aria-pressed="${key === 'day'}">${icon.key}${t(key)}</button>`;
+  const memories = (names, cls = '') => names.map(name => img('memories/' + name, cls, true)).join('');
+  const privatePhotos = [
+    'party', 'ring', 'sunset',
+    'letter', 'portrait', 'birthday',
+    'cat', 'hands', 'proposal',
+    'candle', 'keepsake', 'diamond',
+  ];
   const tile = (name, key, svg, art) => `<article class="tile ${name}"><div class="copy">
    <div class="cap">${icon[svg]}${name === 'live' ? 'Live Photos' : t(name)}</div>
    <h3>${t(key + 'Title')}</h3><p>${t(key + 'Text')}</p></div>${art}</article>`;
@@ -170,8 +177,13 @@ function home(lang) {
  <h1>${t('passwords')} <em>${t('albums')}</em></h1>
  <p>${t('lead')}</p>${buy}</div>
  <div class="stage">
-  <div class="fan">${['s5', 'p5', 'u3', 'u8', 'p8', 'o7'].map((n) => img(n, 'print', true)).join('')}</div>
-  <div class="phone" aria-live="polite">${img('photos', 'screen', true)}${img('lock', 'shut', true)}</div>
+  <div class="fan everyday-fan">${['s5', 'p5', 'u3', 'u8', 'p8', 'o7'].map((n) => img(n, 'print', true)).join('')}</div>
+  <div class="fan private-fan">${memories(['letter', 'sunset', 'hands', 'ring', 'portrait', 'birthday'], 'print')}</div>
+  <div class="phone" aria-live="polite">
+   ${img('photos', 'screen', true)}
+   <div class="private-photos" aria-hidden="true">${memories(privatePhotos)}</div>
+   ${img('lock', 'shut', true)}
+  </div>
   <div class="controls">${choice('day')}${choice('night')}</div>
   <button class="reset" data-show="lock" ${label('lock')}>${icon.lock}</button>
  </div>

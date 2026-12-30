@@ -6,9 +6,6 @@
   const $ = (s) => document.querySelector(s);
   const hero = $('.demo');
   const screen = $('.screen');
-  const locked = $('.shut');
-  const privateAlbum = new Image();
-  privateAlbum.src = '/assets/vault/private.webp';
   let timer;
   function select(mode, animate = true) {
     clearTimeout(timer);
@@ -16,13 +13,8 @@
     hero.querySelectorAll('.choice').forEach((b) => b.setAttribute('aria-pressed', b.dataset.show === mode));
     hero.classList.add('locked');
     const reveal = () => {
-      const src =
-        mode === 'night'
-          ? privateAlbum.src
-          : mode === 'lock'
-            ? locked.src
-            : '/assets/vault-ui/' + lang() + '/photos-800.webp';
-      screen.src = src;
+      // Both passwords open Photos. Change only the photos behind the unlock screen.
+      hero.classList.toggle('private-view', mode === 'night');
       screen.alt = ui()[mode];
       if (mode !== 'lock') hero.classList.remove('locked');
     };
